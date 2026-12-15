@@ -1,0 +1,84 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#123346;--water:#006960;--gray:#526879;--line:#d7e2e5;--paper:#fffefa}
+body{margin:0;background:var(--paper);color:#192e39;font:19px/1.62 Georgia,'Times New Roman',serif}
+.layout{display:grid;grid-template-columns:224px minmax(0,760px);gap:clamp(42px,6vw,95px);max-width:1190px;margin:0 auto;padding:0 42px 100px}
+main{min-width:0}
+header,nav{padding-top:64px}
+header{border-top:5px solid var(--water)}
+nav{position:sticky;align-self:start;top:0;overflow:auto;max-height:100vh;padding-bottom:24px}
+nav,details,.kicker,h4,h2 small,figcaption,table,.number,footer,.abstract b,.proof>b{font:500 14px/1.48 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+nav .brand,.kicker,.abstract b{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--water)}
+nav .brand{display:block;color:var(--ink);padding:5px 0 16px;border-bottom:1px solid var(--line)}
+.outline a{display:flex;gap:8px;align-items:baseline;width:100%;padding:11px 0;border-bottom:1px solid var(--line);color:var(--gray)}
+.outline span{width:16px;flex:none;color:var(--water);font-variant-numeric:tabular-nums}
+.outline a:hover{background:#eff6f3;color:var(--ink);text-decoration:none}
+details{display:none}
+h1,h2,h3{font-weight:normal;color:var(--ink);text-wrap:balance}
+h1{margin:16px 0 32px;line-height:1.06;letter-spacing:-.035em;font-size:clamp(41px,4.8vw,60px)}
+h2{font-size:1.76em;line-height:1.18;letter-spacing:-.02em;border-top:1px solid #b4cacc;margin:2em 0 .7em;padding-top:.74em}
+h2 small{font-weight:650;color:var(--water);letter-spacing:.02em;font-size:.62em;margin-right:5px}
+h3{font-size:1.26em;line-height:1.26;margin:1.6em 0 .6em}
+h4{font-size:15px;font-weight:680;color:var(--water);margin:0 0 .75em}
+p{margin:.9em 0}
+.abstract{margin:28px 0 0;color:#354e5b;line-height:1.56;font-size:.96em}
+.abstract p{margin:.35em 0 0}
+section{margin:1.5em 0;padding:18px 24px;background:#eff7f4;border-left:3px solid var(--water)}
+section.lemma{background:#f1f6f8;border-color:#67849b}
+.lemma h4{color:#295572}
+section p:last-child{margin-bottom:0}
+.proof>b{color:var(--gray);font-weight:700}
+.proof p:first-of-type{margin-top:4px}
+.proof .qed{text-align:right;line-height:1em;margin:-.45em 0 0;color:var(--water)}
+a{color:var(--water);text-underline-offset:3px;text-decoration:none}
+a:hover{text-decoration:underline}
+[id]{scroll-margin-top:20px}
+:target:not(body){outline:2px solid #c9e3d7;outline-offset:4px}
+.scroll{overflow-x:auto;overflow-y:hidden;min-width:0}
+.equation{display:flex;align-items:center;gap:6px;margin:.7em 0}
+.equation .scroll{flex:1;padding:.48em 0}
+.number{color:var(--gray);font-size:14px}
+math{font-size:1.04em;font-family:'STIX Two Math','Cambria Math','Latin Modern Math',math}
+.equation math{display:block;min-width:max-content;margin:auto;font-size:1.1em}
+.katex{display:inline-block;max-width:100%;vertical-align:baseline}
+.equation .katex{display:block;width:max-content;max-width:none;margin:auto}
+figure{margin:2em 0;padding:.75em 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:var(--gray);margin:.8em 0 .25em}
+figcaption b{color:var(--ink)}
+table{text-align:left;border-collapse:collapse;min-width:100%;color:var(--ink);font-size:15px}
+th,td{padding:11px 12px;white-space:nowrap;border-bottom:1px solid var(--line)}
+th{background:#e8f2ef;color:#16574f}
+td math,th math{font-size:1.15em}
+.sources{font-size:.9em;line-height:1.45;padding-left:1.8em}
+.sources li{padding:.35em 0 .65em .35em}
+.sources li::marker{color:var(--water)}
+footer{padding-top:2em;border-top:1px solid var(--line)}
+@media(max-width:950px){
+.layout{display:block;max-width:800px;padding:0 5vw 75px}
+nav{display:none}
+details{display:block;color:var(--water);padding:10px 0;border-block:1px solid var(--line)}
+summary{cursor:pointer}
+header{padding-top:34px}
+body{font-size:18px}
+section{padding:15px 16px}
+h2{margin-top:1.4em}
+}
+@media(max-width:540px){
+body{font-size:17px}
+.equation{font-size:.94em}
+h1{font-size:36px;margin-bottom:22px}
+h2{font-size:1.55em}
+.equation .number{font-size:12px}
+section{margin-inline:-.4em;padding:14px 12px}
+.katex{max-width:none}
+p{overflow-wrap:anywhere}
+p .katex{max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle;padding:.12em 0}
+}
+@media print{
+.layout{display:block;padding:0}
+body{background:white;font-size:11pt}
+header{padding-top:12pt}
+nav,details,footer{display:none}
+.equation,figure,section{break-inside:avoid}
+h2,h3,h4{break-after:avoid}
+}

@@ -1,0 +1,767 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.12in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor,graphicx}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{102F43}
+\definecolor{sea}{HTML}{006B63}
+\definecolor{rust}{HTML}{A04321}
+\hypersetup{colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+ pdftitle={Rare spatial fluctuations and the lifetime of a surface-code memory}}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{2pt}
+\setlength{\parindent}{1.3em}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\F}{\mathbb{F}_2}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\phibar}{\overline{\Phi}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\title{\color{ink}\bfseries Rare spatial fluctuations and the lifetime of a surface-code memory}
+\author{}
+\date{\small Working draft \quad December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Two memories can have the same distribution of errors on the entire code in one round and different asymptotic lifetimes. We show this for a rotated surface code with perfect syndrome measurements and independent phase flips conditional on a Gaussian field of log dephasing rates. Let the field covariance decay as distance to the power $-a$. At sufficiently small fixed mean noise, the negative logarithm of optimal one-round error has order $s_a(d)$, equal to $d^a$ for $0<a<1$, $d/\log d$ for $a=1$, and $d$ for $a>1$. The logarithm of the time to a fixed net logical error has order $d$ for frozen rates and $s_a(d)$ when the log rates are jointly Gaussian with a uniform polynomial bound on temporal covariance. Both conclusions hold with the field revealed and with the syndrome alone. The proof separates typical conditional risk from the cost of rare spatial fluctuations. We also construct stationary Gaussian environments that agree exactly on any prescribed finite space-time window yet give different large-code suppression laws and lifetimes.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Suppose a lab can draw a map of local error probabilities across a quantum memory. In one experiment the lab draws the map once, at the start of a run. In another it draws a new map in every round. In either experiment a qubit can flip afresh in each round, even when its rate stays fixed. Even complete knowledge of the first round cannot distinguish the two experiments. How much does this matter for storage?
+
+For the model studied here, the difference can be exponential in the code distance $d$. For example, let the covariance of the log rates fall as the inverse square root of separation. The time to a fixed logical error probability then grows as $\exp[\Theta(d)]$ in the first experiment and as $\exp[\Theta(\sqrt d)]$ in the second. Giving the decoder all the rate maps leaves these orders unchanged.
+
+The distinction is between two ways of encountering rare spatial fluctuations. A typical map permits exponentially small conditional error. A much smaller set of maps makes even optimal recovery unreliable. If the map is frozen, this set affects only a vanishing fraction of runs. With refresh, a long run can sample these maps repeatedly. We quantify both the conditional risk and the probability of the exceptional set.
+
+A separate question concerns what measurements can establish about those rare events. We exhibit spatial covariance laws with identical restrictions to a prescribed finite patch. They give different logical risks even with perfect knowledge of the restricted field law. Combining this construction with a change in the time process gives four different answers to the storage question from exactly the same bounded experiment.
+
+\subsection{Relation to earlier work}
+
+The relation between storage, error chains and statistical mechanics is central to surface-code theory \cite{DKLP,Chubb}. Sriram et al.\ studied how extended rare regions can cause stretched-exponential suppression or destroy decodability in topological codes \cite{Sriram}. Bagewadi and Chatterjee and, subsequently, Kashtikar et al.\ proved retention guarantees for hidden random fields and other code families \cite{Bagewadi,Kashtikar}. Here the spatial geometry of a logical chain determines the scale of a matching upper and lower bound.
+
+Aitchison et al.\ distinguish known and unknown random error probabilities and study rates held fixed over repeated cycles \cite{Aitchison}. Their subthreshold analyses in Sections III B, IV B and V B assume independent rate parameters. The distinction between averaging over disorder and measuring typical performance is especially relevant here. We determine how a spatial power law changes the orders of both quantities. The resulting three scales also occur in the Gaussian connectivity theorem of Muirhead and Severo \cite{MS}. We derive them directly for logical decisions on the lattice. A connected set of sites with elevated error probability need not produce a logical error.
+
+Studies of temporally correlated Pauli noise show that single-location marginals can miss important changes in decoding performance \cite{Kam,SPP}. Quasistatic coherent phases \cite{Pataki} and the leakage processes measured in surface-code stability experiments \cite{Willow} have different dynamics from the classical rate modulation considered here. Morales-Hashemi et al.\ exhibit coherent processes with identical syndrome statistics and different recovery requirements \cite{Morales}. Our observation constraint concerns the full local stochastic law, including the latent field, while the quantity to predict concerns a larger experiment. This is compatible with learning the logical channel of an observed code under structural assumptions \cite{Wagner,Zheng}.
+
+\section{Model and main results}\label{sec:model}
+
+\subsection{What the decoder observes}
+
+Let $d\ge3$ be odd. Put one data qubit at each site of $\Lambda_d=\{0,\ldots,d-1\}^2$. We study the rotated planar surface code with phase errors only. All binary operations below are over $\F$ unless specified otherwise. Write $J$ for the matrix of $X$ checks. At each cut between rows $y$ and $y+1$, for $0\le y<d-1$, use checks on those rows in column pairs $x,x+1$ with $x\equiv y\pmod 2$. Intersect the pairs with the patch and retain all nonempty intersections. This gives the two-site boundary checks. Let $F$ be the row vector for parity on the top row $y=0$.
+
+In round $t$ the phase-flip vector is $E_t$. Write $Y_t=JE_t$ and $L_t=FE_t$. The decoder sees all $Y_t$ through the requested horizon. Perfect cumulative syndromes give these increments by differencing, provided the initial syndrome and any applied corrections are known. Errors with the same syndrome fall into two logical classes distinguished by $F$. After $T$ rounds, recovery requires a decision about the single bit
+\[
+L^{(T)}=\sum_{t=1}^T L_t\pmod 2.
+\]
+The loss is the probability of a wrong decision. For this Pauli channel it is the logical phase-error probability after recovery. Two logical phase flips cancel.
+
+\subsection{Noise law}
+
+At any one time $G_t=(G_{t,x})_{x\in\mathbb Z^2}$ is a centered stationary Gaussian field of unit variance with covariance
+\begin{equation}
+K(x-y)=\left(1+\frac{|x-y|_2^2}{\ell^2}\right)^{-a/2},\qquad a,\ell>0 .
+\label{eq:cov}
+\end{equation}
+Here $\ell$ is a fixed spatial scale in lattice units. Conditional on the entire field history, all site-round bits are independent, with
+\begin{equation}
+\Pr(E_{t,x}=1\mid G)=p(G_{t,x}),\qquad
+p(g)=\frac{1-\exp[-\gamma_0\exp(\beta g)]}{2}.
+\label{eq:map}
+\end{equation}
+We take $\gamma_0,\beta>0$. The integrated dephasing rate is log-normal. A phase-flip probability $p$ multiplies an off-diagonal density-matrix entry by $1-2p$, which explains the convention in \eqref{eq:map}. The field changes the intensity of a stochastic channel. It does not supply a coherent angle accumulated across rounds. Controls and measurements have no effect on the field.
+
+Fix the noise law as the distance grows. Write $\bar p=\E p(G_{t,x})$. We have $\bar p\le\gamma_0 e^{\beta^2/2}/2$. Our small-noise condition is $\bar p\le\varepsilon(a,\ell)$ for a positive constant constructed below. It can always be met by taking a sufficiently small fixed $\gamma_0$.
+
+\subsection{Risk and lifetime}
+
+Let $H_{d,T}$ be the minimum error probability given the syndrome record, and $O_{d,T}$ the minimum given both the record and the realized fields through time $T$. The two decoders know the noise law. Both probabilities average over all fields and errors. The letter $O$ denotes the oracle with access to the rates. Set $H_d=H_{d,1}$ and $O_d=O_{d,1}$. For $X\in\{H,O\}$ and fixed $0<\delta<1/2$ define
+\begin{equation}
+\tau_\delta^X(d)=\inf\{T\in\mathbb N,\ T\ge1:\ X_{d,T}\ge\delta\}.
+\label{eq:life}
+\end{equation}
+This is the first horizon at which the averaged net parity risk reaches a target. A mean waiting time to the first logical fault would measure a different quantity. We do not assume monotonicity of the syndrome-only optimum in $T$.
+
+Define
+\begin{equation}
+s_a(d)=
+\begin{cases}
+d^a,&0<a<1,\\
+d/\log(ed),&a=1,\\
+d,&a>1.
+\end{cases}
+\label{eq:scale}
+\end{equation}
+All logs are natural. Constants may depend on fixed model parameters and, for lifetime, on $\delta$. Distances tend to infinity through odd integers. The lower bounds on risk need not be uniform as $\beta$ tends to zero.
+
+\begin{theorem}[Memory lifetime]\label{thm:life}
+Fix $a,\ell,\beta>0$. There is $\varepsilon(a,\ell)>0$ such that for every fixed $\gamma_0>0$ with $\bar p\le\varepsilon(a,\ell)$ the following statements hold for both $X=H$ and $X=O$.
+
+If $G_t=G_1$ for all $t$, then $\log\tau_\delta^X(d)=\Theta(d)$.
+
+If the history is jointly Gaussian and there are fixed $B<\infty$ and $\kappa>0$ such that for all $i\ne j$,
+\begin{equation}
+\sup_{x,y}|\Cov(G_{i,x},G_{j,y})|\le B(1+|i-j|)^{-\kappa},
+\label{eq:time}
+\end{equation}
+then $\log\tau_\delta^X(d)=\Theta(s_a(d))$. In this case the oracle satisfies
+\[
+\log\tau_\delta^O(d)=-\log O_d+O(\log d).
+\]
+Independent refresh is a special case. For $a>1$ the order $\Theta(d)$ holds under arbitrary temporal dependence of the fields with these marginals.
+\end{theorem}
+
+The bound in \eqref{eq:time} concerns all pairs of sites, and its constants are independent of distance and horizon. For instance, a valid space-time covariance is
+\[
+\left(1+|x-y|_2^2/\ell^2+(|i-j|/\tau)^{2/z}\right)^{-a/2}
+\]
+for fixed $\tau>0$ and finite $z\ge1$. The gamma integral represents this kernel as a positive mixture of products of a spatial Gaussian kernel and a temporal kernel $\exp(-c|i-j|^{2/z})$. The latter is positive definite by Schoenberg's theorem \cite{Schoenberg}. Here $\kappa=a/z$.
+
+The main spatial input concerns the conditional optimum
+\[
+r_d(g)=\min_f\Pr\{f(JE)\ne FE\mid G=g\}
+\]
+for a single round. Let $b_d(g)$ denote the conditional risk of the particular deterministic syndrome-only rule constructed in Section~\ref{sec:geometry}. This rule is fixed before the field is drawn.
+
+\begin{theorem}[Spatial suppression and atypical fields]\label{thm:space}
+Under the one-round hypotheses of Theorem~\ref{thm:life}, the risks obey
+\begin{equation}
+c e^{-C s_a(d)}\le O_d=\E r_d(G)\le H_d\le \E b_d(G)\le C e^{-c s_a(d)}.
+\label{eq:annealed}
+\end{equation}
+With probability at least $1-Ce^{-c s_a(d)}$ over $G$,
+\begin{equation}
+ e^{-C'd}\le r_d(G)\le b_d(G)\le e^{-c'd}.
+\label{eq:typical}
+\end{equation}
+For $0<a\le1$ and every fixed $0<\eta<1/2$,
+\begin{equation}
+\Pr\{r_d(G)\ge\eta\}=\exp[-\Theta(s_a(d))].
+\label{eq:rare}
+\end{equation}
+\end{theorem}
+
+Thus for $a\le1$ typical fields have a different error scale from the field average. The same rule works for all fields satisfying \eqref{eq:typical}. We make no conditional performance assertion for the syndrome-only rule optimized for the field average.
+
+Theorem~\ref{thm:window} in Section~\ref{sec:window} addresses the converse experimental question. It shows that even exact knowledge of the full stochastic law in a bounded space-time window can leave the pair of asymptotic orders undetermined.
+
+\section{From one round to a memory lifetime}\label{sec:time}
+
+We prove Theorem~\ref{thm:life} assuming Theorem~\ref{thm:space}. Write $s=s_a(d)$ and $r_j=r_d(G_j)$. The first step keeps track of cancellations between logical errors.
+
+\begin{lemma}[Net parity]\label{lem:parity}
+For any temporal law satisfying the conditional independence assumption,
+\begin{equation}
+O_{d,T}=\frac12\left(1-\E\prod_{j=1}^T(1-2r_j)\right).
+\label{eq:parity}
+\end{equation}
+If the fields are independent across rounds, then for $X=H,O$,
+\[
+X_{d,T}=\frac{1-(1-2X_d)^T}{2}.
+\]
+For every temporal law, $X_{d,T}\le T X_d$.
+\end{lemma}
+
+\begin{proof}
+For a sign $S\in\{-1,1\}$ and data $Y$, the optimal error is $(1-\E|\E[S\mid Y]|)/2$. Conditional on the complete observed field sequence, the pairs $(Y_j,(-1)^{L_j})$ are independent. The posterior mean of the product of signs factors. Its absolute value also factors. Integrating over the syndromes at fixed fields gives the product in \eqref{eq:parity}. For independent refresh the same factorization holds after marginalizing the fields one round at a time. Finally, combining individual optimal one-round decisions can fail only if at least one is wrong. A union bound proves the last claim.
+\end{proof}
+
+\subsection{Bounds under arbitrary temporal dependence}
+
+For both decoders the union bound gives $\tau_\delta^X\ge\delta/X_d$. This implies a lower bound $\exp(cs)$ on both lifetimes. For an upper bound, call a slice usable for this estimate if $r_j\ge e^{-C'd}$ as in \eqref{eq:typical}. At any chosen horizon, the expected fraction of other slices is at most $C e^{-cs}$. By Markov's inequality, with probability tending to one at least half the slices are usable. On this event the product in \eqref{eq:parity} is at most $\exp[-T e^{-C'd}]$. Taking $T=\lceil e^{2C'd}\rceil$ proves that $O_{d,T}\to1/2$. Therefore
+\begin{equation}
+\exp(cs)\le\tau_\delta^H\le\tau_\delta^O\le\exp(Cd).
+\label{eq:alltime}
+\end{equation}
+The middle inequality follows from $O_{d,T}\le H_{d,T}$ at every horizon. This already settles $a>1$.
+
+\subsection{Frozen rates}
+
+Apply the same syndrome-only rule to every round. The probability of drawing an exceptional field in \eqref{eq:typical} is paid once. Conditional on any other field, the union bound over fresh errors gives
+\[
+H_{d,T}\le C e^{-cs}+T e^{-c'd}.
+\]
+The right side tends to zero uniformly for $T\le e^{c'd/2}$. Together with \eqref{eq:alltime} this gives the frozen result. The argument applies without change to a fixed finite collection of maps reused in any predetermined order, with an extra factor equal to the collection size on the exceptional-field term.
+
+\subsection{Polynomial decay in time}
+
+In the independent case Lemma~\ref{lem:parity} gives $\tau_\delta^X=\Theta(1/X_d)$. For dependent fields we need to know that the sum of conditional risks becomes large. The mean of this sum alone would give the wrong answer in the frozen case. We give a second-moment proof that controls the loss relative to independent refresh.
+
+\begin{lemma}[Two separated slices]\label{lem:time}
+Under \eqref{eq:cov} and \eqref{eq:time}, suppose pairs of slices are jointly Gaussian. Put $h=\lceil d^{6/\kappa}\rceil$. For a measurable $f$ on a single slice with $0\le f\le1$ and $\mu=\E f(G_1)$, whenever $|i-j|\ge h$,
+\[
+\E[f(G_i)f(G_j)]\le (1+C d^{-2})\mu^2+C e^{-c d^2}.
+\]
+The constants do not depend on $f$.
+\end{lemma}
+
+\begin{proof}
+Let $K_d$ be the $n$ by $n$ covariance matrix on the patch, $n=d^2$. Its smallest eigenvalue has a strictly positive lower bound independent of $d$. Indeed, for $\alpha=a/2$,
+\begin{equation}
+ K(x)=\frac{1}{\Gamma(\alpha)}
+ \int_0^\infty u^{\alpha-1}e^{-u} e^{-u|x|_2^2/\ell^2}\,du .
+\label{eq:gamma}
+\end{equation}
+For all sufficiently large $u$ the sum of the off-diagonal entries in each row of the Gaussian kernel is at most $1/2$, even on the infinite lattice. Diagonal dominance gives an eigenvalue bound of $1/2$ on each finite patch for these $u$. This part of the mixture has fixed positive mass, and the other kernels are positive semidefinite.
+
+Whiten each slice by $K_d^{-1/2}$. The joint covariance is $I+D$ with zero diagonal blocks and off-diagonal blocks $R,R^\mathrm{T}$. By \eqref{eq:time},
+\[
+\rho=\norm{D}_{\mathrm{op}}=\norm{R}_{\mathrm{op}}\le C n h^{-\kappa}=O(d^{-4}).
+\]
+On the set where each whitened vector has norm at most $2\sqrt n$, the joint log density relative to the independent product law has absolute value at most $C n\rho$. Indeed, for $\rho\le1/2$ the absolute log determinant is at most $4n\rho$ and $\norm{(I+D)^{-1}-I}_{\mathrm{op}}\le 2\rho$. The complement has probability at most $C e^{-cn}$ under the joint law by the two marginal Gaussian norm tails. Integrate the nonnegative product on the first set using the density ratio, and bound it by one on the complement.
+\end{proof}
+
+Apply the lemma with $f=r_d$ and $\mu=O_d$. For pairs closer than $h$ use $\E r_i r_j\le\mu/2$. For $\bar r_T=T^{-1}\sum_j r_j$ this yields
+\[
+\frac{\Var(\bar r_T)}{\mu^2}
+\le \frac{C h}{T\mu}+C d^{-2}+\frac{C e^{-c d^2}}{\mu^2}.
+\]
+By \eqref{eq:annealed}, $\mu\ge c e^{-Cd}$. At $T=\lceil d h/\mu\rceil$, the relative variance tends to zero and $T\mu\to\infty$. With probability tending to one, $\bar r_T\ge\mu/2$. On that event the oracle product is at most $\exp[-T\mu]$. Thus $O_{d,T}\to1/2$, and
+\[
+\frac{\delta}{O_d}\le \tau_\delta^O\le
+\left\lceil\frac{d h}{O_d}\right\rceil,\qquad
+\frac{\delta}{H_d}\le \tau_\delta^H\le\tau_\delta^O .
+\]
+Taking logarithms proves Theorem~\ref{thm:life}. The $O(\log d)$ accuracy concerns the relation between the oracle lifetime and its own one-round risk. For the hidden-field decoder we obtain the order in \eqref{eq:scale}.
+
+\subsection{Why temporal covariance alone does not suffice}
+
+Let $W$ be one draw of the spatial Gaussian field and $S_t$ independent fair signs independent of $W$. Put $G_t=S_t W$. Each slice has the required Gaussian law. Every cross-time covariance vanishes, just as under independent refresh. But the history has only two possible maps once $W$ is fixed. Both maps satisfy \eqref{eq:typical} except on a set of probability at most $2Ce^{-cs}$. The frozen argument and \eqref{eq:alltime} give $\log\tau_\delta^X=\Theta(d)$.
+
+Here $G_{t,x}^2$ is constant in time, so pairs of slices are not jointly Gaussian. This example matches latent covariances, not all correlations of the nonlinear flip probabilities. It shows where a covariance-only generalization would fail.
+
+\section{A syndrome-only spatial bound}\label{sec:geometry}
+
+We now prove the upper and typical-field parts of Theorem~\ref{thm:space}. The difficulty is geometric. A simple path from top to bottom can make order $d$ steps inside a square of side order $\sqrt d$. Counting the fraction of hot edges along such a path can assign macroscopic importance to one small region. We select representatives along a crossing subject to a local bound on how many can occur in any box. Multiscale grouping is also a feature of renormalization decoders \cite{BH}. Here a precise count at every scale is needed to preserve the borderline logarithm.
+
+\subsection{Extracting representatives}
+
+All squares in this section are closed with integer corners, parallel to the coordinate axes. Side $r$ means a coordinate span of $r$, hence $r+1$ sites along an edge. Use the maximum norm for chain steps. A logical difference $v$, with $Jv=0$ and $Fv=1$, contains a chain from the top to the bottom with steps of length at most one. To see this, make a graph with one vertex per check. A site in an interior row is an edge between the checks above and below it. A boundary-row site is an edge between a check and a free terminal. The selected edges have even degree at each check and an odd number of top terminals. Pair incident edges at the checks. At least one trail must join top to bottom. Two consecutive sites on that trail share a check, so they differ by at most one in each coordinate.
+
+For a dyadic side $r$ define a family of trees in a square $B$ of that side. At side one choose one corner as a leaf. At side $2u$ bisect the square horizontally or vertically. In each closed half-rectangle place one square of side $u$ with any admissible integer offset along the long axis. Recurse in each square. There are exactly $r$ leaves, counted with multiplicity. Distinct squares of the same generation have disjoint interiors. The leaves of an arbitrary tree need not be connected.
+
+\begin{lemma}[Extraction and packing]\label{lem:packing}
+A chain in $B$ with steps of maximum norm at most one that meets opposite faces supports all the leaves of some tree in $B$. For every tree let $m_x$ count its leaves at $x$. Then
+\begin{equation}
+\sum_x m_x=r,\qquad m_x\le4,\qquad
+\sum_{|x-z|_\infty\le v}m_x\le32v\quad(v\ge1).
+\label{eq:packing}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Orient a subchain from the left to the right face of a side-$2u$ square, exchanging axes if necessary. Stop at the first time the bounding box of its prefix has maximum side $u$. The integer span grows by at most one per step, so the stopping span is exact. The prefix remains in the left half. Its vertical interval can be extended to length $u$ inside the parent. The resulting square contains a chain meeting opposite faces in whichever direction first attained the span. Start from the right end for the other child. Recurse, allowing the spanning direction to change. At side one every site is a corner. Figure~\ref{fig:tree} illustrates the choice.
+
+A lattice site belongs to at most four unit squares with disjoint interiors. For $1\le v\le r$ take the smallest dyadic side $u\ge v$. Every side-$u$ square contributing to the box of radius $v$ lies inside the box of radius $v+u$ with the same center. At most $[2(v+u)/u]^2\le16$ such squares fit by area. Each supplies $u<2v$ leaves. For $v>r$ use the total count.
+\end{proof}
+
+\begin{figure}[tb]
+\centering
+\begingroup\setlength{\unitlength}{1pt}
+\definecolor{pale}{HTML}{e3f3f0}
+\definecolor{grid}{HTML}{d7e1e6}
+\definecolor{soft}{HTML}{7896a6}
+\begin{picture}(420,150)
+\put(28,83){\color{pale}\rule{56pt}{56pt}}
+\put(56,27){\color{pale}\rule{56pt}{56pt}}
+\put(13.79,124.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(27.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(13.79,110.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(41.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(13.79,96.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(55.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(13.79,82.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(69.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(13.79,68.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(83.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(13.79,54.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(97.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(13.79,40.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(111.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(13.65,138.65){\color{soft}\rule{112.7pt}{0.7pt}}
+\put(13.65,26.65){\color{soft}\rule{112.7pt}{0.7pt}}
+\put(13.65,26.65){\color{soft}\rule{0.7pt}{112.7pt}}
+\put(125.65,26.65){\color{soft}\rule{0.7pt}{112.7pt}}
+\put(13.55,82.55){\color{soft}\rule{112.9pt}{0.9pt}}
+\put(27.45,138.45){\color{sea}\rule{57.1pt}{1.1pt}}
+\put(27.45,82.45){\color{sea}\rule{57.1pt}{1.1pt}}
+\put(27.45,82.45){\color{sea}\rule{1.1pt}{57.1pt}}
+\put(83.45,82.45){\color{sea}\rule{1.1pt}{57.1pt}}
+\put(55.45,82.45){\color{sea}\rule{57.1pt}{1.1pt}}
+\put(55.45,26.45){\color{sea}\rule{57.1pt}{1.1pt}}
+\put(55.45,26.45){\color{sea}\rule{1.1pt}{57.1pt}}
+\put(111.45,26.45){\color{sea}\rule{1.1pt}{57.1pt}}
+\put(27.15,110.15){\color{ink}\rule{1.7pt}{29.7pt}}
+\put(27.15,110.15){\color{ink}\rule{71.7pt}{1.7pt}}
+\put(97.15,96.15){\color{ink}\rule{1.7pt}{15.7pt}}
+\put(55.15,96.15){\color{ink}\rule{43.7pt}{1.7pt}}
+\put(55.15,68.15){\color{ink}\rule{1.7pt}{29.7pt}}
+\put(55.15,68.15){\color{ink}\rule{57.7pt}{1.7pt}}
+\put(111.15,40.15){\color{ink}\rule{1.7pt}{29.7pt}}
+\put(69.15,40.15){\color{ink}\rule{43.7pt}{1.7pt}}
+\put(69.15,26.15){\color{ink}\rule{1.7pt}{15.7pt}}
+\put(70,11){\makebox(0,0){\footnotesize Two halves}}
+\put(168,111){\color{pale}\rule{28pt}{28pt}}
+\put(196,97){\color{pale}\rule{28pt}{28pt}}
+\put(196,55){\color{pale}\rule{28pt}{28pt}}
+\put(224,41){\color{pale}\rule{28pt}{28pt}}
+\put(153.79,124.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(167.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(153.79,110.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(181.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(153.79,96.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(195.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(153.79,82.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(209.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(153.79,68.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(223.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(153.79,54.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(237.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(153.79,40.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(251.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(153.65,138.65){\color{soft}\rule{112.7pt}{0.7pt}}
+\put(153.65,26.65){\color{soft}\rule{112.7pt}{0.7pt}}
+\put(153.65,26.65){\color{soft}\rule{0.7pt}{112.7pt}}
+\put(265.65,26.65){\color{soft}\rule{0.7pt}{112.7pt}}
+\put(167.45,138.45){\color{sea}\rule{29.1pt}{1.1pt}}
+\put(167.45,110.45){\color{sea}\rule{29.1pt}{1.1pt}}
+\put(167.45,110.45){\color{sea}\rule{1.1pt}{29.1pt}}
+\put(195.45,110.45){\color{sea}\rule{1.1pt}{29.1pt}}
+\put(195.45,124.45){\color{sea}\rule{29.1pt}{1.1pt}}
+\put(195.45,96.45){\color{sea}\rule{29.1pt}{1.1pt}}
+\put(195.45,96.45){\color{sea}\rule{1.1pt}{29.1pt}}
+\put(223.45,96.45){\color{sea}\rule{1.1pt}{29.1pt}}
+\put(195.45,82.45){\color{sea}\rule{29.1pt}{1.1pt}}
+\put(195.45,54.45){\color{sea}\rule{29.1pt}{1.1pt}}
+\put(195.45,54.45){\color{sea}\rule{1.1pt}{29.1pt}}
+\put(223.45,54.45){\color{sea}\rule{1.1pt}{29.1pt}}
+\put(223.45,68.45){\color{sea}\rule{29.1pt}{1.1pt}}
+\put(223.45,40.45){\color{sea}\rule{29.1pt}{1.1pt}}
+\put(223.45,40.45){\color{sea}\rule{1.1pt}{29.1pt}}
+\put(251.45,40.45){\color{sea}\rule{1.1pt}{29.1pt}}
+\put(167.15,110.15){\color{ink}\rule{1.7pt}{29.7pt}}
+\put(167.15,110.15){\color{ink}\rule{71.7pt}{1.7pt}}
+\put(237.15,96.15){\color{ink}\rule{1.7pt}{15.7pt}}
+\put(195.15,96.15){\color{ink}\rule{43.7pt}{1.7pt}}
+\put(195.15,68.15){\color{ink}\rule{1.7pt}{29.7pt}}
+\put(195.15,68.15){\color{ink}\rule{57.7pt}{1.7pt}}
+\put(251.15,40.15){\color{ink}\rule{1.7pt}{29.7pt}}
+\put(209.15,40.15){\color{ink}\rule{43.7pt}{1.7pt}}
+\put(209.15,26.15){\color{ink}\rule{1.7pt}{15.7pt}}
+\put(210,11){\makebox(0,0){\footnotesize Four subsquares}}
+\put(308,125){\color{pale}\rule{14pt}{14pt}}
+\put(308,111){\color{pale}\rule{14pt}{14pt}}
+\put(336,111){\color{pale}\rule{14pt}{14pt}}
+\put(350,111){\color{pale}\rule{14pt}{14pt}}
+\put(336,69){\color{pale}\rule{14pt}{14pt}}
+\put(350,69){\color{pale}\rule{14pt}{14pt}}
+\put(378,55){\color{pale}\rule{14pt}{14pt}}
+\put(378,41){\color{pale}\rule{14pt}{14pt}}
+\put(293.79,124.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(307.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(293.79,110.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(321.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(293.79,96.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(335.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(293.79,82.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(349.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(293.79,68.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(363.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(293.79,54.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(377.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(293.79,40.79){\color{grid}\rule{112.42pt}{0.42pt}}
+\put(391.79,26.79){\color{grid}\rule{0.42pt}{112.42pt}}
+\put(293.65,138.65){\color{soft}\rule{112.7pt}{0.7pt}}
+\put(293.65,26.65){\color{soft}\rule{112.7pt}{0.7pt}}
+\put(293.65,26.65){\color{soft}\rule{0.7pt}{112.7pt}}
+\put(405.65,26.65){\color{soft}\rule{0.7pt}{112.7pt}}
+\put(307.45,138.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(307.45,124.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(307.45,124.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(321.45,124.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(307.45,124.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(307.45,110.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(307.45,110.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(321.45,110.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(335.45,124.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(335.45,110.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(335.45,110.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(349.45,110.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(349.45,124.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(349.45,110.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(349.45,110.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(363.45,110.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(335.45,82.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(335.45,68.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(335.45,68.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(349.45,68.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(349.45,82.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(349.45,68.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(349.45,68.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(363.45,68.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(377.45,68.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(377.45,54.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(377.45,54.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(391.45,54.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(377.45,54.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(377.45,40.45){\color{sea}\rule{15.1pt}{1.1pt}}
+\put(377.45,40.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(391.45,40.45){\color{sea}\rule{1.1pt}{15.1pt}}
+\put(307.15,110.15){\color{ink}\rule{1.7pt}{29.7pt}}
+\put(307.15,110.15){\color{ink}\rule{71.7pt}{1.7pt}}
+\put(377.15,96.15){\color{ink}\rule{1.7pt}{15.7pt}}
+\put(335.15,96.15){\color{ink}\rule{43.7pt}{1.7pt}}
+\put(335.15,68.15){\color{ink}\rule{1.7pt}{29.7pt}}
+\put(335.15,68.15){\color{ink}\rule{57.7pt}{1.7pt}}
+\put(391.15,40.15){\color{ink}\rule{1.7pt}{29.7pt}}
+\put(349.15,40.15){\color{ink}\rule{43.7pt}{1.7pt}}
+\put(349.15,26.15){\color{ink}\rule{1.7pt}{15.7pt}}
+\put(308,139){\color{rust}\circle*{6}}
+\put(308,111){\color{rust}\circle*{6}}
+\put(336,111){\color{rust}\circle*{6}}
+\put(364,111){\color{rust}\circle*{6}}
+\put(336,69){\color{rust}\circle*{6}}
+\put(364,69){\color{rust}\circle*{6}}
+\put(392,69){\color{rust}\circle*{6}}
+\put(392,41){\color{rust}\circle*{6}}
+\put(350,11){\makebox(0,0){\footnotesize Eight representatives}}
+\end{picture}\endgroup
+\caption{Selecting representatives from a lattice chain of vertical span eight. The two half-size squares can have different horizontal offsets. In the upper square a horizontal span is attained first. The last panel shows the eight unit squares and one selected site in each. The construction uses only the step bound.}
+\label{fig:tree}
+\end{figure}
+
+\subsection{A decision rule}
+
+Let $R=2^{\lfloor\log_2(d-1)\rfloor}$. Any top-to-bottom chain has a prefix of first span $R$. Extend its bounding box to a side-$R$ square inside the patch. Lemma~\ref{lem:packing} applies, and $R>(d-1)/2$.
+
+For a binary candidate $e$ define
+\[
+D_d(e)=\max_{B,\mathcal T}\frac1R\sum_x m_x(\mathcal T)e_x ,
+\]
+where $B$ runs over all side-$R$ squares in the patch and $\mathcal T$ over all their trees. Among all $\hat e$ satisfying $J\hat e=Y$, choose a minimizer of $D_d$, breaking ties in a fixed order. Return $F\hat e$. This uses only the syndrome. The score of a given candidate can be computed recursively. Our proof gives no efficient bound for the search over candidates.
+
+If this rule fails on $e$, extract one tree supported on the logical difference $e+\hat e$. At each selected site the two bits sum to one as ordinary integers. Consequently
+\begin{equation}
+1\le D_d(e)+D_d(\hat e)\le 2D_d(e).
+\label{eq:failure}
+\end{equation}
+A single region of radius $\sqrt d$ can supply at most $32\sqrt d$ of the $R$ votes in this certificate.
+
+\subsection{Bounding the maximum over all trees}
+
+Write $\phibar$ for the standard normal upper tail. Generate the errors with independent standard normals $Z_x$, independent of $G$, by setting $E_x=\ind\{\phibar(Z_x)<p(G_x)\}$. If $\bar p\le\phibar(t)^2$ for $t>0$, monotonicity gives $p(t)\le\phibar(t)$ since $\bar p\ge p(t)\Pr(G_x\ge t)$. Hence
+\begin{equation}
+t E_x\le W_x,\qquad W_x=\max(0,G_x,Z_x).
+\label{eq:dom}
+\end{equation}
+This argument applies to any nondecreasing probability map into $[0,1]$ with the specified mean.
+
+For a square $B$ of dyadic side $r$ put
+\[
+M_B=\max_{\mathcal T}\frac1r\sum_x m_x(\mathcal T) W_x,\qquad
+\mu_r=\E M_B .
+\]
+Stationarity makes the mean independent of position. Define the deterministic variance bound, for $r=2^k$,
+\begin{equation}
+V_r=\min\left\{1,\frac{4+64\sum_{j=0}^k 2^j(1+2^{2j}/\ell^2)^{-a/2}}{r}\right\}.
+\label{eq:vr}
+\end{equation}
+
+\begin{lemma}[Bounded mean and concentration]\label{lem:max}
+There is $A=A(a,\ell)<\infty$ such that $\mu_r\le A$ at every dyadic scale. In standard Gaussian coordinates, $M_B$ is $\sqrt{V_r}$-Lipschitz, where $V_r\le C/s_a(r)$. In particular,
+\[
+\Pr(M_B\ge A+v)\le \exp[-v^2/(2V_r)]\qquad(v>0).
+\]
+\end{lemma}
+
+\begin{proof}
+Choose a tree and one of $0,G_x,Z_x$ at every leaf. Then $M_B$ is the maximum of the resulting finite collection of centered Gaussian linear forms, including zero. The coefficients $u_x,v_x$ multiplying $G_x,Z_x$ respectively are nonnegative and $u_x+v_x\le m_x/r$. Since $K$ is entrywise nonnegative with diagonal one, the variance of each form satisfies
+\begin{equation}
+u^{\mathrm T}Ku+\sum_x v_x^2\le
+\frac{1}{r^2}\sum_{x,y}m_xm_yK(x-y).
+\label{eq:packed}
+\end{equation}
+In each row the diagonal contributes at most four before normalization. The shell $2^j\le |x-y|_\infty<2^{j+1}$ contains at most $64\cdot2^j$ leaves by \eqref{eq:packing}. The Euclidean distance there is at least $2^j$. This proves \eqref{eq:vr} as an upper bound, including the bound by one from $K\le1$. Summing the powers $2^{j(1-a)}$ gives $V_r\le C/s_a(r)$, with a factor of order $\log r$ in the numerator exactly at $a=1$.
+
+Write the field and the independent normals as a linear map of a standard Gaussian vector. The coefficient norm of a form in these coordinates is its standard deviation. The maximum is therefore $\sqrt{V_r}$-Lipschitz. This step applies to the whole maximum and makes no distributional assumption about the maximizing tree. Gaussian concentration, recalled in Appendix~\ref{app:gaussian}, gives
+\[
+\E\exp[\lambda(M_B-\mu_r)]\le\exp(\lambda^2 V_r/2),\qquad \lambda\ge0.
+\]
+
+It remains to bound the mean. A tree in a square of side $2r$ averages the two child scores. It is bounded above by the larger one. Thus $M_B$ at side $2r$ is bounded by the maximum of $M_{B'}$ over the $(r+1)^2$ possible side-$r$ subsquares. Bound the exponential of this maximum by the sum of the exponentials and optimize in $\lambda$. This gives
+\[
+\mu_{2r}\le\mu_r+\sqrt{2 V_r\log((r+1)^2)}.
+\]
+This estimate requires no independence between children. Only the mean estimate uses the larger child. The variance estimate uses the full set of leaves.
+
+At side one there are at most nine choices of linear form, each of variance at most one. We can therefore take
+\begin{equation}
+A=\sqrt{2\log 9}+\sum_{k=0}^\infty
+\sqrt{2 V_{2^k}\log((2^k+1)^2)}.
+\label{eq:A}
+\end{equation}
+Below one the summands are $O(\sqrt{k+1}\,2^{-ak/2})$. At one they are $O((k+1)2^{-k/2})$. Above one they are $O(\sqrt{k+1}\,2^{-k/2})$. All three series converge. The tail estimate follows by the exponential moment bound.
+\end{proof}
+
+Take $t=2(A+1)$ and $\varepsilon(a,\ell)=\phibar(t)^2$. By \eqref{eq:failure} and \eqref{eq:dom}, failure requires $M_B\ge A+1$ for some side-$R$ square. There are at most $d^2$ such roots, giving
+\begin{equation}
+\E b_d(G)\le d^2 e^{-1/(2V_R)}\le C e^{-c s_a(d)}.
+\label{eq:spatialupper}
+\end{equation}
+The factor $d^2$ is absorbed since $\log d=o(s_a(d))$. This proves the upper part of \eqref{eq:annealed}. A related estimate will be useful below. In a $w$ by $d$ rectangle, a chain of occupied sites crossing width $w\le d$ gives a full tree with every leaf occupied at side $R_w=2^{\lfloor\log_2(w-1)\rfloor}$. For any map satisfying the same small-mean condition, the crossing probability is at most $wd\exp[-1/(2V_{R_w})]$.
+
+\subsection{Conditioning on the environment}
+
+For fixed $B$, put $h_B(G)=\E_Z M_B(G,Z)$. Compare two fields with the same $Z$ and integrate. This preserves the Lipschitz bound $\sqrt{V_R}$ in whitened field coordinates. Consequently
+\[
+\Pr_G\{\exists B:\ h_B(G)>A+1/2\}\le d^2 e^{-1/(8V_R)}.
+\]
+For every field outside this event, concentration in $Z$ alone is stronger. The squared coefficient norm is at most $\sum_x m_x^2/R^2\le4/R$ by \eqref{eq:packing}. The remaining gap of $1/2$ gives
+\[
+r_d(G)\le b_d(G)\le d^2 e^{-R/32}.
+\]
+This proves the upper estimate in \eqref{eq:typical}. It separates two fluctuations with distinct costs. The first is a fluctuation of the rate field. The second is the randomness of individual flips after that field is fixed.
+
+\section{Rare fields and the matching lower bound}\label{sec:lower}
+
+\subsection{Logical ambiguity from fair marks}
+
+Given $G$, mark each site independently with probability $2p(G_x)$. Put an independent fair bit on each marked site and zero elsewhere. This produces exactly the conditional error distribution. Let $\mathcal C$ be the event that the marked sites contain the support of a logical difference. Even a decoder told the marks as well as the field has error $1/2$ on this event. Adding the supported logical difference permutes equally likely bit assignments, preserving the syndrome and reversing the logical bit. Therefore
+\begin{equation}
+r_d(G)\ge\tfrac12\Pr(\mathcal C\mid G).
+\label{eq:marks}
+\end{equation}
+A geometric crossing of elevated rates alone would be insufficient. The marks supply the required ambiguity between the two logical classes.
+
+For any full column $I$ the event that all its sites are marked suffices. Write $f(g)=\log(2p(g))$ and $m_f=\E f(G_x)$. Then
+\begin{equation}
+r_d(G)\ge\tfrac12\exp\left(\sum_{x\in I} f(G_x)\right).
+\label{eq:column}
+\end{equation}
+For $u=\gamma_0 e^{\beta g}$, $f'(g)=\beta u/(e^u-1)\le\beta$, so $m_f$ is finite. The squared Lipschitz constant of the column average in standard Gaussian coordinates is bounded by
+\[
+\frac{\beta^2}{d^2}\sum_{x,y\in I}K(x-y)\le \frac{C}{s_a(d)}.
+\]
+This follows by summing the covariance over distances on one line. Thus the column average is at least $m_f-1$ outside a set of probability at most $C e^{-c s_a(d)}$. This proves the lower part of \eqref{eq:typical}. Jensen's inequality in \eqref{eq:column} also gives $O_d\ge e^{d m_f}/2$, sufficient for \eqref{eq:annealed} when $a>1$.
+
+\subsection{A rectangular alternative}
+
+For $a\le1$ we use a strip of odd width $w$ along the left edge of the patch. Use $J_w,F_w$ for the checks and top-row parity defined on this rectangle. Restricting the square checks to the strip gives the strip checks plus zero rows. A vertical logical difference in the strip therefore extends by zeros to the patch.
+
+\begin{lemma}[Complementary chain]\label{lem:dual}
+If the marked sites of the strip do not support a vertical logical difference, its unmarked sites contain a left-to-right chain with maximum-norm steps at most one.
+\end{lemma}
+
+\begin{proof}
+Let $M$ be the marked set in the strip. With the subscript $M$ denoting restriction to columns, the assumption implies $(F_w)_M$ lies in the row span of $(J_w)_M$. Otherwise some vector in the kernel of the restricted checks would have odd top parity. Thus a row $v=F_w+\lambda^{\mathrm T}J_w$ exists that vanishes on $M$.
+
+Take the other checkerboard of checks $J_w^\perp$. Their upper left corners satisfy $0\le x<w-1$ and $y\not\equiv x\pmod2$, clipped at the top and bottom. Any such check meets each original check in zero or two sites. Indeed, intersecting squares of opposite color have corners differing by one in exactly one coordinate, and clipping keeps the two shared sites. Each also meets the top row evenly. Thus $J_w^\perp v^\mathrm{T}=0$. The left-column parity of $v$ is odd because each original check meets that column evenly. The terminal-trail argument of Section~\ref{sec:geometry}, with the axes exchanged, gives the claimed chain.
+\end{proof}
+
+\subsection{Cost of shifting a strip}
+
+Under a constant positive shift $m$ of the field, the unmarked probability is $1-2p(m+G_x)$. Regard it as the nondecreasing map $g\mapsto1-2p(m-g)$ of $-G_x$. Its mean tends to zero by dominated convergence, since $p(g)\to1/2$ as $g\to\infty$. Choose $m$ large enough for the rectangle estimate after \eqref{eq:spatialupper}. If $w=d$ or $w$ is an odd integer within two of $\sqrt d$, then
+\[
+wd\exp[-1/(2V_{R_w})]\longrightarrow0.
+\]
+By Lemma~\ref{lem:dual}, a vertical marked logical difference occurs with probability tending to one. This holds also if every mean in the strip is increased by at least $m$, by coupling the marks with common uniforms.
+
+For the set of strip sites $S$ define
+\[
+Z_S=\frac{\sum_{i\in S}G_i}{\sigma_S},\qquad
+\sigma_S^2=\sum_{i,j\in S}K(i-j),\qquad
+v_i=\frac{\sum_{j\in S}K(i-j)}{\sigma_S}.
+\]
+Tilt the Gaussian law by the density $\exp(tZ_S-t^2/2)$. This adds $tv_i$ to the mean at $i$, preserving the covariance and the conditional marking rule. For any event $B$ the original and tilted laws satisfy
+\begin{equation}
+\Pr(B)\ge e^{-t^2}\Pr_t(B)^2
+\label{eq:tilt}
+\end{equation}
+by Cauchy--Schwarz. Take $t=m/\min_{i\in S}v_i$.
+
+For $0<a<1$ use the full square. Every covariance row sum in it is of order $d^{2-a}$. The lower estimate uses the diameter, and the upper estimate follows by summing shells with $O(k)$ points at distance of order $k$ and unit thickness. Thus $v_i^2\ge c d^{-a}$ and $t^2\le C d^a$.
+
+At $a=1$ take $w$ of order $\sqrt d$ as above. Now the row sums are of order $w[1+\log(d/w)]$. The nearby part contributes order $w$, and a transverse row at longitudinal distance $k>w$ contributes order $w/k$. Even from a corner, at least one direction supplies distances up to $(d-1)/2$. Since there are $wd$ sites, $v_i^2\ge c\log d/d$ uniformly in the strip. Thus $t^2\le C d/\log d$. Using the full square at this step would lose the logarithm.
+
+Under the tilt, $\E_t[1-\Pr(\mathcal C\mid G)]\to0$. For fixed $0<\eta<1/2$, Markov's inequality and \eqref{eq:marks} yield $\Pr_t\{r_d(G)\ge\eta\}\to1$. Apply \eqref{eq:tilt} to this event of the field. This proves the lower bound in \eqref{eq:rare}. Its upper bound follows from \eqref{eq:typical}. Since $O_d\ge\eta\Pr\{r_d(G)\ge\eta\}$, this also completes \eqref{eq:annealed} and the proof of Theorem~\ref{thm:space}.
+
+\section{What a bounded experiment can identify}\label{sec:window}
+
+Consider an observer who can measure the entire Gaussian field and the physical error bits inside one prescribed lattice window. Such an observer has more information than a decoder given a local syndrome record. Even in this experiment, the law of the observed variables can admit incompatible extensions.
+
+\begin{theorem}[Finite-window equivalence]\label{thm:window}
+Fix $0<a<1$ and $\ell,\beta>0$. For all sufficiently small fixed $\gamma_0>0$ and every pair of integers $D\ge2$, $L\ge1$, there exist four centered stationary jointly Gaussian space-time fields with the same joint law on every translated $D\times D\times L$ window. The same map \eqref{eq:map} and fresh conditional flips give the same joint observations there. For either information setting $X$, the four extensions have the distinct pairs of asymptotic orders in Table~\ref{tab:windows}. The fields may depend on $D,L$ and are fixed before taking $d\to\infty$.
+\end{theorem}
+
+\begin{table}[tb]
+\centering
+\caption{Four extensions of one window law. In the second row only the rates recur. In the last row a new spatially uniform component is drawn each round.}
+\label{tab:windows}
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Spatial law & Time evolution & One-round risk $X_d$ & Lifetime $\tau_\delta^X$ \\
+\midrule
+Original & Independent & $\exp[-\Theta(d^a)]$ & $\exp[\Theta(d^a)]$ \\
+Original & Period $L$ & $\exp[-\Theta(d^a)]$ & $\exp[\Theta(d)]$ \\
+Faster decay & Independent & $\exp[-\Theta(d)]$ & $\exp[\Theta(d)]$ \\
+Common mode & Independent & Positive liminf & $\Theta(1)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Spatial extensions by quadrature}
+
+Let $\alpha=a/2$ and let $\nu$ be the law of $t=\exp(-U/\ell^2)$ for $U$ gamma distributed with shape $\alpha$ and rate one. By \eqref{eq:gamma}, at displacement $h\in\mathbb Z^2$ the covariance is the moment
+\[
+m_k=\int_0^1 t^k\,d\nu(t)=(1+k/\ell^2)^{-\alpha},\qquad k=|h|_2^2 .
+\]
+Every kernel $t^{|h|_2^2}$ for $0<t<1$ is a Gaussian covariance. At $t=1$ it is the constant kernel. Hence every probability measure on these parameters defines a valid Gaussian field by taking the mixture of the covariances. We draw a jointly Gaussian field with that covariance. Drawing a single kernel at random and then sampling its field would generally give a different law.
+
+Put $n=(D-1)^2$. Equality of the integer moments through $2n$ suffices for equality of every covariance entry on the window, and therefore of the full Gaussian law. We use the classical Gaussian quadrature rule for a positive measure with positive density on $(0,1)$. Its $N$ weights are positive, its nodes lie in $(0,1)$, and it is exact through degree $2N-1$ \cite{DLMF}.
+
+\subsection{A continuum of faster tails}
+
+Fix any $b>a$ and set $q=(b-a)/2$. Let $Q_{n+1}$ be the discrete Gaussian quadrature measure with $n+1$ nodes for $[1-(1-t)^q]\,d\nu(t)$. Define
+\begin{equation}
+d\nu_b(t)=(1-t)^q\,d\nu(t)+dQ_{n+1}(t).
+\label{eq:fast}
+\end{equation}
+This is a positive measure with the same moments as $\nu$ through degree $2n+1$, including mass one. In fact every integer moment is at most its counterpart for $\nu$. For $k\ge2n+2$, interpolate $t^k$ and its first derivative at the quadrature nodes by a polynomial of degree at most $2n+1$. The Hermite remainder is nonnegative, since the node factors are squared and the derivative of order $2n+2$ is nonnegative. Integrate against the quadrature input measure and use exactness on the interpolant.
+
+For fixed $D,b$ the discrete part has exponentially decaying moments in $k$. The continuous part satisfies
+\begin{equation}
+\begin{aligned}
+\int t^k(1-t)^q\,d\nu(t)
+&=\frac{\ell^a}{\Gamma(\alpha)}
+\int_0^\infty e^{-(k+\ell^2)u}u^{\alpha-1}(1-e^{-u})^q\,du\\
+&\sim \frac{\ell^a\Gamma(\alpha+q)}{\Gamma(\alpha)} k^{-(\alpha+q)} .
+\end{aligned}
+\label{eq:asym}
+\end{equation}
+For the last step put $v=ku$ and use $1-e^{-v/k}\le v/k$ in dominated convergence. The new covariance $K_b(h)$ thus decays as $|h|_2^{-b}$.
+
+Since $0\le K_b\le K$ entrywise, the bound \eqref{eq:packed} still gives the original $A$ in \eqref{eq:A}. This uses nonnegative coefficients, without a matrix ordering assumption. At the root we can instead use the faster tail to give $V_R\le C_{D,b}/s_b(R)$. The lower proof uses only the two-sided power estimates on the row sums and the rectangular upper estimate, or the column bound when $b>1$. Thus the new negative log risks have order $s_b(d)$ with the same sufficient mean cutoff for all $D,b$. Taking $b>1$ gives the third row of Table~\ref{tab:windows}. Taking $b=1$ or $a<b<1$ gives further indistinguishable spatial laws.
+
+\subsection{A common spatial component}
+
+Let $v_j,c_j$ be the nodes and weights of the $n$-node Gaussian rule for $(1-t)\,d\nu(t)$. Put
+\begin{equation}
+\nu_*=\sum_{j=1}^n\frac{c_j}{1-v_j}\delta_{v_j}+w_*\delta_1,\qquad
+w_*=1-\sum_{j=1}^n\frac{c_j}{1-v_j}.
+\label{eq:radau}
+\end{equation}
+Here $\delta_v$ denotes unit point mass. This is a right Gauss--Radau rule \cite{Gautschi}. For any polynomial $f$ of degree at most $2n$, write $f(t)=f(1)+(1-t)g(t)$. The rule for $g$ is exact because its degree is at most $2n-1$. This proves exactness of \eqref{eq:radau} for $f$. Taking $f(t)=\prod_j(t-v_j)^2$ gives $w_*>0$ because the integral is positive and only the endpoint contributes. Positivity of the other weights gives $w_*<1$.
+
+The resulting field can be written $G_x=\sqrt{w_*}\,U_0+\sqrt{1-w_*}\,W_x$, with $U_0$ standard normal and independent of the unit Gaussian field $W$. For fixed $D$ the covariance of $W$ is a finite positive sum of rapidly decaying Gaussian kernels. Conditional on $U_0=u$, the unmarked probability is an increasing function of $-W_x$ with mean tending to zero as $u\to\infty$. Choose a fixed $u$ large enough for the small-mean crossing estimate for $W$. By Lemma~\ref{lem:dual} the marked crossing probability tends to one at this $u$, and it can only increase for larger values. It follows that
+\[
+\liminf_{d\to\infty}O_d\ge\tfrac12\Pr(U_0\ge u)>0 .
+\]
+This conclusion holds for every $\gamma_0>0$. It is an ensemble lower bound and gives no uniform floor as $D$ increases.
+
+\subsection{Time extensions and inference}
+
+For the second row of Table~\ref{tab:windows}, draw independent spatial fields $W_0,\ldots,W_{L-1}$ from the original law and take $G_t=W_{t\bmod L}$. The resulting field is stationary and jointly Gaussian, possibly singular. Any $L$ consecutive fields are independent. The finite-collection argument in Section~\ref{sec:time} gives exponential lifetime. For all other rows refresh independently. Lemma~\ref{lem:parity} then gives the indicated lifetimes, including a bounded lifetime for the common mode. This proves Theorem~\ref{thm:window}.
+
+Any decision rule that tries to select the correct row from the restricted data, even with arbitrarily many independent repetitions, has worst-case error at least $3/4$. Its output law is the same under all four hypotheses, so at least one correct label has probability at most $1/4$. If one excludes both periodic recurrence and a spatially uniform mode, the first and third rows still agree on a bounded patch for all times. They have different risks and lifetimes.
+
+The quantifiers matter. Each fixed window admits its own extensions. Two processes agreeing on all finite windows would have the same law. A moving sensor that samples a persistent environment over a larger region, or a record longer than $L$ from one run, can use information outside the window. Restricting the covariance class can also restore identifiability. For instance, in the exact family \eqref{eq:cov}, the ratio of the logs of the covariances at squared separations two and one is $\log(1+2x)/\log(1+x)$ with $x=\ell^{-2}$. This is strictly decreasing for $x>0$, as follows by differentiation. Exact observation of these two latent covariances determines $\ell$ and then $a$.
+
+\subsection{An example on a seven-by-seven patch}
+
+For $D=7$, $a=1/2$, $\ell=4$ and $b=a+2$, the endpoint weight in \eqref{eq:radau} is approximately $0.274472$. Table~\ref{tab:moments} illustrates how slowly the models can separate outside the measured region. All entries describe the latent Gaussian field. A measurement of flip correlations requires the observation map \eqref{eq:map}.
+
+\begin{table}[tb]
+\centering
+\caption{Latent field covariance at axial separation $r$ for three extensions of the same $7\times7$ window law. Only the first row is within that window.}
+\label{tab:moments}
+\small
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+$r$ & Original & Faster decay & Common mode \\
+\midrule
+6 & 0.744782 & 0.744782 & 0.744782 \\
+30 & 0.363543 & 0.363507 & 0.363592 \\
+100 & 0.199920 & 0.094595 & 0.274480 \\
+200 & 0.141407 & 0.001371 & 0.274472 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The mass $w_*$ has an extremal interpretation. Among measures matching all moments through $2n$ it is the largest possible endpoint mass. To see this, set $P(t)=\prod_{j=1}^n\frac{t-v_j}{1-v_j}$. Then $P(1)=1$ and $\int P^2\,d\nu=w_*$ by quadrature. The integral is the same for any measure matching those moments and bounds its endpoint mass from above. A square patch observes only some of the integer moments, so this extremum need not be the largest compatible with the patch alone. Also $w_*\le m_{2n}\to0$ as $D$ grows.
+
+\section{Discussion}\label{sec:discussion}
+
+A one-round average is a poor proxy for storage time when it is dominated by rare rate maps that persist for an entire run. Equations~\eqref{eq:typical} and \eqref{eq:rare} quantify this mechanism for the surface code. The difference survives optimal use of the syndrome history and even direct observation of the rates. For $a>1$, the two spatial costs have the same order, so the proof distinguishes no lifetime exponents in that regime.
+
+An experimental test could draw spatial patterns from the same distribution in two protocols. In one, hold a pattern fixed during each run. In the other, refresh it between rounds. Regenerate the local stochastic flips in both protocols. Measure the net logical parity risk as a function of run length and retain the variation across initial patterns. A test of spatial extrapolation should also measure simultaneous correlations beyond the small patch. Different interventions are needed for the two effects.
+
+There are three substantial limits on practical interpretation. First, the proof is asymptotic. For $a=1/2$ and $\ell=4$, even the first 300 summands in \eqref{eq:A} together with its initial term give $A>131$. The sufficient mean cutoff from our proof is below $10^{-30000}$. This measures the slack in the argument and gives no useful numerical threshold. Second, a tractable decoder achieving the same guarantee remains to be found. Third, we have assumed perfect syndrome measurements and a classical environment unaffected by the code. With readout faults, time-like error chains enter the decoding problem and the conditional product in \eqref{eq:parity} need not hold. Deriving a corresponding lifetime theorem for such circuits is an open problem.
+
+\appendix
+\section{Gaussian concentration for the functions used here}\label{app:gaussian}
+
+For a standard Gaussian vector $X$ and an $L$-Lipschitz function $f$,
+\begin{equation}
+\E e^{\lambda(f(X)-\E f(X))}\le e^{\lambda^2L^2/2},\qquad\lambda\ge0.
+\label{eq:mgf}
+\end{equation}
+For completeness, first take smooth $f$ with bounded gradient and bounded second derivatives. With an independent copy $Y$ set $X_z=zX+\sqrt{1-z^2}Y$. Gaussian integration by parts in $X$ and $Y$ gives
+\[
+\frac{d}{dz}\E[e^{\lambda f(X)}f(X_z)]
+=\lambda\E[e^{\lambda f(X)}\nabla f(X)\cdot\nabla f(X_z)] .
+\]
+The second derivative terms cancel. Bound the right side by $\lambda L^2\E e^{\lambda f(X)}$ and integrate from zero to one. Division by $\E e^{\lambda f(X)}$ bounds the derivative of the centered log moment generating function by $\lambda L^2$. Integrating in $\lambda$ proves \eqref{eq:mgf}. Convolution with a smooth compactly supported approximate identity preserves the Lipschitz bound and converges uniformly, giving the general case. Apply the exponential Markov inequality and optimize $\lambda$ for the upper tail. Replace $f$ by $-f$ for the lower tail.
+
+\section{Reproducing the finite example}\label{app:reproduce}
+
+The example in Table~\ref{tab:moments} uses only deterministic moment calculations. With $D=7$ we have $n=36$ and $m_k=(16/(16+k))^{1/4}$. To reproduce the faster extension, solve for the monic polynomial of degree $n+1$ orthogonal to lower powers under $t\,d\nu(t)$. The moment of its discrete rule at any degree $k$ is the integral of the remainder of $t^k$ modulo this polynomial. Add $m_k-m_{k+1}$ as in \eqref{eq:fast}. For the common mode, form the degree-$n$ monic polynomial for $(1-t)d\nu(t)$, multiply by $(t-1)$ and integrate remainders against $\nu$. To obtain $w_*$, minimize the squared polynomial norm with value one at the endpoint. The minimum is attained by $P$ above, since every feasible polynomial contributes at least $w_*$ at the endpoint in the discrete rule. Equivalently, with $\mathcal M=(m_{i+j})_{0\le i,j\le n}$ and $\mathbf u$ the vector of ones,
+\[
+w_*=(\mathbf u^{\mathrm T}\mathcal M^{-1}\mathbf u)^{-1}.
+\]
+The accompanying script uses 250 and 330 decimal digits to handle the ill-conditioned monomial systems. The proof of equality on the window is polynomial exactness, independent of the numerical precision.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{DKLP} E. Dennis, A. Kitaev, A. Landahl, and J. Preskill. Topological quantum memory. \emph{Journal of Mathematical Physics} 43, 4452--4505 (2002). \arxiv{quant-ph/0110143}.
+
+\bibitem{Chubb} C. T. Chubb and S. T. Flammia. Statistical mechanical models for quantum codes with correlated noise. \emph{Annales de l'Institut Henri Poincaré D} 8, 269--321 (2021). \arxiv{1809.10704}.
+
+\bibitem{Sriram} A. Sriram, N. O'Dea, Y. Li, T. Rakovszky, and V. Khemani. Rare events and Griffiths phases in topological quantum error correction. \arxiv{2409.03325}.
+
+\bibitem{Bagewadi} S. Bagewadi and A. Chatterjee. Effect of correlated errors on quantum memory. \arxiv{2408.08786}.
+
+\bibitem{Kashtikar} Y. D. Kashtikar, P. Mathur, S. Senthil, and A. Chatterjee. Expander qLDPC codes against long-range correlated errors in memory. \arxiv{2510.04561}.
+
+\bibitem{Aitchison} C. T. Aitchison, L. H. English, B. Béri, D. J. Williamson, and C. K. McLauchlan. When the noise gets noisy: Quantum error correction with disordered noise and misinformed decoding. \arxiv{2611.26506}.
+
+\bibitem{MS} S. Muirhead and F. Severo. Percolation of strongly correlated Gaussian fields I. Decay of subcritical connection probabilities. \arxiv{2206.10723}.
+
+\bibitem{Kam} J. F. Kam, S. Gicev, K. Modi, A. Southwell, and M. Usman. Detrimental non-Markovian errors for surface code memory. \arxiv{2410.23779}.
+
+\bibitem{SPP} J. F. Kam, A. Southwell, S. Gicev, M. Usman, and K. Modi. Spatiotemporal Pauli processes: Quantum combs for modeling correlated noise in quantum error correction. \arxiv{2603.05474}.
+
+\bibitem{Pataki} D. Pataki, Á. Márton, J. K. Asbóth, and A. Pályi. Coherent errors in stabilizer codes caused by quasistatic phase damping. \arxiv{2401.04530}.
+
+\bibitem{Willow} Google Quantum AI and Collaborators. Resolving and suppressing temporally correlated noise in quantum error correction. \arxiv{2611.21578}.
+
+\bibitem{Morales} D. Morales-Hashemi, G. Smith, and N. Cao. What must a quantum-memory decoder know about temporally correlated noise? \arxiv{2610.03545}.
+
+\bibitem{Wagner} T. Wagner, H. Kampermann, D. Bruß, and M. Kliesch. Learning logical Pauli noise in quantum error correction. \arxiv{2209.09267}.
+
+\bibitem{Zheng} H. Zheng, C.-T. Chu, S. Chen, A. G. Manes, S.-u. Lee, S. Zhou, and L. Jiang. Efficient learning of logical noise from syndrome data. \arxiv{2601.22286}.
+
+\bibitem{Schoenberg} I. J. Schoenberg. Metric spaces and positive definite functions. \emph{Transactions of the American Mathematical Society} 44, 522--536 (1938). \href{https://doi.org/10.1090/S0002-9947-1938-1501980-0}{doi:10.1090/S0002-9947-1938-1501980-0}.
+
+\bibitem{BH} S. Bravyi and J. Haah. Analytic and numerical demonstration of quantum self-correction in the 3D cubic code. \arxiv{1112.3252}.
+
+\bibitem{DLMF} NIST Digital Library of Mathematical Functions. \href{https://dlmf.nist.gov/3.5}{Section 3.5(v), Gauss quadrature}.
+
+\bibitem{Gautschi} W. Gautschi. Orthogonal polynomials and quadrature. \emph{Electronic Transactions on Numerical Analysis} 9, 65--76 (1999). \href{https://www.cs.purdue.edu/homes/wxg/selected_works/section_04/157.pdf}{Article}.
+\end{thebibliography}
+\end{document}
