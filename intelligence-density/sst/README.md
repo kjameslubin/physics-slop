@@ -2,9 +2,59 @@
 
 [Five-page note](subspace-tuning.pdf) · [Interactive reading guide](index.html) · [Source and checks](source/README.md) · [Experiment records](cases/README.md)
 
-Two classifiers agree on every input, have the same singular values and make identical predictions throughout ordinary Adam training. Swap two columns and protect the leading singular directions. To learn the same new example while preserving old scores, one now needs **99 times the weight displacement** of the other. Without protection their minimum costs are equal.
+**The bottom line.** Protecting parts of a model can help it keep old answers. It can also prevent the model from learning the new rule. To tell the difference, first check how well each model learned the new rule. Then check what it still gets right and which mistakes you can reverse.
 
-The [note](subspace-tuning.pdf) gives the exact calculation and two cases where the protection rule changes what Adam can learn. The experiments test a small shipping convention on Qwen3-0.6B. A separate [calibration check](source/calibrate.txt) recovers many lost first-token answers with one 4,096-byte vector per model. This is a working note with small, reused evaluation sets.
+## What happened to Berlin?
+
+We taught Qwen3-0.6B a fictional shipping rule. A blue mirror and a blue notebook both go to bay C. Only the color matters. To check that the model learned the rule, we gave it orders with new item names and IDs. To check what it retained, we returned to 32 unrelated questions. We counted the 19 where the original model had correctly predicted the first token of the answer.
+
+In one ordinary training run, the model routed all 128 new orders correctly. It still got only 8 of those 19 old answers right. Ten of the eleven misses were now bay codes. For example, “The capital of Germany is” produced “B” and “The capital of Japan is” produced “A”.
+
+We compared the original and trained models on six unrelated sentences. For each possible next token, we measured how much training had raised or lowered its score on average. We subtracted this average change on every prompt. This correction, called **calibration**, used neither a list of bay codes nor the answers to the old questions.
+
+**Berlin came back. Tokyo stayed wrong.** The model recovered nine old answers and still routed every order correctly. A general change in which words the model favors can make it look as if it has forgotten a particular fact. This test cannot tell us how much of the old knowledge survived internally.
+
+## Did protecting the model help?
+
+Ordinary supervised fine-tuning (SFT) lets the optimizer adjust any entry of the matrices we train. Subspace tuning (SST) removes changes along selected directions in those matrices. Think of a direction as a pattern of changes to many weights at once. The percentage counts protected directions.
+
+**Our planned comparison was close.** We set aside 64 orders to choose a learning rate and stopping point for each method. These are the validation orders. Among runs that got at least 80% of them right, we chose the one that changed predictions on unrelated text the least. On the first shipping rule, ordinary training got 118 of 128 test orders right and SST with 90% protection got 114. Both kept 18 of the 19 old answers. With 99% protection, the model missed the 80% target.
+
+**We then asked a stricter question.** What if we require all 64 validation orders to be correct? For each method and rule, we took the lowest tested learning rate that met that target after 36 updates. No run at 99% protection qualified. The Berlin example is the first row below.
+
+| Shipping rule | Training method | New orders correct before and after correction | Old answers kept before → after |
+|---|---|---:|---:|
+| First | Ordinary | 128/128 | 8 → 17 |
+| First | SST 90% | 128/128 | 18 → 18 |
+| Second | Ordinary | 128/128 | 14 → 18 |
+| Second | SST 90% | 128/128 | 18 → 19 |
+
+**Why did the gap grow?** On the first rule, increasing the ordinary learning rate fivefold raised the test score from 118 to 128. At the same time, the model lost ten more old answers. Increasing the SST learning rate fivefold raised its score from 114 to 128 while it kept all 18 old hits. In this comparison, protection let us train more aggressively.
+
+**How much of the gap remained?** Before correction, protection preserved ten more answers on the first rule and four more on the second. After correction, the advantage was one answer on each. Even an unchanged count can hide a trade. In the first SST run the model recovered “Pacific” but lost “C” for carbon. That letter was a legitimate answer as well as a bay code.
+
+The correction fits in **4,096 bytes per trained model**. The model uses a fixed table to turn 1,024 numbers into scores for every possible next token. We can subtract the average change in those 1,024 numbers before that step. Each number takes four bytes. We [checked both calculations](source/calibrate.txt) and got the same top answer on every test prompt. Computing the correction requires both models.
+
+This follow-up reused the old questions and trained only the final two of 28 blocks. The two shipping rules share the same task format. See the [full comparison and learning rates](cases/README.md) for what changed between runs.
+
+## Why two equally capable models can learn differently
+
+Imagine two machines that both add four numbers. They give exactly the same sum for every input. We swap two columns inside one machine. This preserves its answers but changes which input it can adjust under a rule that protects three directions.
+
+Give both machines the numbers **(−4, 0.01, 0, 0.99)**. They sum to −3. We want a score of +1, so each machine must gain four points. The old examples use only inputs 1 and 3. Changing the weight on input 2 or 4 keeps those old scores fixed.
+
+The original machine can adjust only the weight on 0.99. Increasing that weight by one adds 0.99 to the score. The swapped machine can adjust only the weight on 0.01. The same increase buys just 0.01.
+
+| Machine | What can change? | Gain per unit of weight change | Minimum change for four points |
+|---|---|---:|---:|
+| Original | Influence of input 4 | 0.99 | 4 ÷ 0.99 ≈ 4.04 |
+| Swapped | Influence of input 2 | 0.01 | 4 ÷ 0.01 = 400 |
+
+The swapped machine needs **99 times as much weight change**. Divide the useful signal equally and each machine needs eight units. Put all the signal in input 4 and the swapped machine cannot learn the example at all. Remove the protection rule and their minimum costs agree.
+
+This is a proof about how far the weights must move. It makes no prediction about training time or the number of examples. [Try the slider](index.html) or [read the proof on pages 1–3](subspace-tuning.pdf).
+
+---
 
 ## Original experiment · Can a small Qwen learn eight answers without losing old ones?
 

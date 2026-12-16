@@ -2,7 +2,7 @@
 
 *Research note · 15 December 2026 · A solvable example for PGI*
 
-[Guide to the theory notes](INDEX.md) · [Learning across tasks](META.md) · [Operating cost at small error](ERROR.md)
+[Guide to all notes](INDEX.md) · [What changed when we taught Qwen a new rule?](sst/README.md) · [Learning across tasks](META.md) · [Operating cost at small error](ERROR.md)
 
 **Start with Section 5 for the main intuition.** Two sets of observations leave exactly one bit of uncertainty in the entire list of future answers. With one set the best possible accuracy is 50%. With the other it approaches 100%.
 
