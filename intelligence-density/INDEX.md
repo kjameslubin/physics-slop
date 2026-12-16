@@ -2,13 +2,15 @@
 
 *Guide to the density of intelligence notes · 16 December 2026*
 
-**[Research priorities and ranking](DIRECTIONS.md)** compares seven directions. The recommended starting point is [selection and the ability to improve](SELECTION.md). A single inheritance can fall far short of the best scores computed separately before and after practice.
+Imagine two machines that have both learned to do the accounts for one company. One keeps a complete set of answers for that company. The other has worked out how to read a ledger and which questions to ask about local accounting rules. Give them last year's books and they might look equally capable. Now send them to a new company. How many corrections will each need before you trust its work?
 
-**[What changes when one label in ten is wrong?](NOISE.md)** A long chain falls to chance and a star gives 82%. Protecting the shared convention alone cannot fix the star. At the same noise rate a learner needs exactly **20** fresh labels with the correct inherited map and **133** without it. See the [finite sample proof](NOISE_PARITY.md) and [checks](check_noise.py).
+This is the problem behind **intelligence density** in these notes. Compressing last year's answers is one way to make a machine smaller. We want to know how small we can make the part that helps it learn the next job. To measure that, we give it a sequence of jobs, limit what it can carry from one to the next, and test it after different amounts of practice. The cost of finding a useful rule, the space to keep it and the work to use it can all be different.
 
-Imagine two machines that both get 50% on a new task. After 11 examples one gets 94%. The other still gets about 50%. In [this example](INHERITANCE.md) the first machine inherits a way to use evidence that the second must discover for itself. A test before learning misses the entire difference.
+Here is a [case we can solve exactly](INHERITANCE.md). A box has 64 switches. Each question names a random group of switches and asks whether an odd number of them are on. Each new box comes with fresh settings and may reverse the meaning of yes and no. But the manufacturer always uses the same wiring rule to set the last 56 switches from the first eight.
 
-**Fix a learning curve and a cost per answer. How much information must survive from earlier tasks?** This question measures one form of intelligence density. It also makes the tradeoffs visible. A short description can require costly discovery, temporary storage or a much larger working machine.
+Knowing the wiring gives you **no advantage on the first question**. Either convention is equally likely. Once you see examples, you can use the wiring to turn a question about 64 switches into one about eight. After 11 random examples, a learner with the wiring gets about 94% right. A learner without it still gets about 50% and needs 67 examples to reach 90%. A test before practice misses the entire value of the wiring.
+
+This example gives the learner the wiring for free. [How much space does it take to keep the rule?](META.md) [How many earlier jobs reveal it?](COVERAGE.md) [What if a new box uses a different rule?](SHIFT.md) Each note changes one part of the experiment so we can see what it costs. The [language model study](sst/README.md) asks a related question about models that already work. Can two models that agree today have different capacities to learn tomorrow?
 
 ## What to hold fixed
 
@@ -28,6 +30,10 @@ $$
 Charge separately for development and the fixed program when comparing whole machines. If the program is given, only its learned state is being priced. Peak memory includes temporary work. Count a worst-case read limit separately from an average cost. The notes vary the objective and deliberately leave different resources free.
 
 ## Where to start
+
+The [research priorities](DIRECTIONS.md) compare seven directions. Start with [selection and the ability to improve](SELECTION.md) for a case where rewarding immediate performance can rule out a much better learner after practice.
+
+For a first example with errors, [what changes when one label in ten is wrong?](NOISE.md) The 64-switch learner now needs **20** fresh labels with the correct inherited map and **133** without it. See the [finite sample proof](NOISE_PARITY.md) and [checks](check_noise.py).
 
 | Question | Result under the stated assumptions | Derivation |
 |---|---|---|

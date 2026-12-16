@@ -1,10 +1,20 @@
 # When does subspace tuning help?
 
-[Theory index](../../INDEX.md) · [Four-coordinate proof](FOUR.md) · [Dense networks](CONTROLLED.md) · [Initial plan](PLAN.md) · [Follow-up decisions](FOLLOWUP.md) · [Earlier Qwen experiment](../README.md)
+[Introduction and worked example](../README.md) · [Theory index](../../INDEX.md) · [Four-coordinate proof](FOUR.md) · [Dense networks](CONTROLLED.md) · [Initial plan](PLAN.md) · [Follow-up decisions](FOLLOWUP.md)
 
-**Two classifiers can give the same answer with the same confidence on every possible input, have identical singular values and follow identical predictions throughout ordinary Adam training. Yet one can learn a new skill with subspace tuning, while the other cannot change a single answer on it.** Swapping two columns suffices. [The proof](FOUR.md) uses a trainable 4 × 4 matrix and a fixed output vector. It is the result I would retain from this study.
+When we teach a model a new task, we change some of the same weights it uses for its old tasks. We could prevent every loss by freezing all the weights. We would also prevent learning. The practical question is whether we can identify **which changes are safe** before we start.
 
-Subspace tuning (SST) protects the leading singular directions of each weight matrix. It projects the **proposed optimizer step** on both sides. Supervised fine-tuning (SFT) here uses the same Adam update without projection. Both train on the new task alone. A protected fraction denotes a fraction of singular directions, not a fraction of parameters. We follow [Chavan et al., Section 2](https://arxiv.org/html/2610.22293v1#S2). Their [optimizer study](https://arxiv.org/html/2610.22293v1#A2.SS12) motivates checking a range of rates, including small ones for SFT. Their [main experiments](https://arxiv.org/html/2610.22293v1#S3) use 99% unless specified. We keep that setting separate from 90%.
+Subspace tuning (SST) makes a specific bet. A weight matrix amplifies certain patterns in its inputs more than others. Protect the strongest of these patterns and try to learn with what remains. If an old skill depends on a strong pattern and the new skill needs a weak one, this might work very well. Reverse their roles and the protection itself could become the obstacle.
+
+We designed two tasks to test those extremes. We then chose a third task, a shipping rule, without using the model's internal structure to choose the rule. For each case we ask how well the model learned the new answers **and** how many old answers it kept. The third case is one example of what can happen when we don't know which patterns matter in advance.
+
+**Why can't we tell from the original answers?** In the [four-input proof](FOUR.md), two classifiers make identical predictions with identical confidence on every input. They even have the same singular values and follow the same predictions throughout ordinary Adam training. Swapping two columns changes which input reaches the one adjustable weight under SST. One classifier can then learn a task on which the other cannot change a single answer.
+
+### What we compare
+
+Ordinary supervised fine-tuning (SFT) uses the update proposed by Adam, the training algorithm. SST projects that **proposed update** on both sides to protect the leading singular directions of each weight matrix. Both methods train on the new task alone. A protected fraction counts directions. It does not count individual weights.
+
+We follow [Chavan et al., Section 2](https://arxiv.org/html/2610.22293v1#S2). Their [optimizer study](https://arxiv.org/html/2610.22293v1#A2.SS12) motivates checking a range of learning rates, including small ones for SFT. Their [main experiments](https://arxiv.org/html/2610.22293v1#S3) use 99% unless specified. We keep that setting separate from 90%.
 
 ## The three cases
 

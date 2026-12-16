@@ -49,15 +49,15 @@
 \start{01   The column swap}{Same predictions, different costs of learning}
 {\large\itshape A four-coordinate example in subspace tuning\par}
 
-If we know a classifier’s score on every input, can we tell how easily it will learn its next task?
+Teaching a language model where to send a package can change how it answers a geography question. Both tasks use the same weights. Subspace tuning [2] tries to preserve old skills by restricting how the weights can change. How can we tell whether the changes a new skill needs are still available?
 
-We construct two classifiers that agree on every input. Both can acquire a new rule while keeping their old scores exactly fixed. Under subspace tuning, the minimum weight change for one is \textbf{99 times as large} as for the other. Moving the useful signal to a different input reverses the result.
+Consider two classifiers that give the same score on every input. Both can learn a new example while keeping their scores on the old examples fixed. Under the same protection rule, one needs \textbf{99 times as much weight change} as the other. Moving the useful signal reverses the result.
 
-\subh{What can we tell from the answers?}
+\subh{How can two different machines agree everywhere?}
 A classifier scores an input $x$ by $f_W(x)=h\tpose W x$. Only the matrix $W$ can change. Fix the output weights $h=(1/4,1/3,1/2,1)\tpose$. Start with $W=\operatorname{diag}(4,3,2,1)$. Swap its second and fourth columns to make $W'$. Keep the input coordinates and $h$ fixed.
 
 \includegraphics[width=\linewidth]{swap.pdf}
-\captionline{\textbf{Figure 1.} Each column contributes its input with coefficient one after the head acts. The colored cell is the only entry that the protected update can change.}
+\captionline{\textbf{Figure 1.} The head divides each row's output by its original multiplier, so both machines add the four inputs. Only the colored weight can change under the protection rule.}
 
 The two rows of effective coefficients satisfy $h\tpose W=h\tpose W'=(1,1,1,1)$. In fact, for \emph{every} additive change $D$, large or small, and every input $x$,
 \[
@@ -66,7 +66,7 @@ The two rows of effective coefficients satisfy $h\tpose W=h\tpose W'=(1,1,1,1)$.
 For any fixed data, every loss based only on predictions is the same function of $D$ in both models. Ordinary Adam [1] sees the same gradients. Given the same batches, moment states and learning rates, with no weight penalty, it takes identical steps by induction.
 
 \subh{What changes when we protect the weights?}
-Subspace tuning (SST) [2] protects the leading left and right singular directions. If $P$ and $Q$ project onto the remaining output and input directions, SST applies $P D Q$ to the weights for an optimizer proposal $D$. We fix both projectors at initialization throughout the proofs.
+Subspace tuning (SST) protects the leading left and right singular directions. If $P$ and $Q$ project onto the remaining output and input directions, SST applies $P D Q$ to the weights for an optimizer proposal $D$. We fix both projectors at initialization throughout the proofs.
 
 Both matrices have singular values $4,3,2,1$. Protect the first three. The free output direction is $e_4$ in both. The free input direction is $e_4$ for $W$ and $e_2$ for $W'$, where $e_j$ denotes a coordinate vector.
 

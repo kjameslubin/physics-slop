@@ -2,21 +2,33 @@
 
 [Five-page note](subspace-tuning.pdf) · [Interactive reading guide](index.html) · [Source and checks](source/README.md) · [Experiment records](cases/README.md)
 
-**The bottom line.** Protecting parts of a model can help it keep old answers. It can also prevent the model from learning the new rule. To tell the difference, first check how well each model learned the new rule. Then check what it still gets right and which mistakes you can reverse.
+Suppose you have a language model that writes well and knows some geography. Your warehouse has just changed where it sends incoming orders. You want to teach the model the new routing rule once, keep using the same model for other work, and avoid having to teach it geography all over again. How would you know whether you succeeded?
+
+A language model takes a piece of text and assigns a score to each possible next *token*, which can be a word, part of a word or a single letter. During **supervised fine-tuning** (SFT), we show the model examples with the answers we want. A training algorithm adjusts numbers called *weights* so the model gives those answers higher scores. The model uses the same weights again on the next question, even if that question has nothing to do with the warehouse. This is where a new skill can interfere with an old one.
+
+One way to limit interference is to put some changes off limits. The weights are arranged in tables called matrices. Each matrix takes a list of numbers as input and produces a new list. It amplifies some input patterns more than others. [Chavan and colleagues](https://arxiv.org/html/2610.22293v1#S2) propose protecting the patterns the original matrices amplify most. This is **subspace tuning** (SST). The idea is appealing if the protected patterns support the old skills and the new rule can use the rest. What if the new rule needs one of the same patterns?
+
+That question led to two tests. In a [four-number machine](#why-two-equally-capable-models-can-learn-differently) we can trace exactly which changes a new example needs. In a small language model we can test a consequence that matters to a user. **Once two models can do the new job equally well, which old answers can we still get from each of them?**
 
 ## What happened to Berlin?
 
-We taught Qwen3-0.6B a fictional shipping rule. A blue mirror and a blue notebook both go to bay C. Only the color matters. To check that the model learned the rule, we gave it orders with new item names and IDs. To check what it retained, we returned to 32 unrelated questions. We counted the 19 where the original model had correctly predicted the first token of the answer.
+We gave Qwen3-0.6B a fictional rule with just four entries. Red goes to bay A, green to B, blue to C and yellow to D. A blue mirror and a blue notebook should both go to C. With a task this simple we can hold out item names and order IDs, then check each answer exactly. We also gave the original model 32 unrelated questions. It predicted the correct first token on 19. Those 19 are the answers we can check for loss.
 
 In one ordinary training run, the model routed all 128 new orders correctly. It still got only 8 of those 19 old answers right. Ten of the eleven misses were now bay codes. For example, “The capital of Germany is” produced “B” and “The capital of Japan is” produced “A”.
 
-We compared the original and trained models on six unrelated sentences. For each possible next token, we measured how much training had raised or lowered its score on average. We subtracted this average change on every prompt. This correction, called **calibration**, used neither a list of bay codes nor the answers to the old questions.
+Consider two possible reasons why “B” beat “Berlin”. The model may have become worse at connecting Germany with Berlin. Training may also have made “B” more likely across many different prompts. In that case we should see some of the same change on sentences about completely unrelated subjects.
 
-**Berlin came back. Tokyo stayed wrong.** The model recovered nine old answers and still routed every order correctly. A general change in which words the model favors can make it look as if it has forgotten a particular fact. This test cannot tell us how much of the old knowledge survived internally.
+We compared the original and trained models on six such sentences. For each possible next token, we measured the average change in its log probability. We subtracted that token's average change from its score on every test prompt and ranked the tokens again. This correction, called **calibration**, used neither a list of bay codes nor the answers to the old questions.
+
+To see why the correction can work, imagine that training gives “B” a two-point advantage everywhere. It now beats “Berlin” by one point on the geography question and beats the next choice by eight points on a real order. Remove the two-point advantage and “Berlin” wins by one. On the order, “B” still wins by six. These are illustrative scores. The same correction applies even when “B” is the right answer.
+
+**Berlin came back. Tokyo stayed wrong.** In the actual run the model recovered nine old answers and still routed every order correctly. A general change in which words the model favors can make it look as if it has forgotten a particular fact. This test cannot tell us how much of the old knowledge survived internally.
 
 ## Did protecting the model help?
 
-Ordinary supervised fine-tuning (SFT) lets the optimizer adjust any entry of the matrices we train. Subspace tuning (SST) removes changes along selected directions in those matrices. Think of a direction as a pattern of changes to many weights at once. The percentage counts protected directions.
+A method could keep every old answer by leaving the model untouched. That makes a comparison after a fixed number of training steps hard to interpret. We need to check how much each method has learned by then.
+
+We trained the same parts of each model. SFT could adjust every entry of those matrices. For SST we removed the parts of each proposed update that used protected input or output patterns. “90% protection” refers to the fraction of directions protected in each matrix. It says nothing directly about the fraction of old answers that will survive.
 
 **Our planned comparison was close.** We set aside 64 orders to choose a learning rate and stopping point for each method. These are the validation orders. Among runs that got at least 80% of them right, we chose the one that changed predictions on unrelated text the least. On the first shipping rule, ordinary training got 118 of 128 test orders right and SST with 90% protection got 114. Both kept 18 of the 19 old answers. With 99% protection, the model missed the 80% target.
 
@@ -39,7 +51,13 @@ This follow-up reused the old questions and trained only the final two of 28 blo
 
 ## Why two equally capable models can learn differently
 
-Imagine two machines that both add four numbers. They give exactly the same sum for every input. We swap two columns inside one machine. This preserves its answers but changes which input it can adjust under a rule that protects three directions.
+The warehouse experiment leaves a question open. Could we tell in advance whether the changes a model needs will be among the ones we allow? Let's build a machine small enough to see every step.
+
+Start with a machine that adds four numbers. Inside, each input goes through a multiplier. The four multipliers are 4, 3, 2 and 1. A second, fixed stage divides each result by its original multiplier and adds the four results. For example, the second input goes through “multiply by 3, then divide by 3”. The two operations cancel.
+
+Now swap the wires carrying the second and fourth inputs into the machine. Each number still gets multiplied and divided by the same amount. Adding in a different order leaves the sum unchanged. Even a test of **every possible input** would miss the swap.
+
+Here is where the wiring matters. Apply the protection rule to the first stage and protect the three directions with the largest multipliers. Only the multiplier that starts at 1 can change. In the original machine that multiplier sees input 4. After the swap it sees input 2. The divisors in the second stage stay fixed during learning.
 
 Give both machines the numbers **(−4, 0.01, 0, 0.99)**. They sum to −3. We want a score of +1, so each machine must gain four points. The old examples use only inputs 1 and 3. Changing the weight on input 2 or 4 keeps those old scores fixed.
 

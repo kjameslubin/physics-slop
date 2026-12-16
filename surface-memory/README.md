@@ -2,6 +2,12 @@
 
 Working draft, December 2026. The manuscript has not been submitted or peer reviewed.
 
+Imagine trying to keep a single qubit safe for the duration of a long calculation. You cannot simply read its value every few seconds to see if it has changed. A surface code stores the information across a grid of physical qubits. Repeated checks on neighboring qubits give clues about errors while leaving the stored state available for the calculation. The collection of clues in one round is called the *syndrome*. A *decoder* uses it to decide what to correct.
+
+Why does the size of the grid matter? Several errors can leave the same clues as a different set of errors. If the two sets together form a path between the relevant opposite boundaries, choosing the wrong one can change the stored information. A larger grid makes that path longer. A disturbance that raises error rates across a whole region can make a long path much more likely than we would expect from isolated errors.
+
+Now suppose we know exactly how often every pattern of errors occurs in a single round. Can we use those statistics to decide how big a grid we need for a million rounds? If some devices are unusually noisy from the start, the same few devices can account for most of the risk in every round. If noisy regions come and go, many more devices can have a bad round eventually. The paper asks how much this distinction changes the time for which we can trust the stored qubit.
+
 ## Summary
 
 Two surface-code memories can share the exact same distribution of phase-flip errors on the entire code in one round and still have exponentially different lifetimes. Under a stationary Gaussian field of log dephasing rates with covariance decaying as distance$^{-a}$ and perfect syndrome measurements:

@@ -4,7 +4,15 @@
 
 [Guide to all notes](INDEX.md) · [What changed when we taught Qwen a new rule?](sst/README.md) · [Learning across tasks](META.md) · [Operating cost at small error](ERROR.md)
 
-**Start with Section 5 for the main intuition.** Two sets of observations leave exactly one bit of uncertainty in the entire list of future answers. With one set the best possible accuracy is 50%. With the other it approaches 100%.
+Suppose you have 100 instruments. Each either preserves the sign of a signal or reverses it. You can test two at a time. If A and B agree, and B and C disagree, you already know what will happen when you test A and C. That small inference is the kind of generalization we will study.
+
+There are **4,950 pairs**. You could write down one answer for each. Or you could choose one instrument as a reference and keep just **99 bits**, one for each other instrument. To compare B and C, look up whether each agrees with the reference. If their bits match, they agree with each other. The shorter record saves space because you can combine two facts at the time of the question.
+
+What if you have time to look up only one bit? What if you can tolerate a few mistakes? And how should you spend your tests if you have to work out what the instrument labels mean in the first place? This small problem lets us separate three costs that are easy to confuse when we ask how much a machine knows. We can count the evidence it needs, the bits it keeps and the bits it must consult to answer.
+
+[Section 5](#5-what-if-the-learner-has-to-infer-a-rule) changes one detail. The instrument labels may all be reversed. Two sets of tests leave exactly one yes-or-no question unresolved. In one case that question affects every unseen answer. In the other it affects only pairs involving one instrument. The best possible scores are **50% and 98.98%**.
+
+### How we count the cost
 
 For a distribution $D$ of projects and queries, fix a machine and define
 
@@ -14,7 +22,7 @@ $$
 
 Use $+\infty$ if the target is impossible. Choose the learning algorithm before drawing the project. Fix what it can observe, how examples are selected and which resources $T$ caps. In the task below, $B$ counts the learned state, the rule family is given, and $T$ limits the bits read per prediction. In an offline deployment also charge the fixed package and cap time and working memory. Comparing the two accounting systems requires specifying what is shared.
 
-A learner sees comparisons between instruments. It must use them to predict the sign of a measurement through a new combination of instruments. How many bits must it keep? How many of those bits must it read for each answer?
+Return to the case where the meaning of the labels is known. A connected set of comparisons lets us relate every instrument to the reference, directly or through a chain of other instruments.
 
 For **90% accuracy on pairs**, after a connected set of comparisons, the answer depends sharply on the read limit. Let $n$ be the number of instruments and $N=\binom n2$ the number of possible pairs.
 

@@ -2,6 +2,12 @@
 
 Working draft, December 2026. The manuscript has not been submitted or peer reviewed.
 
+How much can we compress a large table of numbers if we allow a small error? Suppose its first row is 2, 20, 200 and its second row is 3, 30, 300. We can make either row by multiplying the list (1, 10, 100) by a single number. In a much larger table, storing one multiplier per row and one value per column can save a great deal of space.
+
+Some tables need a sum of several such products. If we can afford only a few, the singular values tell us exactly how well the best approximation will do. For example, if the largest two squared singular values account for 95% of their total, two products capture 95% of the table's squared length. The remaining 5% is the smallest possible squared error as a fraction of that total.
+
+A gate acting on two quantum registers has two input labels and two output labels. We can group the four labels into a row pair and a column pair in three ways. Each choice gives its own list of singular values. After normalization, that list is the *Schmidt spectrum* for the split. We want to use a product from one arrangement, a second product from another, and so on. **Can we still predict the best accuracy from the lists alone?** The difficulty is that the lists give the sizes of the pieces but omit how pieces from different arrangements overlap.
+
 ## Summary
 
 Consider approximating a four-register quantum state (such as a bipartite unitary gate of register dimension $D$) by a sum of at most $r$ product terms, where each term can use a different balanced split into two pairs and terms may cancel arbitrarily.
@@ -13,7 +19,7 @@ Consider approximating a four-register quantum state (such as a bipartite unitar
 
 ## Files
 
-* [index.html](index.html) — Plain-language reading guide with remedial definitions (1 sentence, 1 paragraph, 1 page).
+* [index.html](index.html) — Reading guide with definitions and short and extended explanations.
 * [toy-visual.html](toy-visual.html) — Self-contained interactive visual of the wiring, three cuts, 2-slot switch trick, and Theorem 1 threshold.
 * [schmidt-partition-rank.pdf](schmidt-partition-rank.pdf) — Complete 18-page manuscript.
 * [REVIEW.md](REVIEW.md) — Concise technical review checklist and revision record.

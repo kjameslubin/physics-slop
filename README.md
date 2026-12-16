@@ -1,14 +1,16 @@
 # physics-slop
 
-Working drafts in mathematical physics, quantum information and machine learning. None of these drafts have been submitted or peer reviewed.
+Suppose a model answers a geography question correctly on Monday. On Tuesday you teach it the shipping rules for a warehouse. On Wednesday it gets the geography question wrong. What happened? One possibility is that training damaged what the model knew about geography. Another is that training made shipping codes more likely answers to all sorts of questions. The distinction matters. In the second case you might get the answer back without teaching the model geography again.
 
-**What can two systems have in common while behaving very differently?** Two memories can have the same error statistics today and last for very different lengths of time. Two models can agree on every answer today and need very different changes to learn tomorrow's task.
+That is a small example from the [third paper](intelligence-density/sst/README.md). Each paper here starts with a measurement that answers one question well. Then we ask how far we can trust it to answer a second question. Can a short test tell us how long a quantum memory will last? If there are three good ways to compress a table, can we predict how well a mixture of them will work? Can we tell how easily a model will learn its next task by testing everything it can do today?
+
+The first two papers give mathematical answers. The third pairs a proof about two tiny machines with experiments on a language model. All three are working drafts. None has been submitted or peer reviewed.
 
 ## Repository layout
 
-Each section starts with the question and the main lesson. The linked guides work through examples. The papers give the assumptions and proofs. Download the HTML guides and open them locally to use the interactive examples.
+The introductions below explain the problems and work through examples. Each folder has a reading guide, the paper and its checks. Download the HTML guides and open them locally to use the interactive examples.
 
-<!-- For every new note, give readers the question, a concrete example, the bottom line and the limits of the result before the technical details. Distinguish proofs from experimental observations. -->
+<!-- Give each paper a self-contained introduction. Explain the problem, why it matters and what a reader might reasonably expect. Give the README more room for a worked example before stating the result, its limits and the evidence. -->
 
 | Folder | Title | Date | Quick links |
 |---|---|---|---|
@@ -20,7 +22,18 @@ Each section starts with the question and the main lesson. The linked guides wor
 
 ## 1. [Rare spatial fluctuations and the lifetime of a surface-code memory](surface-memory/README.md)
 
-**How long will a quantum memory last?** Suppose each draw of a noise pattern has a one-in-a-million chance of producing dangerous conditions. One device draws once and keeps its pattern. A second device draws independently every round. Over a million rounds, their chances of encountering dangerous conditions are one in a million and about 63%, respectively. A single round looks the same in both devices. Predicting lifetime requires knowing how the noise changes over time.
+A quantum computer has to keep information intact while it works. A single physical qubit is fragile. A **surface code** spreads one qubit's worth of information over a grid of physical qubits. At regular intervals the machine checks small groups of neighbors for signs of errors. These checks reveal clues about what went wrong without reading out the stored information. A program called a **decoder** uses the clues to decide how to correct the errors.
+
+Making the grid larger costs hardware. How much extra time does that hardware buy? A natural way to estimate this is to measure how often the decoder makes a mistake in one round. If the odds stay the same and each round is independent, we know how to turn that measurement into a prediction for a long computation.
+
+Now suppose a rare disturbance makes a whole region of the grid unreliable. Compare two ways this can happen.
+
+* In one memory, each device draws its own map of error rates when it starts up. Those rates stay fixed. The actual errors can still change every round.
+* In the other, the device draws a fresh map from the same distribution each round.
+
+If one map in a million is dangerous, a device of the first kind has a one-in-a-million chance of ever seeing one. Over a million rounds a device of the second kind has about a **63%** chance. That counts encounters with danger. To calculate the chance of losing the stored information, we also have to ask which errors the decoder can correct and which ones cancel.
+
+**What the paper proves.** Two memories can have exactly the same probability for every possible pattern of errors in one round, yet the memory with fixed rates can last exponentially longer. In one example, the logarithm of the lifetime grows on the scale of the grid's side length for fixed rates and only on the scale of its square root for changing rates. Even giving the decoder the rate maps leaves this difference in place.
 
 * [Reading guide (HTML)](surface-memory/index.html)
 * [Illustrated guide (1-page PDF)](surface-memory/illustrated-guide.pdf)
@@ -28,7 +41,10 @@ Each section starts with the question and the main lesson. The linked guides wor
 * [Offline HTML edition (MathML)](surface-memory/paper.html)
 * [Standalone LaTeX source](surface-memory/surface-memory.tex)
 
-Two quantum memories with the exact same one-round error law over the whole code can have exponentially different lifetimes ($\exp[\Theta(d)]$ for frozen rates vs. $\exp[\Theta(s_a(d))]$ for refreshed rates), for both syndrome-only and oracle decoders. Four stationary Gaussian environments agree exactly on any prescribed finite space-time window yet yield four distinct asymptotic `(one-round risk, lifetime)` laws.
+<details>
+<summary>Precise lifetime laws and checks</summary>
+
+For code distance $d$ and spatial covariance decaying as distance$^{-a}$, write $s_a(d)=d^a$ for $0<a<1$, $d/\log d$ for $a=1$, and $d$ for $a>1$. Under the paper's assumptions, the lifetimes are $\exp[\Theta(d)]$ for frozen rates and $\exp[\Theta(s_a(d))]$ for refreshed rates. The example above uses $a=1/2$. The bounds hold for both syndrome-only and oracle decoders. Four stationary Gaussian environments can agree exactly on any prescribed finite space-time window yet have four distinct asymptotic combinations of one-round risk and lifetime.
 
 ```sh
 cd surface-memory/source
@@ -37,11 +53,21 @@ python3 verify.py
 python3 rectangle.py
 ```
 
+</details>
+
 ---
 
 ## 2. [Schmidt spectra and approximate (2,2)-partition rank](schmidt-partition-rank/README.md)
 
-**How many simple pieces does it take to approximate a quantum gate?** A standard calculation ranks the pieces by importance for each way of splitting the gate. For small budgets, those rankings predict how well a mixture of pieces will work. At a larger budget the arrangement matters. Two gates with identical rankings can require very different numbers of pieces for the same accuracy.
+Imagine a table of prices. Each row is a product, each column is a quantity, and every entry is the unit price times the quantity. A table with 100 rows and 100 columns has 10,000 entries. You can reconstruct all of them from just 200 numbers. Mathematicians call this a **rank-one** table because one product of two lists does the job.
+
+Real prices might include a delivery charge or a bulk discount. One product may no longer fit the table. We can try adding two products, then three, and ask how much accuracy each extra piece buys. For a fixed choice of rows and columns there is a standard answer. A calculation called the singular value decomposition gives a list of weights. Add the largest few normalized squared weights to find how much of the table those pieces can capture.
+
+A quantum gate transforms an input state into an output state. For a gate acting on two groups of qubits, called *registers*, we need **four** labels to look up one entry in its table. Two labels specify the inputs and two specify the outputs. We can put both inputs on the rows and both outputs on the columns. Or we can put the first register's input and output together on the rows and the second register's on the columns. A third arrangement pairs each input with the other register's output. Each arrangement has its own list of weights, called a **Schmidt spectrum**.
+
+What if each piece can use whichever arrangement suits it best? Taking the largest weights from all three lists sounds sensible. But two large pieces could describe much the same part of the gate. The lists leave out how the pieces line up.
+
+**What the paper proves.** When we can afford only a few pieces relative to the size of a register, pooling the lists gives an increasingly accurate estimate. With a larger allowance, the missing information can dominate. Two gates can have identical lists for every split and still need very different numbers of pieces for the same accuracy. This is about the size of a mathematical description. It does not count how many physical gates a computer must execute.
 
 * [Reading guide (HTML)](schmidt-partition-rank/index.html)
 * [Interactive toy visual (HTML)](schmidt-partition-rank/toy-visual.html)
@@ -49,7 +75,10 @@ python3 rectangle.py
 * [LaTeX source](schmidt-partition-rank/source/schmidt.tex)
 * [Technical review checklist](schmidt-partition-rank/REVIEW.md)
 
-For a bipartite unitary gate on dimension-$D$ registers, pooling the three balanced Schmidt lists predicts the best mixed 3-cut approximation fidelity $F_r$ within error $\sqrt{3r/(D+1)} + 2r/D$ (so $r = o(D)$ is determined by the spectra alone, even with unbounded cancellation). Right at $r = \Theta(D)$, the lists break down: two families of gates with identical Schmidt spectra on all seven bipartitions require $\Theta(D)$ vs. $\Theta(D^2)$ mixed terms at any fixed $0 < f < 1$. Appendix E extends the spectral bracket to arbitrary nonuniform four-party states and proves a uniform exponential no-advantage theorem for fixed-gate tensor powers when the minimum cut entropy lies strictly below the minimum single-register entropy.
+<details>
+<summary>Approximation bound, separation and checks</summary>
+
+For a bipartite unitary gate on dimension-$D$ registers, the sum of the $r$ largest pooled squared Schmidt coefficients predicts the best mixed three-cut fidelity $F_r$ within $\sqrt{3r/(D+1)} + 2r/D$. This error vanishes when $r=o(D)$, even with unbounded cancellation. At $r=\Theta(D)$ there are families with identical Schmidt spectra on all seven bipartitions that require $\Theta(D)$ and $\Theta(D^2)$ mixed terms at any fixed $0<f<1$. Appendix E extends the bracket to arbitrary nonuniform four-party states and proves a uniform exponential no-advantage theorem for fixed-gate tensor powers when the minimum cut entropy lies strictly below the minimum single-register entropy.
 
 ```sh
 cd schmidt-partition-rank/source
@@ -62,19 +91,35 @@ python3 probe.py
 python3 exchange.py
 ```
 
+</details>
+
 ---
 
 ## 3. [Same predictions, different costs of learning](intelligence-density/sst/README.md)
 
-**Can you teach a model a new rule without losing old answers?** We taught a small language model to send orders to bays A, B, C or D based on color. After one training run, it completed “The capital of Germany is” with **B**. Had it forgotten Berlin, or had it become too eager to answer with a bay code?
+One way to give an assistant ten skills is to keep ten copies of a language model and train each copy for a different job. That is expensive in memory. A single model could reuse what it knows about language across all ten jobs. The catch is that teaching it the tenth job might make it worse at the first nine.
 
-We compared ordinary training with **subspace tuning**, which limits how the model can change its weights. In one follow-up, both models routed all 128 test orders correctly. Ordinary training kept 8 of 19 old answers. Subspace tuning kept 18.
+Suppose a warehouse wants its assistant to send red items to bay A, green to B, blue to C and yellow to D. Four lines in a lookup table would solve this problem. We chose a rule this simple so we could test it on new orders and look for a harder-to-see cost. **What happens to everything else the assistant could already do?**
 
-We then used six unrelated sentences to measure which answers each model had become more likely to give. We subtracted that average shift on every prompt. The ordinary model recovered **9 of 11 lost answers**, including Berlin. It still missed Tokyo. The gap shrank from ten answers to one, and both models still routed every order correctly. Each correction took 4,096 bytes to store.
+A language model scores possible continuations of a sentence, one small piece of text at a time. These pieces are called *tokens*. The same numbers inside the model, its *weights*, help score both “Order 713: blue mirror. Bay:” and “The capital of Germany is”. To teach a rule that persists when the examples are gone, we can adjust those weights until the desired continuations score higher. This is called **fine-tuning**. The shared weights give a shipping lesson a way to affect a geography answer.
 
-**The experimental lesson.** Compare old answers at the same level of new learning. Then check how many errors a simple correction can reverse. A wrong first answer alone cannot tell us whether the model lost the underlying knowledge.
+One proposed safeguard is **subspace tuning**. The weights are arranged in tables called matrices. Each matrix amplifies some input patterns more than others. Subspace tuning protects the patterns the original matrices amplify most. The hope is that these patterns carry old skills and the rest can handle shipping. But a model might also keep all its old answers simply because it learned very little. So we have to measure both skills.
 
-**The mathematical lesson.** Two small classifiers can agree on every input. When we restrict which weights they can change, one can need **99 times as much weight change** as the other to learn the same example. That factor comes from a [worked example with four inputs](intelligence-density/sst/README.md#why-two-equally-capable-models-can-learn-differently). The language model experiment measured answers retained.
+### Did the model forget Berlin?
+
+We tested Qwen3-0.6B on orders with new item names and IDs. We also checked the 19 of 32 unrelated prompts where it had originally predicted the correct first token. In the planned comparison we chose runs that got at least 80% of a separate set of 64 orders right and disturbed predictions on unrelated text the least. On the first shipping rule, ordinary training got 118 of 128 test orders right. Subspace tuning with 90% of directions protected got 114. Both kept 18 old answers. At 99% protection, no run met the 80% target.
+
+In a follow-up we raised the requirement to 64 out of 64 on that separate set. On the same rule, both selected models then got **128 of 128** test orders right. Ordinary training kept **8 of 19** old answers. Subspace tuning kept **18**. The ordinary model completed “The capital of Germany is” with **B**. Ten of its eleven misses were bay codes.
+
+We used six unrelated sentences to estimate how much training had raised or lowered each token's score on average. We subtracted that shift everywhere, without using the geography answers. **Berlin came back. Tokyo stayed wrong.** With this correction the ordinary model recovered nine old answers, taking it from 8 to 17. The protected model kept 18. Both still routed every order correctly. The gap fell from ten answers to one. We saw a one-answer gap after correction on a second shipping rule too. Each correction took 4,096 bytes to store.
+
+**Compare old skills at the same level of new learning.** Then see which mistakes a simple correction can reverse. Here, we could recover most of the missing answers without giving the models another geography lesson. The experiment cannot tell us how much knowledge survived inside the model or how often the correction will work elsewhere.
+
+### Can we predict which models will be easy to teach?
+
+The [four-number example](intelligence-density/sst/README.md#why-two-equally-capable-models-can-learn-differently) isolates this question. Two machines add four numbers correctly for every possible input. Swap two internal connections and they still give the same sum. Under the protection rule, only one connection can change. The swap determines whether it carries a large or a small part of the signal needed for the new task.
+
+One machine needs **99 times as much weight change** to learn the same example. This is a mathematical result about the two machines. It measures how far a weight must move, and says nothing about how long it takes to train Qwen.
 
 [Five-page paper](intelligence-density/sst/subspace-tuning.pdf) · [Try the column swap](intelligence-density/sst/index.html) · [Qwen results](intelligence-density/sst/cases/README.md) · [Source and checks](intelligence-density/sst/source/README.md) · [All intelligence density notes](intelligence-density/INDEX.md)
 
