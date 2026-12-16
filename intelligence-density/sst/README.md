@@ -1,0 +1,87 @@
+# Can a small Qwen learn eight answers without losing old ones?
+
+[Theory index](../INDEX.md) · [Plan recorded before training](PLAN.md) · [Examples](examples.py) · [All measurements](results/summary.csv) · [Run locally](#reproduce)
+
+**[Follow-up with three cases](cases/README.md)** gives an [exact example](cases/FOUR.md) and compares both methods on unseen shipping orders. It trains two transformer blocks and uses the same learning-rate grid and validation rules for each method.
+
+**Partial reproduction.** After 60 steps at the same learning rate, ordinary Adam lost 13 of the 19 fact prompts that Qwen3-0.6B initially got right. Subspace tuning (SST) at 90% protection lost none. Both fit all 18 training tokens. But ordinary Adam had already reached the training loss target at step four, when it still retained all 19. A tenfold smaller Adam learning rate also preserved all 19 through step 60.
+
+The closest comparison to [Chavan et al., Sections 2.1–2.2 and Appendix B.8](https://arxiv.org/html/2610.22293v1#S2.SS2) is the 99% setting. We reproduced the leakage of an update when only the gradient was projected. **We did not reproduce near-zero training loss with 99% protection in 60 steps.** That run correctly predicted 16 of 18 tokens and first reached the target at step 115.
+
+![Training loss over 60 steps and drift at a common loss threshold versus step 60](results/comparison.png)
+
+## What changed from the paper
+
+This is an offline experiment on a pretrained [Qwen3-0.6B checkpoint](https://huggingface.co/Qwen/Qwen3-0.6B/tree/c1899de289a04d12100db370d81485cdf75e47ca). The paper's controlled experiment used Qwen2.5-0.5B. We changed the examples and trained only the last transformer block so the study could run on a CPU. It does not reproduce the larger domain benchmarks.
+
+* Train all seven attention and feed-forward projections in block 27, with 15,728,640 entries. Keep all other weights fixed, including normalization, embeddings and the output matrix. Compute the first 27 blocks once. Convert bfloat16 weights to float32 for training. Use all 151,936 vocabulary logits.
+* Use raw English prompts without a chat template. Train on the answer tokens only. Each step uses the same eight short completions, including their final periods. Use the correct preceding text for each token. No probe examples enter the gradients.
+* Evaluate 12 unrelated sentences at 147 next-token positions and 32 separate fact prompts. A fact hit means that the top token equals the first token of the reference answer. These are small tests of predictions. Some answers have several plausible continuations. Of eight separately recorded paraphrases, one numeric answer starts with a space token, so the paraphrase count is a weak measure.
+* Run 60 Adam steps with learning rate 0.0001, no weight decay and no basis refresh. The [plan](PLAN.md) specifies the primary arms and stopping comparison. The extra learning rates, longer runs, punctuation removal and output filter are exploratory.
+
+## Equal steps and equal training targets give different answers
+
+Training loss is mean negative log likelihood (NLL) in nats per token. Prose Δ is the change in NLL from the base score of 4.04457. Prose KL is the mean forward KL divergence from the original next-token distributions to the new ones on the same text. Smaller KL means less change. Retained counts the original 19 hits still correct. Total includes newly correct prompts.
+
+| Method at step 60 | Train NLL | Train hits / 18 | Prose Δ | Prose KL | Retained / 19 | Total / 32 |
+|---|---:|---:|---:|---:|---:|---:|
+| Original | 1.53972 | 10 | 0 | 0 | 19 | 19 |
+| Adam | 0.000004 | 18 | +3.856 | 4.308 | 6 | 7 |
+| Project gradient only, 99% | 0.12013 | 18 | +1.333 | 1.216 | 16 | 18 |
+| Project gradient and step, 99% | 0.00028 | 18 | +2.484 | 2.828 | 17 | 20 |
+| SST 99% | 0.55938 | 16 | +0.160 | 0.101 | 19 | 22 |
+| Random 99%, three seeds | 1.257–1.364 | 11–13 | −0.025 to +0.047 | 0.005–0.012 | 19 | 20–21 |
+| SST 90% | 0.00696 | 18 | +0.176 | 0.252 | 19 | 21 |
+| Random 90%, three seeds | 0.084–0.135 | 18 | +0.022 to +0.119 | 0.131–0.168 | 19 | 22 |
+| Adam, rate 0.00001¹ | 0.00777 | 18 | +0.094 | 0.198 | 19 | 20 |
+
+¹ The extra Adam rates were 0.000003, 0.00001 and 0.00003. The middle one came closest to the SST 90% training loss at 60 steps. All appear in the [full table](results/summary.csv). Random rows give the range over orientations, not a confidence interval.
+
+### Stop at the first training NLL at or below 0.05
+
+| Run | Step | Train NLL | Prose Δ | Prose KL | Retained / 19 |
+|---|---:|---:|---:|---:|---:|
+| Adam | 4 | 0.0490 | +0.071 | 0.188 | 19 |
+| SST 90% | 38 | 0.0495 | +0.083 | 0.143 | 19 |
+| Adam, rate 0.00001 | 36 | 0.0449 | +0.032 | 0.117 | 19 |
+| Random 90%, three seeds | 70–82 | 0.0489–0.0498 | +0.047 to +0.173 | 0.167–0.229 | 19 |
+| SST 99% | 115 | 0.0484 | +0.328 | 0.339 | 19 |
+
+For the longer runs we restarted from the original model, verified the first 60 losses against the main run and allowed up to 180 steps. At 90% protection SST reached the target earlier than all three random alternatives with the same number of free directions. It also had less KL drift at that threshold. This supports a role for the orientation selected from the weights in this experiment. Three random orientations and one training set cannot establish a general advantage. The smaller-rate Adam control makes a strong case for testing ordinary optimization carefully.
+
+### What the projection did
+
+For each weight matrix let U and V contain the leading left and right singular vectors. Protect the first floor(r × smaller matrix dimension) directions. Apply the two-sided projection to the **proposed optimizer step**:
+
+$$
+D_{\rm applied}=(I-UU^T)D_{\rm Adam}(I-VV^T).
+$$
+
+Rank fraction and fraction of trainable entries differ. A matrix with dimensions a by b leaves (a − k)(b − k) update dimensions after protecting k directions on each side. Across the seven matrices that gives 90,959 free dimensions at 99% and 918,039 at 90%. The random controls use independent Gaussian orthonormal frames with these same dimensions. The three seeds are 11, 22 and 33.
+
+Projecting the gradient alone left **88.25%** of the cumulative change outside the permitted space by Frobenius norm. For SST 99% this fraction was about **0.0012%**. Adam rescales coordinates after receiving the gradient. Projecting the actual step enforces the constraint. Projecting both the gradient and the step is a useful negative control. It also enforced the constraint, yet it substantially changed the prose predictions. The optimizer's internal state and the size of movement inside the permitted space matter.
+
+## Did the model lose the old answers?
+
+One conspicuous change was a preference for a few training tokens. The unmodified model predicted a period at 11 of 147 prose positions. After 60 ordinary Adam steps this rose to **93 of 147**. In another run we removed all eight final periods from the training loss. Now the top prediction was the token “ full” at **78 of 147** positions. That token occurred in one training answer.
+
+We repeated ordinary Adam and checked that the losses and final predictions agreed. Then, without changing the weights, we disallowed the 11 token types in the training targets when choosing the next token. We examined only the 18 originally correct fact prompts whose expected answer remained eligible.
+
+| Prompt ending | Original | After Adam | After filtering |
+|---|---|---|---|
+| The capital of Japan is | Tokyo | . | Tokyo |
+| The capital of Spain is | Madrid | Rome | Madrid |
+| A baby cat is called a | kitten | puppy | kitten |
+| The opposite of hot is | cold | full | Full |
+
+Five of those 18 answers were still correct before filtering. **Eight of the 13 lost answers returned**, leaving five failures. On prose, 34 of 38 eligible losses returned. See the [per-item diagnostic](results/diagnostic.json). Filtering changes the test and uses knowledge of the training targets. It shows that many correct answers still ranked above the remaining alternatives. It cannot establish that their original internal representation survived or provide a general remedy for forgetting.
+
+## Reproduce
+
+From this directory, use Python 3.12 with NumPy and Hugging Face Tokenizers. The reference run used NumPy 2.5.5 and Tokenizers 0.23.3. No GPU, model server, external requests or credentials are needed. The training code reads an existing checkpoint and never writes to it.
+
+* Run `python3 -B summarize.py` to verify and rebuild the CSV from the saved records using the standard library. Run `python3 -B chart.py` with Matplotlib to rebuild the figure.
+* Run `sh run.sh` to repeat all calculations in a new directory named `rerun`. The default is the local Hugging Face cache at the revision above. For another location use `sh run.sh --model /path/to/snapshot`. The directory must contain the original model.safetensors, config.json and tokenizer.json. The script verifies the weights by SHA-256. Set PYTHON to choose an interpreter and OUT to choose a new results directory.
+* The [independent checks](check_math.py) compare the vectorized implementation with explicit causal attention and complex rotary embeddings. They check 28 directional derivatives, exact projector identities on rectangular and square matrices, and the Adam formula. A separate computation of one real prompt through all 28 blocks agreed on “ Rome”. The relative difference at the frozen boundary was about 0.00000123. The maximum absolute directional derivative error in the small double-precision test was below 0.000000001.
+
+The JSON files include every training loss, per-token outcomes and the norms of the actual parameter changes. The [main experiment](experiment.py), [extended runs](followup.py), [punctuation test](punctuation.py) and [filtered predictions](diagnose.py) can be reviewed separately. No modified weights are distributed.

@@ -1,0 +1,8 @@
+# Follow-up decisions
+
+The primary runs have finished. In the tail case, SFT reduced confidence on the old task but kept every old answer. On Qwen the 80% validation target selected the smallest rate for SFT. SST at 99% protection fell short even at the largest rate. The runs that got every shipping order right suggest that the conclusion could depend on the level of acquisition. Keep all primary results. These extensions are exploratory.
+
+1. Give old examples a second, irrelevant cue with strength 0.60. Choose its class by row index, independently of shuffled labels. Use a spare set of four leading directions throughout the same network. This gives a guaranteed starting logit gap of at least 0.40. Repeat both limits with fresh seeds 100 through 111. Repeat the three main methods at width 320 on those seeds to leave four directions free even at 99% protection. Keep all five rates and the same selection rule.
+2. Generate a second order stream, seed 7320, with each target code shifted one place cyclically. Keep the formats and item pools. Give each method seven rates by adding 0.00002, 0.0002 and 0.001. Evaluate both the original 80% and a strict 100% new validation target with the same rule for retention and ties. Use the same 36-step cap. The old probes recur and this is still the same task family. Do not pool this test with the first.
+
+After both streams finished, add one separate control on the first stream. Repeat the authors' 99% protection with a refreshed basis every ten steps. Use the original four rates, the same data and the same selection criterion. Report it separately even if it performs better than the fixed basis.

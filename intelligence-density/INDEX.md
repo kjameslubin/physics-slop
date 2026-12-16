@@ -56,6 +56,12 @@ Charge separately for development and the fixed program when comparing whole mac
 | [Training work](EFFORT.md) | The 170-project proof permits exhaustive search. With polynomial work, 384 random projects suffice. Choosing the examples gives a 248-project construction and a matching leading sample bound as the groups grow. |
 | [Peak memory](SPACE_TIME.md#when-the-learner-and-executor-share-one-memory-limit) | For one-pass parity learning in the stated sample range the peak is of order $\max(n^2,t\,2^{n/t})$. Choosing the examples removes the quadratic training term. |
 
+## Small model experiment
+
+[When does subspace tuning help?](sst/cases/README.md) compares two engineered extremes and a new shipping rule on Qwen. The [four-coordinate example](sst/cases/FOUR.md) gives two models with identical initial predictions, identical singular values and the same prediction path under ordinary Adam. Swapping two columns reverses which task they can learn under fixed subspace tuning. The [measurements](sst/cases/results/comparison.png) show how learning rate changes the balance between new answers and old ones.
+
+[Subspace tuning on Qwen3-0.6B](sst/README.md) tests whether the choice of update directions affects forgetting. At 60 steps the projected update retained all 19 original fact hits. Ordinary Adam retained six at the same rate and all 19 with a tenfold smaller rate. The [plan](sst/PLAN.md), [figure](sst/results/comparison.png) and [measurements](sst/results/summary.csv) distinguish the effects of projection, training time and learning rate. These are experimental results on eight training examples.
+
 ## Open questions
 
 * How many **random** projects does the two-check learner need if training work is polynomial? The chosen-input proof uses feedback.
