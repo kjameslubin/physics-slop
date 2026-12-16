@@ -1,0 +1,66 @@
+Mapping 1 computing frozen features
+sft-5e-05
+  step 12 batch loss 0.6002572
+  step 24 batch loss 0.0032041
+  step 36 batch loss 2.97e-05
+hidden correction 4096 bytes
+new max |log p change| between implementations 0.000137 max total variation 6.98e-09
+new raw hits 128 of 128
+new adjusted hits 128 of 128
+facts max |log p change| between implementations 8.2e-05 max total variation 7.53e-06
+facts raw kept 8 total 8 lost to bay codes 10
+facts adjusted kept 17 total 17 lost to bay codes 0
+recovered [' Berlin', ' Madrid', ' down', ' right', ' cold', ' white', ' Ag', ' kitten', ' calf'] new losses []
+old max |log p change| between implementations 7.01e-05 max total variation 1.16e-05
+old raw KL 0.95637
+old adjusted KL 0.18683
+Raw predictions match the saved run. Both corrections agree.
+sst90-0.0005
+  step 12 batch loss 0.6978804
+  step 24 batch loss 0.0035627
+  step 36 batch loss 0.0001218
+hidden correction 4096 bytes
+new max |log p change| between implementations 0.00013 max total variation 1.9e-06
+new raw hits 128 of 128
+new adjusted hits 128 of 128
+facts max |log p change| between implementations 7.67e-05 max total variation 7.73e-06
+facts raw kept 18 total 18 lost to bay codes 0
+facts adjusted kept 18 total 18 lost to bay codes 0
+recovered [' Pacific'] new losses [' C']
+old max |log p change| between implementations 7.47e-05 max total variation 1.36e-05
+old raw KL 0.50372
+old adjusted KL 0.3511
+Raw predictions match the saved run. Both corrections agree.
+Mapping 2 computing frozen features
+sft-2e-05
+  step 12 batch loss 1.3599973
+  step 24 batch loss 0.7285084
+  step 36 batch loss 0.0231804
+hidden correction 4096 bytes
+new max |log p change| between implementations 0.00011 max total variation 9.21e-06
+new raw hits 128 of 128
+new adjusted hits 128 of 128
+facts max |log p change| between implementations 6.88e-05 max total variation 1.12e-05
+facts raw kept 14 total 14 lost to bay codes 3
+facts adjusted kept 18 total 18 lost to bay codes 0
+recovered [' cold', ' Ag', ' kitten', ' Pacific'] new losses []
+old max |log p change| between implementations 6.51e-05 max total variation 1.1e-05
+old raw KL 0.19995
+old adjusted KL 0.05359
+Raw predictions match the saved run. Both corrections agree.
+sst90-0.0002
+  step 12 batch loss 1.4068694
+  step 24 batch loss 0.7683676
+  step 36 batch loss 0.0614278
+hidden correction 4096 bytes
+new max |log p change| between implementations 0.000125 max total variation 9.63e-06
+new raw hits 128 of 128
+new adjusted hits 128 of 128
+facts max |log p change| between implementations 6.55e-05 max total variation 7.75e-06
+facts raw kept 18 total 18 lost to bay codes 0
+facts adjusted kept 19 total 19 lost to bay codes 0
+recovered [' Pacific'] new losses []
+old max |log p change| between implementations 7.81e-05 max total variation 1.36e-05
+old raw KL 0.18318
+old adjusted KL 0.13332
+Raw predictions match the saved run. Both corrections agree.

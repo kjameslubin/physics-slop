@@ -58,6 +58,8 @@ Charge separately for development and the fixed program when comparing whole mac
 
 ## Small model experiment
 
+**[Same predictions, different costs of learning](sst/subspace-tuning.pdf)** · [Interactive guide](sst/index.html) · [Source and verification](sst/source/README.md). Two classifiers with identical predictions throughout ordinary Adam training can require a 99-fold difference in weight displacement under subspace tuning. The five-page note gives the proof, two small experiments and an epilogue on recovering answers with a 4,096-byte correction.
+
 [When does subspace tuning help?](sst/cases/README.md) compares two engineered extremes and a new shipping rule on Qwen. The [four-coordinate example](sst/cases/FOUR.md) gives two models with identical initial predictions, identical singular values and the same prediction path under ordinary Adam. Swapping two columns reverses which task they can learn under fixed subspace tuning. The [measurements](sst/cases/results/comparison.png) show how learning rate changes the balance between new answers and old ones.
 
 [Subspace tuning on Qwen3-0.6B](sst/README.md) tests whether the choice of update directions affects forgetting. At 60 steps the projected update retained all 19 original fact hits. Ordinary Adam retained six at the same rate and all 19 with a tenfold smaller rate. The [plan](sst/PLAN.md), [figure](sst/results/comparison.png) and [measurements](sst/results/summary.csv) distinguish the effects of projection, training time and learning rate. These are experimental results on eight training examples.

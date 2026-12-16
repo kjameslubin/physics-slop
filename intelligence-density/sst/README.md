@@ -1,4 +1,12 @@
-# Can a small Qwen learn eight answers without losing old ones?
+# Same predictions, different costs of learning
+
+[Five-page note](subspace-tuning.pdf) · [Interactive reading guide](index.html) · [Source and checks](source/README.md) · [Experiment records](cases/README.md)
+
+Two classifiers agree on every input, have the same singular values and make identical predictions throughout ordinary Adam training. Swap two columns and protect the leading singular directions. To learn the same new example while preserving old scores, one now needs **99 times the weight displacement** of the other. Without protection their minimum costs are equal.
+
+The [note](subspace-tuning.pdf) gives the exact calculation and two cases where the protection rule changes what Adam can learn. The experiments test a small shipping convention on Qwen3-0.6B. A separate [calibration check](source/calibrate.txt) recovers many lost first-token answers with one 4,096-byte vector per model. This is a working note with small, reused evaluation sets.
+
+## Original experiment · Can a small Qwen learn eight answers without losing old ones?
 
 [Theory index](../INDEX.md) · [Plan recorded before training](PLAN.md) · [Examples](examples.py) · [All measurements](results/summary.csv) · [Run locally](#reproduce)
 
