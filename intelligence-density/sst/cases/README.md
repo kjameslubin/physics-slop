@@ -1,6 +1,6 @@
-# When does subspace tuning help?
+# Experiment records for subspace tuning
 
-[Introduction and worked example](../README.md) · [Theory index](../../INDEX.md) · [Four-coordinate proof](FOUR.md) · [Dense networks](CONTROLLED.md) · [Initial plan](PLAN.md) · [Follow-up decisions](FOLLOWUP.md)
+[Experimental note](../EXPERIMENTS.md) · [Study overview](../README.md) · [Four-coordinate proof](FOUR.md) · [Dense networks](CONTROLLED.md) · [Initial plan](PLAN.md) · [Follow-up decisions](FOLLOWUP.md)
 
 When we teach a model a new task, we change some of the same weights it uses for its old tasks. We could prevent every loss by freezing all the weights. We would also prevent learning. The practical question is whether we can identify **which changes are safe** before we start.
 
@@ -10,7 +10,7 @@ We designed two tasks to test those extremes. We then chose a third task, a ship
 
 **Why can't we tell from the original answers?** In the [four-input proof](FOUR.md), two classifiers make identical predictions with identical confidence on every input. They even have the same singular values and follow the same predictions throughout ordinary Adam training. Swapping two columns changes which input reaches the one adjustable weight under SST. One classifier can then learn a task on which the other cannot change a single answer.
 
-### What we compare
+## What we compare
 
 Ordinary supervised fine-tuning (SFT) uses the update proposed by Adam, the training algorithm. SST projects that **proposed update** on both sides to protect the leading singular directions of each weight matrix. Both methods train on the new task alone. A protected fraction counts directions. It does not count individual weights.
 
@@ -76,7 +76,7 @@ The 80% cutoff matters. The lowest SFT rate got 51/64 validation orders right, o
 
 ## Reproduce locally
 
-Use the Python environment described in the [original run](../README.md#reproduce). The included outputs require no model download. The training scripts read an existing local checkpoint, check the weight file hash and write temporary arrays outside the checkpoint.
+Use the Python environment described in the [reproduction instructions](../EXPERIMENTS.md#reproduce). The included outputs require no model download. The training scripts read an existing local checkpoint, check the weight file hash and write temporary arrays outside the checkpoint.
 
 * Run `python3 -B summarize.py` with the standard library to verify selections, reconstruct scores from individual outcomes where available and rebuild the CSV files. Run `python3 -B plot.py` with Matplotlib to rebuild the figure.
 * Run `python3 -B four.py` for the exact example and `python3 -B check.py` for finite differences through two transformer blocks and the dense network. These scripts use NumPy and import Tokenizers through the shared experiment module. The [existing checks](../check_math.py) test causal attention, Adam and projection identities.

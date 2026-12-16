@@ -55,9 +55,10 @@ figcaption{margin-top:9px}
 </head>
 <body>
 <main>
-<nav><span class="meta">Intelligence density &nbsp; / &nbsp; 16 Dec 2026</span><a href="subspace-tuning.pdf">Read the five-page PDF ↗</a></nav>
+<nav><span class="meta">Intelligence density &nbsp; / &nbsp; 16 Dec 2026</span><a href="subspace-tuning.pdf">Read the theory paper ↗</a></nav>
 <h1>Same predictions,<br>different costs of learning</h1>
-<p class="lead">Two classifiers agree on every input. Train them with ordinary Adam and their predictions still agree at every step. Protect three directions in each matrix and one can need 99 times as much movement to add the same skill.</p>
+<p class="lead">If two models agree on every answer today, can we expect them to learn the next task equally easily?</p>
+<p>Teaching a language model a shipping rule can change the way it answers a geography question. To keep old skills, we can restrict which weights may change together. The risk is that the new skill needs one of the changes we ruled out. Try that tradeoff in two machines small enough to inspect.</p>
 <p>Both classifiers start by adding four numbers. Inside, they route the numbers through different weights. We swapped two columns and kept the output weights fixed. Subspace tuning (SST) protects the three largest singular directions. This leaves the original model free to change how it uses input 4. The swapped model can change how it uses input 2.</p>
 <section class="demo" aria-label="Explore the minimum weight change">
 <h2>Move the evidence between two inputs</h2>
@@ -81,6 +82,8 @@ figcaption{margin-top:9px}
 <noscript><p>The example shows a 1% split. Enable JavaScript to change it.</p></noscript>
 </section>
 <p>To gain four points of margin, divide four by the available fraction. At an even split both costs are eight. At either extreme one model cannot reach the target at any distance. This calculation says nothing about how many training examples or optimizer steps are necessary.</p>
+<h2>Why would we ever restrict learning?</h2>
+<p>On a new task, the model may be able to correct an error either by weakening an old skill or by learning to use a different signal. The <a href="subspace-tuning.pdf#page=3">proof on page 3</a> gives a case where ordinary Adam always damages the old skill if it learns the new one. Protecting the old skill forces it to use the other signal. On page 4, the new task needs a protected input and the same restriction makes learning impossible.</p>
 <h2>What happened in a small language model?</h2>
 <p>We asked Qwen3-0.6B to route orders by color. A blue mirror and a blue notebook had to go to the same bay. We trained two of 28 blocks and held out new items and IDs. On the first mapping, the original validation rule selected ordinary fine-tuning (SFT) and SST at 90% protection with similar results. They got 118 and 114 of 128 orders right and each kept 18 of the 19 facts it had answered correctly before training.</p>
 <p>For the follow-up we asked a stricter question. After 36 updates, which method retained more old answers at the lowest tested rate that got every validation order right? Then we tried a correction. On six unrelated sentences, we measured the average change in the model’s final hidden vector. We subtracted that one vector from each new prediction before the model converted it into token scores.</p>
@@ -95,7 +98,7 @@ figcaption{margin-top:9px}
 <figcaption>Original first-token fact hits retained. Every row got 128/128 test orders right before and after the correction. The 99% setting missed the perfect validation target on both mappings.</figcaption></figure>
 <p>Each correction took 4,096 bytes. The arithmetic is exact for a 1,024-entry float32 vector. The experimental conclusion is narrower. Getting an old answer back on these prompts cannot establish what knowledge survived inside the model.</p>
 <p class="end">Two machines can agree on every answer they give today. To know what each can learn next, we also need to know which changes it can make.</p>
-<footer><a href="subspace-tuning.pdf">Proof and experiments</a><a href="cases/README.md">Study records</a><a href="source/README.md">Reproduce the results</a><a href="https://arxiv.org/html/2610.22293v1#S2">Chavan et al. on SST</a></footer>
+<footer><a href="subspace-tuning.pdf">Mathematical paper</a><a href="EXPERIMENTS.md">Experimental note</a><a href="cases/README.md">Study records</a><a href="source/README.md">Reproduce the results</a><a href="https://arxiv.org/html/2610.22293v1#S2">Chavan et al. on SST</a></footer>
 </main>
 <script>
 const el = id => document.getElementById(id);

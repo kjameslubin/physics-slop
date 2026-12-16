@@ -1,4 +1,4 @@
-% Build in this directory after running figures.py. See ../README.md.
+% Build in this directory. See README.md. The two PDF figures are included.
 \documentclass[11pt,letterpaper]{article}
 \usepackage[letterpaper,left=0.97in,right=0.97in,top=0.96in,bottom=0.96in,headheight=17pt,headsep=17pt,footskip=32pt]{geometry}
 \usepackage{lmodern,amsmath,amssymb,xcolor,graphicx,booktabs}
@@ -27,7 +27,7 @@
 \let\@evenhead\@oddhead
 \def\@oddfoot{\vbox{\color{hair}\hrule height .45pt\vskip 6pt\hbox to\textwidth{%
 \sffamily\fontsize{9}{11}\selectfont\color{slate}Working note\quad / \quad 16 December 2026
-\hfill\color{teal}\bfseries\thepage\quad\color{slate}/\quad 5}}}
+\hfill\color{teal}\bfseries\thepage\quad\color{slate}/\quad 4}}}
 \let\@evenfoot\@oddfoot
 \makeatother
 \newcommand{\start}[2]{\renewcommand{\headname}{#1}\pdfbookmark[1]{#1}{p\thepage}%
@@ -49,9 +49,9 @@
 \start{01   The column swap}{Same predictions, different costs of learning}
 {\large\itshape A four-coordinate example in subspace tuning\par}
 
-Teaching a language model where to send a package can change how it answers a geography question. Both tasks use the same weights. Subspace tuning [2] tries to preserve old skills by restricting how the weights can change. How can we tell whether the changes a new skill needs are still available?
+Teaching a language model to route packages can change its answers to geography questions. Both tasks use the same weights. Subspace tuning [2] tries to keep old skills by restricting how those weights can change. What if the new skill needs one of the very changes we ruled out?
 
-Consider two classifiers that give the same score on every input. Both can learn a new example while keeping their scores on the old examples fixed. Under the same protection rule, one needs \textbf{99 times as much weight change} as the other. Moving the useful signal reverses the result.
+We construct two classifiers that agree on every input. Under the same protection rule, one needs \textbf{99 times as much weight change} to learn a new example while preserving two old scores. We then show why protection can help an optimizer solve both tasks, and when it makes learning impossible.
 
 \subh{How can two different machines agree everywhere?}
 A classifier scores an input $x$ by $f_W(x)=h\tpose W x$. Only the matrix $W$ can change. Fix the output weights $h=(1/4,1/3,1/2,1)\tpose$. Start with $W=\operatorname{diag}(4,3,2,1)$. Swap its second and fourth columns to make $W'$. Keep the input coordinates and $h$ fixed.
@@ -59,14 +59,14 @@ A classifier scores an input $x$ by $f_W(x)=h\tpose W x$. Only the matrix $W$ ca
 \includegraphics[width=\linewidth]{swap.pdf}
 \captionline{\textbf{Figure 1.} The head divides each row's output by its original multiplier, so both machines add the four inputs. Only the colored weight can change under the protection rule.}
 
-The two rows of effective coefficients satisfy $h\tpose W=h\tpose W'=(1,1,1,1)$. In fact, for \emph{every} additive change $D$, large or small, and every input $x$,
+Since $h\tpose W=h\tpose W'=(1,1,1,1)$, for every additive change $D$ and input $x$,
 \[
  h\tpose(W+D)x=h\tpose(W'+D)x .
 \]
-For any fixed data, every loss based only on predictions is the same function of $D$ in both models. Ordinary Adam [1] sees the same gradients. Given the same batches, moment states and learning rates, with no weight penalty, it takes identical steps by induction.
+Any loss based only on predictions is the same function of $D$ in both models. The training algorithm Adam [1] thus sees the same gradients. Given the same batches, moment states and learning rates, with no weight penalty, it takes identical steps by induction.
 
 \subh{What changes when we protect the weights?}
-Subspace tuning (SST) protects the leading left and right singular directions. If $P$ and $Q$ project onto the remaining output and input directions, SST applies $P D Q$ to the weights for an optimizer proposal $D$. We fix both projectors at initialization throughout the proofs.
+Subspace tuning (SST) protects the leading right and left singular vectors. Let $Q$ and $P$ project orthogonally onto the remaining input and output directions. SST replaces each proposed Adam step $D$ by $PDQ$. We fix both projectors at initialization.
 
 Both matrices have singular values $4,3,2,1$. Protect the first three. The free output direction is $e_4$ in both. The free input direction is $e_4$ for $W$ and $e_2$ for $W'$, where $e_j$ denotes a coordinate vector.
 
@@ -104,7 +104,9 @@ Signal in coordinate 2 & Original SST & Swapped SST & Unrestricted, either\\
 At 1\% both models can succeed. A displacement budget of 5 suffices for only one of them. The ratio $(1-\eps)/\eps$ is unbounded as $\eps$ decreases to zero. It measures distance in these coordinates. The calculation makes no prediction about the number of training steps or examples.
 
 \subh{A formula for any fixed head}
-Let $S$ span the old inputs. Let $P,Q$ be orthogonal projectors and $T=\operatorname{range}(Q)\cap S^\perp$. Write $\Pi_T$ for the orthogonal projector onto $T$. The maximum new margin gain under $D=PDQ$, $\norm{D}_F\le R$ and $h\tpose D s=0$ for every $s\in S$ is
+There are two ways for a change to have little effect. The output weights may barely use the directions we can change. Or most of the new input may point along directions we must leave alone to keep the old scores fixed. The following bound separates these factors.
+
+Let $S$ be the span of the old inputs. Let $P,Q$ be orthogonal projectors and $T=\operatorname{range}(Q)\cap S^\perp$. Write $\Pi_T$ for the orthogonal projector onto $T$. The maximum new margin gain under $D=PDQ$, $\norm{D}_F\le R$ and $h\tpose D s=0$ for every $s\in S$ is
 \[
  \boxed{R\,\norm{Ph}_2\,\norm{\Pi_T z}_2}.
 \]
@@ -113,96 +115,61 @@ Let $S$ span the old inputs. Let $P,Q$ be orthogonal projectors and $T=\operator
 For $P=Q=I$, removing the old span leaves $\eps e_2+(1-\eps)e_4$. This gives $4/(\norm{h}_2\sqrt{\eps^2+(1-\eps)^2})$. Both models have the same unrestricted cost. Evaluating this formula uses the old input span. SST chooses what to protect from the weights alone.
 
 \newpage
-\start{03  What Adam can reach}{When protection helps, and when it hurts}
-Now require only a positive new margin. An optimizer follows a particular path. Even with the full matrix available, that path can miss every solution that preserves old answers.
+\start{03  What Adam can reach}{Why can a restriction help?}
+Page 2 asked whether a suitable change exists. Now we ask whether training reaches one. Use the original matrix and the new signed input $z=-4e_1+e_4$. Accept any strictly positive new margin. The old answers must stay correct, even if their scores change.
 
-Use the original matrix $W$. Write $h\tpose W_{\rm current}=(a,b,d,c)$, initially all ones. Train on one new signed input at a time, resetting the matrix and both Adam moments before each task. Use binary logistic loss, bias correction, a positive denominator offset $\delta$, no weight decay and no replay. Each step uses a common nonnegative learning rate across entries. SST projects the proposed Adam step, leaving the optimizer moments unprojected [2].
-
-\subh{Case 1 \quad The new rule has a misleading cue}
-Take $z=-4e_1+e_4$, the endpoint $\eps=0$. To correct this example the model can weaken the old coefficient $a$ or increase $c$. These two ways of learning have different consequences.
-
-\textbf{Claim.} At every ordinary Adam iterate with positive new margin, at least half the old answers are wrong. This holds for any learning-rate schedule under the stated assumptions.
-
-\textit{Proof.} The derivative of the loss with respect to the margin is strictly negative. In each row the gradient in column 1 is positive and equals $-4$ times the gradient in column 4. The other columns receive zero gradient. The first moments keep this signed ratio. The second moments have ratio 16. If $r>0$ is the square root of the corrected second moment in column 4, then
+\subh{Two ways to correct the same error}
+Write $h\tpose W_{\rm current}=(a,b,d,c)$, initially all ones. The model can reduce the influence of the misleading input 1 by $u=1-a$ or increase the influence of input 4 by $v=c-1$. Training on $z$ leaves $d=1$. The weaker old margin and the new margin are therefore
 \[
- \frac{4}{4r+\delta}\ \ge\ \frac{1}{r+\delta}.
+ m_{\rm old}=0.4-u,\qquad m_{\rm new}=-3+4u+v .
 \]
-Thus column 1 decreases at least as much as column 4 increases. All head weights are positive, so $u=1-a\ge v=c-1\ge0$ and $d=1$. A positive new margin requires $4u+v>3$, hence $u>0.6$. The old margin $a-0.6d$ is now negative.\done
+\includegraphics[width=\linewidth]{margins.pdf}
+\captionline{\textbf{Figure 2.} Both methods start at the origin. Within this window, ordinary Adam stays in the lower shaded triangle. At $(0.6,0.6)$ the new margin is zero and the weaker old margin is already negative.}
 
-\textbf{SST can keep both old scores.} It increases $c$ alone. Once $c>4$, all three margins are positive. A constant positive learning rate suffices. While the new margin is nonpositive, the magnitude of the allowed gradient lies between $1/2$ and 1 with fixed sign. Each bias-corrected Adam step therefore has magnitude at least the learning rate divided by $2(1+\delta)$.
+\subh{Why no stopping time works for ordinary Adam}
+Use binary logistic loss on this example only. Start Adam with zero moments, fixed decay rates in $[0,1)$, bias correction, offset $\delta>0$ outside the square root and no weight decay. At each step use any common nonnegative learning rate. SST projects only the proposed step.
 
-\subh{Case 2 \quad The only useful cue is protected}
-Take $z=-3e_2$. The initial margin is again $-3$. Ordinary Adam changes only column 2 and leaves the old scores fixed. The same fixed-sign argument drives $b$ below zero in finite time at constant positive rate. SST removes the whole step, so its margin stays at $-3$ forever.
+\textbf{Claim.} When ordinary Adam gets the new answer right, at least half the old answers are wrong.
 
-\vspace{2pt}
-{\centering
-\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
-\toprule
-First correct step & Ordinary, either & SST, original & SST, swapped\\
-\midrule
-$-4e_1+e_4$ & 8 & 82 & Never\\
-$-3e_2$ & 13 & Never & 26\\
-\bottomrule
-\end{tabular*}\par}\vspace{2pt}
-\captionline{Rate 0.04, Adam coefficients $(0.9,0.999)$, $\delta=10^{-8}$. Swapping columns reverses which new margin can change under SST. The two impossibilities follow from projection for every step.}
+\textit{Proof.} In each row the loss gradient in column 1 equals $-4$ times that in column 4, which is negative. The first moments keep this ratio and the second moments have ratio 16. If $r$ is the square root of the corrected second moment in column 4, then $4/(4r+\delta)\ge 1/(r+\delta)$. Thus column 1 decreases at least as much as column 4 increases. The head is positive, so $u\ge v\ge0$. Success requires $3<4u+v\le5u$, hence $u>0.6$. The weaker old margin is negative.\done
+
+\textbf{SST keeps both old scores.} It changes only $c$. Until $v>3$, the allowed gradient has fixed sign and magnitude in $[1/2,1]$. Its corrected first moment has magnitude at least $1/2$ and its corrected second moment is at most 1. A constant rate $\eta>0$ thus increases $v$ by at least $\eta/[2(1+\delta)]$ per step until the new answer is correct.\done
 
 \newpage
-\start{04  Small experiments}{Can we see the tradeoff in a language model?}
-Chavan et al.\ [2] report less forgetting with SST across several tasks. In their FinQA study, ordinary supervised fine-tuning (SFT) attained the highest individual new-task result at the lowest rate. That makes the comparison rule important. A learner that changes little may simply have learned little.
+\start{04  Choosing a task}{When protection blocks learning}
+Suppose a model has an unused input. Changing its weight would be harmless on the old examples. Can the model use it? The distinction matters because SST chooses directions from the weight matrix alone. It never sees which inputs the old task actually uses.
 
-\subh{A check with known directions}
-In a three-layer linear network we arranged the same two conflicts in random dense coordinates. SST protects the stated fraction of leading directions, rounded down. At width 128 on the favorable task, SFT and SST 90\% kept every old label and learned every new label. SST 99\% got half the new labels right. Old log loss was 0.927 for SFT and 0.024 for SST 90\%. We then added a competing cue to the old task and tested fresh seeds. At width 320 all methods learned every new label. SFT kept 24.6\% of old labels and both SST variants kept 100\%. On the unfavorable task SFT solved both and SST got zero new labels right. These are engineered examples, averaged over 12 paired draws. The cue and wider model were exploratory.
+\subh{A reversal with the same starting margin}
+Reset the weights and moments and keep the training assumptions from page 3. Take the new signed input $z=-3e_2$. Its margin starts at $-3$, just as before. The old examples $e_1\pm0.6e_3$ have no component along $e_2$. A change to column 2 therefore preserves both old scores.
 
-\subh{A convention chosen without looking at the weights}
-We trained 14 matrices in the last two blocks of Qwen3-0.6B [3] to route orders by color. For instance, a blue mirror goes to bay C regardless of its order number. Each answer is one token, scored over the full vocabulary. We used 576 training orders in 36 batches, 64 validation orders and 128 test orders with new item names and IDs. The model initially got 3 test orders right. We also tracked the 19 first-token answers it got right on 32 separate fact prompts.
-
-\textbf{Planned comparison.} For each method we checked four rates every six steps. Among checkpoints with at least 80\% validation accuracy we chose the smallest change on unrelated validation prose, measured by forward KL divergence from the base model. SFT got 118/128 orders right and SST 90\% got 114/128. Both kept 18/19 facts. Fixed SST 99\% missed the target, as did a later run that refreshed the 99\% basis every ten steps.
-
-\textbf{Exploratory comparison.} We changed the bay mapping and order seed, and expanded the grid to seven rates for each method. Figure 2 shows every endpoint for SFT and SST 90\%.
-
-\includegraphics[width=\linewidth]{rates.pdf}
-\captionline{\textbf{Figure 2.} After 36 steps both methods solved all test orders at every tested rate from 0.0002 up. At the lowest rate giving perfect validation for each, SFT kept 14 old hits and SST 90\% kept 18. Fixed SST 99\% reached 125/128 orders at the largest rate and kept 10 hits.}
-
-These two mappings share a task family, old probes and 26 frozen blocks. They cannot establish how often SST helps across domains or in full-model training.
-
-\newpage
-\start{05  Epilogue}{Can one correction recover lost answers?}
-After one SFT run the model answered A for the capital of Japan and C for the opposite of hot. Both were bay codes. A shift in preference for a few tokens could affect many different questions. We tried one correction per trained model, applied to every prompt.
-
-\subh{A four-kibibyte correction}
-For each mapping and method we took the smallest tested rate with 64/64 validation hits at step 36. Calibration used six development sentences, with no fact labels or list of bay codes.
-
-Write $g(i)$ for the last hidden vector after final normalization at position $i$, and $E$ for the frozen vocabulary matrix. Over 68 positions on those six sentences, compute
+\textbf{Ordinary Adam solves both tasks.} Only column 2 has a gradient. In row $i$ its value is $3h_i/(1+\exp(m))$ at margin $m=-3b$. While $m\le0$ it lies in $[3h_i/2,3h_i]$. At constant rate $\eta>0$ that entry decreases by at least
 \[
- d=\frac{1}{68}\sum_i \bigl(g_{\rm tuned}(i)-g_{\rm base}(i)\bigr).
- \qquad \mbox{Use logits }E\bigl(g_{\rm tuned}(x)-d\bigr).
+ \eta\,\frac{3h_i/2}{3h_i+\delta}>0
 \]
-Log probabilities equal $Eg$ minus the same normalizer for every token. Their mean change therefore equals $Ed$ plus a constant across tokens. Subtracting that change and renormalizing gives the same distribution as subtracting $d$ before the output head. Each model needs one vector of 1,024 float32 values, or \textbf{4,096 bytes}. Calibration requires both models. Inference uses the tuned model and its vector.
+per step. Thus $b$ becomes negative in finite time, giving a positive margin.\done
 
-\vspace{2pt}
+\textbf{SST cannot change the answer.} The original model permits only entry $(4,4)$. Every proposed step lies in column 2, so projection removes it. The margin stays at $-3$ forever.\done
+
+\subh{Which task should we teach?}
+Now swap columns 2 and 4 as on page 1. SST can change only entry $(4,2)$. This suffices for the second task by the same bound with $i=4$. The first task has zero input in column 2, so its score cannot change. Ordinary Adam makes the same predictions before and after the swap.
+
 {\centering
-\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}lccc@{}}
 \toprule
-Mapping & Method & Rate & Old hits out of 19 & Prose KL, nats\\
+New signed input & Adam, either & SST, original & SST, swapped\\
 \midrule
-1 & SFT & 0.00005 & $8\ \to\ 17$ & $0.956\ \to\ 0.187$\\
-1 & SST 90\% & 0.00050 & $18\ \to\ 18$ & $0.504\ \to\ 0.351$\\
-2 & SFT & 0.00002 & $14\ \to\ 18$ & $0.200\ \to\ 0.054$\\
-2 & SST 90\% & 0.00020 & $18\ \to\ 19$ & $0.183\ \to\ 0.133$\\
+$-4e_1+e_4$ & Loses old answers & Solves both & Blocked\\
+$-3e_2$ & Solves both & Blocked & Solves both\\
 \bottomrule
-\end{tabular*}\par}\vspace{2pt}
-\captionline{Arrows show before and after calibration. Every row scored 128/128 on the test orders both times. KL measures the change from the base model on 147 positions in 12 separate sentences.}
+\end{tabular*}\par}
+\captionline{Each task starts from fresh weights and moments. \emph{Solves both} means that a constant positive rate suffices. \emph{Blocked} means that the new score cannot change under any schedule.}
 
-Both methods of applying the offset gave identical top predictions. Calibrated SST kept one more fact on each mapping. Calibrated SFT changed prose distributions less. The first SST count hides a trade. The Pacific returned, but the symbol for carbon became wrong.
+\textbf{Consequence.} Choose the machine by a fair coin. A teacher must pick a task that SST can learn while retaining both old answers. Give the teacher only the initial scores on every input, the singular values and both ordinary Adam prediction histories under common schedules. Any such teacher succeeds with probability exactly $1/2$. All observations are identical for the two machines, but the correct choice reverses. Knowing which input is free suffices for certainty.
 
-\textbf{Scope.} This post hoc check reused familiar probes. Recovery does not tell us what internal knowledge survived. Related work [4] estimates answer bias using content-free inputs.
+\boxtext{To choose what to protect, ask which changes would preserve the old answers and which of those can improve the new one. A direction's size alone answers neither question.}
 
-\boxtext{Two machines can agree on every answer they give today. To know what each can learn next, we also need to know which changes it can make.}
-
-\subh{Sources and reproduction}
+\subh{References}
 {\small\raggedright
 [1] D. P. Kingma and J. Ba. \href{https://arxiv.org/abs/1412.6980}{Adam: A Method for Stochastic Optimization}. ICLR, 2015.\\
-{}[2] A. Chavan et al. \href{https://arxiv.org/html/2610.22293v1}{Towards Continual Learning: Mitigating Forgetting With Subspace Tuning}. arXiv:2610.22293v1, 2026. Sections 2--3 and Appendix B.12.\\
-{}[3] Qwen Team. \href{https://huggingface.co/Qwen/Qwen3-0.6B/tree/c1899de289a04d12100db370d81485cdf75e47ca}{Qwen3-0.6B}, revision \emph{c1899de}. Checks in \emph{source/}, data in \emph{cases/}.\\
-{}[4] Z. Zhao et al. \href{https://proceedings.mlr.press/v139/zhao21c.html}{Calibrate Before Use: Improving Few-shot Performance of Language Models}. ICML, 2021.\par}
+{}[2] A. Chavan et al. \href{https://arxiv.org/html/2610.22293v1}{Towards Continual Learning: Mitigating Forgetting With Subspace Tuning}. arXiv:2610.22293v1, 2026. Section 2.\par}
 \end{document}

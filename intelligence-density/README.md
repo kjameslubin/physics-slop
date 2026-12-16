@@ -2,7 +2,7 @@
 
 *Research note · 15 December 2026 · A solvable example for PGI*
 
-[Guide to all notes](INDEX.md) · [What changed when we taught Qwen a new rule?](sst/README.md) · [Learning across tasks](META.md) · [Operating cost at small error](ERROR.md)
+[Guide to all notes](INDEX.md) · [What changed when we taught Qwen a new rule?](sst/EXPERIMENTS.md) · [Learning across tasks](META.md) · [Operating cost at small error](ERROR.md)
 
 Suppose you have 100 instruments. Each either preserves the sign of a signal or reverses it. You can test two at a time. If A and B agree, and B and C disagree, you already know what will happen when you test A and C. That small inference is the kind of generalization we will study.
 

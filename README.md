@@ -2,9 +2,9 @@
 
 Suppose a model answers a geography question correctly on Monday. On Tuesday you teach it the shipping rules for a warehouse. On Wednesday it gets the geography question wrong. What happened? One possibility is that training damaged what the model knew about geography. Another is that training made shipping codes more likely answers to all sorts of questions. The distinction matters. In the second case you might get the answer back without teaching the model geography again.
 
-That is a small example from the [third paper](intelligence-density/sst/README.md). Each paper here starts with a measurement that answers one question well. Then we ask how far we can trust it to answer a second question. Can a short test tell us how long a quantum memory will last? If there are three good ways to compress a table, can we predict how well a mixture of them will work? Can we tell how easily a model will learn its next task by testing everything it can do today?
+That happened in an [experiment with a small language model](intelligence-density/sst/EXPERIMENTS.md#did-the-model-forget-berlin). Each paper here starts with a measurement that answers one question well. Then we ask how far we can trust it to answer a second question. Can a short test tell us how long a quantum memory will last? If there are three good ways to compress a table, can we predict how well a mixture of them will work? Can we tell how easily a model will learn its next task by testing everything it can do today?
 
-The first two papers give mathematical answers. The third pairs a proof about two tiny machines with experiments on a language model. All three are working drafts. None has been submitted or peer reviewed.
+All three papers give mathematical answers. A separate [experimental note](intelligence-density/sst/EXPERIMENTS.md) tests when protecting old skills helps in a neural network. These are working drafts. None has been submitted or peer reviewed.
 
 ## Repository layout
 
@@ -16,7 +16,7 @@ The introductions below explain the problems and work through examples. Each fol
 |---|---|---|---|
 | [surface-memory/](surface-memory/README.md) | Rare spatial fluctuations and the lifetime of a surface-code memory | Dec 2026 | [PDF](surface-memory/surface-memory.pdf) · [1-page guide](surface-memory/illustrated-guide.pdf) · [HTML paper](surface-memory/paper.html) · [Reading guide](surface-memory/index.html) |
 | [schmidt-partition-rank/](schmidt-partition-rank/README.md) | Schmidt spectra and approximate (2,2)-partition rank | Dec 2026 | [PDF](schmidt-partition-rank/schmidt-partition-rank.pdf) · [Reading guide](schmidt-partition-rank/index.html) · [Interactive toy](schmidt-partition-rank/toy-visual.html) · [Review checklist](schmidt-partition-rank/REVIEW.md) |
-| [intelligence-density/](intelligence-density/INDEX.md) | Same predictions, different costs of learning | Dec 2026 | [5-page PDF](intelligence-density/sst/subspace-tuning.pdf) · [Worked example](intelligence-density/sst/README.md) · [Interactive guide](intelligence-density/sst/index.html) · [Experiments](intelligence-density/sst/cases/README.md) |
+| [intelligence-density/](intelligence-density/INDEX.md) | Same predictions, different costs of learning | Dec 2026 | [Theory PDF](intelligence-density/sst/subspace-tuning.pdf) · [Experimental note](intelligence-density/sst/EXPERIMENTS.md) · [Worked example](intelligence-density/sst/README.md) · [Interactive guide](intelligence-density/sst/index.html) |
 
 ---
 
@@ -105,6 +105,12 @@ A language model scores possible continuations of a sentence, one small piece of
 
 One proposed safeguard is **subspace tuning**. The weights are arranged in tables called matrices. Each matrix amplifies some input patterns more than others. Subspace tuning protects the patterns the original matrices amplify most. The hope is that these patterns carry old skills and the rest can handle shipping. But a model might also keep all its old answers simply because it learned very little. So we have to measure both skills.
 
+### Why can a restriction help?
+
+Imagine an old cue that now points toward the wrong answer. An optimizer can improve by weakening the old cue or by learning to use a new one. The [paper](intelligence-density/sst/subspace-tuning.pdf#page=3) proves a case where ordinary Adam always damages the old skill by the time it learns the new one. Protecting the old cue forces Adam to use the other option. Change the task so the protected direction carries the only useful signal and learning stops completely.
+
+The [experimental note](intelligence-density/sst/EXPERIMENTS.md) tests these two cases in a larger network. In one deliberately favorable test, both methods learned the new task perfectly. Ordinary training kept 24.6% of the old answers. Subspace tuning kept 100%. In the opposite test, ordinary training solved both tasks and subspace tuning got every new answer wrong.
+
 ### Did the model forget Berlin?
 
 We tested Qwen3-0.6B on orders with new item names and IDs. We also checked the 19 of 32 unrelated prompts where it had originally predicted the correct first token. In the planned comparison we chose runs that got at least 80% of a separate set of 64 orders right and disturbed predictions on unrelated text the least. On the first shipping rule, ordinary training got 118 of 128 test orders right. Subspace tuning with 90% of directions protected got 114. Both kept 18 old answers. At 99% protection, no run met the 80% target.
@@ -121,7 +127,7 @@ The [four-number example](intelligence-density/sst/README.md#why-two-equally-cap
 
 One machine needs **99 times as much weight change** to learn the same example. This is a mathematical result about the two machines. It measures how far a weight must move, and says nothing about how long it takes to train Qwen.
 
-[Five-page paper](intelligence-density/sst/subspace-tuning.pdf) · [Try the column swap](intelligence-density/sst/index.html) · [Qwen results](intelligence-density/sst/cases/README.md) · [Source and checks](intelligence-density/sst/source/README.md) · [All intelligence density notes](intelligence-density/INDEX.md)
+[Four-page theory paper](intelligence-density/sst/subspace-tuning.pdf) · [Experimental note and plots](intelligence-density/sst/EXPERIMENTS.md) · [Try the column swap](intelligence-density/sst/index.html) · [Source and checks](intelligence-density/sst/source/README.md) · [All intelligence density notes](intelligence-density/INDEX.md)
 
 ```sh
 cd intelligence-density/sst

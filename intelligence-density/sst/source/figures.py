@@ -1,8 +1,9 @@
-"""Generate the two vector figures in the note with ReportLab 4."""
+"""Draw the two theory figures and the companion rates plot with ReportLab 4."""
 from pathlib import Path
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.lib.colors import HexColor
 import csv
+import sys
 
 here = Path(__file__).parent
 ink, slate = "#142D43", "#41586D"
@@ -49,6 +50,61 @@ for x0, perm, color, label in [(0,[0,1,2,3],teal,"Original"),(242,[0,3,2,1],rust
             c.rect(x,y,38,23,stroke=0,fill=1)
             text(x+19,y+7,str(4-i) if on else "0",11,"#FFFFFF" if free else (ink if on else pale),bold=on)
 c.save()
+
+# On task A the weaker old margin is 0.4-u. The new margin is -3+4u+v.
+# Only show the first quadrant, which contains the two training paths.
+c = begin("margins.pdf", 179)
+x0, y0, w, h = 24, 34, 231, 124
+def point(u, v):
+    return x0 + w*u, y0 + h*v/4
+
+
+def region(vertices, fill):
+    p = c.beginPath()
+    p.moveTo(*point(*vertices[0]))
+    for uv in vertices[1:]:
+        p.lineTo(*point(*uv))
+    p.close()
+    c.setFillColor(HexColor(fill))
+    c.drawPath(p, stroke=0, fill=1)
+
+
+region([(0,3),(0,4),(.4,4),(.4,1.4)], "#BCE6DE")
+region([(0,0),(1,0),(1,1)], "#F6D7C7")
+for v in (0,1,2,3,4):
+    stroke(*point(0,v),*point(1,v),line if v else slate)
+    text(x0-7,point(0,v)[1]-3,str(v),9,slate,"right")
+for u in (0,.4,.6,1):
+    stroke(*point(u,0),*point(u,-.1),slate)
+    text(point(u,0)[0],y0-14,str(u),9,slate)
+text(x0,168,"Gain on input 4  (v)",10,ink,"left",True)
+text(x0+w/2,3,"Reduction on input 1  (u)",10,ink,bold=True)
+stroke(*point(0,3),*point(.75,0),ink,1.3)
+c.setDash(3,2)
+stroke(*point(.4,0),*point(.4,4),slate,1)
+c.setDash()
+stroke(*point(0,0),*point(1,1),rust,1.6)
+stroke(*point(0,0),*point(0,3.78),teal,2.5)
+region([(-.019,3.69),(0,3.99),(.019,3.69)],teal)
+for u,v,color in [(0,0,ink),(.6,.6,rust)]:
+    c.setFillColor(HexColor(color))
+    c.circle(*point(u,v),2.7,stroke=0,fill=1)
+text(*point(.207,3.37),"All correct",10,teal,bold=True)
+text(*point(.465,3.25),"Old answer lost",9.5,slate,"left")
+text(*point(.68,1.5),"4u + v = 3",9.5,ink,"left")
+text(*point(.12,.41),"v = u",9.5,rust)
+for y,col,ttl,desc,desc2 in [
+        (154,teal,"Keep both old answers","Stay left of the dashed line and","cross above the dark line."),
+        (99,rust,"Ordinary Adam","Every iterate lies on or below","the sloping red line."),
+        (44,teal,"Subspace tuning","The update goes straight up.","It crosses the boundary at v = 3.")]:
+    text(282,y,ttl,11,col,"left",True)
+    text(282,y-15,desc,10,ink,"left")
+    text(282,y-28,desc2,10,ink,"left")
+c.save()
+
+# The proof figures never require experiment records.
+if "--rates" not in sys.argv:
+    raise SystemExit(0)
 
 with (here.parent/"cases/results/repeat/qwen.csv").open() as f:
     data=list(csv.DictReader(f))

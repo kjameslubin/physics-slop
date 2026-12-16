@@ -10,7 +10,7 @@ Here is a [case we can solve exactly](INHERITANCE.md). A box has 64 switches. Ea
 
 Knowing the wiring gives you **no advantage on the first question**. Either convention is equally likely. Once you see examples, you can use the wiring to turn a question about 64 switches into one about eight. After 11 random examples, a learner with the wiring gets about 94% right. A learner without it still gets about 50% and needs 67 examples to reach 90%. A test before practice misses the entire value of the wiring.
 
-This example gives the learner the wiring for free. [How much space does it take to keep the rule?](META.md) [How many earlier jobs reveal it?](COVERAGE.md) [What if a new box uses a different rule?](SHIFT.md) Each note changes one part of the experiment so we can see what it costs. The [language model study](sst/README.md) asks a related question about models that already work. Can two models that agree today have different capacities to learn tomorrow?
+This example gives the learner the wiring for free. [How much space does it take to keep the rule?](META.md) [How many earlier jobs reveal it?](COVERAGE.md) [What if a new box uses a different rule?](SHIFT.md) Each note changes one part of the experiment so we can see what it costs. The [subspace tuning study](sst/README.md) asks a related question. Can two models that agree today have different capacities to learn tomorrow?
 
 ## What to hold fixed
 
@@ -64,11 +64,11 @@ For a first example with errors, [what changes when one label in ten is wrong?](
 
 ## Small model experiment
 
-**[Same predictions, different costs of learning](sst/subspace-tuning.pdf)** · [Interactive guide](sst/index.html) · [Source and verification](sst/source/README.md). Two classifiers with identical predictions throughout ordinary Adam training can require a 99-fold difference in weight displacement under subspace tuning. The five-page note gives the proof, two small experiments and an epilogue on recovering answers with a 4,096-byte correction.
+Suppose we want to add one skill without disturbing another. An optimizer might learn the new task by changing a weight the old task needs, even when another solution would preserve both. The [introduction and worked example](sst/README.md) explain how protecting part of the model can help and how it can get in the way.
 
-[When does subspace tuning help?](sst/cases/README.md) compares two engineered extremes and a new shipping rule on Qwen. The [four-coordinate example](sst/cases/FOUR.md) gives two models with identical initial predictions, identical singular values and the same prediction path under ordinary Adam. Swapping two columns reverses which task they can learn under fixed subspace tuning. The [measurements](sst/cases/results/comparison.png) show how learning rate changes the balance between new answers and old ones.
+**[Same predictions, different costs of learning](sst/subspace-tuning.pdf)** is a four-page mathematical paper. Two classifiers give identical predictions throughout ordinary Adam training. Under subspace tuning one can need 99 times as much weight change to learn the same example. The paper proves when a restriction can rescue the old answers and when it blocks the only useful change. [Interactive guide](sst/index.html) · [Proof checks](sst/source/README.md)
 
-[Subspace tuning on Qwen3-0.6B](sst/README.md) tests whether the choice of update directions affects forgetting. At 60 steps the projected update retained all 19 original fact hits. Ordinary Adam retained six at the same rate and all 19 with a tenfold smaller rate. The [plan](sst/PLAN.md), [figure](sst/results/comparison.png) and [measurements](sst/results/summary.csv) distinguish the effects of projection, training time and learning rate. These are experimental results on eight training examples.
+**[When does subspace tuning actually help?](sst/EXPERIMENTS.md)** reports the experiments. In a constructed task, both methods learned every new answer. Ordinary training kept 24.6% of old answers and subspace tuning kept 100%. Another task reversed the advantage. On Qwen3-0.6B the comparison depended on the stopping rule. A correction estimated from six sentences recovered nine of eleven missing answers in one run. [Plans, data and reproduction](sst/EXPERIMENTS.md#reproduce)
 
 ## Open questions
 
