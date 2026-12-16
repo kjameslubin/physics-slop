@@ -1,0 +1,605 @@
+% Compile beside cuts.pdf and swapping.pdf with Tectonic. See README.md for reproduction.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=0.96in,right=0.96in,top=0.91in,bottom=0.91in,headheight=16pt,headsep=15pt,footskip=31pt]{geometry}
+\usepackage{lmodern,amsmath,amssymb,xcolor,graphicx,booktabs}
+\definecolor{ink}{HTML}{142D43}
+\definecolor{slate}{HTML}{41586D}
+\definecolor{teal}{HTML}{036D72}
+\definecolor{wash}{HTML}{ECF5F4}
+\definecolor{rust}{HTML}{A34322}
+\definecolor{hair}{HTML}{C0D2D5}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Schmidt spectra and approximate (2,2)-partition rank},pdfsubject={A sharp threshold for bipartite unitary gates}]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\jot}{4pt}
+\renewcommand{\arraystretch}{1.14}
+\linespread{1.05}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\DeclareMathSizes{10}{10.95}{8}{8}
+\raggedbottom
+\newcommand{\headname}{}
+\makeatletter
+\def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\fontsize{9}{11}\selectfont
+\color{teal}\bfseries QUANTUM INFORMATION\hfill\color{slate}\normalfont\sffamily\small\headname}%
+\vskip 5pt\color{hair}\hrule height .45pt}}
+\let\@evenhead\@oddhead
+\def\@oddfoot{\vbox{\color{hair}\hrule height .45pt\vskip 6pt\hbox to\textwidth{%
+\sffamily\fontsize{9}{11}\selectfont\color{slate}Review draft 2\quad / \quad 15 December 2026
+\hfill\color{teal}\bfseries\thepage\quad\color{slate}/\quad 18}}}
+\let\@evenfoot\@oddfoot
+\makeatother
+\newcommand{\start}[2]{\renewcommand{\headname}{#1}{\fontsize{23}{27}\selectfont\bfseries\color{ink}#2\par}\vspace{1pt}}
+\newcommand{\subh}[1]{\par\addvspace{9pt}{\sffamily\bfseries\fontsize{12.5}{15}\selectfont\color{teal}#1\par}\nobreak}
+\newcommand{\boxtext}[1]{\par\addvspace{5pt}\begingroup\setlength{\fboxsep}{9pt}%
+\noindent\colorbox{wash}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup}
+\newcommand{\op}{\mathrm{op}}\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\rk}{\operatorname{rank}}\newcommand{\e}{\mathrm e}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\half}{\tfrac12}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\bref}[3]{\par\hangindent=23pt\hangafter=1\makebox[23pt][l]{\textcolor{teal}{\textbf{#1}}}\href{#2}{#3}}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\bbF}{\mathbb F}
+\newcommand{\E}{\mathbb E}
+\newcommand{\fl}{\mathrm{Flat}}
+\newcommand{\ones}{\mathbf 1}
+\newcommand{\DK}{\mathrm D}
+\newcommand{\prk}{\mathrm{pr}_{(2,2)}}
+\newcommand{\done}{\hfill$\square$}
+\begin{document}
+\color{ink}
+\start{Abstract and definitions}{Schmidt spectra and approximate\\[2pt] (2,2)-partition rank}
+{\large\itshape A sharp dimension threshold for bipartite unitary gates\par}
+
+\subh{Abstract}
+A four-register vector can be approximated by a sum of products in which each term can use a different division into two pairs. We ask how much the Schmidt spectra of the three divisions determine about the optimal squared fidelity. For a vector with maximally mixed single registers of dimension $D$, the sum of the $r$ largest squared coefficients from the three lists together predicts this fidelity with error at most $\sqrt{3r/(D+1)}+2r/D$. Thus the error vanishes for $r=o(D)$.
+
+At order $D$ the spectra cease to suffice. For every fixed $0<f<1$ we construct pairs of unitary gates whose normalized vectors have identical Schmidt spectra on all seven bipartitions. One requires $\Theta(D)$ terms and the other $\Theta(D^2)$ at fidelity $f$. Every single balanced division requires $\Theta(D^2)$ for both. The gap persists over a dimension-independent fidelity interval and is optimal in order with this robustness requirement. For nonuniform marginals we prove a spectral tail bound and apply it to partial exchange of two spins.
+
+\subh{1 \quad The approximation problem}
+Prepare two maximally entangled pairs of dimension $D$. Act on one half of each pair with a unitary $U$. Label the outputs $A,B$ and references $C,\DK$. The state is\[\psi_U=D^{-1}\sum_{a,b,c,e}U_{ab,ce}|a,b,c,e\rangle.\]
+We use the following balanced cuts, called ordinary, spatial and crossed, respectively.
+\begin{center}\includegraphics[width=.94\linewidth]{cuts.pdf}\end{center}
+\vspace{-7pt}
+For a nonempty set $\mathcal L$ of allowed cuts, count the least number of products across cuts in $\mathcal L$ whose sum is $X$. Write $\mathcal A_r$ for all such sums of at most $r$ terms. Each factor is an arbitrary complex vector on a pair. With all three cuts this count is the $(2,2)$-partition rank [1,2]. Define
+\[
+ F_r(\psi)=\sup_{0\ne X\in\mathcal A_r}\frac{|\langle\psi,X\rangle|^2}{\|X\|^2}
+          =1-\inf_{X\in\mathcal A_r}\|\psi-X\|^2 .
+\]
+Write $R_f$ for the least $r$ admitting an actual candidate at squared fidelity at least $f$. We use strict margins or explicit candidates where attainment could matter.
+
+\newpage
+\start{Main results}{2 \quad The threshold and the separation}
+For each allowed cut list the squared Schmidt coefficients of the unit target, including zeros. Let $P_r$ be the sum of the $r$ largest entries of the combined lists, with multiplicity. The lists are combined without renormalization. Thus $P_r$ can exceed one. With just one cut the Schmidt truncation formula gives $F_r=P_r$.
+
+\boxtext{\textbf{Theorem 1 (spectral estimate).} Suppose all four single-register states are $I/D$. For any $k=|\mathcal L|$ balanced cuts and all $r\ge 1$,
+\[
+ P_r-(k-1)r/D\ \le\ F_r\ \le\ P_r+\sqrt{kr/(D+1)}.
+\]
+In particular two gates with matching lists differ in optimal fidelity by $o(1)$ uniformly for $r=o(D)$.}
+
+\subh{Theorem 2 (separation at the threshold)}
+For each fixed $0<f<1$ there exist $\eta>0$ and a sequence of pairs $(U_D,V_D)$ of bipartite unitaries, $D\to\infty$, with identical spectra on all seven labeled bipartitions. The dimensions may be powers of two. Uniformly for $g\in[f-\eta,f+\eta]\subset (0,1)$,
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Allowed products & $R_g(U_D)$ & $R_g(V_D)$\\\midrule
+Any one balanced cut, fixed & $\Theta(D^2)$ & $\Theta(D^2)$\\
+All three balanced cuts & $\Theta(D)$ & $\Theta(D^2)$\\\bottomrule
+\end{tabular}
+\end{center}
+The pair may depend on $f$. A small control example at $f=0.9$ and an exact version near $f=1$ appear in Section 8. Only the three balanced cuts are allowed in the second row. Allowing any single-register cut gives a trivial upper bound $D$.
+
+\subh{Corollary 3 (upper bound with a fidelity margin)}
+If two such targets have the same labeled lists and $0<a<b\le1$, then
+\[
+ R_a(V)\le C_{b-a}D\, R_b(U).
+\]
+Indeed, put $r=R_b(U)$. If $r<cD$ with $\sqrt{3c}+2c<b-a$, Theorem 1 gives $F_r(V)>a$. Otherwise $R_a(V)\le D^2\le Dr/c$. This argument makes no optimality claim for a single threshold with zero margin.
+
+\subh{Relation to earlier work}
+Naslund introduced partition rank [1]. Karam treats this restricted rank in Section 8 of [2]. Denker et al.\ study fidelity with sums across different bipartitions [3]. Rather et al.\ exhibit locally inequivalent four-party states with all pair marginals maximally mixed [4]. The question here is the quantitative cost of approximation for gates with exactly matching spectra.
+
+\newpage
+\start{Proof of Theorem 1}{3 \quad Pooling the Schmidt lists}
+\subh{Lower bound by simultaneous truncation}
+Keep $r_i$ Schmidt terms on cut $i$ according to the $r$ largest entries overall. Use zeros for missing entries. Let $Y_i$ be the resulting truncations, $Y=\sum_i Y_i$. Then $\langle\psi,Y\rangle=\sum_i\|Y_i\|^2=P_r$. We show
+\[
+ |\langle Y_i,Y_j\rangle|\le\sqrt{r_i r_j}/D\quad(i\ne j).
+\]
+Relabel indices. Write the two arrays as $\sum_u\sqrt{\lambda_u} A_u(a,b)B_u(c,e)$ and $\sum_v\sqrt{\mu_v}C_v(a,c)E_v(b,e)$, with unit Frobenius factors. Contracting over $a,e$, then applying Cauchy--Schwarz to the sum over $u,v,b,c$, gives
+\[
+ |\langle Y_i,Y_j\rangle|^2\le
+ \left(\sum_{u,v}\lambda_u\|A_u^\dagger C_v\|_F^2\right)
+ \left(\sum_{u,v}\mu_v\|\overline B_u E_v^T\|_F^2\right).
+\]
+The first bracket is at most $r_j/D$ since $\sum_u\lambda_u A_u A_u^\dagger\le I/D$ by the marginal at $a$. The second is at most $r_i/D$ by the marginal at $e$, which gives $\sum_v\mu_v E_v^T\overline E_v\le I/D$. Thus $\|Y\|^2\le P_r+(k-1)r/D$ by $2\sqrt{r_i r_j}\le r_i+r_j$. In particular $1-\|\psi-Y\|^2=2P_r-\|Y\|^2\ge P_r-(k-1)r/D$.
+
+\subh{Upper bound by measuring one register}
+Fix any candidate with counts $r_i$ on $i\DK$ versus the other pair $J_i$. Measure $\DK$ in an orthonormal basis. At outcome $v$ the conditional target $y_v=\sqrt D\,\langle v|\psi\rangle$ has norm one. Every candidate term now isolates one register $i$. Project onto the span of its isolated factors with $Q_{i,v}$, of rank at most $r_i$. The candidate in this block lies in
+\[
+ I-\prod_i(I-Q_{i,v})\ \le\ \sum_i Q_{i,v}
+\]
+since the projections commute. The blocks are orthogonal. Hence squared fidelity is at most the average over outcomes of $\sum_i K_{r_i}(\sigma_{i,v})$, where $\sigma_{i,v}$ is the reduction of $y_v$ on $J_i$ and $K_s$ sums the $s$ largest eigenvalues. The two reductions of $y_v$ on $i$ and $J_i$ have the same nonzero spectrum. This argument uses a single block projection on the normalized sum. No bound on the norms of its terms is needed.
+
+Average over Haar bases. Write $\rho_J$ for the original reductions and $p_J=\Tr\rho_J^2$. Then $\E\sigma_{i,v}=\rho_{J_i}$ and
+\[
+ \E\|\sigma_{i,v}-\rho_{J_i}\|_F^2
+ =\frac{D}{D+1}(p_{J_i}+p_i)-p_{J_i}=\frac{1-p_{J_i}}{D+1}.
+\]
+Indeed $\E(|v\rangle\langle v|)^{\otimes2}=(I+\mathrm{Swap})/[D(D+1)]$. Inserting the swap on $J_i$ gives $p_{J_i}$ and $p_{J_i\DK}=p_i$. For any rank-$s$ projector $Q$, $|\Tr Q(\sigma-\rho)|\le\sqrt{s}\|\sigma-\rho\|_F$. Maximizing over $Q$ and averaging bounds the change in $K_s$. Thus for this allocation of terms the fidelity is at most
+\[
+ \sum_i K_{r_i}(\rho_{J_i})+\sum_i\sqrt{r_i/(D+1)}\le P_r+\sqrt{kr/(D+1)}.
+\]
+The first sum selects at most $r$ entries from the combined lists. Taking the supremum over candidates proves the claim. \done
+
+\newpage
+\start{Construction}{4 \quad Reversible controls}
+Write $D=qd$ for $q$ control and $d$ data levels. Choose $q^2$ words $(a,b,c,e)$ such that every pair of positions lists every ordered pair exactly once. Use the map
+\[
+ (c,e)\mapsto (a,b)=(c+e,c+\omega e)
+\]
+over a product of finite fields of order at least three, of total size $q$, componentwise, with $\omega$ different from zero and one in each field. Every two coordinate forms are independent in each component. For data take $d=4^n$. This rule on $\bbF_4^n$ gives a permutation $P$ in every flattening.
+
+Attach any bipartite data unitary $V_w$ to each control word $w$. The complete gate is
+\[
+ \cU=\sum_{w=(a,b,c,e)} |a,b\rangle\langle c,e|\otimes V_w ,
+\]
+with like registers grouped. This is a unitary. After row and column permutations, every balanced flattening is a direct sum of the corresponding data flattenings. Its singular values form their multiset union. All single-register spectra are uniform by unitarity.
+
+\subh{Two consequences for approximation}
+Each word has mass $1/q^2$. Fixing its labels is a product of four local projections, so at most $R$ terms remain from any $R$-term candidate. Write $F_R(V)=F_R(\psi_V)$. Sum the least squared errors over orthogonal blocks to get
+\[
+ F_R(\cU)\le q^{-2}\sum_w F_R(V_w).
+\]
+Amplitudes outside the listed words can only add error. Conversely, one may choose separate approximations in the words, attach the four labels by local maps and add their term counts. In particular, retaining a fraction $s$ of the words exactly gives fidelity $s$.
+
+\subh{One group of 72 control words}
+For any data gate let $s,c$ denote the lists of \emph{unnormalized squared} singular values on spatial and crossed divisions. Each has $m=d^2$ entries summing to $m$. Write $\fl(r)$ for $r$ entries $m/r$ padded with zeros, $B=\fl(d)$ and $J=\fl(m)$. Assume $Z$ has both lists $S,T$ entrywise close to one. Use four copies of these two rows.
+
+\vspace{-5pt}\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Hard side & $(s,c)$ & Easy side & $(s,c)$\\\midrule
+Perturbed permutation $Z$ & $(S,T)$ & Fourier phase $F$ & $(B,J)$\\
+Half exchange $M$ & $(B,B)$ & $F$ after input swap & $(J,B)$\\\bottomrule
+\end{tabular}
+\end{center}
+We will use 64 further words to cancel the discrepancies $4(S-J)$ and $4(T-J)$ in the two lists. Subtraction here and below means subtraction of multiplicities.
+
+The gate $F$ has diagonal entries $\exp(2\pi i xy/d)$ on $|x,y\rangle$. Its spatial flattening has a Fourier matrix on its support. Its crossed flattening is a permutation with phases. The half exchange swaps a factor of dimension $\sqrt d$ in each direction. Counting the Bell pairs across each division gives the table above.
+
+\newpage
+\start{Construction}{5 \quad Matching the spectra exactly}
+\begingroup\setlength{\parskip}{3pt}\fontsize{10}{12.1}\selectfont
+\subh{An adjustable four-entry list}
+Use the two-qubit gate $\exp[i(a X X+b Y Y+c Z Z)]$, with Pauli products written without the tensor symbol. For $x=\sin(2a),y=\sin(2b),z=\sin(2c)$, its crossed squared singular values are
+\[
+ (1+xy-xz-yz,\ 1+xy+xz+yz,\ 1-xy+xz-yz,\ 1-xy-xz+yz).
+\]
+Input swap adds $\pi/4$ to the angles up to phase. Expand the three commuting exponentials in the orthogonal Pauli basis. Four times each squared coefficient gives the displayed list after swap and the cosine version before swap.
+
+Near $(1,1.36,0.76,0.88)$ every sum-four tuple occurs. Half the sum of entry two with entries one, three or four, less one, gives $xy,xz,yz$. At this point these are $0.18,0.06,0.12$. Positive roots of ratios recover $(x,y,z)=(0.3,0.6,0.2)$. The inverse to angles is smooth nearby.
+
+\subh{Two gates with identical spatial singular values}
+Add one idle qubit per side to this gate. On each four-level site put $A=(X\otimes I,Y\otimes I,Z\otimes I)$. Use $A$ on both sides in the exponent to get $G$. For a second gate $D_{\rm ph}$ use
+\[
+ L=(Z\otimes I,I\otimes Z,Z\otimes Z),\qquad
+ R=(Z\otimes I,I\otimes Z,-Z\otimes Z)
+\]
+on left and right. In either gate the three paired operators commute, square to identity and the first times the second is minus the third. Thus the expansion coefficients agree. The four local operators including identity are orthogonal of the same norm on either side, so the spatial lists agree. The crossed list for $G$ repeats each entry four times from the idle qubits. For the diagonal $D_{\rm ph}$ it is sixteen ones.
+
+\subh{Packing many independent lists}
+Use $k=d/4$ control levels and a four-level site on each side. For labels $u,v$ left in place apply $G_{uv}$ from a table of $k^2$ tuples. Call the gate $C$ and use $D_{\rm ph}$ for its diagonal companion. In the spatial division the $4k$ left operators are $|u\rangle\langle u|\otimes A_j$ including $A_0=I$, and similarly on the right with $v$. Replacing the local families by $L_j,R_j$ preserves the Gram matrices and coefficient table. Thus the spatial lists agree and have rank at most $4k=d$. In the crossed division both labels appear on both sides, giving the multiset union of cell lists.
+
+\subh{From one near-flat spectrum to 32 words}
+Let $\lambda=T$, with $|\lambda_i-1|\le\epsilon$ small. Reorder deviations from one so every partial sum has magnitude at most $\epsilon$, always taking the opposite sign to the running sum. This is possible by zero total. Set $b_0=1.36$, $b_i=b_{i-1}+\lambda_i-1$, $e_i=4-\lambda_i-b_{i-1}-0.76$ and
+
+\[
+ t_i=(\lambda_i,b_{i-1},0.76,e_i),\qquad
+ t'_i=(1,b_i,0.76,e_i).
+\]
+Both have sum four and stay within $2\epsilon$ of the reference point. The $b$ entries cancel as multisets because $b_m=b_0$. Thus the tuple lists differ by exactly $T-J$.
+
+Divide into 16 batches of $k^2$ cells. For each batch place $C',D_{\rm ph}$ on the hard side and $C,D'_{\rm ph}$ on the easy side, with primes indicating the second table.
+Spatial differences vanish. The net crossed difference, hard minus easy, is $4(J-T)$. Repeat with $\lambda=S$ and swap the inputs of every gate in this second set of 32 words. This interchanges the two divisions. Both discrepancies from Section 4 have now canceled exactly. Each easy word has rank at most $d$ on some division.
+
+
+Thus one group gives identical lists, including all zeros, and costs at most $72d$ on the easy side.\par\endgroup
+
+\newpage
+\start{Lower bound}{6 \quad A uniform lower bound}
+We will insert a random orthogonal matrix into a gate with nearly flat lists. A covering argument controls all approximants at once.
+
+\subh{Covering lemma}
+Put $m=d^2$ and let $\mathcal N_r$ be the unit vectors representable with at most $r$ terms on the three divisions. For each fixed $0<\epsilon<1$ they admit a Euclidean $\epsilon$-net of size at most $\exp(C_\epsilon mr)$, with centers in $\mathcal N_r$. No bound is needed on any individual coefficient.
+
+To see this, allow $r$ terms per division. This contains the original set and uses $p=12mr$ real parameters for pairs of complex $m$-vectors. A real linear functional on the unnormalized sum is a polynomial of degree at most two. Normalization preserves its strict sign.
+
+Take $L\ge 2$ points of $\mathcal N_r$ separated by more than $\epsilon$ and separate real and imaginary parts. A random central hyperplane distinguishes each pair with probability at least $\epsilon/\pi$, by the angle formula. Hence $h=\lceil 3\pi\ln(L)/\epsilon\rceil$ independent hyperplanes can distinguish every pair with no zero evaluations, by the union bound. If $h<p$, the conclusion follows immediately. Otherwise Warren's strict sign bound [5] gives
+\[
+ L\le (8\e h/p)^p .
+\]
+Thus $z=\ln(L)/p$ satisfies $z\le\ln(C(1+z)/\epsilon)$ for $0<\epsilon<1$, so $z$ is bounded at fixed $\epsilon$. A maximal separated set gives the net.
+
+\subh{Haar orthogonal gates}
+Let $W$ be a Haar orthogonal matrix of order $m=d^2$. For fixed $0<\delta<1$ there exist $c_\delta>0$ and an absolute $B$ such that, with probability tending to one,
+\[
+ F_{\lfloor c_\delta m\rfloor}(W)\le\delta,\qquad
+ \|W_s\|_{\op},\|W_c\|_{\op}\le B .
+\]
+The two subscripts denote the spatial and crossed flattenings before normalization. Test fidelity on $W/\sqrt m$.
+
+For a standard real Gaussian matrix write its polar form $G=WH$. The orthogonal factor is Haar and independent of $H$ by left invariance. Right invariance gives $\E H=bI$, with $b\ge c_0\sqrt m$ for an absolute $c_0>0$. Indeed $\Tr H\ge\|G\|_F^2/\|G\|_{\op}$. With high probability the numerator is at least $m^2/2$ and the denominator at most $8\sqrt m$. For the latter, test two real $1/4$-nets of sizes at most $9^m$ at threshold $4\sqrt m$. The failure probability is at most $2\cdot81^m\e^{-8m}$. The norm is at most twice the largest test by the triangle inequality.
+
+For real $\|A\|_F\le1$ conditional Jensen gives $\E\exp(sb\langle A,W\rangle)\le\exp(s^2/2)$. Thus
+\[
+ \Pr(|\langle A,W\rangle|>u)\le2\exp(-c_0^2mu^2/2).
+\]
+For a fixed complex unit vector the real and imaginary tests give an $\exp(-\Omega_\delta(m^2))$ tail for normalized overlap above $\sqrt\delta/2$. Use the covering lemma with radius $\sqrt\delta/2$ and choose $c_\delta$ small. A real bilinear test on either reshaping is the same type of linear test with $\|A\|_F=1$. Apply the two sphere nets at $u=B/2$, taking $c_0^2 B^2/8>\ln81$. This proves both assertions. \done
+
+\newpage
+\start{Proof of Theorem 2}{7 \quad A rotation of two blocks}
+Take $d=4b$, with $b$ a power of four. Write $n=b^2$. Let $P,Q$ be the perfect permutations from Section 4 on pairs of $b$-level data and four-level flags respectively. Choose $W$ Haar orthogonal of order $n$. Then $W'=PW^TP$ has the same law. By a union bound the conclusions of Section 6 at $\delta=1/2$ hold for both simultaneously for some choice of $W$.
+
+Start with $Q\otimes P$, grouping flags and data for each register. Choose two different input flag pairs and the corresponding output pairs in the same order. Replace the resulting two diagonal blocks and their off-diagonal zeros by
+\[
+ \begin{pmatrix} cP & tW\\ -tW' & cP\end{pmatrix},
+ \qquad c=\sqrt{1-t^2},\quad 0<t<1 .
+\]
+This gate $Z$ is orthogonal since $P(W')^T=WP^T$. In each reshaping a single flag block embeds its data matrix isometrically on the rows and columns. The operator norm of the difference from the original permutation is at most $\Delta=2(1-c)+2tB$. Each squared singular value lies within $2\Delta+\Delta^2$ of one for small $t$. Choose $t>0$ fixed so Section 5 applies. The bound $B$ is independent of $d$, so this choice is uniform in dimension.
+
+Local flag projections extract $tW$ and $-tW'$. Each has squared mass $t^2/16$. At rank at most $c_{1/2}n$, each loses at least half that mass in squared error. The losses are orthogonal. Thus for $r\le c_{1/2}d^2/16$,
+\[
+ F_r(Z)\le 1-\gamma,\qquad \gamma=t^2/16.
+\]
+\subh{Set the fidelity}
+Use $j$ groups of 72 words. Fill the other words on both sides with the same orthogonal gate from Section 6 at $\delta=f\gamma/100$ on data dimension $d$. Choose $q$ a sufficiently large fixed power of four, then $j$ so that
+\[
+ f<s=72j/q^2<\min\{1,f+f\gamma/72\}.
+\]
+The easy gate $U_D$ attains $s$ with $72jd$ terms. On the hard side $V_D$, four words per group contain $Z$. Section 4 gives, for $r$ at most a sufficiently small positive constant times $D^2$,
+\[
+ F_r(V_D)\le s-s\gamma/18+(1-s)\delta < f-f\gamma/36 .
+\]
+Choose $\eta>0$ smaller than $s-f$, $f\gamma/36$, $f$ and $1-f$. Fix $a$ strictly between $f-f\gamma/36$ and $f-\eta$. Then $R_a(V_D)=\Omega(D^2)$. For every $g$ in the claimed interval, apply Corollary 3 with $b=f-\eta$ to get $R_g(U_D)\ge R_b(U_D)=\Omega(D)$. Identical lists transfer the hard lower bound to each fixed cut of the easy gate. A single cut always suffices with $D^2$ terms. \done
+
+\subh{Sharpness of Corollary 3}
+Take $a=f-\eta$ and $b=f+\eta$. The ratio $R_a(V_D)/R_b(U_D)$ is then $\Theta(D)$. Thus the upper bound from Theorem 1 is attained in order for a fixed positive fidelity margin. 
+
+\newpage
+\start{Examples and interpretation}{8 \quad What the controls reveal}
+\subh{A 90 percent example}
+With $q=20$ use the fields of sizes four and five. Place five groups on 360 words. Fill the other 40 with the same gate at $\delta=\gamma/4$. The easy gate has fidelity $0.9$ with $360d=18D$ terms. For $r\le cD^2$ with $c$ sufficiently small the hard gate has
+\[
+ F_r\le(360-20\gamma+40\delta)/400=0.9-\gamma/40 .
+\]
+By Corollary 3 this implies the stated orders at $0.9$. For this concrete pair the guaranteed interval extends below $0.9$. The choice in Section 7 gives margins on both sides of a prescribed fidelity.
+
+\subh{An exact easy representation}
+With $q=12$ use the fields of sizes four and three. Two groups fill all 144 words. The easy gate is exact with at most $144d=12D$ terms. With at most $cD^2$ terms for small $c>0$ the hard fidelity is at most $1-\gamma/18$. This yields the orders in Theorem 2 for any fixed $g>1-\gamma/18$ through $g=1$. The easy decomposition uses orthogonal control sectors. It requires no large cancellation between cuts.
+
+\subh{An observable conditioned on the controls}
+In this 144-word example select the input controls uniformly in the indicated basis. Read the output control labels. Prepare two copies of the corresponding data vector and estimate its spatial and crossed purities by measuring swaps on the respective pairs. Let $p_s,p_c$ denote these conditional purities.
+\[
+ \Pr\{\max(p_s,p_c)<1/d\}\quad\begin{array}{ll}
+ =0 &\mathrm{(easy)},\\
+ \ge 1/18 &\mathrm{(hard)}.\end{array}
+\]
+Indeed every easy word has rank at most $d$ on some spatial or crossed cut. In the $Z$ words the squared singular values before normalization are at most two, so both purities are at most $2/d^2$ for sufficiently small $t$. Take $d>2$. A threshold strictly between these values also works for the stated bounds. This observable requires control access and sufficient precision. It is not a direct measurement of rank.
+
+\subh{Scope}
+Each spectrum gives a list of values without recording which values occur in the same control sector across different cuts. The control selects a short description in one cut or another on the easy side. A positive fraction of the hard words resist every low-rank sum at sufficiently high fidelity. The gates grow with dimension and use unrestricted interactions. The construction gives no short local circuit, and it does not classify integrability or chaos. Appendix E gives a sufficient condition for one cut to remain optimal up to exponentially small errors on tensor powers. Separation for powers outside this regime remains open here.
+
+
+
+\newpage
+\start{Appendix A}{A \quad Two prescribed cuts}
+\textbf{Theorem 4.} For each fixed $0<f<1$, there are families with identical spectra as in Theorem 2 whose costs using only ordinary and crossed terms are $O(D^{7/4})$ and $\Omega(D^2)$. Here the easy gate must dispense with the spatial cut. The new data gate changes the crossed spectrum only at second order.
+
+\subh{A perturbation tangent to unitarity on two cuts}
+Write $d=4^{3n}$, $m=d^2$ and use $P$ from Section 4. For a matrix $H$ write $J_c(H)=(HP)_c P_c^T$, where subscript $c$ means crossed flattening. Define the real subspace
+\[
+ \mathcal V=\{H:H=H^T,\ J_c(H)=J_c(H)^T\}.
+\]
+It has dimension at least $m^2/4$. On the entries of $HP$ each symmetry exchanges the two labels of a flattening after identifying columns with rows via its permutation $P_j$. More explicitly in row and column coordinates $(r,l)$ it sends $(r,l)$ to $(P_j l,P_j^{-1}r)$, where here $P_j$ denotes the linear label map. In characteristic two this adds a vector in the graph of $P_j$, namely $(v,P_j^{-1}v)$ with $v=r+P_j l$. The graph in four-register coordinates is the same support of $P$ for both divisions. Translation by any support vector preserves both syndromes $v$. Thus the two involutions commute. Each orbit has at most four entries, with one parameter per orbit.
+
+\subh{A Gaussian perturbation}
+Project an $m$-by-$m$ independent real standard Gaussian array orthogonally onto $\mathcal V$ and divide by $\sqrt m$ to obtain $H$. Let $K$ be the nearest point in $\mathcal V$ with operator norm at most 10. This projection onto a closed convex set is nonexpansive in Frobenius norm. Take a fixed small $t>0$ and set
+\[
+ U=\e^{itK}P .
+\]
+With probability tending to one $K=H$. In fact each real bilinear test on unit vectors has variance at most $1/m$ on $H$. Use two $1/4$-nets of size at most $9^m$ each. For each of $H,(HP)_s,(HP)_c$, the probability that any absolute test exceeds 4 is at most $2\cdot81^m\exp(-8m)=o(1)$ because reshaping permutes entries. The operator norm is at most twice the largest test, hence at most 8 except on this rare event. Also $m\norm H_F^2$ has a chi-squared distribution with $\dim\mathcal V$ degrees of freedom. Hence $\E\norm K_F^2\ge m/8$ for large $m$.
+
+\subh{Why the mean is scalar}
+The law of $K$ is invariant under conjugation by output translations and by diagonal signs from additive characters of the output labels. Indeed each such real orthogonal $Q$ factors over the two output registers. The matrix $P^TQ^TP$ factors over the inputs because the permutation is linear. The map $Z\mapsto QZP^TQ^TP$ fixes $P$ and acts in each division by left and right orthogonal maps. If $L P_j R=P_j$, then $(L Z_j R)P_j^T=L(Z_jP_j^T)L^T$. This preserves both symmetry tests by conjugation, and also preserves the clipping set. The signs force a diagonal mean for $\e^{itK}$ and translations make it scalar. Symmetry under negation makes it real. Write $\E U=aP$. For $10t\le1$, the cosine bounds give
+\[
+ 1-50t^2\le a\le 1-t^2/24 .
+\]
+
+\newpage
+\start{Appendix A}{Second-order spectral control}
+\begingroup\setlength{\parskip}{4pt}\fontsize{10}{12.4}\selectfont
+Let $S,T$ be the spatial and crossed lists of $U$ as in Section 4. For fixed small $t$ and with probability tending to one,
+\[
+ \max |S_i-1|=O(t),\qquad \max |T_i-1|=O(t^2),\qquad
+ F_r(U)\le 1-\gamma,\quad \gamma=t^2/48,\quad r\le c_t m.
+\]
+The constants in the two $O$ bounds are independent of dimension and small $t$.
+
+\subh{Spectral estimates}
+Write $E=\e^{itK}-I-itK$. As a function of $K$ on the clipped set it is $10t^2$-Lipschitz in Frobenius norm. The derivative is the integral of $it\e^{it(1-u)K}(\cdot)\e^{ituK}$ over $0\le u\le1$ minus $it(\cdot)$. Subtracting the identity factors and using $\norm{\e^{ivK}-I}_{\op}\le10|v|$ proves the estimate.
+
+Each real or imaginary unit bilinear test of $(EP)_j$ is therefore $10t^2/\sqrt m$-Lipschitz in the original Gaussian array. By Gaussian concentration [6], a real $L$-Lipschitz test deviates from its mean by $x$ with probability at most $2\exp(-x^2/(2L^2))$. The same two nets as above, applied to real and imaginary parts with $x=100t^2$, give $\norm{(EP)_j}_{\op}=O(t^2)$ since its mean is $(a-1)P_j$. The linear term has norm $O(t)$ after either reshaping. In the crossed division $U_cP_c^T=I+itJ_c(K)+O(t^2)$ has a real symmetric generator. Multiplication by its adjoint cancels the linear term. This proves both estimates.
+
+\subh{Fidelity loss}
+For a fixed unit vector $X$, each real or imaginary part of $\ip{X}{U/\sqrt m}$ is $t/m$-Lipschitz by the exponential derivative and the two projections. Concentration and the Section 6 net at radius $t^2/1000$ give, uniformly over $\mathcal N_r$,
+\[
+ |\ip{X}{(U-aP)/\sqrt m}|\le t^2/48
+\]
+with high probability for sufficiently small $c_t>0$. Indeed the tail for either part above $t^2/200$ is $\le 2\exp(-t^2 m^2/80000)$ and moving from the net costs at most $2t^2/1000$. Use $a\le1-t^2/24$ and square the overlap. Fix a realization meeting all the bounds.
+
+\subh{Change the 72-word construction}
+In Section 4 set $Z=U$, $h=d^{1/3}$. Replace the half exchange by exchange of a factor of dimension $\sqrt h$, with lists $\fl(h),\fl(m/h)$. On the easy side replace $F$ by a Fourier phase on $h$ levels tensored with identity on the remaining $d/h$ levels. Replace the other gate by the input-swapped Fourier phase on $h$ levels tensored with a perfect permutation on $d/h$ levels. Their lists are $(\fl(h),J)$ and $(J,\fl(m/h))$. Thus the corrections remain valid. The second gate needs only $m/h$ crossed terms. The first needs $O(h^2(d/h)^{1.62})$ terms by [7] applied to the identity factor, expanding the smaller gate in the same cut as each identity term. The exponents are $5/3$ and $2/3+2(1.62)/3<7/4$.
+
+The input-swapped corrections need at most $d$ crossed terms. In the unswapped corrections the tuples differ from the fixed reference by $O(t^2)$ by the crossed estimate above. Replace every cell by its reference value. The normalized Frobenius error per gate is $O(t^2)$ by smoothness and orthogonal blocks. Each replacement is a fixed gate tensored with identity on $k$ labels per side, costing $O(d^{1.62})$ by [7].
+
+Choose small fixed $t$, then $q=4^l$ sufficiently large so that $s=72j/q^2$ lies between $f+f\gamma/100$ and $f+f\gamma/50$, below one. Use $j$ groups and fill the rest with $W$ of $\delta=f\gamma/100$. Easy fidelity is at least $s-O(t^4)>f$ by summing squared errors. Hard fidelity at small constant times $m$ is at most $s-s\gamma/18+(1-s)\delta<f$. All constants may depend on $f$. This proves the claim.\par\endgroup
+
+\newpage
+\start{Appendix B}{B \quad Powers of a fixed gate}
+Let $U$ be a fixed bipartite gate with $d$ levels per site. In $U^{\otimes n}$ group like registers. The dimension is now $D=d^n$. Let $B$ be the smallest entropy in bits among the allowed squared Schmidt lists of the normalized gate. For fixed $0<f<1$,
+\[
+ \min\{B,\log_2 d\}\le\liminf_n\frac{\log_2 R_f}{n}
+ \le\limsup_n\frac{\log_2 R_f}{n}\le B .
+\]
+The upper bound follows by keeping typical entries on a minimum-entropy cut. For the lower bound take $r=\lfloor 2^{nu}\rfloor$ at any nonnegative $u<\min(B,\log_2d)$. On each cut the largest $r$ entries have total mass tending to zero. Indeed the mass of entries larger than $2^{-n(u+B)/2}$ vanishes by the law of large numbers for sampled negative log probabilities, and the other retained entries contribute at most $r2^{-n(u+B)/2}$. Thus $P_r\to0$ and Theorem 1 gives the claim.
+
+\subh{How much cancellation would be necessary?}
+With $X_i$ the partial sums on each cut, impose $\sum_i\|X_i\|/\|\sum_i X_i\|\le 2^{o(n)}$. The resulting rate is always $B$. For $u<B$ the same typical-set bound is exponentially small by concentration of a bounded finite-alphabet variable on its positive support. Thus every normalized $X_i$ of rank at most $2^{nu}$ has exponentially small overlap, as does their normalized sum under the displayed condition. A single cut attains rate $B$ without cancellation.
+
+\subh{Two qubits cannot separate, even at finite rank}
+For $d=2$ use the Cartan representation [8] up to independent input and output rotations. As in Section 5 the interaction is $\exp[i(aXX+bYY+cZZ)]$. Shifts by $\pi/2$ on an angle give local Pauli factors. Local rotations permit any permutation and two sign changes. Complex conjugation reverses all three signs, so we may use ordered angles in $[0,\pi/4]$. All these operations preserve mixed fidelities for every power and subset of cuts.
+
+In the normalized spatial list, pair its largest entry with each other entry. Twice each pair sum minus one yields the three products of $x=\cos(2a),y=\cos(2b),z=\cos(2c)$ by Section 5. The crossed list gives the corresponding sine products. If either triple is positive, the factors follow by ratios such as $x=\sqrt{(xy)(xz)/(yz)}$. Otherwise one angle is zero and one is $\pi/4$. The largest cosine product is then the cosine of twice the remaining angle. This also handles repeated endpoints. Thus matching spectra determine all angles up to the stated operations. \done
+
+Hence a separation in leading exponential rates for equal-spectrum tensor powers would require local dimension at least three, $B>\log_2 d$ and exponential cancellation in the cheaper mixed representation. Appendix E strengthens this statement for a strict entropy gap. The constructions in Sections 4--8 vary the gate with dimension.
+
+\newpage
+\start{Appendix C}{C \quad An exact lattice example}
+Divide an even $L\times L$ square lattice into four quadrants $A,B,C,D$ in row order. In this appendix $D$ denotes a quadrant. Allow both straight cuts and the cut grouping opposite corners. The exact minimum count at squared fidelity $f$ is $\lceil f2^L\rceil$, even with arbitrary cancellation.
+The lattice has open boundaries. Each edge has its own two qubits, one at each endpoint, prepared in $(|00\rangle+|11\rangle)/\sqrt2$. A bulk site holds four qubits. All pairs within a quadrant are local to that register. They can be added or removed by local isometries or projection, without affecting the bound. The four interfaces carry $L/2$ pairs each. Write $q=2^{L/2}$.
+
+\begin{center}\includegraphics[width=.78\linewidth]{swapping.pdf}\end{center}
+\vspace{-5pt}
+Measure the two bundles at $D$ in the $q^2$-element maximally entangled basis. Every outcome has probability $1/q^2$ and leaves a maximally entangled link from $B$ to $C$, up to a unitary at one end. Indeed, contracting the two incident pairs with a Bell bra gives a Bell vector times $1/q$. Each of $A,B,C$ now has a flat spectrum of rank $q^2$ against the other two.
+
+\subh{Why cancellation cannot help}
+Apply the same bra to a candidate sum $X$. Each term becomes a product of one isolated register and the other two. For example, $AD|BC$ becomes $A|BC$. For each outcome let $P_i$ project onto the span of the isolated $i$ vectors. Its rank is at most the number $r_i$ of terms of that type. Projectors for different $i$ act on different registers. The candidate lies in the range of
+\[
+ P=I-(I-P_A)(I-P_B)(I-P_C)\ \le\ P_A+P_B+P_C .
+\]
+The normalized conditional target has squared projection at most $(r_A+r_B+r_C)/q^2$. Sum over outcomes as orthogonal blocks in the measurement basis. The squared projection of the original target has the same upper bound. Cauchy--Schwarz gives $F\le R/q^2$.
+
+\boxtext{Across $AB|CD$ there are $L$ Bell pairs. Keep any $R$ of the $2^L$ equal Schmidt terms. For $R\le 2^L$ this gives $F=R/2^L$ exactly.}
+
+\subh{Extension to successful local filters}
+A product of four linear maps preserves each rank budget. Thus a source admitting $r$ such terms has fidelity at most $r/2^L$ after any successful branch of local filtering, regardless of success probability. This constrains the specified large cuts. The state itself has a simple local network of independent links.
+\newpage
+\start{Appendix D}{D \quad Transport at linear depth}
+\begingroup\setlength{\parskip}{4pt}\fontsize{10}{12.4}\selectfont
+Write $I$ for the partners of register $\DK$ in the allowed cuts and $d$ for its dimension. For a gate vector use $K_s(\sigma)\le\sqrt{s\Tr\sigma^2}$ before averaging in Section 3. Maximize over all allocations of the total budget, then apply Cauchy--Schwarz. This gives
+\[
+ F_r\le\max_{\substack{r_i\in\mathbb Z_{\ge0}\\\sum_{i\in I}r_i\le r}}
+ \sum_{i\in I}\sqrt{r_i\,\frac{d}{d+1}(p_i+p_{i\DK})}
+ \le\sqrt{\frac{rd}{d+1}\sum_{i\in I}(p_i+p_{i\DK})}.
+\]
+An arbitrary fixed allocation cannot bound $F_r$. For identity, $F_1=1$, but assigning the term to the ordinary cut gives only $1/\sqrt d$. A perfect tensor requires $r\ge f^2d/3$. The circuits below have different spectra. Use $N=2k$ qubits with $A,B$ the output halves, $C,D$ the input halves and $d=2^k$.
+
+\subh{Coherent transport}
+Exchange $m$ qubits in each direction between the halves. The bundles $AC,BD$ have $k-m$ Bell pairs each, and $AD,BC$ have $m$ each. At $D$, Bell-measure $b=\min(m,k-m)$ pairs of incident qubits from different bundles. Measure the rest separately. The remaining triangle has log ranks $k-m+b,m+b,k$ at $A,B,C$. The argument in Appendix C gives
+\[
+ R_f=\lceil f\,2^{2b}\rceil .
+\]
+The cheaper of the spatial and crossed cuts attains it. For the two cuts of Appendix A, $AC|BD$ is excluded. The isolated registers then are $A,C$, giving the same equality for $m\ge k/2$. For full exchange $R_f=1$. Alternate layers of odd and even bonds, starting with odd left endpoints. Each qubit moves one site per layer, with a one-layer wait on reflection. It cannot cross the center twice in $2k$ layers. Each active central bond therefore adds one exchange. Thus $m=t/2+O(1)$ until the reversal at $t=2k$. Pad with identities thereafter.
+
+\subh{Independent Haar gates}
+Alternate the same bonds, using independent Haar two-qubit gates on each active bond. Write $p_s=p_{AC}$, $p_c=p_{AD}$. For depth $t\ge1$,
+\[
+ \mathbb E p_s\le (4/5)^{t-1}+2^{-k},\qquad \mathbb E p_c\le 2^{-k}.
+\]
+To see this, propagate the swap of the first $k$ outputs backwards on two replicas. A gate entirely inside or outside the swapped prefix leaves it unchanged. On the boundary the two-site twirl maps a one-site swap to $(2/5)(I+S_{\rm both})$. The twirl projects onto identity and full swap. Taking traces with those two operators fixes the coefficients [9].
+
+Thus a prefix ending at $x$ moves to $x\pm1$ with weight $2/5$ each. The endpoints $0,2k$ absorb. At most the first layer misses an interior boundary. Unabsorbed weight is at most $(4/5)^{t-1}$ and total weight at most one. On the initial Bell pairs, the input prefix gives $2^{-|x-k|}$ and the suffix gives $2^{-(2k-|x-k|)}$. Both equal $2^{-k}$ at absorption.
+
+At $t=4k$ the expected sum of the six purities above is $O(2^{-k})$. By Markov, with probability $1-O(1/k)$ that sum is at most $k2^{-k}$. Therefore $R_f\ge f^2 2^k/k$. For $t=\lfloor uN\rfloor$, $0<u\le1$, the same argument gives, with probability tending to one,
+\[
+ \frac{\log_2 R_{\rm Haar}}N\ge \min\{1/2,u\log_2(5/4)\}-o(1),\qquad
+ \frac{\log_2 R_{\rm swap}}N=\min\{u,1-u\}+o(1).
+\]
+This separates the circuits before reversal when $u>1/(1+\log_2(5/4))\simeq0.7565$. In this interval it also separates them for the cuts of Appendix A.\par\endgroup
+
+\newpage
+\start{Appendix E \quad / \quad Nonuniform states}{E.1 \quad Unequal registers}
+Let $\psi$ be any pure unit vector on four finite registers of possibly different dimensions. Pick a register $E$ of dimension $d$. Index the allowed cuts by $i\in I$ as $iE\mid J_i$, where $J_i$ is the complementary pair. Write $k=|I|$, $p_S=\Tr\rho_S^2$ and
+\[
+ H=\bigoplus_{i\in I}\rho_i,\qquad B=\sum_{i\in I}p_i,\qquad
+ V=\sum_{i\in I}\frac{d p_i-p_{J_i}}{d+1}.
+\]
+For a positive operator $M$, $K_s(M)$ sums its $s$ largest eigenvalues, with zeros appended and linear interpolation between integers. As before, $P_r$ pools the balanced lists.
+
+\boxtext{\textbf{Theorem 5.} For every allowed family and integer $r\ge1$,
+\[
+ P_r-2(k-1)K_{r/2}(H)\le F_r
+ \le \min\{1,P_r+\sqrt{rV},P_{dr}\}.
+\]
+In particular $P_r-(k-1)\sqrt{2rB}\le F_r\le P_r+\sqrt{rB}$.}
+
+The last assertion follows from $V\le B$ and $K_s(H)\le\sqrt{sB}$. Thus $rB\to0$ suffices. For all three cuts, measuring a register of largest purity omits that purity from $B$. If every marginal is $I/D$, then $K_{r/2}(H)\le r/(2D)$ and $V\le k/(D+1)$, giving Theorem 1. These are sufficient conditions. Inverse purity need not be a sharp threshold.
+
+\subh{Proof of the upper bounds}
+In Section 3 use the unnormalized conditional vector $y_v=\sqrt d\,\langle v|\psi\rangle$ and its reduction $\sigma_{i,v}$ on $J_i$. Write $F(\psi,X)$ for squared overlap after normalizing $X$. For its allocation $(r_i)$ the same projection gives
+\[
+ F(\psi,X)\le\frac1d\sum_v\sum_i K_{r_i}(\sigma_{i,v}).
+\]
+The norms of the vectors already include the probabilities. For a Haar basis the mean of $\sigma_{i,v}$ is $\rho_{J_i}$. The swap calculation yields
+\[
+ \E\|\sigma_{i,v}-\rho_{J_i}\|_F^2
+ =\frac d{d+1}(p_{J_i}+p_{J_i E})-p_{J_i}
+ =\frac{dp_i-p_{J_i}}{d+1}.
+\]
+The last equality uses purity of the global state. Apply the trace estimate of Section 3 and Cauchy--Schwarz across cuts to obtain $P_r+\sqrt{rV}$ for every allocation.
+
+Alternatively, measure in an eigenbasis of $\rho_E$. On the top $s$ outcomes, $\sum_v Q_{i,v}\otimes |v\rangle\langle v|$ on $iE$ is a projector of rank at most $sr_i$. Summing its expectations over cuts costs at most $P_{sr}$. The omitted blocks cost at most their total mass, counted once. Thus for any integer $1\le s\le d$,
+\[
+ F_r\le P_{sr}+1-K_s(\rho_E).
+\]
+Take $s=d$ for the stated result.
+
+\newpage
+\start{Appendix E \quad / \quad Nonuniform states}{E.2 \quad Controlling large eigenvalues}
+\subh{Proof of the lower bound in Theorem 5}
+Use the simultaneous Schmidt truncations $Y_i$ of Section 3. Each unnormalized one-register reduction of $Y_i$ is bounded above by the original reduction there. Indeed, each two-register reduction on its cut is a spectral truncation and partial trace preserves positive order.
+
+For $\tau\ge0$ define $L_i$ on an eigenvector of $\rho_i$ of positive eigenvalue $x$ by the multiplier $\min(1,\sqrt{\tau/x})$. Use identity on the kernel. Then
+\[
+ L_i\rho_i L_i\le\tau I,\qquad
+ h_i(\tau)=\Tr(\rho_i-\tau I)_+=\Tr[(I-L_i^2)\rho_i].
+\]
+For cuts $i,j$, put the registers in the order $(i,E,\ell,j)$, with $\ell$ the remaining register. This places $i,j$ at the opposite corners $a,e$ of the contraction on page 3. Apply $L_i L_j$ to both truncations. Each local factor still has Frobenius norm at most one. The two brackets in that contraction are bounded by $r_j\tau$ and $r_i\tau$ since
+\[
+ \sum_u\lambda_u (L_i A_u)(L_i A_u)^\dagger\le L_i\rho_i L_i,\qquad
+ \sum_v\mu_v (E_v L_j^T)^T\overline{(E_v L_j^T)}\le L_j\rho_j L_j.
+\]
+Here $E_v$ denotes a factor matrix as in Section 3. This step needs no orthogonality after filtering. The change in the inner product is $\langle Y_i,(I-L_i^2L_j^2)Y_j\rangle$. Since
+$0\le I-L_i^2L_j^2\le(I-L_i^2)+(I-L_j^2)$, each diagonal expectation is at most $h_i+h_j$. Cauchy--Schwarz for this positive operator gives
+\[
+ |\langle Y_i,Y_j\rangle|\le\tau\sqrt{r_i r_j}+h_i+h_j.
+\]
+Sum over ordered distinct pairs. The lower bound is $P_r-(k-1)(r\tau+2\sum_i h_i)$. Minimize over $\tau$ to obtain Theorem 5 since $K_s(H)=\min_{\tau\ge0}(s\tau+\Tr(H-\tau I)_+)$ by sorting. \done
+
+\subh{A stronger sufficient condition}
+In the upper bound filter the target separately on $i$ for each summand, using $\widetilde\psi_i=L_i\psi$. For every $v$ the new reduction on $J_i$ is smaller in positive order since the filter acts on the traced register. The loss in $K_{r_i}$ is bounded by the trace loss, averaging to $h_i$. The new mean is bounded by $\rho_{J_i}$. Its centered moment is at most $\Tr[(L_i\rho_iL_i)^2]\le\tau$ by the same swap formula, valid also without normalization. Consequently
+\[
+ F_r\le P_r+\sum_i h_i(\tau)+\sqrt{kr\tau}.
+\]
+Choose $\tau$ equal to eigenvalue $r+1$ of $H$, in descending order. With $\alpha=K_r(H)$, both $\sum_i h_i$ and $r\tau$ are at most $\alpha$. Thus $F_r\le P_r+\alpha+\sqrt{k\alpha}$. The lower bound in Theorem 5 gives the two-sided estimate
+\[
+ -2(k-1)\alpha\le F_r-P_r\le\alpha+\sqrt{k\alpha}.
+\]
+In particular $\alpha\to0$ suffices even when $rB$ does not vanish. The bound uses the total mass of the largest marginal eigenvalues. It can discard a few unusually large ones at a cost equal to their excess mass.
+
+\newpage
+\start{Appendix E \quad / \quad Tensor powers}{E.3 \quad One cut can suffice at every rank}
+\begingroup\setlength{\parskip}{4pt}\fontsize{10}{12.3}\selectfont
+Group like registers in $\psi^{\otimes n}$ for a fixed pure state. Use base-two logs. Let $b$ be the smallest entropy of the allowed balanced lists, and let $s_*=\min_{i\in I} S(\rho_i)$, with $E$ fixed as in E.1. Write $M_r(n)$ for the mass of the largest $r$ entries in the tensor power of a minimizing list. Write $R_f^*(n)$ for the corresponding single-cut cost.
+
+\boxtext{\textbf{Theorem 6.} If $b<s_*$, the minimizing cut is unique. Some $c>0$ gives
+\[
+ 0\le F_r(\psi^{\otimes n})-M_r(n)\le O(2^{-cn})\quad\hbox{uniformly in }r.
+\]
+For fixed $0<f<1$, the mixed cost divided by $R_f^*(n)$ tends to one with exponentially small error.}
+
+\subh{Proof}
+For a fixed probability list $q$ let $I_n$ be the sum of $n$ independent copies of $-\log q_X$, with $X$ sampled from $q$. Zero entries have no probability. For $u<S(q)$ the top $\lfloor 2^{nu}\rfloor$ entries have exponentially small mass. Indeed for $u<v<S(q)$ the mass is at most $\Pr(I_n\le nv)+2^{-n(v-u)}$. The probability decays exponentially by the exponential moment bound for bounded independent summands. For $u>S(q)$ the same number of entries has mass exponentially close to one since all entries with $I_n\le nu$ fit.
+
+At $r\le 2^{na}$ with $a<s_*$, $K_r(\bigoplus_i\rho_i^{\otimes n})$ is exponentially small. E.2 and Theorem 5 then give $|F_r-P_r|=O(2^{-c_a n})$. If two allowed lists had entropy below $s_*$, choose $a$ strictly between the larger entropy and $s_*$. At $r=\lfloor2^{na}\rfloor$, the top $\lfloor r/2\rfloor$ entries from each of these lists give $P_r\ge 2-o(1)$, a contradiction.
+
+Now take $b<a<s_*$. Below $2^{na}$, all other lists together contribute exponentially little, so $P_r-M_r(n)$ is exponentially small. Above it, $1-M_r(n)$ is exponentially small. This proves the uniform assertion.
+
+Let $m=R_f(\psi^{\otimes n})$ and $l=R_f^*(n)$. If $b=0$ both are one. Otherwise for every small fixed $\epsilon>0$, $l\ge 2^{n(b-\epsilon)}$ for large $n$ and the $l$th probability $w_l$ is at least $2^{-n(b+\epsilon)}$ by the same concentration argument. If $m<l$, the maximum mass of $l-1$ entries is strictly below $f$. Hence $(l-1-m)w_l\le M_{l-1}(n)-M_m(n)<f-M_m(n)\le O(2^{-cn})$. Divide by $l w_l$ and choose $\epsilon<\min(b,c/2)$. This gives $1-m/l\le 1/l+O(2^{-n(c-2\epsilon)})$. \done
+
+\subh{Finite-size expansion}
+Let $\sigma^2>0$ be the variance of $-\log q_X$ for the minimizing list and $\Phi$ the standard normal distribution function. The classical counting law [10] therefore transfers to mixed approximation,
+\[
+ \log R_f=nb+\sigma\sqrt n\,\Phi^{-1}(f)-\tfrac12\log n+O(1).
+\]
+For completeness set $t=nb+\sigma\sqrt n\,\Phi^{-1}(f)$. By Berry--Esseen, for large constant $C$, the masses below $t\pm C$ bracket $f$ by at least $c'/\sqrt n$. Thus at least $c'2^{t-C}/\sqrt n$ entries are needed. Each unit interval below $t+C$ has mass $O(1/\sqrt n)$ by the same estimate. Counting entries in these intervals and summing a geometric series gives the upper bound $O(2^t/\sqrt n)$. For zero variance the single-cut cost is $\lceil f2^{nb}\rceil$.
+
+\subh{Consequence for unitary gates}
+For normalized gate vectors every partner entropy is $\log_2 d$. If one balanced entropy is strictly smaller, the same cut suffices up to exponentially small error over the full fidelity curve. Appendix B alone determined only the leading rate in this case. Equality at the entropy threshold is outside Theorem 6.\par\endgroup
+
+\newpage
+\start{Appendix E \quad / \quad A spin example}{E.4 \quad Partial exchange of two spins}
+\begingroup\setlength{\parskip}{4pt}\fontsize{10}{12.3}\selectfont
+Prepare each spin and its reference in $\sqrt{0.9}|00\rangle+\sqrt{0.1}|11\rangle$. The spin populations are $\nu=(0.9,0.1)$. Evolve the two spins once with $U=\exp(-i\theta S)$ where $S$ exchanges them and $\theta=\pi/6$. This is partial swap [11], generated up to a constant by isotropic exchange since $2S=I+XX+YY+ZZ$. The spin state $\rho\otimes\rho$, with $\rho=\mathrm{diag}(\nu)$, commutes with $S$. All four single-register spectra remain $\nu$. The target is the pure state including the references. These are independent parallel copies of the same interaction.
+
+\subh{One-copy spectra}
+Use $z=0.09$ and $x=\sin^2\theta$. In the spatial flattening the states labeled $00,11$ give a block
+\[
+ \begin{pmatrix}.9\,\e^{-i\theta}&\sqrt z\cos\theta\\
+ \sqrt z\cos\theta&.1\,\e^{-i\theta}\end{pmatrix}.
+\]
+The remaining two singular values are $\sqrt{zx}$. Thus the squared list is $q(x)=(\lambda_+,zx,zx,\lambda_-)$ with $\lambda_\pm$ the roots of $y^2-(1-2zx)y+z^2[x^2+4x(1-x)]=0$. The crossed list replaces $x$ by $1-x$ since exchanging the equal input spins interchanges the two amplitudes up to phases and conjugation.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Cut & Squared list & Entropy in bits\\\midrule
+Ordinary & $\nu\otimes\nu$ & $0.937991$\\
+Spatial & $q(1/4)$ & $0.369058$\\
+Crossed & $q(3/4)$ & $0.800123$\\\bottomrule
+\end{tabular}
+\end{center}
+The single-register collision entropy $-\log\sum_x\nu_x^2=0.286304$ is below the spatial entropy, while $s_*=0.468996$ is above it. Thus the inverse-purity criterion alone misses the compression scale. Theorem 6 applies. At $f=0.9$ the coefficients of $n$ and $\sqrt n$ in E.3 are approximately $0.36905847$ and $1.60818364$.
+
+\subh{A uniform numerical bound}
+For $n\ge10{,}000$ the gain in squared fidelity over the spatial cut is at most $2^{-n/1000}$ for every rank. Here are the constants. For a list $q$, the probability of $I_n/n\ge v$ for $t>0$, or $I_n/n\le v$ for $t<0$, is at most $2^{-nL}$ where $L=tv-\log\sum_x q_x^{1-t}$. The accompanying script bounds the roots from above by rationals and compares integer powers to verify
+\[
+\begin{array}{c|ccc}
+ q & t & v & L\ \mathrm{exceeds}\\\hline
+ q(1/4) & .04 & .418 & .001\\
+ \nu & -.08 & .425 & .0015\\
+ \nu\otimes\nu,\ q(3/4)&-.10&.600&.010
+\end{array}
+\]
+For $r\ge 2^{.418n}$ use the first row on the spatial tail. Below that rank use E.2 with $\tau=2^{-.425n}$. The second row bounds each $h_i$ and the last bounds the other two lists as in E.3. The gain is at most
+\[
+ 3\cdot2^{-.0015n}+\sqrt3\,2^{-.0035n}+2\cdot2^{-.010n}+2\cdot2^{-.182n}\le 2^{-.001n}.
+\]
+At 10,000 copies this limits the possible improvement to $1/1024$ in squared fidelity. The actual gain can be smaller. It concerns the specified partially entangled input. The example does not separate two gates with matching spectra.\par\endgroup
+\newpage
+\start{Reproducibility}{Checks and references}
+\begingroup\setlength{\parskip}{3pt}\fontsize{10}{12.2}\selectfont
+\subh{What the numerical tests cover}
+The NumPy scripts use fixed seeds. The control projections certify that sorting all block spectra gives the complete lists, including zeros and multiplicities.
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Test & Result\\\midrule
+Two-block rotation, $d=16$ & 18,432 values per cut, error $<3\times10^{-13}$\\
+Tangent construction, $d=16$ & 18,432 values per cut, error $<4\times10^{-13}$\\
+Reversible control labels & All six projections for $q=12,20$\\
+Truncation tests, $D=2,3,4,6,8$ & 61 gates, 366 conditional projections\\
+Two-qubit reconstruction & 216 angle triples, including endpoints\\
+Alternating circuits & 648 exact walks, reversal through 64 qubits\\
+Nonuniform states & 3,564 truncations and 4,455 filtered pairs\\
+Allocation and tail bounds & 3,520 candidates, all seven allowed cut sets\\
+Exchange example & Four integer certificates for tail exponents\\
+\bottomrule
+\end{tabular}
+\end{center}
+The tests check intermediate identities. They do not compute the global optimum or certify probabilistic hardness at small dimensions.
+
+\subh{Provenance and limits}
+Review notes supplied the rotation in Section 7, the allocation correction in Appendix D and the nonuniform estimate in Theorem 5. The spectral tail refinements and the tensor-power and spin applications require further review. This draft makes no priority claim.
+
+\subh{References}
+{\small\setlength{\parskip}{4pt}
+\bref{[1]}{https://arxiv.org/abs/1701.04475}{E. Naslund. The Partition Rank of a Tensor and $k$-Right Corners in $\mathbb F_q^n$.}
+\bref{[2]}{https://arxiv.org/abs/2207.08030}{T. Karam. High-rank subtensors of high-rank tensors. Section 8.}
+\bref{[3]}{https://arxiv.org/abs/2608.23399}{S. Denker, I. Septembre, R. Krebs and O. G\"uhne. Quantifying the dimensionality of multiparticle entanglement via partition rank. Table I.}
+\bref{[4]}{https://arxiv.org/abs/2212.06737}{S. A. Rather, N. Ramadas, V. Kodiyalam and A. Lakshminarayan. Absolutely maximally entangled state equivalence and the construction of infinite quantum solutions to the problem of 36 officers of Euler.}
+\bref{[5]}{https://www.tau.ac.il/~nogaa/PDFS/epsrank2.pdf}{N. Alon and S. Vempala. The Approximate Rank of a Matrix and its Algorithmic Applications. Theorem 2.2, Warren's strict sign bound.}
+\bref{[6]}{https://elliotpaquette.github.io/high-dimensional-probability/lectures/11-gaussian-concentration.html}{E. Paquette. Gaussian concentration. Lecture 11, Theorem 1.}
+\bref{[7]}{https://doi.org/10.4230/LIPIcs.ITCS.2026.113}{B. Rossman and D. Zhu. Multi-Quadratic Sum-Of-Squares Lower Bounds Imply VNC$^1\ne$ VNP. ITCS 2026, Section 6.1, citing Hrube\v s.}
+\bref{[8]}{https://arxiv.org/abs/quant-ph/0011050}{B. Kraus and J. I. Cirac. Optimal Creation of Entanglement Using a Two-Qubit Gate.}
+\bref{[9]}{https://arxiv.org/abs/1705.08975}{A. Nahum, S. Vijay and J. Haah. Operator Spreading in Random Unitary Circuits.}
+\bref{[10]}{https://arxiv.org/abs/1212.2668}{I. Kontoyiannis and S. Verd\'u. Lossless Data Compression at Finite Blocklengths. See also Theorem 15 for Berry--Esseen.}
+\bref{[11]}{https://arxiv.org/abs/quant-ph/0110164}{M. Ziman et al. Quantum homogenization.}
+}
+\par\endgroup\end{document}

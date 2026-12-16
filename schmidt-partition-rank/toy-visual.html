@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toy Visualization: Four Wires, Three Cuts, and the Switch Trick</title>
+<style>
+  :root {
+    --ink: #142d43;
+    --muted: #4b657a;
+    --bg: #f6faf9;
+    --card: #ffffff;
+    --line: #cfe0e2;
+    --teal: #036d72;
+    --teal-soft: #e3f3f2;
+    --rust: #b54522;
+    --rust-soft: #faeae4;
+    --gold: #a86f00;
+    --gold-soft: #fcf4df;
+    --blue: #235796;
+    --blue-soft: #e6effa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main {
+    max-width: 960px;
+    margin: 24px auto 48px;
+    padding: 0 18px;
+  }
+  h1 { margin: 0 0 6px; font-size: 1.7rem; }
+  .sub { color: var(--muted); margin: 0 0 22px; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin-bottom: 20px;
+  }
+  h2 {
+    margin: 0 0 8px;
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: var(--teal);
+  }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0 14px;
+  }
+  button {
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--ink);
+    padding: 7px 13px;
+    border-radius: 8px;
+    font: 600 13.5px/1.2 inherit;
+    cursor: pointer;
+  }
+  button.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+  }
+  button.rust.active {
+    background: var(--rust);
+    border-color: var(--rust);
+  }
+  .note {
+    background: var(--teal-soft);
+    border-left: 3px solid var(--teal);
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+  .note.rust {
+    background: var(--rust-soft);
+    border-left-color: var(--rust);
+  }
+  .grid2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+  @media (max-width: 720px) { .grid2 { grid-template-columns: 1fr; } }
+  .slot-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px;
+    background: #fbfdfd;
+  }
+  .slot-card h3 { margin: 0 0 8px; font-size: 1rem; }
+  .pill {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 700;
+    margin: 2px 4px 2px 0;
+  }
+  .cheap { background: var(--teal-soft); color: var(--teal); }
+  .hard { background: var(--rust-soft); color: var(--rust); }
+  .picked { outline: 2px solid var(--ink); }
+  .bags {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 14px;
+  }
+  .bag {
+    border: 1px dashed var(--muted);
+    border-radius: 10px;
+    padding: 12px 14px;
+    background: #fff;
+  }
+  .bag-title { font-weight: 700; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+  .cost-bar {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: var(--blue-soft);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .cost-val { font-size: 1.25rem; font-weight: 800; }
+  .slider-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 12px 0;
+  }
+  input[type=range] { flex: 1; accent-color: var(--teal); }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  svg { width: 100%; height: auto; display: block; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Four Wires, Three Cuts, and the Switch Trick</h1>
+  <p class="sub">A toy visual guide to <em>Schmidt spectra and approximate (2,2)-partition rank</em>.</p>
+
+  <!-- 1. PHYSICAL SETUP & THREE CUTS -->
+  <section>
+    <h2>1. The Physical Setup (Turn a Gate into a 4-Corner State)</h2>
+    <p>Start with two entangled pairs (each wire carries <strong>D</strong> states, or <em>n</em> qubits). Send one half of each pair into a reversible quantum gate <strong>U</strong>. Leave the other two halves untouched as reference wires. The output is one quantum state on four corners: <strong>A, B, C, D</strong>.</p>
+    <div class="controls" id="cut-buttons">
+      <button class="active" data-cut="setup">Physical wiring</button>
+      <button data-cut="ord">Cut 1: Ordinary (AB | CD)</button>
+      <button data-cut="spa">Cut 2: Spatial (AC | BD)</button>
+      <button data-cut="cro">Cut 3: Crossed (AD | BC)</button>
+    </div>
+    <svg id="setup-svg" viewBox="0 0 820 250" aria-label="Physical setup diagram"></svg>
+    <div class="note" id="cut-note"></div>
+  </section>
+
+  <!-- 2. TWO-SLOT SWITCHBOARD TOY -->
+  <section>
+    <h2>2. How Two Gates Fool All Three SVD Lists (2-Slot Toy)</h2>
+    <p>Each wire carries a small reversible <strong>switch</strong> plus data qubits (size <em>d</em>). The real paper uses 72 switch settings so tiny bumps cancel exactly. The core trick already appears with just <strong>2 switch settings</strong>.</p>
+    <div class="controls">
+      <button class="active" id="btn-easy">Easy Gate U</button>
+      <button class="rust" id="btn-hard">Hard Gate V</button>
+      <span style="width:12px"></span>
+      <button class="active" id="btn-mix">Allow all 3 cuts (mixed)</button>
+      <button id="btn-single">Force 1 single cut</button>
+    </div>
+
+    <div class="grid2" id="slots-box"></div>
+
+    <div class="bags">
+      <div class="bag">
+        <div class="bag-title">Spatial SVD Bag (pooled across slots, labels erased)</div>
+        <span class="pill cheap">1 cheap block (rank d)</span>
+        <span class="pill hard">1 hard block (rank d²)</span>
+      </div>
+      <div class="bag">
+        <div class="bag-title">Crossed SVD Bag (pooled across slots, labels erased)</div>
+        <span class="pill cheap">1 cheap block (rank d)</span>
+        <span class="pill hard">1 hard block (rank d²)</span>
+      </div>
+    </div>
+
+    <div class="cost-bar" id="cost-bar"></div>
+    <div class="note" id="switch-note"></div>
+  </section>
+
+  <!-- 3. THEOREM 1 THRESHOLD SLIDER -->
+  <section>
+    <h2>3. Theorem 1: Why the Gap Cannot Start Below Budget D</h2>
+    <p>Fix wire dimension <strong>D = 64</strong> (6 qubits per corner, so full rank is D² = 4,096). Slide the piece budget <strong>r</strong> to see the Theorem 1 bracket around the pooled SVD sum <strong>P<sub>r</sub></strong>:</p>
+    <div class="slider-row">
+      <label for="r-slider" class="mono">r = <strong id="r-val">4</strong></label>
+      <input id="r-slider" type="range" min="1" max="512" value="4">
+      <span class="mono" id="ratio-val">r / D = 0.06</span>
+    </div>
+    <svg id="thresh-svg" viewBox="0 0 820 120" aria-label="Theorem 1 error bar"></svg>
+    <div class="note" id="thresh-note"></div>
+  </section>
+</main>
+
+<script>
+const setupSvg = document.getElementById('setup-svg');
+const cutNote = document.getElementById('cut-note');
+
+const cutData = {
+  setup: {
+    note: '<strong>Lab picture:</strong> Two Bell-pair sources feed left and right pairs. Gate <strong>U</strong> acts on the top wires to produce outputs <strong>A, B</strong>. The bottom wires <strong>C, D</strong> never touch <strong>U</strong>. The 4-corner state holds every entry of <strong>U</strong>.',
+    groups: null
+  },
+  ord: {
+    note: '<strong>Cut 1 — Ordinary (AB | CD):</strong> Separates outputs from inputs. Because <strong>U</strong> is reversible, this cut always has full flat rank <strong>D²</strong>. It sees no shortcuts.',
+    groups: [['A','B','#036d72','#e3f3f2'], ['C','D','#b54522','#faeae4']],
+    line: [140, 125, 680, 125]
+  },
+  spa: {
+    note: '<strong>Cut 2 — Spatial (AC | BD):</strong> Separates the left half from the right half. Cheap if the two sides barely interact (for example, identity gate = rank 1). Hard if the gate swaps or scrambles them.',
+    groups: [['A','C','#036d72','#e3f3f2'], ['B','D','#b54522','#faeae4']],
+    line: [410, 20, 410, 230]
+  },
+  cro: {
+    note: '<strong>Cut 3 — Crossed (AD | BC):</strong> Pairs left output with right input against the other diagonal. Cheap if the gate swaps the two halves (SWAP gate = rank 1). Hard for identity.',
+    groups: [['A','D','#036d72','#e3f3f2'], ['B','C','#b54522','#faeae4']],
+    line: null
+  }
+};
+
+function renderSetup(mode) {
+  const c = cutData[mode];
+  cutNote.innerHTML = c.note;
+  const col = {};
+  if (c.groups) {
+    c.groups.forEach(([p1,p2,fg,bg]) => { col[p1] = {fg,bg}; col[p2] = {fg,bg}; });
+  } else {
+    ['A','B','C','D'].forEach(k => col[k] = {fg:'#142d43', bg:'#ffffff'});
+  }
+  const pos = { A:[260,55], B:[560,55], C:[260,195], D:[560,195] };
+  let extra = '';
+  if (mode === 'ord') {
+    extra = `<rect x="200" y="20" width="420" height="72" rx="14" fill="#e3f3f2" stroke="#036d72" stroke-width="2" stroke-dasharray="6 4"/>
+             <rect x="200" y="158" width="420" height="72" rx="14" fill="#faeae4" stroke="#b54522" stroke-width="2" stroke-dasharray="6 4"/>
+             <line x1="150" y1="125" x2="670" y2="125" stroke="#142d43" stroke-width="2.5" stroke-dasharray="8 6"/>`;
+  } else if (mode === 'spa') {
+    extra = `<rect x="195" y="20" width="135" height="210" rx="14" fill="#e3f3f2" stroke="#036d72" stroke-width="2" stroke-dasharray="6 4"/>
+             <rect x="490" y="20" width="135" height="210" rx="14" fill="#faeae4" stroke="#b54522" stroke-width="2" stroke-dasharray="6 4"/>
+             <line x1="410" y1="15" x2="410" y2="235" stroke="#142d43" stroke-width="2.5" stroke-dasharray="8 6"/>`;
+  } else if (mode === 'cro') {
+    extra = `<line x1="260" y1="55" x2="560" y2="195" stroke="#036d72" stroke-width="18" stroke-linecap="round" opacity="0.22"/>
+             <line x1="560" y1="55" x2="260" y2="195" stroke="#b54522" stroke-width="18" stroke-linecap="round" opacity="0.22"/>`;
+  }
+  setupSvg.innerHTML = `
+    ${extra}
+    <!-- Bell pair sources -->
+    <path d="M 110 125 C 145 125, 160 65, 230 65" fill="none" stroke="#4b657a" stroke-width="2.5"/>
+    <path d="M 110 125 C 145 125, 160 195, 230 195" fill="none" stroke="#4b657a" stroke-width="2.5"/>
+    <path d="M 710 125 C 675 125, 660 65, 590 65" fill="none" stroke="#4b657a" stroke-width="2.5"/>
+    <path d="M 710 125 C 675 125, 660 195, 590 195" fill="none" stroke="#4b657a" stroke-width="2.5"/>
+    <circle cx="110" cy="125" r="24" fill="#fcf4df" stroke="#a86f00" stroke-width="2"/>
+    <text x="110" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#a86f00">Bell</text>
+    <text x="110" y="135" text-anchor="middle" font-size="10" fill="#a86f00">pair 1</text>
+    <circle cx="710" cy="125" r="24" fill="#fcf4df" stroke="#a86f00" stroke-width="2"/>
+    <text x="710" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#a86f00">Bell</text>
+    <text x="710" y="135" text-anchor="middle" font-size="10" fill="#a86f00">pair 2</text>
+
+    <!-- Gate U acting on top wires -->
+    <rect x="335" y="34" width="150" height="44" rx="10" fill="#142d43"/>
+    <line x1="286" y1="55" x2="335" y2="55" stroke="#142d43" stroke-width="3"/>
+    <line x1="485" y1="55" x2="534" y2="55" stroke="#142d43" stroke-width="3"/>
+    <text x="410" y="61" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">Gate U</text>
+
+    <!-- Untouched reference wires -->
+    <text x="410" y="200" text-anchor="middle" font-size="12" fill="#4b657a">reference wires stay untouched</text>
+
+    <!-- Four register corners -->
+    ${Object.entries(pos).map(([k,[x,y]]) => {
+      const label = k==='A'?'A (left out)':k==='B'?'B (right out)':k==='C'?'C (left ref)':'D (right ref)';
+      return `<rect x="${x-48}" y="${y-20}" width="96" height="40" rx="10" fill="${col[k].bg}" stroke="${col[k].fg}" stroke-width="2.5"/>
+              <text x="${x}" y="${y+5}" text-anchor="middle" font-size="13" font-weight="700" fill="${col[k].fg}">${label}</text>`;
+    }).join('')}
+  `;
+}
+
+document.querySelectorAll('#cut-buttons button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#cut-buttons button').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderSetup(btn.dataset.cut);
+  });
+});
+renderSetup('setup');
+
+// 2. SWITCHBOARD TOY
+let gate = 'easy';
+let allowMix = true;
+
+function renderSwitch() {
+  const slotsBox = document.getElementById('slots-box');
+  const costBar = document.getElementById('cost-bar');
+  const note = document.getElementById('switch-note');
+
+  const easySlots = [
+    {
+      title: 'Switch Slot 1 — Fourier phase gate (F)',
+      spa: ['Spatial: rank d (cheap)', 'cheap', allowMix],
+      cro: ['Crossed: rank d² (hard)', 'hard', false],
+      ord: ['Ordinary: rank d² (hard)', 'hard', false],
+      desc: 'In Slot 1, the spatial split is cheap. A mixed sum picks Spatial here.'
+    },
+    {
+      title: 'Switch Slot 2 — Swapped Fourier gate (SWAP·F)',
+      spa: ['Spatial: rank d² (hard)', 'hard', false],
+      cro: ['Crossed: rank d (cheap)', 'cheap', allowMix],
+      ord: ['Ordinary: rank d² (hard)', 'hard', false],
+      desc: 'In Slot 2, the crossed split is cheap. A mixed sum switches to Crossed here.'
+    }
+  ];
+
+  const hardSlots = [
+    {
+      title: 'Switch Slot 1 — Half-swap gate (M)',
+      spa: ['Spatial: rank d (cheap)', 'cheap', allowMix],
+      cro: ['Crossed: rank d (cheap)', 'cheap', false],
+      ord: ['Ordinary: rank d² (hard)', 'hard', false],
+      desc: 'Slot 1 is cheap in BOTH Spatial and Crossed cuts — wasting its extra cheapness in one slot.'
+    },
+    {
+      title: 'Switch Slot 2 — Scrambled gate (Z)',
+      spa: ['Spatial: rank d² (hard)', 'hard', false],
+      cro: ['Crossed: rank d² (hard)', 'hard', false],
+      ord: ['Ordinary: rank d² (hard)', 'hard', false],
+      desc: 'Slot 2 is hard in ALL THREE cuts at once. Even mixing all cuts with huge cancellation cannot compress it.'
+    }
+  ];
+
+  const slots = gate === 'easy' ? easySlots : hardSlots;
+  slotsBox.innerHTML = slots.map(s => `
+    <div class="slot-card">
+      <h3>${s.title}</h3>
+      <div>
+        <span class="pill ${s.spa[1]} ${s.spa[2]?'picked':''}">${s.spa[0]}</span>
+        <span class="pill ${s.cro[1]} ${s.cro[2]?'picked':''}">${s.cro[0]}</span>
+        <span class="pill ${s.ord[1]} ${s.ord[2]?'picked':''}">${s.ord[0]}</span>
+      </div>
+      <p style="margin:8px 0 0;font-size:13.5px;color:#4b657a">${s.desc}</p>
+    </div>
+  `).join('');
+
+  if (gate === 'easy' && allowMix) {
+    costBar.style.background = '#e3f3f2';
+    costBar.innerHTML = `<span><strong>Easy Gate U</strong> with <strong>all 3 cuts</strong>: pick Spatial on Slot 1 + Crossed on Slot 2</span><span class="cost-val" style="color:#036d72">Total: Θ(D)</span>`;
+    note.className = 'note';
+    note.innerHTML = '<strong>Why the gap appears:</strong> Notice both bags below are identical for Easy and Hard. The Easy gate puts one cheap cut in each slot, so a mixed sum handles both slots cheaply.';
+  } else if (gate === 'hard' && allowMix) {
+    costBar.style.background = '#faeae4';
+    costBar.innerHTML = `<span><strong>Hard Gate V</strong> with <strong>all 3 cuts</strong>: stuck on scrambled Slot 2</span><span class="cost-val" style="color:#b54522">Total: Θ(D²)</span>`;
+    note.className = 'note rust';
+    note.innerHTML = '<strong>Same SVD bags, factor-of-D harder:</strong> Moving both cheap cuts into Slot 1 leaves Slot 2 hard in every cut simultaneously. The pooled SVD bags cannot see this reshuffling.';
+  } else {
+    costBar.style.background = '#faeae4';
+    costBar.innerHTML = `<span><strong>${gate==='easy'?'Easy Gate U':'Hard Gate V'}</strong> forced into <strong>any single cut</strong>: must pay for a hard slot</span><span class="cost-val" style="color:#b54522">Total: Θ(D²)</span>`;
+    note.className = 'note rust';
+    note.innerHTML = '<strong>Single-cut tie:</strong> If you must use one cut across both slots, BOTH gates hit a hard block and cost Θ(D²).';
+  }
+}
+
+document.getElementById('btn-easy').onclick = () => {
+  gate = 'easy';
+  document.getElementById('btn-easy').classList.add('active');
+  document.getElementById('btn-hard').classList.remove('active');
+  renderSwitch();
+};
+document.getElementById('btn-hard').onclick = () => {
+  gate = 'hard';
+  document.getElementById('btn-hard').classList.add('active');
+  document.getElementById('btn-easy').classList.remove('active');
+  renderSwitch();
+};
+document.getElementById('btn-mix').onclick = () => {
+  allowMix = true;
+  document.getElementById('btn-mix').classList.add('active');
+  document.getElementById('btn-single').classList.remove('active');
+  renderSwitch();
+};
+document.getElementById('btn-single').onclick = () => {
+  allowMix = false;
+  document.getElementById('btn-single').classList.add('active');
+  document.getElementById('btn-mix').classList.remove('active');
+  renderSwitch();
+};
+renderSwitch();
+
+// 3. THEOREM 1 THRESHOLD SLIDER
+const D = 64;
+const slider = document.getElementById('r-slider');
+const rVal = document.getElementById('r-val');
+const ratioVal = document.getElementById('ratio-val');
+const threshSvg = document.getElementById('thresh-svg');
+const threshNote = document.getElementById('thresh-note');
+
+function renderThresh() {
+  const r = Number(slider.value);
+  const loErr = (2 * r) / D;
+  const hiErr = Math.sqrt((3 * r) / (D + 1));
+  const P = 0.5; // illustrative pooled SVD value
+  const lo = Math.max(0, P - loErr);
+  const hi = Math.min(1, P + hiErr);
+  rVal.textContent = r;
+  ratioVal.textContent = `r / D = ${(r / D).toFixed(2)}`;
+
+  const x = v => 60 + v * 700;
+  threshSvg.innerHTML = `
+    <line x1="60" y1="58" x2="760" y2="58" stroke="#cfe0e2" stroke-width="6" stroke-linecap="round"/>
+    <rect x="${x(lo)}" y="44" width="${Math.max(4, x(hi)-x(lo))}" height="28" rx="6" fill="${r < D/4 ? '#036d72' : '#b54522'}" opacity="0.25"/>
+    <line x1="${x(lo)}" y1="40" x2="${x(lo)}" y2="76" stroke="${r < D/4 ? '#036d72' : '#b54522'}" stroke-width="3"/>
+    <line x1="${x(hi)}" y1="40" x2="${x(hi)}" y2="76" stroke="${r < D/4 ? '#036d72' : '#b54522'}" stroke-width="3"/>
+    <circle cx="${x(P)}" cy="58" r="7" fill="#142d43"/>
+    <text x="${x(0)}" y="98" text-anchor="middle" font-size="12" fill="#4b657a">F = 0</text>
+    <text x="${x(P)}" y="28" text-anchor="middle" font-size="12.5" font-weight="700" fill="#142d43">Pooled SVD sum P_r = 0.50</text>
+    <text x="${x(1)}" y="98" text-anchor="middle" font-size="12" fill="#4b657a">F = 1</text>
+    <text x="${x((lo+hi)/2)}" y="98" text-anchor="middle" font-size="12" font-weight="700" fill="${r < D/4 ? '#036d72' : '#b54522'}">Allowed F_r window: [${lo.toFixed(2)}, ${hi.toFixed(2)}]</text>
+  `;
+
+  if (r <= 8) {
+    threshNote.className = 'note';
+    threshNote.innerHTML = `<strong>Regime r ≪ D:</strong> Lower margin 2r/D = ${loErr.toFixed(2)}, upper margin √(3r/(D+1)) = ${hiErr.toFixed(2)}. The three SVD lists pin down the mixed fidelity tightly — no big separation is possible here.`;
+  } else if (r < D) {
+    threshNote.className = 'note';
+    threshNote.innerHTML = `<strong>Approaching threshold r ~ D:</strong> The bracket widens (${lo.toFixed(2)} to ${hi.toFixed(2)}). The three SVD lists are losing control.`;
+  } else {
+    threshNote.className = 'note rust';
+    threshNote.innerHTML = `<strong>Past threshold r ≥ D:</strong> The Theorem 1 bracket spans the whole [0, 1] fidelity range. Here Theorem 2 kicks in: two gates with identical SVD lists can split sharply (Easy ≈ 1, Hard bounded away from 1).`;
+  }
+}
+
+slider.addEventListener('input', renderThresh);
+renderThresh();
+</script>
+</body>
+</html>
