@@ -1,0 +1,33 @@
+{
+  "examples": 96000,
+  "checks": 194160,
+  "positive": 0.5056250095367432,
+  "prep_seconds": 0.07786670900532044,
+  "models": [
+    {
+      "seed": 17,
+      "steps": 7500,
+      "parameters": 4673,
+      "seconds": 0.7047080830088817
+    },
+    {
+      "seed": 29,
+      "steps": 7500,
+      "parameters": 4673,
+      "seconds": 0.7027487500017742
+    },
+    {
+      "seed": 43,
+      "steps": 7500,
+      "parameters": 4673,
+      "seconds": 0.6968720000004396
+    }
+  ],
+  "test": {
+    "split": "push-test",
+    "puzzles": 600,
+    "generated": 2941,
+    "solver_calls": 33582498,
+    "seconds": 7.153
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'">
+<title>Three warehouse puzzles</title>
+<style>
+body{margin:0 auto;padding:1.2rem min(4vw,40px) 4rem;background:#f7f6f1;color:#142e3f;font:17px/1.45 system-ui,sans-serif;max-width:1050px}
+img{display:block;width:100%;height:auto;margin:0 auto 1rem}
+details{border-top:1px solid #b5c4c6;padding:.4rem 0}
+summary{font-weight:650;font-size:1.07rem;cursor:pointer;padding:.55rem 0}
+details img{max-width:928px}
+p{max-width:74ch;margin:.35rem 0 1.2rem}
+summary::marker{color:#1551ae}
+details[open] summary{color:#1551ae}
+</style>
+<main>
+<h1 style="font-size:1.1rem">Two crates, one changed prediction</h1>
+<img src="@three-boards.png@" alt="516. A cannot reach goal 2. The model correctly said no. 11. A cannot reach goal 1. The model said yes. 409. B can reach goal 2. The model said no.">
+<p>Each replay shows the final routes side by side. Search cost counts every command the planner tried, including moves it discarded. The original limit was 1,000. I let both searches finish for this comparison.</p>
+<details>
+<summary>516 · Why the closer goal is impossible</summary>
+<p>The robot needs to stand above A to push it down. There is no floor above the top row. The model correctly said no. Changing that one answer increased the search from 160 to 3,937 attempts.</p>
+<img src="@board-516.gif@" alt="The model solution has 26 moves. Reversing the prediction gives a 42-move solution.">
+</details>
+<details>
+<summary>11 · Same route, 18 times the search work</summary>
+<p>The picture above shows a position the search considered. Once A reaches the left edge it cannot get around the wall above it. Correcting the model's answer cut the search from 4,363 attempts to 241. Both runs found the same 37 moves.</p>
+<img src="@board-11.gif@" alt="Identical 37-move routes with different search costs.">
+</details>
+<details>
+<summary>409 · When the wrong answer helped</summary>
+<p>In the position the search considered, B can reach goal 2. The model said no. This changed the order of the search. It found a solution in 661 attempts. The corrected answer took 2,209.</p>
+<img src="@board-409.gif@" alt="The model route has 46 moves. Correcting its answer gives a 68-move route.">
+</details>
+</main>
+</html>

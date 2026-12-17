@@ -1,0 +1,5 @@
+# Follow-up on the search policy
+
+After the first 5 fresh streams and 5 source streams, retain the source Policy.mine, capacity, promotion cadence, update rule and primitive fallback. Replace neural ranking and beam search with the same deterministic forward and reverse search over up to three calls used in compare.py. Use Policy in its random mode to disable network training, bypass its beam, and let each solver mine independently from its own successes. The two methods can recover different training programs. Rerun the guided arm without the diagnostic student fits. Also check aligned decisions using the guided solver's actual dictionary just before each task. That last measurement is a diagnostic only.
+
+Run the source streams and 5 more streams with seeds equal to model seed plus 180000. Use the same 116 tasks per stream and same training and scoring rules. Include all costs after loading the shared library through search, fallback, verification and online updates. No extra student fits. Fit and save before scoring. No selection by test scores. Results on these fresh streams still use the same generator and five neural libraries as the original study.

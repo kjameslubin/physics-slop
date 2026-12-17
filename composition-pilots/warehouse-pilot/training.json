@@ -1,0 +1,121 @@
+{
+  "tokens": [
+    "F",
+    "L",
+    "R",
+    "FF",
+    "FL",
+    "FR",
+    "FRFF",
+    "FLFF",
+    "LFF",
+    "RFF",
+    "FRFL",
+    "FRFRFF",
+    "RFL",
+    "FRF",
+    "FLF"
+  ],
+  "merges": [
+    {
+      "token": "FF",
+      "left": "F",
+      "right": "F",
+      "pair_count": 12679
+    },
+    {
+      "token": "FL",
+      "left": "F",
+      "right": "L",
+      "pair_count": 5525
+    },
+    {
+      "token": "FR",
+      "left": "F",
+      "right": "R",
+      "pair_count": 5463
+    },
+    {
+      "token": "FRFF",
+      "left": "FR",
+      "right": "FF",
+      "pair_count": 2163
+    },
+    {
+      "token": "FLFF",
+      "left": "FL",
+      "right": "FF",
+      "pair_count": 2123
+    },
+    {
+      "token": "LFF",
+      "left": "L",
+      "right": "FF",
+      "pair_count": 1561
+    },
+    {
+      "token": "RFF",
+      "left": "R",
+      "right": "FF",
+      "pair_count": 1209
+    },
+    {
+      "token": "FRFL",
+      "left": "FR",
+      "right": "FL",
+      "pair_count": 940
+    },
+    {
+      "token": "FRFRFF",
+      "left": "FR",
+      "right": "FRFF",
+      "pair_count": 897
+    },
+    {
+      "token": "RFL",
+      "left": "R",
+      "right": "FL",
+      "pair_count": 734
+    },
+    {
+      "token": "FRF",
+      "left": "FR",
+      "right": "F",
+      "pair_count": 583
+    },
+    {
+      "token": "FLF",
+      "left": "FL",
+      "right": "F",
+      "pair_count": 569
+    }
+  ],
+  "discovery_seconds": 0.07035,
+  "samples": 48184,
+  "fit": [
+    {
+      "seed": 17,
+      "parameters": 6098,
+      "steps": 4725,
+      "practice_action": 0.9706749128341358,
+      "practice_token": 0.9303295699817367,
+      "seconds": 0.6863
+    },
+    {
+      "seed": 29,
+      "parameters": 6098,
+      "steps": 4725,
+      "practice_action": 0.9712145110410094,
+      "practice_token": 0.9284824838120538,
+      "seconds": 0.6252
+    },
+    {
+      "seed": 43,
+      "parameters": 6098,
+      "steps": 4725,
+      "practice_action": 0.9715258176988212,
+      "practice_token": 0.9293126348995517,
+      "seconds": 0.6147
+    }
+  ]
+}

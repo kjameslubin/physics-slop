@@ -1,0 +1,155 @@
+{
+  "parent": {
+    "epochs": 600,
+    "updates": 600,
+    "params": 2264,
+    "examples": 153600,
+    "training_macs": 845414400,
+    "forward_macs": 2176,
+    "seconds": 0.05585
+  },
+  "shared0": {
+    "epochs": 120,
+    "updates": 1920,
+    "params": 14032,
+    "examples": 491520,
+    "training_macs": 18874368000,
+    "forward_macs": 13824,
+    "seconds": 0.34453
+  },
+  "shared1": {
+    "epochs": 120,
+    "updates": 1920,
+    "params": 14032,
+    "examples": 491520,
+    "training_macs": 18874368000,
+    "forward_macs": 13824,
+    "seconds": 0.34082
+  },
+  "shared2": {
+    "epochs": 120,
+    "updates": 1920,
+    "params": 14032,
+    "examples": 491520,
+    "training_macs": 18874368000,
+    "forward_macs": 13824,
+    "seconds": 0.35254
+  },
+  "joint_shared_96_120": {
+    "epochs": 120,
+    "updates": 5760,
+    "params": 14320,
+    "examples": 1474560,
+    "training_macs": 57472450560,
+    "forward_macs": 14112,
+    "seconds": 1.10672
+  },
+  "random0": {
+    "epochs": 120,
+    "updates": 1920,
+    "params": 14032,
+    "examples": 491520,
+    "training_macs": 18874368000,
+    "forward_macs": 13824,
+    "seconds": 0.34312
+  },
+  "random1": {
+    "epochs": 120,
+    "updates": 1920,
+    "params": 14032,
+    "examples": 491520,
+    "training_macs": 18874368000,
+    "forward_macs": 13824,
+    "seconds": 0.34648
+  },
+  "random2": {
+    "epochs": 120,
+    "updates": 1920,
+    "params": 14032,
+    "examples": 491520,
+    "training_macs": 18874368000,
+    "forward_macs": 13824,
+    "seconds": 0.34563
+  },
+  "sensor0": {
+    "epochs": 120,
+    "updates": 1920,
+    "params": 14032,
+    "examples": 491520,
+    "training_macs": 18874368000,
+    "forward_macs": 13824,
+    "seconds": 0.35227
+  },
+  "sensor1": {
+    "epochs": 120,
+    "updates": 1920,
+    "params": 14032,
+    "examples": 491520,
+    "training_macs": 18874368000,
+    "forward_macs": 13824,
+    "seconds": 0.36165
+  },
+  "sensor2": {
+    "epochs": 120,
+    "updates": 1920,
+    "params": 14032,
+    "examples": 491520,
+    "training_macs": 18874368000,
+    "forward_macs": 13824,
+    "seconds": 0.34339
+  },
+  "joint_sensor_96_120": {
+    "epochs": 120,
+    "updates": 5760,
+    "params": 14320,
+    "examples": 1474560,
+    "training_macs": 57472450560,
+    "forward_macs": 14112,
+    "seconds": 1.08853
+  },
+  "joint_sensor_180_40": {
+    "epochs": 40,
+    "updates": 1920,
+    "params": 41956,
+    "examples": 491520,
+    "training_macs": 58215628800,
+    "forward_macs": 41580,
+    "seconds": 0.60195
+  },
+  "joint_sensor_180_120": {
+    "epochs": 120,
+    "updates": 5760,
+    "params": 41956,
+    "examples": 1474560,
+    "training_macs": 174646886400,
+    "forward_macs": 41580,
+    "seconds": 1.7884
+  },
+  "bits0": {
+    "epochs": 120,
+    "updates": 1920,
+    "params": 14032,
+    "examples": 491520,
+    "training_macs": 18874368000,
+    "forward_macs": 13824,
+    "seconds": 0.34429
+  },
+  "bits1": {
+    "epochs": 120,
+    "updates": 1920,
+    "params": 14032,
+    "examples": 491520,
+    "training_macs": 18874368000,
+    "forward_macs": 13824,
+    "seconds": 0.33651
+  },
+  "bits2": {
+    "epochs": 120,
+    "updates": 1920,
+    "params": 14032,
+    "examples": 491520,
+    "training_macs": 18874368000,
+    "forward_macs": 13824,
+    "seconds": 0.34499
+  }
+}

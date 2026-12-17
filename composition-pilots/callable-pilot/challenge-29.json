@@ -1,0 +1,716 @@
+[
+ {
+  "E": {
+   "program": [
+    0,
+    3,
+    5
+   ],
+   "hits": 64,
+   "mse": 0.046551141887903214,
+   "pass_train": true,
+   "cost": {
+    "calls": 1284,
+    "student_calls": 0,
+    "decode": 104,
+    "candidates": 259,
+    "seconds": 0.0008628749928902835,
+    "train_macs": 0,
+    "macs": 17750016,
+    "decode_macs": 425984
+   },
+   "fallback": false
+  },
+  "raw": {
+   "program": [
+    0,
+    3,
+    5,
+    4,
+    1,
+    2,
+    4
+   ],
+   "hits": 64,
+   "mse": 0.06289824098348618,
+   "pass_train": true,
+   "cost": {
+    "calls": 1344500,
+    "student_calls": 0,
+    "decode": 168,
+    "candidates": 335923,
+    "seconds": 0.2963878750160802,
+    "train_macs": 0,
+    "macs": 18586368000,
+    "decode_macs": 688128
+   },
+   "fallback": false
+  },
+  "repeat": {
+   "program": [
+    0,
+    3,
+    5,
+    4,
+    1,
+    2,
+    4
+   ],
+   "hits": 64,
+   "mse": 0.06289824098348618,
+   "pass_train": true,
+   "cost": {
+    "calls": 40900,
+    "student_calls": 0,
+    "decode": 152,
+    "candidates": 3613,
+    "seconds": 0.01976300001842901,
+    "train_macs": 0,
+    "macs": 565401600,
+    "decode_macs": 622592
+   },
+   "fallback": false
+  },
+  "table": {
+   "program": [
+    0,
+    3,
+    5,
+    4,
+    1,
+    2,
+    4
+   ],
+   "hits": 64,
+   "mse": 0.06289824098348618,
+   "pass_train": true,
+   "cost": {
+    "calls": 6592,
+    "student_calls": 0,
+    "decode": 6212,
+    "candidates": 335923,
+    "seconds": 0.031042249989695847,
+    "train_macs": 0,
+    "macs": 91127808,
+    "decode_macs": 25444352
+   },
+   "fallback": false
+  },
+  "nested": {
+   "program": [
+    6,
+    4,
+    7
+   ],
+   "hits": 64,
+   "mse": 0.06289824098348618,
+   "pass_train": true,
+   "cost": {
+    "calls": 4084,
+    "student_calls": 0,
+    "decode": 104,
+    "candidates": 585,
+    "seconds": 0.0021050419891253114,
+    "train_macs": 0,
+    "macs": 56457216,
+    "decode_macs": 425984
+   },
+   "fallback": false
+  }
+ },
+ {
+  "E": {
+   "program": [
+    0,
+    4,
+    3
+   ],
+   "hits": 64,
+   "mse": 0.060680076479911804,
+   "pass_train": true,
+   "cost": {
+    "calls": 1284,
+    "student_calls": 0,
+    "decode": 104,
+    "candidates": 259,
+    "seconds": 0.0007734580140095204,
+    "train_macs": 0,
+    "macs": 17750016,
+    "decode_macs": 425984
+   },
+   "fallback": false
+  },
+  "raw": {
+   "program": [
+    0,
+    4,
+    2,
+    3,
+    1,
+    5,
+    2
+   ],
+   "hits": 64,
+   "mse": 0.07398395985364914,
+   "pass_train": true,
+   "cost": {
+    "calls": 1345452,
+    "student_calls": 0,
+    "decode": 304,
+    "candidates": 335923,
+    "seconds": 0.29951770798652433,
+    "train_macs": 0,
+    "macs": 18599528448,
+    "decode_macs": 1245184
+   },
+   "fallback": false
+  },
+  "repeat": {
+   "program": [
+    0,
+    4,
+    3,
+    2,
+    1,
+    5,
+    2
+   ],
+   "hits": 64,
+   "mse": 0.0763900876045227,
+   "pass_train": true,
+   "cost": {
+    "calls": 40900,
+    "student_calls": 0,
+    "decode": 152,
+    "candidates": 3613,
+    "seconds": 0.02403975001652725,
+    "train_macs": 0,
+    "macs": 565401600,
+    "decode_macs": 622592
+   },
+   "fallback": false
+  },
+  "table": {
+   "program": [
+    0,
+    4,
+    3,
+    2,
+    1,
+    5,
+    2
+   ],
+   "hits": 64,
+   "mse": 0.0763900876045227,
+   "pass_train": true,
+   "cost": {
+    "calls": 6592,
+    "student_calls": 0,
+    "decode": 6212,
+    "candidates": 335923,
+    "seconds": 0.03090608402271755,
+    "train_macs": 0,
+    "macs": 91127808,
+    "decode_macs": 25444352
+   },
+   "fallback": false
+  },
+  "nested": {
+   "program": [
+    6,
+    2,
+    7
+   ],
+   "hits": 64,
+   "mse": 0.0763900876045227,
+   "pass_train": true,
+   "cost": {
+    "calls": 4060,
+    "student_calls": 0,
+    "decode": 104,
+    "candidates": 585,
+    "seconds": 0.0019004580099135637,
+    "train_macs": 0,
+    "macs": 56125440,
+    "decode_macs": 425984
+   },
+   "fallback": false
+  }
+ },
+ {
+  "E": {
+   "program": [
+    2,
+    1,
+    5
+   ],
+   "hits": 64,
+   "mse": 0.04036225005984306,
+   "pass_train": true,
+   "cost": {
+    "calls": 1284,
+    "student_calls": 0,
+    "decode": 104,
+    "candidates": 259,
+    "seconds": 0.0007569580047857016,
+    "train_macs": 0,
+    "macs": 17750016,
+    "decode_macs": 425984
+   },
+   "fallback": false
+  },
+  "raw": {
+   "program": [
+    2,
+    1,
+    5,
+    3,
+    2,
+    0,
+    4
+   ],
+   "hits": 64,
+   "mse": 0.05582227557897568,
+   "pass_train": true,
+   "cost": {
+    "calls": 1344976,
+    "student_calls": 0,
+    "decode": 236,
+    "candidates": 335923,
+    "seconds": 0.2989857080101501,
+    "train_macs": 0,
+    "macs": 18592948224,
+    "decode_macs": 966656
+   },
+   "fallback": false
+  },
+  "repeat": {
+   "program": [
+    2,
+    1,
+    5,
+    2,
+    3,
+    0,
+    4
+   ],
+   "hits": 64,
+   "mse": 0.061608582735061646,
+   "pass_train": true,
+   "cost": {
+    "calls": 40900,
+    "student_calls": 0,
+    "decode": 152,
+    "candidates": 3613,
+    "seconds": 0.020905250014038756,
+    "train_macs": 0,
+    "macs": 565401600,
+    "decode_macs": 622592
+   },
+   "fallback": false
+  },
+  "table": {
+   "program": [
+    2,
+    1,
+    5,
+    3,
+    2,
+    0,
+    4
+   ],
+   "hits": 64,
+   "mse": 0.05582227557897568,
+   "pass_train": true,
+   "cost": {
+    "calls": 6592,
+    "student_calls": 0,
+    "decode": 6212,
+    "candidates": 335923,
+    "seconds": 0.030347708001499996,
+    "train_macs": 0,
+    "macs": 91127808,
+    "decode_macs": 25444352
+   },
+   "fallback": false
+  },
+  "nested": {
+   "program": [
+    6,
+    2,
+    7
+   ],
+   "hits": 64,
+   "mse": 0.061608582735061646,
+   "pass_train": true,
+   "cost": {
+    "calls": 4028,
+    "student_calls": 0,
+    "decode": 104,
+    "candidates": 585,
+    "seconds": 0.00208304199622944,
+    "train_macs": 0,
+    "macs": 55683072,
+    "decode_macs": 425984
+   },
+   "fallback": false
+  }
+ },
+ {
+  "E": {
+   "program": [
+    2,
+    5,
+    1
+   ],
+   "hits": 64,
+   "mse": 0.037716351449489594,
+   "pass_train": true,
+   "cost": {
+    "calls": 1284,
+    "student_calls": 0,
+    "decode": 104,
+    "candidates": 259,
+    "seconds": 0.000788334000390023,
+    "train_macs": 0,
+    "macs": 17750016,
+    "decode_macs": 425984
+   },
+   "fallback": false
+  },
+  "raw": {
+   "program": [
+    2,
+    5,
+    1,
+    4,
+    3,
+    4,
+    0
+   ],
+   "hits": 64,
+   "mse": 0.055040087550878525,
+   "pass_train": true,
+   "cost": {
+    "calls": 1345204,
+    "student_calls": 0,
+    "decode": 296,
+    "candidates": 335923,
+    "seconds": 0.3081940420088358,
+    "train_macs": 0,
+    "macs": 18596100096,
+    "decode_macs": 1212416
+   },
+   "fallback": false
+  },
+  "repeat": {
+   "program": [
+    2,
+    5,
+    1,
+    4,
+    3,
+    4,
+    0
+   ],
+   "hits": 64,
+   "mse": 0.055040087550878525,
+   "pass_train": true,
+   "cost": {
+    "calls": 40900,
+    "student_calls": 0,
+    "decode": 152,
+    "candidates": 3613,
+    "seconds": 0.02091558399843052,
+    "train_macs": 0,
+    "macs": 565401600,
+    "decode_macs": 622592
+   },
+   "fallback": false
+  },
+  "table": {
+   "program": [
+    2,
+    5,
+    1,
+    4,
+    3,
+    4,
+    0
+   ],
+   "hits": 64,
+   "mse": 0.055040087550878525,
+   "pass_train": true,
+   "cost": {
+    "calls": 7296,
+    "student_calls": 0,
+    "decode": 6340,
+    "candidates": 335923,
+    "seconds": 0.03153999999631196,
+    "train_macs": 0,
+    "macs": 100859904,
+    "decode_macs": 25968640
+   },
+   "fallback": false
+  },
+  "nested": {
+   "program": [
+    6,
+    4,
+    7
+   ],
+   "hits": 64,
+   "mse": 0.055040087550878525,
+   "pass_train": true,
+   "cost": {
+    "calls": 4076,
+    "student_calls": 0,
+    "decode": 104,
+    "candidates": 585,
+    "seconds": 0.0021328339935280383,
+    "train_macs": 0,
+    "macs": 56346624,
+    "decode_macs": 425984
+   },
+   "fallback": false
+  }
+ },
+ {
+  "E": {
+   "program": [
+    5,
+    0,
+    2
+   ],
+   "hits": 64,
+   "mse": 0.06555646657943726,
+   "pass_train": true,
+   "cost": {
+    "calls": 1284,
+    "student_calls": 0,
+    "decode": 104,
+    "candidates": 259,
+    "seconds": 0.0007925410172902048,
+    "train_macs": 0,
+    "macs": 17750016,
+    "decode_macs": 425984
+   },
+   "fallback": false
+  },
+  "raw": {
+   "program": [
+    5,
+    0,
+    2,
+    1,
+    4,
+    1,
+    3
+   ],
+   "hits": 64,
+   "mse": 0.0866711288690567,
+   "pass_train": true,
+   "cost": {
+    "calls": 1344500,
+    "student_calls": 0,
+    "decode": 168,
+    "candidates": 335923,
+    "seconds": 0.29609337498550303,
+    "train_macs": 0,
+    "macs": 18586368000,
+    "decode_macs": 688128
+   },
+   "fallback": false
+  },
+  "repeat": {
+   "program": [
+    5,
+    0,
+    2,
+    1,
+    4,
+    1,
+    3
+   ],
+   "hits": 64,
+   "mse": 0.0866711288690567,
+   "pass_train": true,
+   "cost": {
+    "calls": 40900,
+    "student_calls": 0,
+    "decode": 152,
+    "candidates": 3613,
+    "seconds": 0.021018041006755084,
+    "train_macs": 0,
+    "macs": 565401600,
+    "decode_macs": 622592
+   },
+   "fallback": false
+  },
+  "table": {
+   "program": [
+    5,
+    0,
+    2,
+    1,
+    4,
+    1,
+    3
+   ],
+   "hits": 64,
+   "mse": 0.0866711288690567,
+   "pass_train": true,
+   "cost": {
+    "calls": 6592,
+    "student_calls": 0,
+    "decode": 6212,
+    "candidates": 335923,
+    "seconds": 0.03066449999460019,
+    "train_macs": 0,
+    "macs": 91127808,
+    "decode_macs": 25444352
+   },
+   "fallback": false
+  },
+  "nested": {
+   "program": [
+    6,
+    1,
+    7
+   ],
+   "hits": 64,
+   "mse": 0.0866711288690567,
+   "pass_train": true,
+   "cost": {
+    "calls": 4044,
+    "student_calls": 0,
+    "decode": 104,
+    "candidates": 585,
+    "seconds": 0.0020498749800026417,
+    "train_macs": 0,
+    "macs": 55904256,
+    "decode_macs": 425984
+   },
+   "fallback": false
+  }
+ },
+ {
+  "E": {
+   "program": [
+    5,
+    3,
+    0
+   ],
+   "hits": 64,
+   "mse": 0.03682015836238861,
+   "pass_train": true,
+   "cost": {
+    "calls": 1284,
+    "student_calls": 0,
+    "decode": 104,
+    "candidates": 259,
+    "seconds": 0.0007907910039648414,
+    "train_macs": 0,
+    "macs": 17750016,
+    "decode_macs": 425984
+   },
+   "fallback": false
+  },
+  "raw": {
+   "program": [
+    5,
+    3,
+    0,
+    2,
+    4,
+    2,
+    1
+   ],
+   "hits": 64,
+   "mse": 0.049242839217185974,
+   "pass_train": true,
+   "cost": {
+    "calls": 1346804,
+    "student_calls": 0,
+    "decode": 616,
+    "candidates": 335923,
+    "seconds": 0.31294266699114814,
+    "train_macs": 0,
+    "macs": 18618218496,
+    "decode_macs": 2523136
+   },
+   "fallback": false
+  },
+  "repeat": {
+   "program": [
+    5,
+    3,
+    0,
+    2,
+    4,
+    2,
+    1
+   ],
+   "hits": 64,
+   "mse": 0.049242839217185974,
+   "pass_train": true,
+   "cost": {
+    "calls": 40900,
+    "student_calls": 0,
+    "decode": 152,
+    "candidates": 3613,
+    "seconds": 0.020563124999171123,
+    "train_macs": 0,
+    "macs": 565401600,
+    "decode_macs": 622592
+   },
+   "fallback": false
+  },
+  "table": {
+   "program": [
+    5,
+    3,
+    0,
+    2,
+    4,
+    2,
+    1
+   ],
+   "hits": 64,
+   "mse": 0.049242839217185974,
+   "pass_train": true,
+   "cost": {
+    "calls": 9152,
+    "student_calls": 0,
+    "decode": 6724,
+    "candidates": 335923,
+    "seconds": 0.031745915999636054,
+    "train_macs": 0,
+    "macs": 126517248,
+    "decode_macs": 27541504
+   },
+   "fallback": false
+  },
+  "nested": {
+   "program": [
+    6,
+    2,
+    7
+   ],
+   "hits": 64,
+   "mse": 0.049242839217185974,
+   "pass_train": true,
+   "cost": {
+    "calls": 4060,
+    "student_calls": 0,
+    "decode": 104,
+    "candidates": 585,
+    "seconds": 0.0020970839832443744,
+    "train_macs": 0,
+    "macs": 56125440,
+    "decode_macs": 425984
+   },
+   "fallback": false
+  }
+ }
+]

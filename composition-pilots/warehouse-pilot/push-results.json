@@ -1,0 +1,123 @@
+{
+  "stats": {
+    "fixed": {
+      "solved": [
+        431,
+        431,
+        431
+      ],
+      "solve_pct": 71.833,
+      "mean_search_calls": 475.31,
+      "mean_prep_units": 0.0,
+      "mean_ms": 0.20804491666666666,
+      "mean_solution_length": 29.041763341067284
+    },
+    "corners": {
+      "solved": [
+        491,
+        491,
+        491
+      ],
+      "solve_pct": 81.833,
+      "mean_search_calls": 409.54,
+      "mean_prep_units": 32.0,
+      "mean_ms": 0.18473327222222224,
+      "mean_solution_length": 30.260692464358453
+    },
+    "exact": {
+      "solved": [
+        507,
+        507,
+        507
+      ],
+      "solve_pct": 84.5,
+      "mean_search_calls": 393.85,
+      "mean_prep_units": 131.44,
+      "mean_ms": 0.18689525555555556,
+      "mean_solution_length": 30.595660749506905
+    },
+    "learned": {
+      "solved": [
+        507,
+        506,
+        506
+      ],
+      "solve_pct": 84.389,
+      "mean_search_calls": 394.9266666666667,
+      "mean_prep_units": 64.0,
+      "mean_ms": 0.22821830555555556,
+      "mean_solution_length": 30.593153390388412,
+      "missed_unreachable": 121,
+      "false_alarm": 76,
+      "one_crate_accuracy": 0.9982899305555556
+    }
+  },
+  "learned_vs": {
+    "fixed": {
+      "wins": [
+        76,
+        75,
+        75
+      ],
+      "losses": [
+        0,
+        0,
+        0
+      ],
+      "ties": [
+        524,
+        525,
+        525
+      ],
+      "pp": 12.556,
+      "interval_pp": [
+        10.0,
+        15.222
+      ]
+    },
+    "corners": {
+      "wins": [
+        16,
+        15,
+        15
+      ],
+      "losses": [
+        0,
+        0,
+        0
+      ],
+      "ties": [
+        584,
+        585,
+        585
+      ],
+      "pp": 2.556,
+      "interval_pp": [
+        1.389,
+        3.889
+      ]
+    },
+    "exact": {
+      "wins": [
+        1,
+        0,
+        0
+      ],
+      "losses": [
+        1,
+        1,
+        1
+      ],
+      "ties": [
+        598,
+        599,
+        599
+      ],
+      "pp": -0.111,
+      "interval_pp": [
+        -0.5,
+        0.167
+      ]
+    }
+  }
+}

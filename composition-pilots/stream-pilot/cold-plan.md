@@ -1,0 +1,3 @@
+# Diagnostic for an actual within-level cost curve
+
+Remove the entire easier curriculum. Start with an empty library and repeat only the same 48 deep tasks from the fresh streams in the same order. Do not change search settings. Charge for all updates and misses. Contrast the first and final 12 tasks, each against the identical primitive-only tasks in the fresh comparison. Also compare all 48 cold versus all 48 after the shorter tasks. Report task success and mean transitions as the primary measures. Each seed contributes one stream. This reuses tasks from the follow-up. It is a curriculum ablation, not new independent data.

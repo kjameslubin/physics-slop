@@ -1,0 +1,319 @@
+{
+  "four_bit": {
+    "early_pct": 62.26463317871094,
+    "late_pct": 62.19978332519531,
+    "changed_pct": 23.142581515842014
+  },
+  "128_units": {
+    "pruned": 0.6182365417480469,
+    "same_data": 0.6252848307291666,
+    "same_macs": 0.63104248046875
+  },
+  "warehouse": {
+    "fixed": 0.7183333333333334,
+    "corners": 0.8183333333333334,
+    "learned": 0.8438888888888889,
+    "exact": 0.845
+  },
+  "photos": {
+    "usual_question": {
+      "boards": 256,
+      "keys": 255,
+      "both": 179
+    },
+    "new_question": {
+      "boards": 256,
+      "keys": 255,
+      "both": 0
+    }
+  },
+  "adding": {
+    "append": {
+      "old": 12000,
+      "mixed": 11807,
+      "update_macs": 3145728000
+    },
+    "replay": {
+      "old": 11953,
+      "mixed": 11920,
+      "update_macs": 19464192000
+    },
+    "rebuild": {
+      "old": 11961,
+      "mixed": 11983,
+      "update_macs": 46714060800
+    }
+  },
+  "step12": {
+    "shared": 11746,
+    "independent": 38,
+    "map64": 11303,
+    "sensor": 12000,
+    "joint_sensor_180_120": 12000
+  },
+  "calls": {
+    "primary": {
+      "E_raw_64": 20456,
+      "E_flat_64": 106,
+      "E_student_64": 20380,
+      "F_raw_64": 20351,
+      "F_flat_64": 81,
+      "F_repeat_first_64": 20351,
+      "F_repeat_64": 20351,
+      "F_nested_first_64": 20351,
+      "F_nested_64": 20351,
+      "F_student_first_64": 20196,
+      "F_student_search_64": 20196,
+      "F_substitute_64": 20196
+    },
+    "changed": 381,
+    "challenge": {
+      "E": 122825,
+      "raw": 122311,
+      "repeat": 122297,
+      "table": 122307,
+      "nested": 122297
+    },
+    "direct_F": 2208
+  },
+  "students": {
+    "fits": 40,
+    "passed": 0,
+    "hits": 9,
+    "n": 81920
+  },
+  "stream": {
+    "meet": {
+      "n": 580,
+      "hits": 575264,
+      "passed": 563,
+      "steps": 233518112
+    },
+    "guided": {
+      "n": 580,
+      "hits": 576317,
+      "passed": 564,
+      "steps": 210720348
+    },
+    "fixed": {
+      "n": 580,
+      "hits": 575278,
+      "passed": 563,
+      "steps": 247259916
+    },
+    "random": {
+      "n": 580,
+      "hits": 577339,
+      "passed": 565,
+      "steps": 226630624
+    },
+    "plain": {
+      "n": 580,
+      "hits": 577380,
+      "passed": 565,
+      "steps": 235520224
+    },
+    "mined": {
+      "n": 580,
+      "hits": 584496,
+      "passed": 572,
+      "steps": 56789856
+    },
+    "recent": {
+      "n": 580,
+      "hits": 577380,
+      "passed": 565,
+      "steps": 273299056
+    },
+    "cold": {
+      "n": 240,
+      "hits": 236934,
+      "passed": 232,
+      "steps": 54651272
+    }
+  },
+  "original": [
+    {
+      "seed": 17,
+      "base": {
+        "passed": 114,
+        "steps": 45976672,
+        "seconds": 2.071727664093487
+      },
+      "guided": {
+        "passed": 114,
+        "steps": 35619168,
+        "seconds": 1.9475754103332292
+      },
+      "join": {
+        "passed": 114,
+        "steps": 8125700,
+        "seconds": 0.47964725087513216
+      }
+    },
+    {
+      "seed": 29,
+      "base": {
+        "passed": 112,
+        "steps": 47700576,
+        "seconds": 2.192284203018062
+      },
+      "guided": {
+        "passed": 113,
+        "steps": 54724036,
+        "seconds": 2.7972416200791486
+      },
+      "join": {
+        "passed": 113,
+        "steps": 36663284,
+        "seconds": 1.7902280858834274
+      }
+    },
+    {
+      "seed": 43,
+      "base": {
+        "passed": 111,
+        "steps": 46332064,
+        "seconds": 2.103334424085915
+      },
+      "guided": {
+        "passed": 111,
+        "steps": 42861368,
+        "seconds": 2.262017244909657
+      },
+      "join": {
+        "passed": 111,
+        "steps": 23387080,
+        "seconds": 1.1823965848307125
+      }
+    },
+    {
+      "seed": 61,
+      "base": {
+        "passed": 114,
+        "steps": 46737824,
+        "seconds": 2.1486141289933585
+      },
+      "guided": {
+        "passed": 114,
+        "steps": 32748296,
+        "seconds": 1.7903530808689538
+      },
+      "join": {
+        "passed": 116,
+        "steps": 8879540,
+        "seconds": 0.515829919866519
+      }
+    },
+    {
+      "seed": 83,
+      "base": {
+        "passed": 112,
+        "steps": 46770976,
+        "seconds": 2.1466785428929143
+      },
+      "guided": {
+        "passed": 112,
+        "steps": 44767480,
+        "seconds": 2.3426942561054602
+      },
+      "join": {
+        "passed": 112,
+        "steps": 25535288,
+        "seconds": 1.2780179621186107
+      }
+    }
+  ],
+  "replica": [
+    {
+      "seed": 17,
+      "base": {
+        "passed": 114,
+        "steps": 45978912,
+        "seconds": 2.0957394160795957
+      },
+      "guided": {
+        "passed": 114,
+        "steps": 33546264,
+        "seconds": 1.8247271619911771
+      },
+      "join": {
+        "passed": 114,
+        "steps": 8158780,
+        "seconds": 0.48293712217127904
+      }
+    },
+    {
+      "seed": 29,
+      "base": {
+        "passed": 114,
+        "steps": 45974304,
+        "seconds": 2.1012250049971044
+      },
+      "guided": {
+        "passed": 114,
+        "steps": 45455136,
+        "seconds": 2.3745688298658933
+      },
+      "join": {
+        "passed": 114,
+        "steps": 21586776,
+        "seconds": 1.1024989160941914
+      }
+    },
+    {
+      "seed": 43,
+      "base": {
+        "passed": 114,
+        "steps": 47623552,
+        "seconds": 2.153481670131441
+      },
+      "guided": {
+        "passed": 115,
+        "steps": 40546832,
+        "seconds": 2.1428082160127815
+      },
+      "join": {
+        "passed": 115,
+        "steps": 10597376,
+        "seconds": 0.5834933788573835
+      }
+    },
+    {
+      "seed": 61,
+      "base": {
+        "passed": 116,
+        "steps": 46709792,
+        "seconds": 2.12428604188608
+      },
+      "guided": {
+        "passed": 116,
+        "steps": 41228396,
+        "seconds": 2.177332080085762
+      },
+      "join": {
+        "passed": 116,
+        "steps": 8854912,
+        "seconds": 0.512694743956672
+      }
+    },
+    {
+      "seed": 83,
+      "base": {
+        "passed": 112,
+        "steps": 47587168,
+        "seconds": 2.153548829141073
+      },
+      "guided": {
+        "passed": 112,
+        "steps": 44833684,
+        "seconds": 2.332977168087382
+      },
+      "join": {
+        "passed": 113,
+        "steps": 27066252,
+        "seconds": 1.3228845450212248
+      }
+    }
+  ]
+}

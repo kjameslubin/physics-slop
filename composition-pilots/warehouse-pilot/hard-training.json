@@ -1,0 +1,162 @@
+{
+  "used": 9097869,
+  "attempts": 773,
+  "accepted": 177,
+  "seconds": 1.8595,
+  "discovery_seconds": 0.007380458002444357,
+  "fit": [
+    {
+      "source": "hard",
+      "seconds": 0.6598,
+      "seed": 17,
+      "parameters": 6098,
+      "steps": 4725,
+      "practice_action": 0.9922996878251821,
+      "practice_token": 0.9084287200832466
+    },
+    {
+      "source": "hard",
+      "seconds": 0.631,
+      "seed": 29,
+      "parameters": 6098,
+      "steps": 4725,
+      "practice_action": 0.9927159209157128,
+      "practice_token": 0.9125910509885536
+    },
+    {
+      "source": "hard",
+      "seconds": 0.6182,
+      "seed": 43,
+      "parameters": 6098,
+      "steps": 4725,
+      "practice_action": 0.9922996878251821,
+      "practice_token": 0.9036420395421436
+    },
+    {
+      "source": "short",
+      "seconds": 0.0676,
+      "seed": 17,
+      "parameters": 6098,
+      "steps": 475,
+      "practice_action": 0.9219562955254943,
+      "practice_token": 0.7123829344432883
+    },
+    {
+      "source": "short",
+      "seconds": 0.063,
+      "seed": 29,
+      "parameters": 6098,
+      "steps": 475,
+      "practice_action": 0.9286160249739854,
+      "practice_token": 0.7265348595213319
+    },
+    {
+      "source": "short",
+      "seconds": 0.0614,
+      "seed": 43,
+      "parameters": 6098,
+      "steps": 475,
+      "practice_action": 0.926534859521332,
+      "practice_token": 0.7198751300728408
+    }
+  ],
+  "tokens": [
+    "F",
+    "L",
+    "R",
+    "FF",
+    "FL",
+    "FR",
+    "FFL",
+    "FFR",
+    "FLFL",
+    "FRFR",
+    "FFFL",
+    "FFFR",
+    "FFLFL",
+    "FFLFRFR",
+    "FFRFFR"
+  ],
+  "merges": [
+    {
+      "token": "FF",
+      "left": "F",
+      "right": "F",
+      "pair_count": 1245
+    },
+    {
+      "token": "FL",
+      "left": "F",
+      "right": "L",
+      "pair_count": 562
+    },
+    {
+      "token": "FR",
+      "left": "F",
+      "right": "R",
+      "pair_count": 500
+    },
+    {
+      "token": "FFL",
+      "left": "FF",
+      "right": "L",
+      "pair_count": 273
+    },
+    {
+      "token": "FFR",
+      "left": "FF",
+      "right": "R",
+      "pair_count": 251
+    },
+    {
+      "token": "FLFL",
+      "left": "FL",
+      "right": "FL",
+      "pair_count": 153
+    },
+    {
+      "token": "FRFR",
+      "left": "FR",
+      "right": "FR",
+      "pair_count": 144
+    },
+    {
+      "token": "FFFL",
+      "left": "FF",
+      "right": "FL",
+      "pair_count": 98
+    },
+    {
+      "token": "FFFR",
+      "left": "FF",
+      "right": "FR",
+      "pair_count": 72
+    },
+    {
+      "token": "FFLFL",
+      "left": "FFL",
+      "right": "FL",
+      "pair_count": 52
+    },
+    {
+      "token": "FFLFRFR",
+      "left": "FFL",
+      "right": "FRFR",
+      "pair_count": 51
+    },
+    {
+      "token": "FFRFFR",
+      "left": "FFR",
+      "right": "FFR",
+      "pair_count": 47
+    }
+  ],
+  "samples": 4805,
+  "test": {
+    "split": "transfer-test",
+    "puzzles": 600,
+    "generated": 2785,
+    "solver_calls": 34539255,
+    "seconds": 7.287
+  }
+}

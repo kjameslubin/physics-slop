@@ -1,0 +1,8302 @@
+[
+  {
+    "id": 0,
+    "source": [
+      336,
+      403,
+      784,
+      266
+    ],
+    "pair": [
+      0,
+      1
+    ],
+    "aliases": [
+      "George",
+      "David",
+      "Lucy",
+      "Steve"
+    ],
+    "gallery": [
+      266,
+      403,
+      784,
+      336
+    ],
+    "correct": [
+      3,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "Today George gave the book to David. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today George gave the book to David. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From George, the package went to David. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From George, the package went to David. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        1,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        1,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "source": [
+      25,
+      277,
+      619,
+      696
+    ],
+    "pair": [
+      3,
+      0
+    ],
+    "aliases": [
+      "Ivy",
+      "Chris",
+      "Pat",
+      "Alan"
+    ],
+    "gallery": [
+      619,
+      25,
+      277,
+      696
+    ],
+    "correct": [
+      3,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "Today Alan received the map from Ivy. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Alan received the map from Ivy. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Alan, the package came from Ivy. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Alan, the package came from Ivy. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "swapped": [
+        1,
+        3,
+        3,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "swapped": [
+        1,
+        3,
+        3,
+        1
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "source": [
+      7684,
+      7229,
+      7637,
+      7421
+    ],
+    "pair": [
+      0,
+      1
+    ],
+    "aliases": [
+      "Jim",
+      "Ivy",
+      "Joy",
+      "Gary"
+    ],
+    "gallery": [
+      7421,
+      7637,
+      7684,
+      7229
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The gift was sent by Jim to Ivy. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The gift was sent by Jim to Ivy. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Jim handed it over, Ivy had the parcel. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Jim handed it over, Ivy had the parcel. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "source": [
+      5673,
+      6325,
+      6360,
+      5720
+    ],
+    "pair": [
+      2,
+      1
+    ],
+    "aliases": [
+      "Sara",
+      "Harry",
+      "Steve",
+      "Jeff"
+    ],
+    "gallery": [
+      5673,
+      6360,
+      5720,
+      6325
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The book was sent to Steve by Harry. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The book was sent to Steve by Harry. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Steve took it, Harry no longer had the envelope. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Steve took it, Harry no longer had the envelope. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "source": [
+      6531,
+      7063,
+      6465,
+      6977
+    ],
+    "pair": [
+      3,
+      1
+    ],
+    "aliases": [
+      "Joy",
+      "Alex",
+      "George",
+      "Chris"
+    ],
+    "gallery": [
+      6531,
+      6977,
+      7063,
+      6465
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Chris passed the ball to Alex. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Chris passed the ball to Alex. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Chris who delivered the package to Alex. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Chris who delivered the package to Alex. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "source": [
+      1096,
+      1421,
+      852,
+      1209
+    ],
+    "pair": [
+      1,
+      0
+    ],
+    "aliases": [
+      "Joy",
+      "Sara",
+      "Frank",
+      "Steve"
+    ],
+    "gallery": [
+      1096,
+      1209,
+      852,
+      1421
+    ],
+    "correct": [
+      3,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "Today Sara got the bag from Joy. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Sara got the bag from Joy. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Sara who accepted the package from Joy. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Sara who accepted the package from Joy. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "source": [
+      625,
+      70,
+      174,
+      269
+    ],
+    "pair": [
+      2,
+      1
+    ],
+    "aliases": [
+      "Frank",
+      "Steve",
+      "Lucy",
+      "Jeff"
+    ],
+    "gallery": [
+      70,
+      174,
+      269,
+      625
+    ],
+    "correct": [
+      1,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "The sender was Lucy and the receiver was Steve. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The sender was Lucy and the receiver was Steve. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From Lucy, the envelope went to Steve. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From Lucy, the envelope went to Steve. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        0
+      ],
+      "output": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        0
+      ],
+      "output": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "source": [
+      7263,
+      7943,
+      7691,
+      7473
+    ],
+    "pair": [
+      1,
+      0
+    ],
+    "aliases": [
+      "Frank",
+      "David",
+      "Tim",
+      "Jeff"
+    ],
+    "gallery": [
+      7943,
+      7691,
+      7473,
+      7263
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The receiver was David and the sender was Frank. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The receiver was David and the sender was Frank. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To David, the parcel came from Frank. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To David, the parcel came from Frank. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "swapped": [
+        0,
+        3,
+        0,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "swapped": [
+        0,
+        3,
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "source": [
+      1624,
+      2027,
+      1822,
+      2223
+    ],
+    "pair": [
+      2,
+      0
+    ],
+    "aliases": [
+      "Pat",
+      "Frank",
+      "Kate",
+      "Alan"
+    ],
+    "gallery": [
+      1822,
+      2027,
+      1624,
+      2223
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Kate gave the book to Pat. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Kate gave the book to Pat. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Kate handed it over, Pat had the envelope. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Kate handed it over, Pat had the envelope. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "source": [
+      7906,
+      7214,
+      7536,
+      7439
+    ],
+    "pair": [
+      3,
+      0
+    ],
+    "aliases": [
+      "Steve",
+      "Joy",
+      "Ray",
+      "Sara"
+    ],
+    "gallery": [
+      7439,
+      7214,
+      7536,
+      7906
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "Today Sara received the ticket from Steve. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Sara received the ticket from Steve. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Sara took it, Steve no longer had the envelope. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Sara took it, Steve no longer had the envelope. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "source": [
+      4738,
+      4418,
+      4503,
+      4598
+    ],
+    "pair": [
+      1,
+      2
+    ],
+    "aliases": [
+      "Alan",
+      "Ivy",
+      "Gary",
+      "George"
+    ],
+    "gallery": [
+      4598,
+      4418,
+      4738,
+      4503
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The book was sent by Ivy to Gary. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The book was sent by Ivy to Gary. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Ivy who delivered the parcel to Gary. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Ivy who delivered the parcel to Gary. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        1,
+        3,
+        1,
+        3
+      ],
+      "swapped": [
+        3,
+        1,
+        3,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        3,
+        1,
+        3,
+        1
+      ],
+      "swapped": [
+        1,
+        3,
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "source": [
+      7628,
+      7310,
+      7627,
+      7617
+    ],
+    "pair": [
+      1,
+      3
+    ],
+    "aliases": [
+      "Jim",
+      "Carl",
+      "Harry",
+      "George"
+    ],
+    "gallery": [
+      7310,
+      7627,
+      7617,
+      7628
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "The ball was sent to Carl by George. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The ball was sent to Carl by George. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Carl who accepted the notebook from George. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Carl who accepted the notebook from George. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "source": [
+      764,
+      524,
+      761,
+      103
+    ],
+    "pair": [
+      2,
+      0
+    ],
+    "aliases": [
+      "Lucy",
+      "Lee",
+      "Ray",
+      "June"
+    ],
+    "gallery": [
+      524,
+      764,
+      761,
+      103
+    ],
+    "correct": [
+      2,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "Today Ray passed the map to Lucy. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Ray passed the map to Lucy. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From Ray, the parcel went to Lucy. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From Ray, the parcel went to Lucy. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "source": [
+      4861,
+      4998,
+      4914,
+      5345
+    ],
+    "pair": [
+      1,
+      0
+    ],
+    "aliases": [
+      "Gary",
+      "Chris",
+      "Steve",
+      "Carl"
+    ],
+    "gallery": [
+      4914,
+      4861,
+      5345,
+      4998
+    ],
+    "correct": [
+      3,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "Today Chris got the key from Gary. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Chris got the key from Gary. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Chris, the package came from Gary. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Chris, the package came from Gary. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        1
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "source": [
+      7185,
+      6852,
+      6624,
+      6864
+    ],
+    "pair": [
+      0,
+      1
+    ],
+    "aliases": [
+      "Ray",
+      "June",
+      "Alex",
+      "Jeff"
+    ],
+    "gallery": [
+      7185,
+      6864,
+      6852,
+      6624
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "The sender was Ray and the receiver was June. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The sender was Ray and the receiver was June. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Ray handed it over, June had the package. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Ray handed it over, June had the package. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "swapped": [
+        2,
+        0,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "swapped": [
+        2,
+        0,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "source": [
+      2837,
+      2421,
+      2642,
+      2993
+    ],
+    "pair": [
+      2,
+      3
+    ],
+    "aliases": [
+      "Alan",
+      "Ray",
+      "Matt",
+      "Lucy"
+    ],
+    "gallery": [
+      2837,
+      2993,
+      2642,
+      2421
+    ],
+    "correct": [
+      2,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "The receiver was Matt and the sender was Lucy. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The receiver was Matt and the sender was Lucy. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Matt took it, Lucy no longer had the envelope. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Matt took it, Lucy no longer had the envelope. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "source": [
+      3181,
+      2513,
+      2929,
+      2977
+    ],
+    "pair": [
+      1,
+      2
+    ],
+    "aliases": [
+      "Harry",
+      "Ivy",
+      "George",
+      "Carl"
+    ],
+    "gallery": [
+      2513,
+      3181,
+      2977,
+      2929
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "Today Ivy gave the bag to George. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Ivy gave the bag to George. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Ivy who delivered the package to George. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Ivy who delivered the package to George. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "source": [
+      5835,
+      5921,
+      5658,
+      6351
+    ],
+    "pair": [
+      1,
+      2
+    ],
+    "aliases": [
+      "Sara",
+      "Matt",
+      "Pat",
+      "Carl"
+    ],
+    "gallery": [
+      5921,
+      6351,
+      5658,
+      5835
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Matt received the book from Pat. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Matt received the book from Pat. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Matt who accepted the envelope from Pat. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Matt who accepted the envelope from Pat. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "swapped": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "swapped": [
+        0,
+        2,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "source": [
+      2166,
+      2287,
+      2379,
+      1671
+    ],
+    "pair": [
+      2,
+      1
+    ],
+    "aliases": [
+      "Alex",
+      "Lee",
+      "Frank",
+      "Jeff"
+    ],
+    "gallery": [
+      2166,
+      2379,
+      2287,
+      1671
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "The ticket was sent by Frank to Lee. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The ticket was sent by Frank to Lee. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From Frank, the package went to Lee. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From Frank, the package went to Lee. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        1
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "source": [
+      1677,
+      1880,
+      1964,
+      2268
+    ],
+    "pair": [
+      1,
+      3
+    ],
+    "aliases": [
+      "David",
+      "Gary",
+      "Frank",
+      "Amy"
+    ],
+    "gallery": [
+      1964,
+      1677,
+      1880,
+      2268
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The map was sent to Gary by Amy. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The map was sent to Gary by Amy. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Gary, the package came from Amy. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Gary, the package came from Amy. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "source": [
+      5745,
+      6066,
+      5976,
+      5986
+    ],
+    "pair": [
+      1,
+      0
+    ],
+    "aliases": [
+      "Alex",
+      "Matt",
+      "Ivy",
+      "Tim"
+    ],
+    "gallery": [
+      5976,
+      5745,
+      6066,
+      5986
+    ],
+    "correct": [
+      2,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "Today Matt passed the gift to Alex. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Matt passed the gift to Alex. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Matt handed it over, Alex had the package. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Matt handed it over, Alex had the package. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "source": [
+      6269,
+      6224,
+      6235,
+      6051
+    ],
+    "pair": [
+      3,
+      0
+    ],
+    "aliases": [
+      "Gary",
+      "Frank",
+      "Jeff",
+      "Jim"
+    ],
+    "gallery": [
+      6235,
+      6224,
+      6269,
+      6051
+    ],
+    "correct": [
+      3,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Jim got the key from Gary. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Jim got the key from Gary. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Jim took it, Gary no longer had the envelope. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Jim took it, Gary no longer had the envelope. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "source": [
+      4512,
+      4101,
+      4757,
+      4469
+    ],
+    "pair": [
+      0,
+      1
+    ],
+    "aliases": [
+      "Jeff",
+      "Jim",
+      "Tim",
+      "Gary"
+    ],
+    "gallery": [
+      4512,
+      4101,
+      4469,
+      4757
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "The sender was Jeff and the receiver was Jim. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The sender was Jeff and the receiver was Jim. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Jeff who delivered the notebook to Jim. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Jeff who delivered the notebook to Jim. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "source": [
+      4257,
+      4001,
+      4710,
+      4285
+    ],
+    "pair": [
+      3,
+      0
+    ],
+    "aliases": [
+      "Matt",
+      "Ivy",
+      "Carl",
+      "David"
+    ],
+    "gallery": [
+      4285,
+      4710,
+      4001,
+      4257
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The receiver was David and the sender was Matt. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The receiver was David and the sender was Matt. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was David who accepted the parcel from Matt. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was David who accepted the parcel from Matt. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        3,
+        0,
+        3,
+        3
+      ],
+      "swapped": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        0
+      ],
+      "output": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "swapped": [
+        3,
+        0,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "source": [
+      775,
+      499,
+      125,
+      482
+    ],
+    "pair": [
+      2,
+      0
+    ],
+    "aliases": [
+      "Lucy",
+      "Lee",
+      "Joy",
+      "Jeff"
+    ],
+    "gallery": [
+      499,
+      775,
+      482,
+      125
+    ],
+    "correct": [
+      3,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "Today Joy gave the book to Lucy. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Joy gave the book to Lucy. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From Joy, the package went to Lucy. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From Joy, the package went to Lucy. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "source": [
+      1467,
+      1228,
+      1521,
+      1105
+    ],
+    "pair": [
+      1,
+      3
+    ],
+    "aliases": [
+      "Gary",
+      "Tim",
+      "Joy",
+      "Ray"
+    ],
+    "gallery": [
+      1105,
+      1467,
+      1228,
+      1521
+    ],
+    "correct": [
+      2,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "Today Tim received the ball from Ray. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Tim received the ball from Ray. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Tim, the parcel came from Ray. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Tim, the parcel came from Ray. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        0,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "source": [
+      2771,
+      2500,
+      3094,
+      2551
+    ],
+    "pair": [
+      3,
+      0
+    ],
+    "aliases": [
+      "Sara",
+      "David",
+      "Steve",
+      "Ray"
+    ],
+    "gallery": [
+      2771,
+      2551,
+      3094,
+      2500
+    ],
+    "correct": [
+      1,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "The map was sent by Ray to Sara. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The map was sent by Ray to Sara. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Ray handed it over, Sara had the package. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Ray handed it over, Sara had the package. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        0
+      ],
+      "output": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "swapped": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "swapped": [
+        3,
+        1,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "source": [
+      2887,
+      2816,
+      3121,
+      2846
+    ],
+    "pair": [
+      3,
+      0
+    ],
+    "aliases": [
+      "Ray",
+      "Carl",
+      "Lee",
+      "June"
+    ],
+    "gallery": [
+      2887,
+      2816,
+      2846,
+      3121
+    ],
+    "correct": [
+      2,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "The key was sent to June by Ray. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The key was sent to June by Ray. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After June took it, Ray no longer had the envelope. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After June took it, Ray no longer had the envelope. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        0
+      ],
+      "output": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        0,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "source": [
+      4420,
+      4678,
+      4327,
+      4737
+    ],
+    "pair": [
+      0,
+      2
+    ],
+    "aliases": [
+      "David",
+      "George",
+      "Matt",
+      "Tim"
+    ],
+    "gallery": [
+      4420,
+      4737,
+      4678,
+      4327
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "Today David passed the gift to Matt. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today David passed the gift to Matt. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was David who delivered the notebook to Matt. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was David who delivered the notebook to Matt. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "source": [
+      5953,
+      6103,
+      6149,
+      6198
+    ],
+    "pair": [
+      0,
+      3
+    ],
+    "aliases": [
+      "Gary",
+      "Tim",
+      "Jim",
+      "June"
+    ],
+    "gallery": [
+      6149,
+      5953,
+      6198,
+      6103
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Gary got the book from June. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Gary got the book from June. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Gary who accepted the envelope from June. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Gary who accepted the envelope from June. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "source": [
+      3751,
+      3362,
+      3888,
+      3773
+    ],
+    "pair": [
+      3,
+      1
+    ],
+    "aliases": [
+      "Joy",
+      "David",
+      "Jeff",
+      "Gary"
+    ],
+    "gallery": [
+      3773,
+      3888,
+      3751,
+      3362
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The sender was Gary and the receiver was David. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The sender was Gary and the receiver was David. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From Gary, the notebook went to David. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From Gary, the notebook went to David. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "swapped": [
+        3,
+        0,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "swapped": [
+        2,
+        0,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "source": [
+      2356,
+      1977,
+      2138,
+      1784
+    ],
+    "pair": [
+      1,
+      2
+    ],
+    "aliases": [
+      "Sara",
+      "Frank",
+      "Lucy",
+      "Ivy"
+    ],
+    "gallery": [
+      1784,
+      2356,
+      2138,
+      1977
+    ],
+    "correct": [
+      3,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "The receiver was Frank and the sender was Lucy. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The receiver was Frank and the sender was Lucy. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Frank, the envelope came from Lucy. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Frank, the envelope came from Lucy. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "source": [
+      6128,
+      5987,
+      6285,
+      6070
+    ],
+    "pair": [
+      0,
+      3
+    ],
+    "aliases": [
+      "Chris",
+      "Joy",
+      "Gary",
+      "Tim"
+    ],
+    "gallery": [
+      6070,
+      6285,
+      6128,
+      5987
+    ],
+    "correct": [
+      2,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "Today Chris gave the ticket to Tim. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Chris gave the ticket to Tim. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Chris handed it over, Tim had the package. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Chris handed it over, Tim had the package. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "source": [
+      2498,
+      3101,
+      2903,
+      2447
+    ],
+    "pair": [
+      0,
+      1
+    ],
+    "aliases": [
+      "Matt",
+      "June",
+      "Tim",
+      "Amy"
+    ],
+    "gallery": [
+      2903,
+      2447,
+      3101,
+      2498
+    ],
+    "correct": [
+      3,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Matt received the book from June. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Matt received the book from June. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Matt took it, June no longer had the package. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Matt took it, June no longer had the package. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "source": [
+      1644,
+      2154,
+      1767,
+      2239
+    ],
+    "pair": [
+      2,
+      0
+    ],
+    "aliases": [
+      "June",
+      "Gary",
+      "Matt",
+      "David"
+    ],
+    "gallery": [
+      2239,
+      2154,
+      1644,
+      1767
+    ],
+    "correct": [
+      3,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "The bag was sent by Matt to June. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The bag was sent by Matt to June. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Matt who delivered the parcel to June. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Matt who delivered the parcel to June. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        3,
+        2,
+        3,
+        3
+      ],
+      "swapped": [
+        2,
+        3,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "source": [
+      1819,
+      1814,
+      1931,
+      1820
+    ],
+    "pair": [
+      0,
+      1
+    ],
+    "aliases": [
+      "George",
+      "Amy",
+      "June",
+      "Harry"
+    ],
+    "gallery": [
+      1820,
+      1814,
+      1819,
+      1931
+    ],
+    "correct": [
+      2,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "The map was sent to George by Amy. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The map was sent to George by Amy. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was George who accepted the notebook from Amy. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was George who accepted the notebook from Amy. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "source": [
+      1067,
+      1089,
+      1585,
+      1213
+    ],
+    "pair": [
+      3,
+      2
+    ],
+    "aliases": [
+      "Lucy",
+      "David",
+      "George",
+      "Joy"
+    ],
+    "gallery": [
+      1089,
+      1213,
+      1585,
+      1067
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Joy passed the key to George. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Joy passed the key to George. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From Joy, the parcel went to George. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From Joy, the parcel went to George. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "source": [
+      7541,
+      7397,
+      7991,
+      7996
+    ],
+    "pair": [
+      2,
+      3
+    ],
+    "aliases": [
+      "Gary",
+      "Alex",
+      "David",
+      "Matt"
+    ],
+    "gallery": [
+      7996,
+      7541,
+      7397,
+      7991
+    ],
+    "correct": [
+      3,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "Today David got the ball from Matt. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today David got the ball from Matt. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To David, the envelope came from Matt. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To David, the envelope came from Matt. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        0
+      ],
+      "output": [
+        3,
+        3,
+        0,
+        3
+      ],
+      "swapped": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        0
+      ],
+      "output": [
+        3,
+        3,
+        0,
+        3
+      ],
+      "swapped": [
+        0,
+        0,
+        3,
+        0
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "source": [
+      7961,
+      7801,
+      7765,
+      7671
+    ],
+    "pair": [
+      3,
+      2
+    ],
+    "aliases": [
+      "Alan",
+      "Lucy",
+      "Chris",
+      "Amy"
+    ],
+    "gallery": [
+      7671,
+      7961,
+      7801,
+      7765
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The sender was Amy and the receiver was Chris. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The sender was Amy and the receiver was Chris. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Amy handed it over, Chris had the parcel. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Amy handed it over, Chris had the parcel. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "source": [
+      3385,
+      3415,
+      3813,
+      3791
+    ],
+    "pair": [
+      2,
+      0
+    ],
+    "aliases": [
+      "Carl",
+      "Steve",
+      "Gary",
+      "Jeff"
+    ],
+    "gallery": [
+      3813,
+      3791,
+      3385,
+      3415
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "The receiver was Gary and the sender was Carl. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The receiver was Gary and the sender was Carl. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Gary took it, Carl no longer had the envelope. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Gary took it, Carl no longer had the envelope. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "swapped": [
+        0,
+        2,
+        0,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        1
+      ],
+      "output": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "swapped": [
+        0,
+        1,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "source": [
+      2723,
+      2889,
+      3187,
+      2938
+    ],
+    "pair": [
+      3,
+      1
+    ],
+    "aliases": [
+      "Jim",
+      "Sara",
+      "Ivy",
+      "Alex"
+    ],
+    "gallery": [
+      2938,
+      2889,
+      2723,
+      3187
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "Today Alex gave the map to Sara. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Alex gave the map to Sara. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Alex who delivered the parcel to Sara. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Alex who delivered the parcel to Sara. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        1
+      ],
+      "output": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "swapped": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "source": [
+      5058,
+      4988,
+      5447,
+      5148
+    ],
+    "pair": [
+      1,
+      2
+    ],
+    "aliases": [
+      "Kate",
+      "Frank",
+      "Ivy",
+      "Steve"
+    ],
+    "gallery": [
+      5148,
+      5058,
+      5447,
+      4988
+    ],
+    "correct": [
+      3,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Frank received the ticket from Ivy. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Frank received the ticket from Ivy. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Frank who accepted the envelope from Ivy. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Frank who accepted the envelope from Ivy. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "source": [
+      363,
+      19,
+      207,
+      459
+    ],
+    "pair": [
+      0,
+      2
+    ],
+    "aliases": [
+      "Tim",
+      "Matt",
+      "David",
+      "Ivy"
+    ],
+    "gallery": [
+      19,
+      207,
+      363,
+      459
+    ],
+    "correct": [
+      2,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "The book was sent by Tim to David. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The book was sent by Tim to David. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From Tim, the envelope went to David. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From Tim, the envelope went to David. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "source": [
+      7589,
+      7508,
+      7979,
+      7898
+    ],
+    "pair": [
+      3,
+      1
+    ],
+    "aliases": [
+      "Alan",
+      "Alex",
+      "Matt",
+      "Frank"
+    ],
+    "gallery": [
+      7508,
+      7589,
+      7898,
+      7979
+    ],
+    "correct": [
+      2,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "The ticket was sent to Frank by Alex. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The ticket was sent to Frank by Alex. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Frank, the package came from Alex. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Frank, the package came from Alex. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        0
+      ],
+      "output": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        0,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "swapped": [
+        1,
+        1,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "source": [
+      826,
+      1021,
+      1433,
+      1049
+    ],
+    "pair": [
+      3,
+      1
+    ],
+    "aliases": [
+      "Pat",
+      "Joy",
+      "Chris",
+      "Ivy"
+    ],
+    "gallery": [
+      1433,
+      1021,
+      1049,
+      826
+    ],
+    "correct": [
+      2,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "Today Ivy passed the book to Joy. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Ivy passed the book to Joy. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Ivy handed it over, Joy had the envelope. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Ivy handed it over, Joy had the envelope. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "source": [
+      5732,
+      6042,
+      6276,
+      5882
+    ],
+    "pair": [
+      3,
+      1
+    ],
+    "aliases": [
+      "Lucy",
+      "Gary",
+      "Alex",
+      "Tim"
+    ],
+    "gallery": [
+      6042,
+      6276,
+      5882,
+      5732
+    ],
+    "correct": [
+      2,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "Today Tim got the book from Gary. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Tim got the book from Gary. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Tim took it, Gary no longer had the parcel. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Tim took it, Gary no longer had the parcel. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "source": [
+      3951,
+      3331,
+      3332,
+      3580
+    ],
+    "pair": [
+      0,
+      3
+    ],
+    "aliases": [
+      "Matt",
+      "Jim",
+      "Kate",
+      "June"
+    ],
+    "gallery": [
+      3331,
+      3951,
+      3332,
+      3580
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The sender was Matt and the receiver was June. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The sender was Matt and the receiver was June. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Matt who delivered the package to June. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Matt who delivered the package to June. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "swapped": [
+        3,
+        1,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "swapped": [
+        3,
+        1,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "source": [
+      4840,
+      5160,
+      4921,
+      5553
+    ],
+    "pair": [
+      1,
+      2
+    ],
+    "aliases": [
+      "Kate",
+      "George",
+      "Ray",
+      "David"
+    ],
+    "gallery": [
+      5553,
+      5160,
+      4921,
+      4840
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "The receiver was George and the sender was Ray. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The receiver was George and the sender was Ray. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was George who accepted the envelope from Ray. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was George who accepted the envelope from Ray. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "source": [
+      1535,
+      1556,
+      1261,
+      1447
+    ],
+    "pair": [
+      2,
+      3
+    ],
+    "aliases": [
+      "Pat",
+      "Lee",
+      "Gary",
+      "David"
+    ],
+    "gallery": [
+      1535,
+      1447,
+      1556,
+      1261
+    ],
+    "correct": [
+      3,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "Today Gary gave the ticket to David. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Gary gave the ticket to David. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From Gary, the notebook went to David. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From Gary, the notebook went to David. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        3,
+        1,
+        3,
+        3
+      ],
+      "swapped": [
+        1,
+        3,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        3,
+        1,
+        3,
+        3
+      ],
+      "swapped": [
+        1,
+        3,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "source": [
+      5214,
+      4964,
+      5454,
+      5504
+    ],
+    "pair": [
+      1,
+      3
+    ],
+    "aliases": [
+      "June",
+      "Harry",
+      "Jim",
+      "David"
+    ],
+    "gallery": [
+      5504,
+      5214,
+      4964,
+      5454
+    ],
+    "correct": [
+      2,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "Today Harry received the key from David. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Harry received the key from David. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Harry, the parcel came from David. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Harry, the parcel came from David. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        0
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "source": [
+      3116,
+      2405,
+      2549,
+      2688
+    ],
+    "pair": [
+      0,
+      1
+    ],
+    "aliases": [
+      "Joy",
+      "David",
+      "Kate",
+      "Sara"
+    ],
+    "gallery": [
+      3116,
+      2405,
+      2549,
+      2688
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "The map was sent by Joy to David. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The map was sent by Joy to David. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Joy handed it over, David had the notebook. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Joy handed it over, David had the notebook. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        1
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        0
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "source": [
+      6922,
+      6829,
+      6995,
+      6470
+    ],
+    "pair": [
+      3,
+      2
+    ],
+    "aliases": [
+      "Alan",
+      "Lee",
+      "Lucy",
+      "Carl"
+    ],
+    "gallery": [
+      6470,
+      6922,
+      6829,
+      6995
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The bag was sent to Carl by Lucy. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The bag was sent to Carl by Lucy. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Carl took it, Lucy no longer had the envelope. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Carl took it, Lucy no longer had the envelope. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        1
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "source": [
+      6849,
+      7048,
+      6559,
+      6702
+    ],
+    "pair": [
+      3,
+      2
+    ],
+    "aliases": [
+      "Joy",
+      "Jeff",
+      "Alan",
+      "George"
+    ],
+    "gallery": [
+      7048,
+      6849,
+      6702,
+      6559
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "Today George passed the letter to Alan. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today George passed the letter to Alan. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was George who delivered the package to Alan. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was George who delivered the package to Alan. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "source": [
+      2494,
+      2680,
+      3194,
+      2776
+    ],
+    "pair": [
+      1,
+      3
+    ],
+    "aliases": [
+      "Ray",
+      "Ivy",
+      "Steve",
+      "June"
+    ],
+    "gallery": [
+      2494,
+      2680,
+      2776,
+      3194
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Ivy got the letter from June. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Ivy got the letter from June. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Ivy who accepted the parcel from June. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Ivy who accepted the parcel from June. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        1,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "source": [
+      1062,
+      1332,
+      1202,
+      1462
+    ],
+    "pair": [
+      0,
+      1
+    ],
+    "aliases": [
+      "David",
+      "Ivy",
+      "Harry",
+      "Sara"
+    ],
+    "gallery": [
+      1202,
+      1062,
+      1462,
+      1332
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The sender was David and the receiver was Ivy. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The sender was David and the receiver was Ivy. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From David, the package went to Ivy. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From David, the package went to Ivy. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "swapped": [
+        3,
+        1,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "swapped": [
+        3,
+        1,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "source": [
+      2152,
+      1874,
+      2181,
+      2299
+    ],
+    "pair": [
+      2,
+      3
+    ],
+    "aliases": [
+      "Kate",
+      "Alex",
+      "Lee",
+      "Sara"
+    ],
+    "gallery": [
+      2152,
+      2181,
+      1874,
+      2299
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The receiver was Lee and the sender was Sara. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The receiver was Lee and the sender was Sara. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Lee, the parcel came from Sara. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Lee, the parcel came from Sara. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        1,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        0
+      ],
+      "output": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "source": [
+      6792,
+      6557,
+      6430,
+      6892
+    ],
+    "pair": [
+      3,
+      1
+    ],
+    "aliases": [
+      "George",
+      "Carl",
+      "Chris",
+      "David"
+    ],
+    "gallery": [
+      6430,
+      6792,
+      6892,
+      6557
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "Today David gave the key to Carl. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today David gave the key to Carl. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After David handed it over, Carl had the parcel. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After David handed it over, Carl had the parcel. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        0
+      ],
+      "output": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        0,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "source": [
+      5106,
+      5560,
+      5367,
+      5260
+    ],
+    "pair": [
+      3,
+      1
+    ],
+    "aliases": [
+      "Steve",
+      "George",
+      "Chris",
+      "Alex"
+    ],
+    "gallery": [
+      5367,
+      5260,
+      5560,
+      5106
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Alex received the gift from George. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Alex received the gift from George. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Alex took it, George no longer had the envelope. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Alex took it, George no longer had the envelope. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "source": [
+      3681,
+      3932,
+      3511,
+      3688
+    ],
+    "pair": [
+      0,
+      2
+    ],
+    "aliases": [
+      "Tim",
+      "Harry",
+      "Carl",
+      "June"
+    ],
+    "gallery": [
+      3688,
+      3932,
+      3511,
+      3681
+    ],
+    "correct": [
+      3,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "The letter was sent by Tim to Carl. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The letter was sent by Tim to Carl. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Tim who delivered the package to Carl. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Tim who delivered the package to Carl. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "source": [
+      4241,
+      4765,
+      4634,
+      4083
+    ],
+    "pair": [
+      1,
+      2
+    ],
+    "aliases": [
+      "Sara",
+      "Gary",
+      "June",
+      "Carl"
+    ],
+    "gallery": [
+      4634,
+      4083,
+      4765,
+      4241
+    ],
+    "correct": [
+      2,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "The book was sent to Gary by June. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The book was sent to Gary by June. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Gary who accepted the envelope from June. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Gary who accepted the envelope from June. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        0
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "source": [
+      4649,
+      4522,
+      4709,
+      4690
+    ],
+    "pair": [
+      0,
+      3
+    ],
+    "aliases": [
+      "Matt",
+      "Amy",
+      "Joy",
+      "Tim"
+    ],
+    "gallery": [
+      4649,
+      4522,
+      4690,
+      4709
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Matt passed the bag to Tim. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Matt passed the bag to Tim. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From Matt, the package went to Tim. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From Matt, the package went to Tim. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "source": [
+      6167,
+      5842,
+      6333,
+      6095
+    ],
+    "pair": [
+      1,
+      3
+    ],
+    "aliases": [
+      "Lee",
+      "Tim",
+      "Alan",
+      "Alex"
+    ],
+    "gallery": [
+      5842,
+      6333,
+      6095,
+      6167
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Tim got the ticket from Alex. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Tim got the ticket from Alex. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Tim, the parcel came from Alex. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Tim, the parcel came from Alex. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        0,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "swapped": [
+        1,
+        1,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "source": [
+      7825,
+      7775,
+      7753,
+      7303
+    ],
+    "pair": [
+      1,
+      2
+    ],
+    "aliases": [
+      "June",
+      "Carl",
+      "David",
+      "Gary"
+    ],
+    "gallery": [
+      7303,
+      7753,
+      7825,
+      7775
+    ],
+    "correct": [
+      3,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "The sender was Carl and the receiver was David. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The sender was Carl and the receiver was David. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Carl handed it over, David had the parcel. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Carl handed it over, David had the parcel. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        3,
+        1,
+        3,
+        3
+      ],
+      "swapped": [
+        1,
+        3,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        3,
+        1,
+        3,
+        3
+      ],
+      "swapped": [
+        1,
+        3,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "source": [
+      4820,
+      4955,
+      5212,
+      5411
+    ],
+    "pair": [
+      1,
+      0
+    ],
+    "aliases": [
+      "Kate",
+      "Amy",
+      "Steve",
+      "Alex"
+    ],
+    "gallery": [
+      5212,
+      4820,
+      4955,
+      5411
+    ],
+    "correct": [
+      2,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "The receiver was Amy and the sender was Kate. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The receiver was Amy and the sender was Kate. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Amy took it, Kate no longer had the package. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Amy took it, Kate no longer had the package. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "swapped": [
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "source": [
+      2270,
+      2139,
+      1752,
+      1826
+    ],
+    "pair": [
+      0,
+      1
+    ],
+    "aliases": [
+      "Jim",
+      "David",
+      "Alex",
+      "Ivy"
+    ],
+    "gallery": [
+      2139,
+      1752,
+      1826,
+      2270
+    ],
+    "correct": [
+      3,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "Today Jim gave the ticket to David. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Jim gave the ticket to David. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Jim who delivered the package to David. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Jim who delivered the package to David. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "source": [
+      1189,
+      1009,
+      1120,
+      860
+    ],
+    "pair": [
+      2,
+      0
+    ],
+    "aliases": [
+      "Steve",
+      "June",
+      "Tim",
+      "Jim"
+    ],
+    "gallery": [
+      1009,
+      860,
+      1120,
+      1189
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "Today Tim received the gift from Steve. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Tim received the gift from Steve. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Tim who accepted the parcel from Steve. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Tim who accepted the parcel from Steve. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 66,
+    "source": [
+      1331,
+      1152,
+      820,
+      1429
+    ],
+    "pair": [
+      2,
+      3
+    ],
+    "aliases": [
+      "David",
+      "Joy",
+      "Amy",
+      "Jim"
+    ],
+    "gallery": [
+      820,
+      1331,
+      1429,
+      1152
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "The letter was sent by Amy to Jim. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The letter was sent by Amy to Jim. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From Amy, the envelope went to Jim. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From Amy, the envelope went to Jim. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "source": [
+      2463,
+      2902,
+      2599,
+      2740
+    ],
+    "pair": [
+      3,
+      2
+    ],
+    "aliases": [
+      "Lucy",
+      "George",
+      "Matt",
+      "Joy"
+    ],
+    "gallery": [
+      2740,
+      2463,
+      2599,
+      2902
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "The ticket was sent to Joy by Matt. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The ticket was sent to Joy by Matt. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Joy, the package came from Matt. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Joy, the package came from Matt. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "source": [
+      5743,
+      5753,
+      6284,
+      5834
+    ],
+    "pair": [
+      1,
+      2
+    ],
+    "aliases": [
+      "June",
+      "Alan",
+      "Ivy",
+      "Steve"
+    ],
+    "gallery": [
+      6284,
+      5834,
+      5743,
+      5753
+    ],
+    "correct": [
+      3,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "Today Alan passed the map to Ivy. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Alan passed the map to Ivy. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Alan handed it over, Ivy had the notebook. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Alan handed it over, Ivy had the notebook. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        0
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "source": [
+      6748,
+      6812,
+      7116,
+      7158
+    ],
+    "pair": [
+      2,
+      0
+    ],
+    "aliases": [
+      "Frank",
+      "Steve",
+      "George",
+      "Carl"
+    ],
+    "gallery": [
+      6748,
+      6812,
+      7116,
+      7158
+    ],
+    "correct": [
+      2,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "Today George got the key from Frank. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today George got the key from Frank. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After George took it, Frank no longer had the envelope. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After George took it, Frank no longer had the envelope. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        0
+      ],
+      "output": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "swapped": [
+        2,
+        0,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        0
+      ],
+      "output": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "swapped": [
+        2,
+        0,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "source": [
+      2536,
+      2579,
+      2684,
+      2413
+    ],
+    "pair": [
+      2,
+      0
+    ],
+    "aliases": [
+      "Tim",
+      "Steve",
+      "Amy",
+      "Ray"
+    ],
+    "gallery": [
+      2413,
+      2684,
+      2579,
+      2536
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The sender was Amy and the receiver was Tim. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The sender was Amy and the receiver was Tim. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Amy who delivered the envelope to Tim. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Amy who delivered the envelope to Tim. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        1,
+        3,
+        1,
+        3
+      ],
+      "swapped": [
+        3,
+        1,
+        3,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        0
+      ],
+      "output": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "swapped": [
+        0,
+        1,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "source": [
+      4349,
+      4643,
+      4114,
+      4029
+    ],
+    "pair": [
+      2,
+      1
+    ],
+    "aliases": [
+      "George",
+      "Harry",
+      "Chris",
+      "Sara"
+    ],
+    "gallery": [
+      4029,
+      4643,
+      4349,
+      4114
+    ],
+    "correct": [
+      3,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "The receiver was Chris and the sender was Harry. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The receiver was Chris and the sender was Harry. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Chris who accepted the envelope from Harry. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Chris who accepted the envelope from Harry. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "source": [
+      4626,
+      4470,
+      4592,
+      4568
+    ],
+    "pair": [
+      3,
+      0
+    ],
+    "aliases": [
+      "Joy",
+      "Sara",
+      "George",
+      "Harry"
+    ],
+    "gallery": [
+      4568,
+      4470,
+      4592,
+      4626
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "Today Harry gave the letter to Joy. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Harry gave the letter to Joy. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From Harry, the notebook went to Joy. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From Harry, the notebook went to Joy. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        0,
+        3
+      ],
+      "swapped": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        0,
+        3
+      ],
+      "swapped": [
+        0,
+        0,
+        3,
+        0
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "source": [
+      2036,
+      1842,
+      1670,
+      2173
+    ],
+    "pair": [
+      2,
+      0
+    ],
+    "aliases": [
+      "Gary",
+      "Jeff",
+      "Ray",
+      "Carl"
+    ],
+    "gallery": [
+      1670,
+      2036,
+      1842,
+      2173
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "Today Ray received the book from Gary. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Ray received the book from Gary. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Ray, the notebook came from Gary. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Ray, the notebook came from Gary. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "source": [
+      7415,
+      7861,
+      7557,
+      7491
+    ],
+    "pair": [
+      1,
+      3
+    ],
+    "aliases": [
+      "Ray",
+      "Jim",
+      "Ivy",
+      "June"
+    ],
+    "gallery": [
+      7861,
+      7491,
+      7415,
+      7557
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "The letter was sent by Jim to June. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The letter was sent by Jim to June. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Jim handed it over, June had the package. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Jim handed it over, June had the package. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        1
+      ],
+      "output": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "swapped": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        1
+      ],
+      "output": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "swapped": [
+        1,
+        0,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "source": [
+      5993,
+      6362,
+      6373,
+      6261
+    ],
+    "pair": [
+      3,
+      1
+    ],
+    "aliases": [
+      "Kate",
+      "Joy",
+      "Tim",
+      "Jim"
+    ],
+    "gallery": [
+      5993,
+      6261,
+      6373,
+      6362
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The bag was sent to Jim by Joy. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The bag was sent to Jim by Joy. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Jim took it, Joy no longer had the parcel. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Jim took it, Joy no longer had the parcel. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        0
+      ],
+      "output": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        0,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "source": [
+      441,
+      12,
+      56,
+      282
+    ],
+    "pair": [
+      1,
+      0
+    ],
+    "aliases": [
+      "Lucy",
+      "Pat",
+      "Harry",
+      "Chris"
+    ],
+    "gallery": [
+      441,
+      12,
+      282,
+      56
+    ],
+    "correct": [
+      1,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "Today Pat passed the letter to Lucy. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Pat passed the letter to Lucy. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Pat who delivered the notebook to Lucy. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Pat who delivered the notebook to Lucy. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        0
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        0
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "source": [
+      7087,
+      6948,
+      6749,
+      7054
+    ],
+    "pair": [
+      0,
+      2
+    ],
+    "aliases": [
+      "Jim",
+      "Sara",
+      "Joy",
+      "Chris"
+    ],
+    "gallery": [
+      7054,
+      6948,
+      6749,
+      7087
+    ],
+    "correct": [
+      3,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Jim got the letter from Joy. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Jim got the letter from Joy. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Jim who accepted the package from Joy. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Jim who accepted the package from Joy. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        2
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "source": [
+      164,
+      366,
+      300,
+      28
+    ],
+    "pair": [
+      0,
+      2
+    ],
+    "aliases": [
+      "Jeff",
+      "Joy",
+      "Sara",
+      "June"
+    ],
+    "gallery": [
+      366,
+      164,
+      28,
+      300
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The sender was Jeff and the receiver was Sara. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The sender was Jeff and the receiver was Sara. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From Jeff, the envelope went to Sara. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From Jeff, the envelope went to Sara. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "swapped": [
+        3,
+        1,
+        1,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "swapped": [
+        3,
+        1,
+        1,
+        3
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "source": [
+      313,
+      787,
+      384,
+      457
+    ],
+    "pair": [
+      1,
+      2
+    ],
+    "aliases": [
+      "Harry",
+      "Carl",
+      "Frank",
+      "Sara"
+    ],
+    "gallery": [
+      457,
+      313,
+      787,
+      384
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The receiver was Carl and the sender was Frank. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The receiver was Carl and the sender was Frank. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Carl, the envelope came from Frank. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Carl, the envelope came from Frank. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "source": [
+      6654,
+      6711,
+      6907,
+      6758
+    ],
+    "pair": [
+      2,
+      3
+    ],
+    "aliases": [
+      "Sara",
+      "Gary",
+      "Lee",
+      "Steve"
+    ],
+    "gallery": [
+      6907,
+      6711,
+      6758,
+      6654
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Lee gave the ticket to Steve. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Lee gave the ticket to Steve. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Lee handed it over, Steve had the notebook. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Lee handed it over, Steve had the notebook. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 81,
+    "source": [
+      5112,
+      5207,
+      4829,
+      5117
+    ],
+    "pair": [
+      2,
+      1
+    ],
+    "aliases": [
+      "Chris",
+      "Alan",
+      "Lucy",
+      "Pat"
+    ],
+    "gallery": [
+      4829,
+      5207,
+      5112,
+      5117
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "Today Lucy received the ticket from Alan. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Lucy received the ticket from Alan. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Lucy took it, Alan no longer had the package. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Lucy took it, Alan no longer had the package. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        1
+      ],
+      "output": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "swapped": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 82,
+    "source": [
+      4426,
+      4566,
+      4031,
+      4444
+    ],
+    "pair": [
+      3,
+      0
+    ],
+    "aliases": [
+      "June",
+      "Alan",
+      "Jeff",
+      "Harry"
+    ],
+    "gallery": [
+      4031,
+      4566,
+      4444,
+      4426
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The gift was sent by Harry to June. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The gift was sent by Harry to June. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Harry who delivered the envelope to June. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Harry who delivered the envelope to June. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "source": [
+      1689,
+      1727,
+      2217,
+      2371
+    ],
+    "pair": [
+      1,
+      0
+    ],
+    "aliases": [
+      "Alex",
+      "David",
+      "Sara",
+      "Matt"
+    ],
+    "gallery": [
+      1689,
+      1727,
+      2371,
+      2217
+    ],
+    "correct": [
+      1,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "The map was sent to David by Alex. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The map was sent to David by Alex. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was David who accepted the parcel from Alex. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was David who accepted the parcel from Alex. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "source": [
+      3743,
+      3554,
+      3616,
+      3875
+    ],
+    "pair": [
+      0,
+      3
+    ],
+    "aliases": [
+      "Jeff",
+      "June",
+      "Steve",
+      "Lucy"
+    ],
+    "gallery": [
+      3554,
+      3743,
+      3875,
+      3616
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Jeff passed the book to Lucy. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Jeff passed the book to Lucy. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From Jeff, the envelope went to Lucy. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From Jeff, the envelope went to Lucy. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "swapped": [
+        2,
+        2,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "source": [
+      5352,
+      5577,
+      5107,
+      4903
+    ],
+    "pair": [
+      2,
+      1
+    ],
+    "aliases": [
+      "Carl",
+      "Alan",
+      "Steve",
+      "Amy"
+    ],
+    "gallery": [
+      5352,
+      5107,
+      4903,
+      5577
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "Today Steve got the ticket from Alan. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Steve got the ticket from Alan. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Steve, the parcel came from Alan. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Steve, the parcel came from Alan. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        1,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        1,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 86,
+    "source": [
+      6906,
+      6789,
+      6862,
+      7053
+    ],
+    "pair": [
+      1,
+      0
+    ],
+    "aliases": [
+      "Steve",
+      "Lee",
+      "Carl",
+      "Tim"
+    ],
+    "gallery": [
+      6789,
+      6862,
+      6906,
+      7053
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "The sender was Lee and the receiver was Steve. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The sender was Lee and the receiver was Steve. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Lee handed it over, Steve had the package. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Lee handed it over, Steve had the package. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        2
+      ],
+      "output": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "swapped": [
+        2,
+        0,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        0
+      ],
+      "output": [
+        3,
+        0,
+        3,
+        3
+      ],
+      "swapped": [
+        0,
+        3,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 87,
+    "source": [
+      4142,
+      4679,
+      4432,
+      4336
+    ],
+    "pair": [
+      1,
+      3
+    ],
+    "aliases": [
+      "Amy",
+      "Kate",
+      "Chris",
+      "Tim"
+    ],
+    "gallery": [
+      4432,
+      4336,
+      4142,
+      4679
+    ],
+    "correct": [
+      3,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "The receiver was Kate and the sender was Tim. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The receiver was Kate and the sender was Tim. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Kate took it, Tim no longer had the notebook. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Kate took it, Tim no longer had the notebook. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "swapped": [
+        3,
+        1,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        2,
+        3,
+        2,
+        2
+      ],
+      "swapped": [
+        3,
+        2,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 88,
+    "source": [
+      5544,
+      5233,
+      5485,
+      4949
+    ],
+    "pair": [
+      3,
+      2
+    ],
+    "aliases": [
+      "George",
+      "Chris",
+      "Harry",
+      "Alex"
+    ],
+    "gallery": [
+      5485,
+      5233,
+      4949,
+      5544
+    ],
+    "correct": [
+      2,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "Today Alex gave the bag to Harry. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Alex gave the bag to Harry. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Alex who delivered the parcel to Harry. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Alex who delivered the parcel to Harry. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "source": [
+      780,
+      649,
+      776,
+      204
+    ],
+    "pair": [
+      2,
+      3
+    ],
+    "aliases": [
+      "David",
+      "George",
+      "Harry",
+      "Carl"
+    ],
+    "gallery": [
+      649,
+      780,
+      776,
+      204
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "Today Harry received the ticket from Carl. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Harry received the ticket from Carl. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Harry who accepted the notebook from Carl. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Harry who accepted the notebook from Carl. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "source": [
+      3372,
+      3769,
+      3341,
+      3546
+    ],
+    "pair": [
+      3,
+      0
+    ],
+    "aliases": [
+      "Matt",
+      "Carl",
+      "Pat",
+      "David"
+    ],
+    "gallery": [
+      3769,
+      3546,
+      3341,
+      3372
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The bag was sent by David to Matt. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The bag was sent by David to Matt. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From David, the notebook went to Matt. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From David, the notebook went to Matt. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "swapped": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 91,
+    "source": [
+      1517,
+      1357,
+      1398,
+      1223
+    ],
+    "pair": [
+      3,
+      2
+    ],
+    "aliases": [
+      "Alex",
+      "Joy",
+      "Harry",
+      "Gary"
+    ],
+    "gallery": [
+      1357,
+      1223,
+      1517,
+      1398
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The map was sent to Gary by Harry. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The map was sent to Gary by Harry. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Gary, the parcel came from Harry. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Gary, the parcel came from Harry. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "swapped": [
+        1,
+        1,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "swapped": [
+        1,
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 92,
+    "source": [
+      3607,
+      3630,
+      3768,
+      3732
+    ],
+    "pair": [
+      2,
+      1
+    ],
+    "aliases": [
+      "June",
+      "David",
+      "Sara",
+      "Ivy"
+    ],
+    "gallery": [
+      3768,
+      3732,
+      3607,
+      3630
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "Today Sara passed the gift to David. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Sara passed the gift to David. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Sara handed it over, David had the envelope. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Sara handed it over, David had the envelope. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        0,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "swapped": [
+        0,
+        0,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 93,
+    "source": [
+      3270,
+      3819,
+      3977,
+      3922
+    ],
+    "pair": [
+      1,
+      0
+    ],
+    "aliases": [
+      "Steve",
+      "Alan",
+      "Lucy",
+      "Jeff"
+    ],
+    "gallery": [
+      3270,
+      3977,
+      3819,
+      3922
+    ],
+    "correct": [
+      2,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "Today Alan got the map from Steve. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Alan got the map from Steve. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Alan took it, Steve no longer had the package. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Alan took it, Steve no longer had the package. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": 94,
+    "source": [
+      5457,
+      5491,
+      5177,
+      5378
+    ],
+    "pair": [
+      1,
+      3
+    ],
+    "aliases": [
+      "Tim",
+      "Jim",
+      "Carl",
+      "George"
+    ],
+    "gallery": [
+      5491,
+      5457,
+      5177,
+      5378
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "prompts": [
+      {
+        "question": "The sender was Jim and the receiver was George. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The sender was Jim and the receiver was George. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Jim who delivered the parcel to George. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Jim who delivered the parcel to George. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        0,
+        3
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        2,
+        3
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "source": [
+      7131,
+      6963,
+      7128,
+      7162
+    ],
+    "pair": [
+      1,
+      0
+    ],
+    "aliases": [
+      "Alan",
+      "Jeff",
+      "Harry",
+      "Ivy"
+    ],
+    "gallery": [
+      7162,
+      7131,
+      7128,
+      6963
+    ],
+    "correct": [
+      3,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "The receiver was Jeff and the sender was Alan. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The receiver was Jeff and the sender was Alan. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "It was Jeff who accepted the notebook from Alan. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "It was Jeff who accepted the notebook from Alan. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "swapped": [
+        3,
+        1,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "swapped": [
+        3,
+        1,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "source": [
+      881,
+      1488,
+      903,
+      1177
+    ],
+    "pair": [
+      2,
+      1
+    ],
+    "aliases": [
+      "Kate",
+      "Ivy",
+      "Alan",
+      "David"
+    ],
+    "gallery": [
+      881,
+      1488,
+      1177,
+      903
+    ],
+    "correct": [
+      3,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "Today Alan gave the key to Ivy. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "Today Alan gave the key to Ivy. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "From Alan, the notebook went to Ivy. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "From Alan, the notebook went to Ivy. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "swapped": [
+        3,
+        3,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": 97,
+    "source": [
+      3462,
+      3411,
+      3453,
+      3491
+    ],
+    "pair": [
+      2,
+      1
+    ],
+    "aliases": [
+      "Lee",
+      "Gary",
+      "Amy",
+      "June"
+    ],
+    "gallery": [
+      3491,
+      3462,
+      3411,
+      3453
+    ],
+    "correct": [
+      3,
+      2
+    ],
+    "prompts": [
+      {
+        "question": "Today Amy received the key from Gary. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "Today Amy received the key from Gary. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "To Amy, the notebook came from Gary. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "To Amy, the notebook came from Gary. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        2
+      ],
+      "output": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 98,
+    "source": [
+      7469,
+      7356,
+      7479,
+      7865
+    ],
+    "pair": [
+      1,
+      0
+    ],
+    "aliases": [
+      "George",
+      "Kate",
+      "Ivy",
+      "Frank"
+    ],
+    "gallery": [
+      7479,
+      7469,
+      7356,
+      7865
+    ],
+    "correct": [
+      2,
+      1
+    ],
+    "prompts": [
+      {
+        "question": "The gift was sent by Kate to George. Who was the sender? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "The gift was sent by Kate to George. Who was the receiver? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Kate handed it over, George had the parcel. Who gave it away? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Kate handed it over, George had the parcel. Who got it? Answer:",
+        "mention": 1
+      }
+    ],
+    "dino": {
+      "links": [
+        2,
+        1
+      ],
+      "output": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "swapped": [
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    "pixels": {
+      "links": [
+        1,
+        3
+      ],
+      "output": [
+        1,
+        3,
+        1,
+        1
+      ],
+      "swapped": [
+        3,
+        1,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": 99,
+    "source": [
+      3382,
+      3812,
+      3473,
+      3933
+    ],
+    "pair": [
+      1,
+      0
+    ],
+    "aliases": [
+      "Frank",
+      "Kate",
+      "Tim",
+      "Jim"
+    ],
+    "gallery": [
+      3382,
+      3473,
+      3933,
+      3812
+    ],
+    "correct": [
+      3,
+      0
+    ],
+    "prompts": [
+      {
+        "question": "The letter was sent to Kate by Frank. Who was the sender? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "The letter was sent to Kate by Frank. Who was the receiver? Answer:",
+        "mention": 0
+      },
+      {
+        "question": "After Kate took it, Frank no longer had the package. Who gave it away? Answer:",
+        "mention": 1
+      },
+      {
+        "question": "After Kate took it, Frank no longer had the package. Who got it? Answer:",
+        "mention": 0
+      }
+    ],
+    "dino": {
+      "links": [
+        3,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "pixels": {
+      "links": [
+        3,
+        1
+      ],
+      "output": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "swapped": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  }
+]

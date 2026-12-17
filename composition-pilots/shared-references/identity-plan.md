@@ -1,0 +1,3 @@
+# Supplemental test of visual identity
+
+Use 100 groups of four test photos unused in the main trial, 10 groups per class. All four are the same category. Match the exact pictured instance to a flipped, cropped, brightness-adjusted version with a gray rectangle covering part of it. The target is the same underlying photograph. This does not establish recognition from a second camera. Use 100 new sentence boards with the held-out names and templates, and the same frozen trained text pointer. Compare the DINOv2 centered cosine key to low-resolution pixel correlation and an oracle role pointer. Rerun after swapping two stored values with text held fixed. Compare the locally reimplemented DINOv2 to saved CLS vectors on the original views before scoring.

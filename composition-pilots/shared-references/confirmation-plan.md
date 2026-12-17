@@ -1,0 +1,7 @@
+# Confirmation with 1,024 keys
+
+Freeze the block 6 recovery map fitted only on random keys and the role reader fitted only on text. Do not change their weights. Use 2,048 different photos from the 2,952 remaining STL training-split images after excluding every photo in the calibration boards. The earlier full-split unsupervised center included them. For this run compute the center from the old calibration photos alone. No claim that foundation models never saw these scenes during pretraining.
+
+Make 256 new boards with four memory entries each. Retrieve a mentioned photo from all 1,024 shuffled keys with no access to the original record positions. Include photographs of the same category in that bank. Score both references correct on a board as the primary endpoint. Use fresh tokens via an independently sampled orthogonal projection, seed 65119, and fresh independent random tokens, seed 53287. Compare raw cosine, the fitted map, and a lossless copy of the input key. Reverse the key bank and shift its payloads separately.
+
+For the full task use the four gallery options of that board as in earlier tests. Report both questions correct with familiar statement and question, a held-out statement form with the familiar question, and that same statement with a changed question. Keep failures. Answer labels are withheld until after retrieval. The two mention locations are marked throughout. Use fixed seed 90326 to draw the boards and generator 9273 to randomize memory order. No model selection or further fitting.

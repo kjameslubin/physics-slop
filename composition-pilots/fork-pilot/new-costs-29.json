@@ -1,0 +1,729 @@
+{
+  "shared": {
+    "original": "shared",
+    "curve": [
+      {
+        "block": 4,
+        "examples": 16384,
+        "old_examples": 0,
+        "seconds": 0.011971,
+        "macs": 629145600,
+        "development": [
+          0.9983333333333333,
+          0.023333333333333334
+        ],
+        "qualified": false
+      },
+      {
+        "block": 8,
+        "examples": 32768,
+        "old_examples": 0,
+        "seconds": 0.024778,
+        "macs": 1258291200,
+        "development": [
+          0.9983333333333333,
+          0.405
+        ],
+        "qualified": false
+      },
+      {
+        "block": 16,
+        "examples": 65536,
+        "old_examples": 0,
+        "seconds": 0.050534,
+        "macs": 2516582400,
+        "development": [
+          0.9983333333333333,
+          0.835
+        ],
+        "qualified": false
+      },
+      {
+        "block": 32,
+        "examples": 131072,
+        "old_examples": 0,
+        "seconds": 0.102749,
+        "macs": 5033164800,
+        "development": [
+          0.9983333333333333,
+          0.9766666666666667
+        ],
+        "qualified": true
+      }
+    ]
+  },
+  "sensor": {
+    "original": "sensor",
+    "curve": [
+      {
+        "block": 4,
+        "examples": 16384,
+        "old_examples": 0,
+        "seconds": 0.010631,
+        "macs": 629145600,
+        "development": [
+          1.0,
+          0.0033333333333333335
+        ],
+        "qualified": false
+      },
+      {
+        "block": 8,
+        "examples": 32768,
+        "old_examples": 0,
+        "seconds": 0.021064,
+        "macs": 1258291200,
+        "development": [
+          1.0,
+          0.105
+        ],
+        "qualified": false
+      },
+      {
+        "block": 16,
+        "examples": 65536,
+        "old_examples": 0,
+        "seconds": 0.04534,
+        "macs": 2516582400,
+        "development": [
+          1.0,
+          0.9483333333333334
+        ],
+        "qualified": false
+      },
+      {
+        "block": 32,
+        "examples": 131072,
+        "old_examples": 0,
+        "seconds": 0.094012,
+        "macs": 5033164800,
+        "development": [
+          1.0,
+          1.0
+        ],
+        "qualified": true
+      }
+    ]
+  },
+  "hybrid96": {
+    "original": "joint_sensor_96_120",
+    "curve": [
+      {
+        "block": 4,
+        "examples": 16384,
+        "old_examples": 0,
+        "seconds": 0.010631,
+        "macs": 629145600,
+        "development": [
+          0.9966666666666667,
+          0.008333333333333333
+        ],
+        "qualified": false
+      },
+      {
+        "block": 8,
+        "examples": 32768,
+        "old_examples": 0,
+        "seconds": 0.021064,
+        "macs": 1258291200,
+        "development": [
+          0.9966666666666667,
+          0.07333333333333333
+        ],
+        "qualified": false
+      },
+      {
+        "block": 16,
+        "examples": 65536,
+        "old_examples": 0,
+        "seconds": 0.04534,
+        "macs": 2516582400,
+        "development": [
+          0.9966666666666667,
+          0.8216666666666667
+        ],
+        "qualified": false
+      },
+      {
+        "block": 32,
+        "examples": 131072,
+        "old_examples": 0,
+        "seconds": 0.094012,
+        "macs": 5033164800,
+        "development": [
+          0.9966666666666667,
+          0.9883333333333333
+        ],
+        "qualified": true
+      }
+    ]
+  },
+  "hybrid180": {
+    "original": "joint_sensor_180_40",
+    "curve": [
+      {
+        "block": 4,
+        "examples": 16384,
+        "old_examples": 0,
+        "seconds": 0.010631,
+        "macs": 629145600,
+        "development": [
+          1.0,
+          0.0033333333333333335
+        ],
+        "qualified": false
+      },
+      {
+        "block": 8,
+        "examples": 32768,
+        "old_examples": 0,
+        "seconds": 0.021064,
+        "macs": 1258291200,
+        "development": [
+          1.0,
+          0.11166666666666666
+        ],
+        "qualified": false
+      },
+      {
+        "block": 16,
+        "examples": 65536,
+        "old_examples": 0,
+        "seconds": 0.04534,
+        "macs": 2516582400,
+        "development": [
+          1.0,
+          0.9433333333333334
+        ],
+        "qualified": false
+      },
+      {
+        "block": 32,
+        "examples": 131072,
+        "old_examples": 0,
+        "seconds": 0.094012,
+        "macs": 5033164800,
+        "development": [
+          1.0,
+          1.0
+        ],
+        "qualified": true
+      }
+    ]
+  },
+  "joint96_0": {
+    "original": "joint_sensor_96_120",
+    "curve": [
+      {
+        "block": 4,
+        "examples": 16384,
+        "old_examples": 0,
+        "seconds": 0.012071,
+        "macs": 641728512,
+        "development": [
+          0.0033333333333333335,
+          0.005
+        ],
+        "qualified": false
+      },
+      {
+        "block": 8,
+        "examples": 32768,
+        "old_examples": 0,
+        "seconds": 0.024265,
+        "macs": 1283457024,
+        "development": [
+          0.0033333333333333335,
+          0.005
+        ],
+        "qualified": false
+      },
+      {
+        "block": 16,
+        "examples": 65536,
+        "old_examples": 0,
+        "seconds": 0.048049,
+        "macs": 2566914048,
+        "development": [
+          0.0033333333333333335,
+          0.005
+        ],
+        "qualified": false
+      },
+      {
+        "block": 32,
+        "examples": 131072,
+        "old_examples": 0,
+        "seconds": 0.095602,
+        "macs": 5133828096,
+        "development": [
+          0.005,
+          0.006666666666666667
+        ],
+        "qualified": false
+      },
+      {
+        "block": 64,
+        "examples": 262144,
+        "old_examples": 0,
+        "seconds": 0.195808,
+        "macs": 10267656192,
+        "development": [
+          0.0033333333333333335,
+          0.01
+        ],
+        "qualified": false
+      },
+      {
+        "block": 120,
+        "examples": 491520,
+        "old_examples": 0,
+        "seconds": 0.38679,
+        "macs": 19251855360,
+        "development": [
+          0.0033333333333333335,
+          0.0033333333333333335
+        ],
+        "qualified": false
+      }
+    ]
+  },
+  "joint96_50": {
+    "original": "joint_sensor_96_120",
+    "curve": [
+      {
+        "block": 4,
+        "examples": 16384,
+        "old_examples": 8192,
+        "seconds": 0.013681,
+        "macs": 641728512,
+        "development": [
+          0.12666666666666668,
+          0.0016666666666666668
+        ],
+        "qualified": false
+      },
+      {
+        "block": 8,
+        "examples": 32768,
+        "old_examples": 16384,
+        "seconds": 0.027439,
+        "macs": 1283457024,
+        "development": [
+          0.11166666666666666,
+          0.005
+        ],
+        "qualified": false
+      },
+      {
+        "block": 16,
+        "examples": 65536,
+        "old_examples": 32768,
+        "seconds": 0.055531,
+        "macs": 2566914048,
+        "development": [
+          0.13833333333333334,
+          0.006666666666666667
+        ],
+        "qualified": false
+      },
+      {
+        "block": 32,
+        "examples": 131072,
+        "old_examples": 65536,
+        "seconds": 0.104371,
+        "macs": 5133828096,
+        "development": [
+          0.17,
+          0.028333333333333332
+        ],
+        "qualified": false
+      },
+      {
+        "block": 64,
+        "examples": 262144,
+        "old_examples": 131072,
+        "seconds": 0.206413,
+        "macs": 10267656192,
+        "development": [
+          0.29,
+          0.11666666666666667
+        ],
+        "qualified": false
+      },
+      {
+        "block": 120,
+        "examples": 491520,
+        "old_examples": 245760,
+        "seconds": 0.389318,
+        "macs": 19251855360,
+        "development": [
+          0.49166666666666664,
+          0.38
+        ],
+        "qualified": false
+      }
+    ]
+  },
+  "joint96_75": {
+    "original": "joint_sensor_96_120",
+    "curve": [
+      {
+        "block": 4,
+        "examples": 16384,
+        "old_examples": 12288,
+        "seconds": 0.013448,
+        "macs": 641728512,
+        "development": [
+          0.5166666666666667,
+          0.005
+        ],
+        "qualified": false
+      },
+      {
+        "block": 8,
+        "examples": 32768,
+        "old_examples": 24576,
+        "seconds": 0.026712,
+        "macs": 1283457024,
+        "development": [
+          0.5616666666666666,
+          0.005
+        ],
+        "qualified": false
+      },
+      {
+        "block": 16,
+        "examples": 65536,
+        "old_examples": 49152,
+        "seconds": 0.054287,
+        "macs": 2566914048,
+        "development": [
+          0.6116666666666667,
+          0.006666666666666667
+        ],
+        "qualified": false
+      },
+      {
+        "block": 32,
+        "examples": 131072,
+        "old_examples": 98304,
+        "seconds": 0.105672,
+        "macs": 5133828096,
+        "development": [
+          0.7333333333333333,
+          0.011666666666666667
+        ],
+        "qualified": false
+      },
+      {
+        "block": 64,
+        "examples": 262144,
+        "old_examples": 196608,
+        "seconds": 0.208134,
+        "macs": 10267656192,
+        "development": [
+          0.7133333333333334,
+          0.05
+        ],
+        "qualified": false
+      },
+      {
+        "block": 120,
+        "examples": 491520,
+        "old_examples": 368640,
+        "seconds": 0.391472,
+        "macs": 19251855360,
+        "development": [
+          0.7833333333333333,
+          0.21
+        ],
+        "qualified": false
+      }
+    ]
+  },
+  "joint180_0": {
+    "original": "joint_sensor_180_40",
+    "curve": [
+      {
+        "block": 4,
+        "examples": 16384,
+        "old_examples": 0,
+        "seconds": 0.021097,
+        "macs": 1946419200,
+        "development": [
+          0.0016666666666666668,
+          0.0033333333333333335
+        ],
+        "qualified": false
+      },
+      {
+        "block": 8,
+        "examples": 32768,
+        "old_examples": 0,
+        "seconds": 0.041161,
+        "macs": 3892838400,
+        "development": [
+          0.0033333333333333335,
+          0.0033333333333333335
+        ],
+        "qualified": false
+      },
+      {
+        "block": 16,
+        "examples": 65536,
+        "old_examples": 0,
+        "seconds": 0.079277,
+        "macs": 7785676800,
+        "development": [
+          0.0,
+          0.006666666666666667
+        ],
+        "qualified": false
+      },
+      {
+        "block": 32,
+        "examples": 131072,
+        "old_examples": 0,
+        "seconds": 0.16127,
+        "macs": 15571353600,
+        "development": [
+          0.0016666666666666668,
+          0.0
+        ],
+        "qualified": false
+      },
+      {
+        "block": 64,
+        "examples": 262144,
+        "old_examples": 0,
+        "seconds": 0.330557,
+        "macs": 31142707200,
+        "development": [
+          0.0033333333333333335,
+          0.0
+        ],
+        "qualified": false
+      },
+      {
+        "block": 120,
+        "examples": 491520,
+        "old_examples": 0,
+        "seconds": 0.619647,
+        "macs": 58392576000,
+        "development": [
+          0.0016666666666666668,
+          0.0033333333333333335
+        ],
+        "qualified": false
+      }
+    ]
+  },
+  "joint180_50": {
+    "original": "joint_sensor_180_40",
+    "curve": [
+      {
+        "block": 4,
+        "examples": 16384,
+        "old_examples": 8192,
+        "seconds": 0.020629,
+        "macs": 1946419200,
+        "development": [
+          0.42,
+          0.016666666666666666
+        ],
+        "qualified": false
+      },
+      {
+        "block": 8,
+        "examples": 32768,
+        "old_examples": 16384,
+        "seconds": 0.042025,
+        "macs": 3892838400,
+        "development": [
+          0.36833333333333335,
+          0.02666666666666667
+        ],
+        "qualified": false
+      },
+      {
+        "block": 16,
+        "examples": 65536,
+        "old_examples": 32768,
+        "seconds": 0.083786,
+        "macs": 7785676800,
+        "development": [
+          0.43,
+          0.11833333333333333
+        ],
+        "qualified": false
+      },
+      {
+        "block": 32,
+        "examples": 131072,
+        "old_examples": 65536,
+        "seconds": 0.163199,
+        "macs": 15571353600,
+        "development": [
+          0.7383333333333333,
+          0.545
+        ],
+        "qualified": false
+      },
+      {
+        "block": 64,
+        "examples": 262144,
+        "old_examples": 131072,
+        "seconds": 0.32651,
+        "macs": 31142707200,
+        "development": [
+          0.9966666666666667,
+          0.9866666666666667
+        ],
+        "qualified": true
+      }
+    ]
+  },
+  "joint180_75": {
+    "original": "joint_sensor_180_40",
+    "curve": [
+      {
+        "block": 4,
+        "examples": 16384,
+        "old_examples": 12288,
+        "seconds": 0.020363,
+        "macs": 1946419200,
+        "development": [
+          0.9166666666666666,
+          0.005
+        ],
+        "qualified": false
+      },
+      {
+        "block": 8,
+        "examples": 32768,
+        "old_examples": 24576,
+        "seconds": 0.041662,
+        "macs": 3892838400,
+        "development": [
+          0.8983333333333333,
+          0.01
+        ],
+        "qualified": false
+      },
+      {
+        "block": 16,
+        "examples": 65536,
+        "old_examples": 49152,
+        "seconds": 0.08499,
+        "macs": 7785676800,
+        "development": [
+          0.9266666666666666,
+          0.03666666666666667
+        ],
+        "qualified": false
+      },
+      {
+        "block": 32,
+        "examples": 131072,
+        "old_examples": 98304,
+        "seconds": 0.168882,
+        "macs": 15571353600,
+        "development": [
+          0.975,
+          0.24666666666666667
+        ],
+        "qualified": false
+      },
+      {
+        "block": 64,
+        "examples": 262144,
+        "old_examples": 196608,
+        "seconds": 0.330846,
+        "macs": 31142707200,
+        "development": [
+          0.9983333333333333,
+          0.9633333333333334
+        ],
+        "qualified": true
+      }
+    ]
+  },
+  "rebuild": {
+    "original": "joint_sensor_180_40",
+    "curve": [
+      {
+        "block": 4,
+        "examples": 16384,
+        "old_examples": 12288,
+        "seconds": 0.020678,
+        "macs": 1946419200,
+        "development": [
+          0.0,
+          0.005
+        ],
+        "qualified": false
+      },
+      {
+        "block": 8,
+        "examples": 32768,
+        "old_examples": 24576,
+        "seconds": 0.040846,
+        "macs": 3892838400,
+        "development": [
+          0.008333333333333333,
+          0.0
+        ],
+        "qualified": false
+      },
+      {
+        "block": 16,
+        "examples": 65536,
+        "old_examples": 49152,
+        "seconds": 0.081133,
+        "macs": 7785676800,
+        "development": [
+          0.008333333333333333,
+          0.0033333333333333335
+        ],
+        "qualified": false
+      },
+      {
+        "block": 32,
+        "examples": 131072,
+        "old_examples": 98304,
+        "seconds": 0.16046,
+        "macs": 15571353600,
+        "development": [
+          0.185,
+          0.14666666666666667
+        ],
+        "qualified": false
+      },
+      {
+        "block": 64,
+        "examples": 262144,
+        "old_examples": 196608,
+        "seconds": 0.316612,
+        "macs": 31142707200,
+        "development": [
+          0.9466666666666667,
+          0.9766666666666667
+        ],
+        "qualified": false
+      },
+      {
+        "block": 120,
+        "examples": 491520,
+        "old_examples": 368640,
+        "seconds": 0.592459,
+        "macs": 58392576000,
+        "development": [
+          1.0,
+          1.0
+        ],
+        "qualified": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+<div id="toy-compression-lab">
+  <style>
+    #toy-compression-lab {container-type:inline-size}
+    #toy-compression-lab .experiment {display:grid;gap:14px}
+    #toy-compression-lab .compare {display:grid;grid-template-columns:minmax(136px,1.14fr) 68px minmax(140px,1.8fr) 110px;align-items:center;gap:12px;padding:11px 0}
+    #toy-compression-lab .record {border-top:1px solid var(--border)}
+    #toy-compression-lab .score {display:flex;align-items:center;gap:10px;justify-content:flex-end}
+    #toy-compression-lab .score strong {min-width:55px;text-align:right;font-weight:500}
+    #toy-compression-lab .track {display:block;flex:1;height:10px;border-radius:3px;background:color-mix(in srgb,var(--foreground) 6%,transparent);overflow:hidden}
+    #toy-compression-lab .track span {display:block;height:100%;border-radius:3px}
+    #toy-compression-lab .small-size {display:none}
+    #toy-compression-lab .guess {display:flex;flex-wrap:wrap;gap:5px;align-items:baseline;justify-content:flex-end}
+    #toy-compression-lab .guess b {font-size:1.2em;font-family:monospace;font-weight:500}
+    #toy-compression-lab .end {text-align:right}
+    #toy-compression-lab .answer {font-weight:500}
+    @container (max-width:545px) {
+      #toy-compression-lab .compare {grid-template-columns:minmax(102px,1.15fr) minmax(70px,1fr) minmax(78px,.8fr);gap:8px}
+      #toy-compression-lab .wide-size {display:none}
+      #toy-compression-lab .small-size {display:block}
+      #toy-compression-lab .score {display:grid;gap:5px;grid-template-columns:1fr}
+      #toy-compression-lab .score strong {grid-row:1}
+      #toy-compression-lab .track {height:7px}
+    }
+  </style>
+  <div class="experiment">
+    <div>
+      <h3>Next-character accuracy</h3>
+      <div class="text-small text-muted">262,144 test cases · Mean of 3 runs</div>
+    </div>
+    <div class="viz-row" role="group" aria-label="Approximate file size">
+      <span class="text-small">Target size</span>
+      <button class="btn" type="button" data-factor="2" aria-pressed="false">½ size</button>
+      <button class="btn" type="button" data-factor="4" aria-pressed="false">¼ size</button>
+      <button class="btn" type="button" data-factor="8" aria-pressed="true">⅛ size</button>
+    </div>
+    <div class="tabular-nums">
+      <div class="compare text-small text-muted">
+        <span>Model</span>
+        <span class="wide-size end">File size</span>
+        <span class="end">Accuracy</span>
+        <span class="end">“up in the sk…”<br>Guess · run 1</span>
+      </div>
+      <div data-records aria-live="polite"></div>
+    </div>
+  </div>
+  <script>
+    (()=>{
+      const root=document.getElementById("toy-compression-lab")
+      const rows=root.querySelector("[data-records]")
+      const buttons=Array.from(root.querySelectorAll("[data-factor]"))
+      const baseline=["Original",256,32,232576,65.5228,"y",92.61]
+      const runs={
+        2:[
+          ["Fewer bits",256,16,116308,65.5217,"y",92.61],
+          ["Pruned",128,32,117376,44.8254,"y",68.99],
+          ["Pruned + retrained",128,32,117376,62.2837,"y",81.06]
+        ],
+        4:[
+          ["Fewer bits",256,8,58164,65.4928,"y",92.12],
+          ["Pruned",64,32,59776,26.6085,"n",13.08],
+          ["Pruned + retrained",64,32,59776,57.7798,"y",27.49],
+          ["Retrained + fewer bits",128,16,58708,62.2829,"y",81.07]
+        ],
+        8:[
+          ["Fewer bits",256,4,29092,51.9016,"i",48.23],
+          ["Pruned",32,32,30976,15.6638,"c",12.61],
+          ["Pruned + retrained",32,32,30976,52.3319,"i",42.89],
+          ["Retrained + fewer bits",128,8,29364,62.2248,"y",78.85]
+        ]
+      }
+      function render(factor) {
+        if (![2,4,8].includes(factor)) factor=8
+        buttons.forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.factor)===factor)))
+        const best=Math.max(...runs[factor].map(r=>r[4]))
+        rows.replaceChildren()
+        for(const [name,width,bits,bytes,pct,letter,prob] of [baseline,...runs[factor]]) {
+          const row=document.createElement("div")
+          const size=(bytes/1024).toFixed(1)+" KiB"
+          const winner=pct===best
+          const color=name==="Original"?"var(--muted-foreground)":winner?"var(--green)":"var(--viz-series-1)"
+          row.className="compare record"
+          row.innerHTML='<div><div class="answer">'+name+'</div><div class="text-muted text-small">'+width+' neurons · '+bits+'-bit</div><div class="small-size text-small">'+size+'</div></div>'+
+            '<div class="wide-size end text-small">'+size+'</div>'+
+            '<div class="score"><span class="track" aria-hidden="true"><span style="width:'+pct+'%;background:'+color+'"></span></span><strong>'+pct.toFixed(2)+'%</strong></div>'+
+            '<div class="guess"><b>'+letter+'</b><span class="text-small text-muted">'+prob.toFixed(1)+'%</span></div>'
+          rows.appendChild(row)
+        }
+      }
+      const restore=state=>render(state?.modelContent?.compressionFactor)
+      buttons.forEach(b=>b.addEventListener("click",()=>{
+        const compressionFactor=Number(b.dataset.factor)
+        render(compressionFactor)
+        window.openai?.setWidgetState?.({modelContent:{compressionFactor},privateContent:null}).catch(()=>{})
+      }))
+      window.addEventListener("openai:set_globals",event=>{
+        if(event.detail?.globals && "widgetState" in event.detail.globals) restore(event.detail.globals.widgetState)
+      })
+      restore(window.openai?.widgetState)
+    })()
+  </script>
+</div>

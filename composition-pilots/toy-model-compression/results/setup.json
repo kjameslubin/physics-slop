@@ -1,0 +1,25 @@
+{
+  "train_stories": 1920,
+  "test_stories": 384,
+  "train_windows": 1572864,
+  "test_windows": 262144,
+  "sha256_train": "fc5b3207e4e5da6b8e64e269e01b84423c37822a1f0881313f989ef00aa93b73",
+  "sha256_test": "5c15dfec142f9c726d3a806ea5fb0f5ffc8b6c71bc918ad12dff13d6be118dc5",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "numpy": "2.5.5",
+  "pyarrow": "26.0.1",
+  "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "files": [
+    "train-00000-of-00004-2d5a1467fff1081b.parquet",
+    "validation-00000-of-00001-869c898b519ad725.parquet"
+  ],
+  "vocabulary": " abcdefghijklmnopqrstuvwxyz.,!?'",
+  "context": 12,
+  "embedding": 16,
+  "epochs": 3,
+  "batch": 512
+}
