@@ -4,7 +4,9 @@ Suppose a model answers a geography question correctly on Monday. On Tuesday you
 
 That happened in an [experiment with a small language model](intelligence-density/sst/EXPERIMENTS.md#did-the-model-forget-berlin). Each paper here starts with a measurement that answers one question well. Then we ask how far we can trust it to answer a second question. Can a short test tell us how long a quantum memory will last? If there are three good ways to compress a table, can we predict how well a mixture of them will work? Can we tell how easily a model will learn its next task by testing everything it can do today?
 
-These three papers give mathematical answers. A [fourth paper](uniform-prediction/README.md) asks when the equations of motion let us predict a distant state without simulating every oscillation. A separate [experimental note](intelligence-density/sst/EXPERIMENTS.md) tests when protecting old skills helps in a neural network. These are working drafts. None has been submitted or peer reviewed.
+A fourth question comes from celestial mechanics. In December 2026, [Ilan Doron-Arad and Elchanan Mossel](https://arxiv.org/abs/2612.22767) showed that predicting even one distance in the Newtonian three-body problem can be PSPACE-hard. [Does prediction become easy when the motion is integrable?](uniform-prediction/README.md) Our paper gives conditions under which it does, and an example where a single position at time 1 is still PSPACE-hard to predict.
+
+A separate [experimental note](intelligence-density/sst/EXPERIMENTS.md) tests when protecting old skills helps in a neural network. The papers in this repository are working drafts. None has been submitted or peer reviewed.
 
 ## Repository layout
 
@@ -142,13 +144,31 @@ python3 cases/summarize.py cases/results
 
 ## 4. [Polynomial-Time Prediction Near Regular Liouville Tori](uniform-prediction/README.md)
 
-Start two oscillators at the origin. Give the second twice the initial speed of the first. In this example the restoring force is proportional to the cube of the displacement. The second oscillator completes √2 cycles for each cycle of the first. Each returns to its initial state, but they never return together. Where will they be after 1,073,741,824 time units?
+### Can three bodies solve a logic problem?
 
-For this pair we can use each period separately. What if we only have the equations in coordinates that mix the two motions? The paper asks whether we can still predict a distant state when we know suitable coordinates exist but have no formulas for them.
+Take a logic problem with a sequence of “for every” and “there exists” choices. Is the resulting formula true? In [*The Three-Body Problem is Computationally Hard*](https://arxiv.org/abs/2612.22767), Ilan Doron-Arad and Elchanan Mossel show how to encode the formula in the masses, positions and velocities of three bodies. Two lighter bodies orbit a heavier one. Their close encounters carry out the computation. At the appointed time, the distance between the two lighter bodies tells you whether the formula is true.
 
-**What the paper proves.** For a fixed polynomial field with rational coefficients and a fixed compact set covered by suitable torus charts, prediction takes time polynomial in the input length, the requested precision and the number of bits used to write the time. The algorithm searches for approximate coordinates and checks that the possible endpoints lie close together. The paper also treats selected Diophantine tori and gives two analytic mechanical systems with PSPACE-hard prediction at high energy.
+The motion stays in a plane and the bodies avoid collisions. Even with a fixed observation time, approximating that one distance is **PSPACE-hard**. A polynomial-time algorithm for all those inputs would give a polynomial-time algorithm for every problem solvable with polynomial memory. See [Theorem 1](https://arxiv.org/pdf/2612.22767#page=4) and [Corollary F.3](https://arxiv.org/pdf/2612.22767#page=140).
 
-**What the experiment checks.** The two-oscillator calculation uses a supplied polynomial basis. It tests the angle advance and recovery of the physical state. The [replication guide](uniform-prediction/replication/README.md) explains which parts of the general search remain untested. A separate rational calculation bounds the error of each printed prediction below 5.42 × 10⁻³⁸.
+**What if the motion is completely regular?** Start two oscillators at the origin. Give the second twice the initial speed of the first. The restoring force on each is proportional to the cube of its displacement. While the first completes one cycle, the second completes √2 cycles. Each returns exactly to its starting state. The pair never does.
+
+Where will they be at time 2³⁰? That is more than a billion time units, but it takes just 31 bits to write the time. If we can see the two oscillators separately, we can reduce the time modulo each period. Now imagine that the equations mix the two motions so thoroughly that we cannot see which variables act as clocks. Is knowing that the clocks exist enough?
+
+### When the equations alone suffice
+
+**Yes, on a fixed compact region of regular tori under the paper's hypotheses.** A torus here is the set of states obtained by letting the phases of the oscillations vary independently. In suitable coordinates, each phase advances at a constant rate along the motion. For a fixed polynomial field with rational coefficients, the algorithm can recover the full state in time polynomial in the input length, the requested precision and the number of bits in the time. Nobody has to supply the coordinates, the conserved quantities or the frequencies.
+
+The key is that we can test whether a clock runs steadily **without knowing its rate**. Its angle should have zero second derivative along the motion. The equations of motion tell us how to take that derivative. We use linear programming to find approximate clocks and quantities that barely drift. We advance the clocks and check that the orbit stays in the proposed region and that all possible endpoints agree to the requested precision. A [second theorem](uniform-prediction/README.md#three-results) extends the method to selected tori in Kolmogorov–Arnold–Moser (KAM) theory, even with gaps between them.
+
+### When regular motion is still hard
+
+One of our mechanical systems separates into a clock and five independent oscillators. **Every hard input lies on a compact regular torus. Yet predicting one physical coordinate at time 1 to within 1/32 is PSPACE-hard.**
+
+How can both statements hold? The axes of the five oscillators rotate with the clock position. One oscillator starts with a much larger amplitude than the others. A sequence of rotations determines which physical axis it lines up with at the end. Just as in the three-body result, one measurement decides a logic problem. In [our construction](uniform-prediction/output/pdf/prediction.pdf#page=18), the measured coordinate is at most 1/4 for a false formula and at least 3/8 for a true one.
+
+Each torus is compact, but no single compact region covers the whole family. The energy and distance traveled grow with the input size. The mechanical system also uses a position-dependent mass matrix and analytic functions beyond polynomials. So the fast prediction theorem does not apply. Regular motion alone cannot guarantee efficient prediction.
+
+**Numerical check.** We predicted the two oscillators at time 2³⁰ in both the original and mixed coordinates. A separate rational calculation bounds each printed state error below 5.42 × 10⁻³⁸. The [experiment](uniform-prediction/replication/README.md) uses a supplied polynomial basis. It tests angle advance and endpoint recovery. The proof addresses the general search for coordinates.
 
 [Full manuscript (21-page PDF)](uniform-prediction/output/pdf/prediction.pdf) · [LaTeX source](uniform-prediction/source/prediction.tex) · [Results](uniform-prediction/replication/quartic-lp/results.txt)
 
