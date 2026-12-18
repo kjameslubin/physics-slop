@@ -2,7 +2,9 @@
 
 *Working research log · 16 December 2026*
 
-This directory collects 12 fast CPU pilots that test model compression, recovery, dynamic shared references, modular specialist composition, and growing program libraries. All sibling paths stay intact so local checksums (`shasum -a 256 -c *.sha256`) and replay audits (`audit.py`) run offline.
+**[Read the December 17 checkpoint](CHECKPOINT-2026-12-17.md)** for the later experiments, corrected comparisons and a replay of the main results.
+
+This initial log covers 12 CPU pilots on model compression, recovery, dynamic shared references, modular specialist composition and growing program libraries. Keep the sibling directories together for offline checks and replays.
 
 ## Sequence of pilots
 
