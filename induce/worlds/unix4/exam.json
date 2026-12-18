@@ -1,0 +1,41 @@
+[
+  {"argv":["ls"],"files":{"a.txt":"hello\n","b.txt":"world\n","extra":"new\n"}},
+  {"argv":["cat","a.txt"],"files":{"a.txt":"changed\n","b.txt":"world\n"}},
+  {"argv":["cat"],"stdin":"different input\n","files":{"a.txt":"hello\n","b.txt":"world\n"}},
+  {"files":{"a.txt":"hello\n","b.txt":"world\n","new file":"two words\n"},"steps":[
+    {"argv":["ls"]},
+    {"argv":["cat","new file"]}
+  ]},
+  {"argv":["cp","plum","pear"],"files":{"fig":"first","plum":"second\n","quince":"third"}},
+  {"argv":["mv","plum","pear"],"files":{"fig":"first","plum":"second\n","quince":"third"}},
+  {"argv":["cp","north","south"],"files":{"north":"A\u0000B\n","south":"obsolete","west":"untouched"}},
+  {"argv":["mv","north","south"],"files":{"north":"A\u0000B\n","south":"obsolete","west":"untouched"}},
+  {"argv":["cp","south","north"],"files":{"north":"A\u0000B\n","south":"obsolete","west":"untouched"}},
+  {"argv":["mv","south","north"],"files":{"north":"A\u0000B\n","south":"obsolete","west":"untouched"}},
+  {"argv":["cp","blank sheet","new draft"],"stdin":"ignore this\n","files":{"blank sheet":"","other":"not empty"}},
+  {"argv":["mv","blank sheet","new draft"],"stdin":"ignore this\n","files":{"blank sheet":"","other":"not empty"}},
+  {"files":{"draft":"note\n","archive":"old\n","untouched":"keep"},"steps":[
+    {"argv":["cp","draft","working"]},
+    {"argv":["mv","working","archive"]},
+    {"argv":["cp","archive","result"]}
+  ]},
+  {"files":{"left":"L","right":"R","center":"C"},"steps":[
+    {"argv":["mv","right","spare"]},
+    {"argv":["cp","left","right"]},
+    {"argv":["mv","spare","left"]}
+  ]},
+  {"boundary":true,"argv":["cp","absent","existing"],"files":{"existing":"preserve me\n"}},
+  {"boundary":true,"argv":["mv","absent","existing"],"files":{"existing":"preserve me\n"}},
+  {"files":{"a.txt":"first draft\n","b.txt":"world\n"},"steps":[
+    {"argv":["cp","a.txt","scratch"]},
+    {"argv":["mv","scratch","final copy"]},
+    {"argv":["cat","final copy"]},
+    {"argv":["ls"]}
+  ]},
+  {"files":{"a.txt":"hello\n","b.txt":"raw\u0000bytes\n","third":"keep\n"},"steps":[
+    {"argv":["mv","b.txt","holding"]},
+    {"argv":["cp","holding","a.txt"]},
+    {"argv":["cat","a.txt"]},
+    {"argv":["ls"]}
+  ]}
+]

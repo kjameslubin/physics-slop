@@ -1,0 +1,14 @@
+#!/usr/bin/awk -f
+BEGIN { ARGC = 1 }
+{
+    for (i = 1; i <= length($0); i++) {
+        c = substr($0, i, 1)
+        if (c !~ /^[0-9]$/) continue
+        if (have) {
+            d = (c + 0) - previous
+            printf "%d", (d < 0 ? -d : d)
+        }
+        previous = c + 0
+        have = 1
+    }
+}

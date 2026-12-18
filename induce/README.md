@@ -4,6 +4,8 @@ Teach a Rust learner to reproduce one or more commands. The learner can send arb
 
 Start with [Build and check](#build-and-check). For a worked example, see [what Quillmoth tried and what its program retained](referee/QUILLMOTH.md).
 
+The [December 18 checkpoint](referee/CHECKPOINT-2026-12-18.md) records the expanded Unix trials and the frozen digit task. To give a new author just the interface, copy [the shared brief](brief/START.md) into a separate empty directory.
+
 ## One student for several commands
 
 Leave the command off `learn`. The [Unix example](worlds/unix) exposes two executables in `bin/` and two ordinary files in `files/`. The [recall baseline](learners/recall.rs) records up to 64 exact requests and their replies. It has no built-in command rules. It declines unfamiliar requests with exit code 3.

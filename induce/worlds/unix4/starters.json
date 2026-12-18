@@ -1,0 +1,10 @@
+[
+  {"argv":["ls"],"files":{"a.txt":"hello\n","b.txt":"world\n"}},
+  {"argv":["cat","a.txt"],"files":{"a.txt":"hello\n","b.txt":"world\n"}},
+  {"argv":["cat","b.txt"],"files":{"a.txt":"hello\n","b.txt":"world\n"}},
+  {"argv":["cat"],"stdin":"a line of text\n","files":{"a.txt":"hello\n","b.txt":"world\n"}},
+  {"argv":["cp","red","blue"],"files":{"red":"one\n","grey":"two\n"}},
+  {"argv":["mv","red","blue"],"files":{"red":"one\n","grey":"two\n"}},
+  {"argv":["cp","sun","moon"],"files":{"moon":"old\n","sun":"new\n","star":"three\n"}},
+  {"argv":["mv","sun","moon"],"files":{"moon":"old\n","sun":"new\n","star":"three\n"}}
+]
