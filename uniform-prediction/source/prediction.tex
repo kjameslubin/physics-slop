@@ -1,0 +1,573 @@
+% Standalone manuscript. Compile twice with pdfLaTeX or LuaLaTeX.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.08in,letterpaper]{geometry}
+\usepackage[hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Polynomial-Time Prediction Near Regular Liouville Tori},pdfauthor={}}
+\setlength{\emergencystretch}{3em}
+\newcommand{\claim}[1]{\par\medskip\noindent\textbf{#1}\enspace}
+\newcommand{\lead}[1]{\par\smallskip\noindent\textit{#1}\enspace}
+\title{\bfseries Polynomial-Time Prediction Near Regular Liouville Tori}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A regular Liouville torus admits coordinates in which the angles advance linearly. Can one predict a distant physical state from the vector field and initial state alone? For a fixed rational polynomial vector field and a fixed compact set covered by regular torus charts of finite Gevrey order, we give a deterministic algorithm polynomial in the input length, the requested precision and the bit length of time. The algorithm receives no chart, first integrals or frequencies. It finds approximate coordinates by rational linear programming and checks confinement and the diameter of the possible endpoint set. For polynomial Hamiltonians, the same conclusion holds on selected Diophantine tori with a Gevrey normal form flat to all orders there. A short simulation locates a shrinking neighborhood in which the differential residuals can be made exponentially small. We also give two fixed analytic mechanical systems with PSPACE-hard prediction at high energy. One has Euclidean kinetic energy and noncompact joint levels. The other has a positive definite mass matrix, compact regular tori and nonsingular twist.
+\end{abstract}
+
+\section{Introduction}
+
+Consider two uncoupled quartic oscillators, each governed by $q''=-q^3$. Start both at the origin with velocities one and two. If $q$ is a solution of amplitude one, then $a q(at)$ is a solution of amplitude $a>0$. Conservation of energy gives the turning amplitude $(2p^2)^{1/4}$ for initial momentum $p$. The frequency ratio is $\sqrt{2}$. Each oscillator returns exactly, but the pair has no positive return time. Reducing time modulo a common period cannot predict the pair. In this example the separate oscillators are visible. An integrability theorem need not supply such a decomposition.
+
+For a compact regular joint level the Liouville--Arnold theorem gives a neighborhood of invariant tori. In suitable coordinates the trajectory through $(\theta,I)$ is $(\theta+t\omega(I),I)$. If the chart, its inverse and the frequency map can all be evaluated efficiently, this formula gives a fast algorithm. What follows from their existence alone?
+
+Differentiating along the given field $X$ eliminates the unknown frequency map. The coordinate functions satisfy
+\[
+ XI=0,\qquad X^2\theta=0.
+\]
+These are linear differential equations for functions of physical state. Their constant solutions carry no information. We constrain the functions to remain close in first derivatives and values to a rough coordinate map, and verify the endpoint directly. An exact solution of the coordinate problem is unnecessary. In particular no normalization of the approximate coordinates as a canonical transformation is required.
+
+Three features of the problem determine the algorithm and its guarantees. First, time is given in binary. Second, the constants in the complexity bound may depend on the fixed compact promise. Third, there is a difference between a neighborhood filled with invariant tori and a family with gaps. In the latter setting we combine a quantitative density estimate with a normal form flat on the selected tori.
+
+\subsection{Relation to earlier work}
+
+Mitchell et al. derive frequencies from known invariants and cycle integrals \cite{mitchell}. Their period-matrix formula also appears in our geometric argument. Das et al. reconstruct quasiperiodic information from sampled trajectories \cite{das}. Computer-assisted KAM theory can verify existence given an approximate parametrization \cite{figueras}. Here existence is a promise. The required output is a physical endpoint, and no parametrization is given.
+
+Bostan et al. use linear equations to find exact rational first integrals of bounded degree for planar polynomial fields \cite{bostan}. Our linear inequalities allow drift, and neither the actions nor the angle pairs need to be rational functions.
+
+The bit cost of polynomial ordinary differential equations has been studied in terms of elapsed time, solution size and trajectory integrals \cite{bgp,pouly}. Those bounds support the short simulation used below. A bound polynomial in elapsed time can grow exponentially in its bit length. Polynomial auxiliary functions for terminal bounds appear in Fantuzzi and Goluskin \cite{fantuzzi}. Our use of auxiliary functions relies on a polynomial degree bound in the bit length of time and a separate verification in fixed real dimension.
+
+Kawamura, Thies and Ziegler study average-case complexity over a bounded time interval \cite{ktz}. Vasiliev and Pavlov charge the length of the time input in an oracle model for celestial mechanics \cite{vasiliev}. We give a worst-case bound on each fixed compact promise.
+
+For the geometric input to the KAM result we use the simultaneous normal form of Popov \cite{popov} and the single-torus theorem of Mitev and Popov \cite{mitev}. Bounemoura gives a sharper filling-time bound than we need \cite{bounemoura}. The role of these estimates here is to find a region for the linear program without knowing where the invariant torus lies.
+
+A different line of work asks when dynamics can implement long computations. Doron-Arad and Mossel study gravitational distance prediction \cite{three}. Our two high-energy examples use a spatial sequence of permutations based on Barrington's construction \cite{barrington} and related succinct group programs \cite{bartholdi}. The examples use analytic functions defined by convergent infinite expressions. They do not give hardness for a rational polynomial mechanical potential on a fixed compact regular set.
+
+\section{Statements and input model}
+
+Use the maximum norm for physical errors. Put $n=2d$ and let $f$ be a rational polynomial vector field on $\mathbb{R}^n$. Write $Xg=f\cdot\nabla g$ and let $\Phi_t$ be its flow. A Hamiltonian with rational polynomial coefficients in canonical coordinates gives such a field. Set $\mathbb{T}=\mathbb{R}/(2\pi\mathbb{Z})$. A function is of finite Gevrey order if on each compact subset its derivatives of order $k$ are bounded by $C R^k(k!)^\sigma$ for some fixed finite $\sigma\geq 1$ and suitable constants $C,R$. We apply this definition in local coordinates, using real lifts for angles.
+
+For the positive results the input consists of a rational state $x$ of total bit length $L$, a signed binary integer $t$, and a nonnegative precision $m$ in unary. Write $b=\lceil\log_2(2+|t|)\rceil$. The output is a rational vector within $2^{-m}$ of $\Phi_t(x)$. For rational time also charge its full encoding length. A selector chooses one acceptable output on each promised input. FP denotes the class of total functions computable in deterministic polynomial bit time. We also consider normalized dyadic oracles returning a center within $2^{-p}$ per coordinate on a query of precision $p$. On the fixed bounded set the answer length is $O(p+1)$.
+
+\claim{Theorem 1 (open foliation).} Fix $f$ and a compact promise $K$. Each point of $K$ has an open neighborhood $U$ with a diffeomorphism $(\theta,I)$ onto $\mathbb{T}^d\times B$, where $B$ is an open ball. Both directions have finite Gevrey order. Assume $XI=0$ and $X\theta=\omega(I)$ throughout $U$. Then one search algorithm given $f,x,t,m$ succeeds on the promise in time polynomial in $L+b+m+1$. For oracle inputs the time is polynomial in $b+m+1$, with maximum query precision $m+b+O(1)$. The algorithm receives no description of $K$. The bounds depend on $f,K$. For each fixed pair the rational approximation problem has a total FP selector on the promise.
+
+No nonresonance, twist or lower frequency bound occurs in Theorem 1. The charts need only exist locally around whole tori. They need not be canonical.
+
+\claim{Theorem 2 (selected Diophantine tori).} Let $f$ be the Hamiltonian field of a fixed rational polynomial Hamiltonian $H$. Locally around each point of a compact promise $K$, suppose one symplectic chart $\chi$ on $\mathbb{T}^d\times B$ contains the full tori through all nearby promised inputs, with starting actions in a smaller ball of compact closure. Assume both chart directions and the functions in
+\[
+ H\circ\chi=H_0(I)+R(\theta,I)
+\]
+have finite Gevrey order. At every selected action $I_*$ and every angle, $\partial_I^\alpha R(\theta,I_*)=0$ for every multi-index $\alpha$, including zero. On each such patch require common constants $\gamma>0$ and $0\leq\tau<\infty$ such that
+\[
+ |k\cdot\nabla H_0(I_*)|\geq\gamma\|k\|_\infty^{-\tau}
+ \qquad (0\ne k\in\mathbb{Z}^d).
+\]
+Then the conclusions of Theorem 1 hold. The algorithm needs no description of the selected actions or the arithmetic constants.
+
+The condition in Theorem 2 concerns continuous time. The selected actions can have empty interior. The hypotheses include a conjugacy of the flow on each selected torus to translation. A geometric embedding of a torus alone does not suffice.
+
+\claim{Theorem 3 (high-energy contrast).} There are two fixed real-analytic mechanical Hamiltonians with six degrees of freedom, positive definite kinetic energy and polynomial-time local field evaluation on rational inputs. For each, predicting a single position coordinate to absolute error $1/32$ on a family of rational inputs is PSPACE-hard. A polynomial-time reduction recovers the truth of a quantified Boolean formula from any valid answer to one prediction query. In the first, the kinetic term is Euclidean, the potential is nonnegative and six independent analytic first integrals commute. The relevant joint levels are noncompact. In the second, the mass depends on position, the Hamiltonian is proper, and the hard inputs lie on compact regular tori with nonsingular frequency derivative in actions. The observation time is one in the second example.
+
+Theorem 3 changes both the global geometry of the input family and the class of coefficients. Its reductions use a bounded readout. Section 7 separately shows that even polynomial fields can require very long explicit outputs if one drops the fixed compact regular promise.
+
+\subsection{How analytic Liouville integrability supplies the charts}
+
+Suppose a compact connected regular component of a joint level carries $d$ independent analytic commuting integrals including $H$. We recall the local argument for the chart used in Theorem 1, in the setting of the Liouville--Arnold theorem \cite{km}. On the component the commuting fields span the tangent space and are complete by compactness. Every orbit of the resulting action is open. Connectedness gives one orbit, with a discrete cocompact stabilizer in $\mathbb{R}^d$.
+
+Choose a lattice basis and an analytic section through a reference point, parametrized by the values $y$ of the integrals. Continue each basis period by the implicit function theorem. The derivative of the return equations in $d$ local fiber coordinates with respect to the $d$ flow times is invertible. The other coordinates agree by conservation. Compactness and continuous dependence allow all intermediate times on a slightly enlarged fundamental parallelepiped. If $P(y)$ has these periods as columns, flowing from the section for the vector of times $P(y)\theta/(2\pi)$ identifies opposite faces and their neighborhoods. The derivative of this parametrization is invertible on the reference torus. Shrinking the ball in $y$ gives injectivity, since any sequence of collisions limiting to the reference torus would contradict either its injectivity or local invertibility at the common limit.
+
+The inverse chart has $I=y$. When $H$ is the first integral, the frequency is $2\pi P(y)^{-1}e_1$, as in \cite{mitchell}. If $H$ is a function of the integrals its field is a combination of their fields with coefficients constant on the fibers. No numerical access to the section or periods is used below. Analyticity of $H$ alone gives no such argument for a merely smooth choice of other integrals.
+
+\subsection{What one return can do}
+
+Consider $H(q,p)=p^2/2+V(q)$ for a fixed rational polynomial $V$. Restrict to compact ovals over a closed bounded interval of regular energies. These ovals form a compact family. Indeed, the real turning roots of $V(q)=E$ are uniformly bounded and simple, so their order and the intervening allowed intervals persist. Energy bounds $p$ between the roots. A constant potential has no such ovals on the line.
+
+There is a direct algorithm for rational starts on this family. At a reference point $x_*$ of period $T_*$ choose a component $j$ with $f_j(x_*)\ne0$. Use momentum at a turning point. Set
+\[
+ F(x,s)=(\Phi_s(x))_j-x_j .
+\]
+At $(x_*,T_*)$ the time derivative is nonzero. The Jacobian determinant of $z\mapsto(H(z),z_j)$ has absolute value $|f_j(z)|$. Choose a small rational box of starts and a positive dyadic bracket about $T_*$ so that the endpoint signs of $F$ are opposite, $|\partial_s F|\geq a>0$ for a fixed rational $a$, and all starts and bracketed images lie in one neighborhood of injectivity. Conservation of energy makes the zero a genuine return $T(x)$. Finitely many such boxes and brackets suffice.
+
+To find the period within $2^{-r}$, bisect using evaluations with error at most $a2^{-r}/4$. If the computed magnitude is at most twice this tolerance, the derivative bound certifies the midpoint. Otherwise the sign is reliable. The bounded-time Taylor argument in Section 6.2 gives polynomial bit cost for each of $O(r+1)$ evaluations. Choose $r=m+b+C_0$ and a positive dyadic approximation $\widetilde{T}$. Round $t/\widetilde{T}$ to a nearest integer $k$ and put $s=t-k\widetilde{T}$. Then
+\[
+ |s|\leq\widetilde{T}/2,\qquad
+ \Phi_t(x)=\Phi_{s+k(\widetilde{T}-T)}(x).
+\]
+The finite list bounds $|k|$ by a constant times $2^b$. Bounded speed makes the time error cost at most half the requested state tolerance for sufficiently large fixed $C_0$. Use the other half to evaluate $\Phi_s(x)$. Either choice at a tie works.
+
+This proof uses fixed brackets. The search below dispenses with them. In several degrees of freedom, a scalar crossing leaves other phases free. The pair in the introduction has no common period even though both of its individual periods are easy to compute.
+
+\section{A verifiable approximation in physical coordinates}
+
+We describe one attempt of the search. It uses a fixed outer region $D_0$ and a test region $D\subseteq D_0$. Each is a finite union of bounded, closed, full-dimensional, axis-parallel rational boxes. In Theorem 1 they coincide. In Theorem 2 the number of boxes in $D$ may grow polynomially. For rational input require $x$ in the interior of $D$.
+
+A candidate specifies $D_0$, rational polynomials $a_j,b_j,c_j$ for $1\leq j\leq d$, a rational $0<\eta\leq 1$ and positive integers $A,s,C$. Check $S_j=a_j^2+b_j^2\geq 1/2$ throughout $D_0$. Define coarse angles $\beta_j=\arg(a_j+i b_j)$ modulo $2\pi$. Seek polynomial corrections $u_j,v_j$ and set
+\[
+ \widehat\theta_j=\beta_j+u_j\ (\mathrm{mod}\ 2\pi),\qquad \widehat{I}_j=c_j+v_j.
+\]
+The circle pair permits winding. A single real polynomial cannot record a whole turn as a continuous real lift on an annulus. Suppressing the index, define $N=aXb-bXa$. In every local lift,
+\[
+ X\beta=N/S,\qquad X^2\beta=(S\,XN-N\,XS)/S^2.
+\]
+The same formulas hold along paths that wind arbitrarily many times.
+
+\subsection{Linear inequalities and their bit cost}
+
+With $b$ again denoting the time bit bound, put
+\[
+ \epsilon=2^{-m-C},\quad r=m+C+2b,\quad \delta=2^{-r},\quad M=A(r+1)^s .
+\]
+Take unknown monomial coefficients through total degree $M$. On a grid in each box of $D_0$ impose the following bounds, componentwise, for all physical coordinate indices $i$.
+\[
+ |u|,\ |v|,\ |\partial_i u|,\ |\partial_i v|\ \leq\eta/2 .
+\]
+On a grid in each box of $D$ impose
+\[
+ |X(c+v)|\leq\delta/2,\qquad |S\,XN-N\,XS+S^2 X^2u|\leq\delta/8.
+\]
+All rows are affine in the unknowns. In particular, $X^2u=f^\top(D^2u)f+(Df\,f)\cdot\nabla u$. There is no product of an unknown frequency and an unknown derivative.
+
+\claim{Lemma 4 (grid certificate).} Let $\ell\geq 1$ bound the degrees of the tested polynomials. Divide each side into $\lceil4n\ell^2\rceil$ equal parts, including the endpoints. Any feasible solution satisfies the value and derivative bounds with right side $\eta$ on $D_0$, and on $D$ it satisfies
+\[
+ \|X\widehat{I}\|_\infty\leq\delta,\qquad \|X^2\widehat\theta\|_\infty\leq\delta .
+\]
+
+\lead{Proof.} For a polynomial $P$ on a box of side lengths $h_i$, the univariate Markov inequality on each coordinate line gives $\|\partial_i P\|_\infty\leq 2\ell^2\|P\|_\infty/h_i$. Moving from a point of maximum absolute value to a grid node changes $P$ by at most half its maximum, after summing over coordinates. Thus each box supremum is at most twice the grid maximum. The cleared numerator is bounded by $\delta/4$ and $S^2\geq 1/4$. This proves the lemma.
+
+For one fixed candidate $\ell=M+O(1)$ suffices. There are $2d\binom{M+n}{n}$ unknowns and $O((M+1)^{2n})$ signed rows per box. With fixed box endpoints, entry lengths are $O(1+r+M\log(M+2))$. If an endpoint needs $J$ bits, allow an additional $O(MJ+J)$ per entry. These bounds follow by evaluating each monomial and its first two derivatives at rational grid points. Clearing a row by the product of its positive denominators preserves polynomial bit length.
+
+Use an exact polynomial-time rational linear programming algorithm \cite{khachiyan}. Lower-dimensional feasible sets are allowed. To see the output size directly, split free variables into positive and negative parts and add slacks. With $p$ rows and integer entries of at most $B$ bits, a feasible system has a basic solution whose determinants are bounded by $p!\,2^{pB}$. The slack identity ensures full row rank. The solver selects a short rational solution. Correctness will hold for every feasible solution of a suitable candidate, although arbitrary rational feasible points need not be short.
+
+\subsection{Confinement and angle advance}
+
+\claim{Lemma 5 (soundness of an attempt).} Given a feasible solution, require
+\[
+ \|\widehat{I}(z)-\widehat{I}(x)\|_\infty>|t|\delta\qquad(z\in\partial D).
+\]
+Let $\widehat{J}$ consist of the real and imaginary parts of $e^{i\widehat\theta_j}$ and the components of $\widehat{I}$. Compute a rational vector $Y$ to error $\epsilon$ from the initial actions and the complex numbers
+\[
+ \frac{a_j(x)+i b_j(x)}{\sqrt{S_j(x)}}
+ \exp\left(i\left[u_j(x)+t\left(\frac{N_j(x)}{S_j(x)}+Xu_j(x)\right)\right]\right).
+\]
+In $\widehat{J}$ replace each $e^{iu_j}$ by a polynomial with error at most $\epsilon$ on $D$ to obtain $J_0$. Form
+\[
+ E=\{z\in D:\ \|J_0(z)-Y\|_\infty\leq 3\epsilon\}.
+\]
+If $E$ is nonempty and has maximum-norm diameter at most $2^{-m-1}$, an answer within $2^{-m}$ can be recovered. These tests require no information about the true chart.
+
+\lead{Proof.} For either sign of time, a first contact with the boundary would contradict the strict inequality by integration of Lemma 4. If the maximal solution were to end first, bounded speed on $D$ would give a limit point there and local continuation. Thus the whole segment exists in $D$. Lift angles along the time interval. The action displacement is at most $|t|\delta$ and the difference between the final angle and its first-order extrapolation is at most $t^2\delta/2$. Each is at most $\epsilon$. Chord length is bounded by angular displacement. The errors from extrapolation, evaluation of $Y$ and replacement by $J_0$ put the true endpoint in $E$.
+
+Bisect a bounding box by coordinates, retaining a closed half meeting $E$ at every step. Stop at side lengths at most $2^{-m-1}$. The center is within $2^{-m-2}$ of some point of $E$ and hence within $3\cdot2^{-m-2}$ of the true endpoint. This also covers disconnected sets.
+
+\subsection{Exact decisions after the linear program}
+
+Each exponential in $Y$ has rational argument of polynomial bit length. To evaluate $e^{i\alpha}$, divide the argument by $2^k$ until its magnitude is at most one, evaluate by Taylor expansion and square $k$ times. Here $k$ is bounded by the argument bit length plus one. If the complex error at each rounding is at most $\rho$, the errors satisfy $e_{j+1}\leq 3e_j+\rho$ while $e_j\leq 1$. Starting with error at most $\rho=\epsilon 2^{-2k-5}$ leaves room for root bisection and final multiplication. The fixed coarse factors are bounded on $D_0$. There is no exact choice of winding number.
+
+For $J_0$, Taylor degree $h=m+C+2$ suffices since $|u|\leq 1$. The integral remainder is at most $1/(h+1)!$. Write $u=U/Q$ with positive common denominator obtained by multiplying the coefficient denominators. If $R_0$ is the monomial count and $P$ the largest coefficient bit length, $\log_2 Q\leq R_0P$ and $\log_2(1+\|U\|_1)=O((R_0+1)P+\log(R_0+1))$, where this norm sums absolute coefficients. Evaluation at rational $x$ adds $O(ML+1)$ bits. The Taylor numerator over $h!Q^h$ is
+\[
+ \sum_{k=0}^h i^k (h!/k!)U^k Q^{h-k}.
+\]
+Its coefficient norm is at most $(h+1)h!\max(1,Q,\|U\|_1)^h$. Collecting like terms at each multiplication uses at most $\binom{hM+n}{n}$ entries. All intermediate degrees and bit lengths are polynomial.
+
+Collect the endpoints of all $B_0$ boxes on every axis. Partition each axis into singleton endpoints and the intervening open intervals, including the two exterior intervals. There are at most $(4B_0+1)^n$ product cells. The boundary consists of the cells in the union that lie in the closure of some outside cell. This includes corners and excludes internal seams. Both the boundary and interior have polynomial-size descriptions when $B_0$ is polynomial.
+
+For each phase use a variable $w_j>0$ with $w_j^2=S_j(z)$. A component of the endpoint test with polynomial numerator $F$ is equivalent to
+\[
+ (Y_i-3\epsilon)w_j\leq F(z)\leq (Y_i+3\epsilon)w_j .
+\]
+The positive sign excludes the antipodal phase. Nonemptiness uses at most $n+d$ real variables, and a pair violating the diameter bound uses at most $2n+2d=6d$. Each bisection adds only rational bounds in a fresh test. The fixed-variable decision theorem of Renegar \cite{renegar} gives polynomial bit time for these sentences. Only the linear program has many unknowns. Its output coefficients are constants in the real decision problems.
+
+\section{Existence of successful candidates}
+
+\subsection{A polynomial approximation lemma}
+
+\claim{Lemma 6.} On a finite union of closed boxes, a function of finite Gevrey order defined on a neighborhood admits simultaneous approximation through two derivatives to error $2^{-r}$ by one real polynomial of degree at most $A(r+1)^s$. The constants may depend on the function and the union.
+
+\lead{Proof.} Take an integer $\sigma\geq 2$ at least the given order. Use a compactly supported cutoff equal to one near the union, supported inside the neighborhood. For details, let $\rho(u)=\exp(-1/u)$ for $u>0$ and zero otherwise. On the complex circle of radius $u/2$ about $u>0$, the real part of $1/z$ is at least $2/(9u)$. Cauchy's estimate and maximization of $u^{-k}\exp(-2/(9u))$ give a bound $C R^k(k!)^2$. Each derivative tends to zero at the origin. The step $\rho(u)/(\rho(u)+\rho(1-u))$ therefore has order two. Use rescaled steps with a plateau slightly larger than each box, multiply along coordinates and take one minus the product of the complements.
+
+Products and analytic compositions preserve the bound of order $\sigma$. In the chain rule, grouping by positive ordered block sizes $k_1+\cdots+k_j=k$ yields the factor $k!/(j!\prod k_i!)$. Multiplication by $(j!\prod k_i!)^\sigma$ costs at most $(k!)^\sigma$, since $j!\prod k_i!\leq k!$. The number of ordered compositions and the dimension factors are at most exponential in $k$. This covers the reciprocal in the step and composition in either order with an analytic function.
+
+Extend by zero to a cube, rescale to $[-1,1]^n$ and substitute $z_i=\cos y_i$. The periodic function is even in each variable. For a nonzero frequency $k$, integrate by parts $j$ times in a coordinate attaining $l=\|k\|_\infty$. The coefficient is bounded by $C R^j(j!)^\sigma/l^j$. Taking $j=\lfloor(l/(2R))^{1/\sigma}\rfloor$ gives $C'\exp(-c l^{1/\sigma})$. Group signs to obtain products of Chebyshev polynomials. Their suprema are at most one. Two Markov bounds cost $O((1+l)^4)$ through second derivatives. There are $O((1+l)^{n-1})$ terms per shell. The resulting tails are bounded by $C''\exp(-c' N^{1/\sigma})$ beyond radius $N$, also at the faces. Take $N$ a sufficiently large multiple of $(r+1)^\sigma$. The total degree is at most $nN$. See also \cite{kawamura} for Gevrey approximation in bit complexity.
+
+\subsection{Winding, separation and feasibility}
+
+Fix a point of $K$ and its chart from Theorem 1. Take a smaller closed action ball around its action. Cover the preimage of the product of that ball with the entire torus by interiors of finitely many rational boxes whose union $D_0=D$ is contained in the chart. For all starts in a smaller neighborhood and some $g>0$,
+\[
+ x\in\operatorname{int}D,\qquad \inf_{z\in\partial D}\|I(z)-I(x)\|_\infty\geq g .
+\]
+Write $J$ for the exact coordinate map with each angle embedded as its unit pair. Every sufficiently $C^1$-close map $\widehat{J}$ on $D_0$ obeys a common bound
+\[
+ \|\widehat{J}(z)-\widehat{J}(w)\|_\infty\geq\lambda\|z-w\|_\infty,\qquad \lambda>0 .
+\]
+
+To prove this on a union of boxes, use the $1$-norm temporarily. The continuous left inverses $L_z=(DJ(z)^\top DJ(z))^{-1}DJ(z)^\top$ have a common norm bound $B$. Make the short-distance threshold smaller than each positive distance between disjoint boxes. For nearby $z,w$ their boxes intersect. Project $z$ coordinatewise to the box of $w$. The resulting point belongs to both boxes and lies between the endpoints in every coordinate. The two segments have combined length $\|z-w\|_1$. On both segments use the same $L_z$. Uniform continuity and derivative closeness give $\|L_z D\widehat{J}-\mathrm{Id}\|\leq 1/2$ there. Integrating gives the lower bound $1/(2B)$. For distant pairs compactness and injectivity give positive separation, stable under uniform perturbations. Norm equivalence proves the claim.
+
+Approximate $e^{i\theta_j}$ and $I_j$ in $C^1$ by rational polynomials $a_j+i b_j,c_j$ using Lemma 6 and density at fixed degree. To choose the constants in order, first restrict the coarse complex approximation to a small ball of radius at most $1/4$ about the exact unit phase. Normalization and its derivative are then uniformly bounded and $S_j\geq 1/2$. Choose rational $\eta$ so that all allowed corrections preserve the inverse bound and cost less than $g/8$ in action value per point, once the coarse errors are sufficiently small. Indeed for a normalized coarse phase $B_j$, each derivative of $B_j(e^{iu_j}-1)$ has magnitude at most $(|\partial_i B_j|+1)\eta$.
+
+Now improve the coarse approximations until the action error is below $g/8$ and the exact corrections
+\[
+ u_j^*=\arg\left(e^{i\theta_j}(a_j-i b_j)/\sqrt{S_j}\right),\qquad v_j^*=I_j-c_j
+\]
+have values and first derivatives smaller than $\eta/8$. The quotient lies in the right half-plane on a neighborhood of $D_0$. Its small argument is single valued and retains the Gevrey order. The condition on $S_j$ alone would not guarantee matching winding.
+
+The exact corrections annihilate both differential residuals. The operators $X$ and $S_j^2X^2$ have bounded norms from $C^2$ to $C^0$ on the fixed region. Apply Lemma 6 to error a sufficiently small fixed multiple of $\delta$ to satisfy every grid row with slack. One choice of $A,s$ works at all precisions. This is an existence argument for feasibility over the reals. The rational LP finds its own coefficients.
+
+Every feasible solution for these data preserves an action gap of at least $g/2$ and the inverse bound. Choose $C$ so that $2^{-C}<g/2$ and $8\cdot2^{-C}\leq\lambda/2$. Confinement follows from $|t|\delta\leq\epsilon$. For $z,w$ in the test set $E$,
+\[
+ \lambda\|z-w\|_\infty\leq\|\widehat{J}(z)-\widehat{J}(w)\|_\infty
+ \leq \epsilon+6\epsilon+\epsilon=8\epsilon .
+\]
+The diameter test therefore passes for any feasible solution of this good candidate.
+
+\section{Uniformity and real initial states}
+
+\subsection{A search that does not receive the charts}
+
+Enumerate finite candidate descriptions in order of binary length, with a fixed tie order. Reject invalid encodings. Use explicit finite lists of boxes and rational monomial coefficients with positive denominators. Check the discrete restrictions before attempting a solve. Each fixed attempt halts on every well-formed input and costs polynomial time in its variable input lengths. A failed test advances to the next candidate. Lemma 5 protects against a wrong guess, including a choice of the wrong winding.
+
+Each good candidate succeeds for all precisions and times on the starting neighborhood for which it was constructed. By compactness finitely many such neighborhoods cover $K$. The largest index of their descriptions is a constant $J(f,K)$, independent of $x,t,m$ on the promise. Summing through this fixed prefix gives a polynomial, even if some earlier attempts have very large fixed exponents. There is no information indexed by precision in this argument.
+
+The search need not halt off the promise. For each fixed pair $(f,K)$ one can truncate at $J(f,K)$ and return a default on failure. This gives a total polynomial-time selector for that pair. The proof supplies neither an algorithm to compute this cutoff from the field nor a common polynomial clock over all compact sets. It does not decide integrability.
+
+\subsection{Computing a safe precision from the candidate}
+
+Extend a candidate by integers $B,G\geq 1$. Add the grid rows $|\partial_i\partial_k u_j|\leq B/2$ on $D_0$. The grid argument gives $B$ throughout $D_0$. A sufficiently large fixed $B$ preserves the feasibility proof by the same $C^2$ approximation.
+
+Compute a rational $L_0\geq 1$ bounding Lipschitz constants along any segment in $D_0$ of $\widehat{I}$, locally lifted $\widehat\theta$ and $X\widehat\theta$. For a box with endpoints $l_i,r_i$ put $R_i=\max(|l_i|,|r_i|)$. For each fixed polynomial use
+\[
+ \left|\sum_\alpha c_\alpha z^\alpha\right|
+ \leq\sum_\alpha |c_\alpha|\prod_i R_i^{\alpha_i}.
+\]
+Half-widths are valid only after translating the polynomial to the center. For instance, $q^2$ on $[100,101]$ reaches $10201$. Direct substitution of the half-width would give $1/4$.
+
+Use absolute row sums and take a maximum over boxes. For $\partial_i\beta$ use the formula for $X\beta$ with $\partial_i$ in place of $X$. Differentiate $N/S$ by the quotient rule, with $1/S\leq 2$ and $1/S^2\leq 4$. For the remaining derivative use
+\[
+ |\partial_i(Xu)|\leq \sum_k \left(|\partial_i f_k|\eta+|f_k|B\right).
+\]
+This uses no high-degree LP coefficients. For a fixed candidate $L_0$ is independent of $r$.
+
+Ask for a center $x_0$ with $p=m+b+G$ bits and put $h=2^{-p}$. Require the entire closed maximum-norm cube of radius $h$ about $x_0$ to lie in the interior of $D$. Require
+\[
+ L_0(1+|t|)h\leq\epsilon,\qquad
+ \|\widehat{I}(z)-\widehat{I}(x_0)\|_\infty>|t|\delta+L_0 h\quad(z\in\partial D).
+\]
+The second test gives confinement for the true start. Compute $Y$ at $x_0$. Lifting along the segment from $x$ to $x_0$ bounds the extra target error by $L_0(1+|t|)h$. Use $4\epsilon$ in the definition of $E$. The true endpoint lies in this set, and the diameter bound for a good candidate is now $10\epsilon/\lambda$.
+
+For success, moving to the reported center can cost $L_0h$ once more. With $T=|t|$ the two charges satisfy
+\[
+ T\delta+2L_0h\leq\epsilon\left(T\,2^{-2b}+\frac{2}{1+T}\right)\leq2\epsilon .
+\]
+Choose $C$ with $2\cdot2^{-C}<g/2$ and $10\cdot2^{-C}\leq\lambda/2$. Then choose $G$ for the precision test and a fixed interior margin allowing displacement $2h$. The finite prefix bounds the precision of every query, even in failed attempts. This proves Theorem 1.
+
+\section{Prediction on selected tori}
+
+The fixed-region feasibility proof can fail in the gaps of a KAM family. Our replacement keeps the derivative constraints on a fixed outer region and shrinks only the region on which the differential equations are tested. We prove Theorem 2 with the same final verification.
+
+\subsection{Flatness and quantitative coverage}
+
+Let $\mathcal{T}$ denote the entire torus through the true input. Work on a smaller chart with a fixed margin and uniform constants. The components of $XI$ and $X^2\theta$ vanish to all orders on $\mathcal{T}$. Indeed $XI=-R_\theta$ and $X\theta=\nabla H_0+R_I$. Angular differentiation preserves the zero jets since the hypotheses hold at every angle. Increasing the Gevrey order to an integer $\sigma\geq2$ if needed, Taylor's theorem gives, for $G_*=(XI,X^2\theta)$,
+\[
+ \|G_*(z)\|_\infty\leq C_1(C_2\,\operatorname{dist}(z,\mathcal{T}))^j(j!)^{\sigma-1}
+ \qquad (j\geq1).
+\]
+Expand in actions at fixed angle. The chart derivative bounds the action displacement by a constant times the physical distance to the torus. All short segments stay inside the larger chart.
+
+Take $\rho=1/(D_*(r+1)^a)$ with integers $a\geq\sigma-1$ and $D_*\geq1$. At distance at most $2\rho$, putting $j=r+1$ and using $j!\leq j^j$ makes this bound at most any prescribed fixed multiple of $2^{-r}$ for a sufficiently large $D_*$. This includes the fixed upper factors from clearing denominators. Finite-order vanishing alone would generally give only a power of $\rho$.
+
+\claim{Lemma 7 (coverage).} The continuous forward orbit is $\xi$-dense in $\mathcal{T}$ by time $C_3\xi^{-d-\tau}$ for all sufficiently small $\xi>0$, uniformly on the patch.
+
+\lead{Proof.} Place a smooth nonnegative bump of fixed shape and height one at a desired target in angle space, rescale it to radius $l$ and periodize it. Its mean is $c_0 l^d$ and its Fourier coefficients are at most $C_N l^d(1+l\|k\|_\infty)^{-N}$ by integration by parts. Over length $T_0$ each nonconstant mode has time average of modulus at most $2/(T_0|k\cdot\omega|)$. For $N>d+\tau$, shell summation costs
+\[
+ l^d\sum_{s=1}^\infty s^{d-1+\tau}(1+ls)^{-N}=O(l^{-\tau}).
+\]
+Here $\tau\geq0$, which can always be arranged by increasing the exponent. The average is positive for $T_0$ a sufficiently large multiple of $l^{-d-\tau}$. The same time works for every target. Use the upper derivative bound of $\chi$ and take $l$ proportional to $\xi$. This proves the lemma.
+
+\subsection{Proposing a region by a short simulation}
+
+Use the same candidate data as before and a fixed $D_0$ covering a closed tube of whole tori with a margin. Add integer parameters for $\rho$, for a constant $J\geq16$, and for the following budgets. Use a time $T_0=B_1(r+1)^{s_1}$ and a mesh with reciprocal $B_2(r+1)^{s_2}$. Both the horizon and the number of mesh intervals are polynomial for fixed parameters. Include time zero. A shrinking mesh is important since integer samples alone can alias a continuous rotation.
+
+Compute dyadic centers by a budgeted Taylor integration. Let $D$ be the union of closed cubes of radius $\rho$ at these centers. Require $D\subset\operatorname{int}D_0$ and perform the initial inclusion check. Impose all value and derivative rows on $D_0$ but the differential residual rows only on $D$. Apply the boundary and endpoint tests to $D$. A poor simulation can cause rejection. Even a list that misses most of the torus cannot defeat Lemma 5, which uses only the verified inequalities.
+
+For clarity, choose a candidate bounding box, a dyadic maximum integration step and a polynomial precision budget $P=B_3(r+1)^{s_3}$. Subdivide mesh intervals by a fixed sufficient factor. Round to $P$ fractional bits after each Taylor step of order $P$ and reject on leaving the box. For a good choice, take a fixed margin around the compact trajectories. A uniform local complex time disk follows by contraction of the integral equation on functions staying in a fixed complex ball about the step start. The polynomial field and its first derivatives are bounded on a slightly enlarged box. A step of at most half the disk radius gives local error $O(2^{-P})$. For $N_0$ steps and a fixed Lipschitz bound $L_1$, the accumulated error is at most $O(N_0 2^{-P}\exp(L_1T_0))$. A sufficiently large fixed multiple of $1+T_0+\log(N_0+1)+\log(1/\rho)$ bits suffices for error below $\rho/(4J)$. Induction keeps the numerical path inside the box.
+
+For a bit bound, suppose the field has coefficient denominator $C_f$, the start has common denominator $D_x$, and $h=\max(1,\deg f)$. The order-$k$ Taylor coefficient of coordinate $i$ is $X^k z_i/k!$ evaluated at the step start. Its denominator divides
+\[
+ k!\,C_f^k D_x^{1+k(h-1)} .
+\]
+Compute by coefficient convolution in $z'=f(z)$. Each product has at most $h$ factors. For order indices summing to $k$, the product of the factorials divides $k!$ and the exponent of $D_x$ is at most $h+k(h-1)$. The analytic coefficient bound controls numerator lengths, including partial sums by the product bound and the polynomial number of terms. For an arbitrary candidate the same local coefficient estimate holds at all bounded step starts, even if the step is too large for accuracy. Rational evaluation at that step and rounding still have polynomial bit cost. Charge the full initial length at the first step. This proves the budget assertion even for failed attempts.
+
+The number of boxes and the lengths of their endpoints are polynomial in the input size. The grid and boundary counts of Section 3 still apply. In particular the number of variables in the nonlinear tests does not grow with the number of samples.
+
+\subsection{A gap estimate for every feasible solution}
+
+Choose $D_0$ and the coarse data on a sufficiently small starting patch as in Section 4. They ensure uniform inverse separation on $D_0$. We may further reduce the derivative tolerances. Choose $D_*,a$ for flatness after fixing the coarse polynomials. For a sufficiently large fixed $J$, Lemma 7 at scale $\rho/(4J)$, bounded speed between mesh points, and the numerical accuracy above give centers within $\rho/J$ of the torus and forming a $\rho/J$-net of it. Each of these three errors uses at most $\rho/(4J)$. We reserve the fourth allowance for initial uncertainty.
+
+Consequently $\mathcal{T}\subset\operatorname{int}D$, every point of $D$ is within $2\rho$ of $\mathcal{T}$, and
+\[
+ (1-1/J)\rho\leq\operatorname{dist}(z,\mathcal{T})\leq(1+1/J)\rho\qquad (z\in\partial D).
+\]
+Indeed any point strictly closer than the lower bound lies inside some sampling cube. For sufficiently large $r$ the union has the required margin inside $D_0$. Flatness makes the exact corrections satisfy the residual bounds on $D$ with slack. Approximate them through order two on $D_0$ to a sufficiently small multiple of $\delta$ as in Lemma 6. This proves feasibility.
+
+A fixed uniform error in the actions could exceed the tube width. The next estimates compare differences. Replacing $I(z)$ by the true initial action $I_*$ at fixed $\theta(z)$ gives a point on $\mathcal{T}$. Hence $\|I(z)-I_*\|_\infty\geq c_1\operatorname{dist}(z,\mathcal{T})$ for a uniform $c_1>0$. Take $y$ nearest to $z$ on $\mathcal{T}$. The short segment lies in $D_0$. Choose the coarse errors and $\eta$ so the operator norm of $D(\widehat{I}-I)$ is at most $c_1/2$ there. For any feasible solution,
+\[
+ \|\widehat{I}(z)-\widehat{I}(y)\|_\infty\geq (c_1/2)\operatorname{dist}(z,\mathcal{T}).
+\]
+The true orbit comes within $\rho/J$ of $y$ by time $T_0$. Its membership in $D$ already follows from coverage of the full torus, independently of the candidate actions. Integrating the residual along this orbit gives
+\[
+ \|\widehat{I}(y)-\widehat{I}(x)\|_\infty\leq T_0\delta+L_2\rho/J ,
+\]
+where $L_2$ bounds the derivative of $\widehat{I}$ on $D_0$. Take $J$ with $L_2/J\leq c_1/16$. For large $r$, $T_0\delta\leq c_1\rho/16$. The action gap at the boundary is at least $11c_1\rho/32>c_1\rho/4$. It dominates $|t|\delta\leq 2^{-r/2}$. The diameter argument is unchanged. All budgets are fixed functions of $r$. Increasing $C$ last meets every lower threshold on $r$ without changing any exponent.
+
+\subsection{Rounded starts can lie in gaps}
+
+Use the Hessian rows on $D_0$ and the uncertainty checks of Section 5 on $D$. Choose $G\geq C$ sufficiently large, so $h=2^{-m-b-G}\leq 2^{-r/2}$. Integrate the rounded center for the sampling phase. Initially the chart errors in both actions and angles are at most $L_3h$ for a fixed $L_3\geq1$. While the action displacement from $I_*$ is at most $2L_3h$, flatness gives $\|I'\|_\infty\leq C_4 h^2$ and the angular velocity differs from the true frequency by at most $C_5h$. These estimates hold at every angle. Since $T_0 C_4h^2<L_3 h$ for large $r$, a first exit is impossible. The discrepancy during sampling is $O((1+T_0)h)<\rho/(4J)$, within the reserved allowance.
+
+The whole uncertainty cube lies in the proposed region for a good candidate. The additional $2L_0h$ in the gap estimate is negligible compared with $\rho$. The diameter bound is $10\epsilon/\lambda$. Choose $C$ and then $G$ as in Section 5. A finite cover and the same enumeration prove Theorem 2. The search can interleave the two types of candidate by a one-bit flag.
+
+\subsection{Geometric consequences}
+
+Popov's simultaneous normal form \cite{popov} gives all-orders flatness on its specified subset of Diophantine frequencies. Mitev and Popov \cite{mitev} supply the form for a single Gevrey Kronecker torus under their hypotheses, including a Gevrey parametrization conjugating the motion to translation. One may increase the Gevrey order to include the inverse and use the larger of two anisotropic orders. These results supply geometric promises. No routine for constructing the normal form is used.
+
+For example consider the rational family
+\[
+ H_\kappa=(p_1^2+p_2^2)/2+(q_1^4+q_2^4)/4+\kappa q_1^2q_2^2 .
+\]
+On a compact positive action box at $\kappa=0$, the action scales as amplitude cubed and the frequency as amplitude. The frequency derivative is nonsingular. Use a slightly larger box and a fixed smaller complex neighborhood in analytic action-angle coordinates. The perturbation norm is $O(|\kappa|)$ there and in a suitable fixed Gevrey norm. The frequency image contains a ball. For $\tau>d-1$ the excluded strips in it have total volume $O(\gamma)$ by summing widths $O(\gamma\|k\|_\infty^{-\tau-1})$. Fix a small $\gamma$ and an interior margin. The simultaneous theorem gives a positive-measure selection for sufficiently small nonzero rational $\kappa$. Theorem 2 applies on compact pieces of that selection. This argument gives no test for a particular starting point or a prescribed coupling.
+
+\section{The role of the compact promise}
+
+\claim{Proposition 8 (output length).} Bounded initial coordinates, identical energy and an individual compact regular torus through every input do not give a common polynomial bit bound for explicit full-state prediction, even for a single polynomial Hamiltonian.
+
+\lead{Proof.} Use three canonical pairs $(u,v),(q,p),(Q,P)$. Define
+\[
+ A=u^2+v^2,\quad J=QP,\quad W=Aq+J,\quad Z=Ap,\quad H=(W^2+Z^2)/2.
+\]
+Hamilton's equations give $A'=J'=0$, $p'=-AW$, $W'=A^2Z$, $Z'=-A^2W$, $Q'=WQ$ and $P'=-WP$. On $A>0$, the quantities $U=Q\exp(p/A)$ and $V=P\exp(-p/A)$ are constant. Thus $F=U^2+V^2$ commutes with $H$ and $A$. The map to $(u,v,W,Z,U,V)$ has analytic inverse $p=Z/A$, $q=(W-UV)/A$, $Q=U\exp(-p/A)$ and $P=V\exp(p/A)$. The positive common levels of $A,H,F$ are products of three circles with independent differentials.
+
+Take $u=2^{-k}$, $v=q=p=0$, $Q=P=1$ for $k\geq1$. Then $H=1/2$, $F=2$ and $W(s)=\cos(A^2s)$. At integer time $t=A^{-2}=2^{4k}$ we have
+\[
+ Q(t)=\exp(2^{4k}\sin(1)).
+\]
+The input length is $O(k)$. Any explicit binary rational within one of this value needs $\Omega(2^{4k})$ numerator bits. The initial sequence accumulates at $A=0$. It cannot belong to one compact regular promise, since a finite cover by smaller closed tubes would bound every output.
+
+This obstruction concerns the length of an explicit answer. The next constructions read a single bounded coordinate.
+
+\section{A spatial sequence of permutations}
+
+We prove Theorem 3 in Sections 8--11. A short initial condition selects one block of a fixed analytic spatial pattern. We first construct the program and then show that evaluating the local physical law does not require computing its cumulative effect.
+
+\subsection{A word for a quantified Boolean formula}
+
+Use the PSPACE-completeness of true quantified Boolean formulas \cite{tqbf}. Fix a binary encoding of prenex formulas. Malformed words mean false. Index five register components by $0,\ldots,4$. A permutation maps a basis vector to the vector at its image. Products act rightmost first. In image-list notation let
+\[
+ a=(2,4,1,0,3),\quad b=(1,4,3,0,2),\quad g=(1,2,3,4,0).
+\]
+All three are five-cycles and $aba^{-1}b^{-1}=g$. For any target five-cycle $c$ conjugate this identity by a relabeling carrying $g$ to $c$. Write $a_c,b_c$ for the resulting two targets. The following recursion uses Barrington's construction \cite{barrington} in a succinct setting, related to \cite{bartholdi}.
+
+A leaf evaluates the quantifier-free formula at the assignment. It emits the target cycle for true and the identity otherwise. For a universal node with target $c$, use the commutator of the two child products with targets $a_c,b_c$ and pad with five identities. The commutator equals $c$ precisely when both children are true. For an existential node replace each child product $U$ with target $h$ by $hU^{-1}$. These products represent failure. If their commutator is $D$, emit $cD^{-1}$. In either case the product is the identity for false.
+
+At depth $j$ the lengths satisfy $N_0=1$ and $N_j=4N_{j-1}+5$, hence $N_j=(8\cdot4^j-5)/3$. For a string of length $n\geq1$ use target $g$ and pad to $4^{n+1}$ slots. The encoding uses at most $n$ quantifiers. Given a slot index, descend one branch, tracking the assignment, target and inverse flag. An inverse reverses the index and inverts the returned factor. All lengths have $O(n)$ bits. This takes polynomial time in $n$. For chronological execution read the factors rightmost first.
+
+\subsection{The fixed spatial layout}
+
+Write $m_w=2^n+\operatorname{value}(w)$ for the integer code of the input word. In Sections 8--11 use the scales
+\[
+ L=4^{n+2},\qquad B=2^{n+10},\qquad v=B^{32},\qquad s=-4(m_w+1)Lv .
+\]
+In particular $L=B^2/2^{16}$. The block $[s,s+Lv]$ contains $L$ cells of width $v$. In the first system split each cycle $(0\ i_1\ i_2\ i_3\ i_4)$ into four chronological transpositions $(0\ i_1),\ldots,(0\ i_4)$. In the second use the whole cycle in the first cell of each slot, followed by three idle cells. An identity uses four idle cells in both.
+
+At fixed length the gaps between blocks are at least $3Lv$. From the last block of one length to the first of the next the magnitude of the start increases by a factor greater than four. Each block is disjoint from the others, with endpoints of $O(n)$ bits. Given an integer position, testing lengths up to its bit length and using integer division locates the block, slot, cell and gate in polynomial time. All blocks together define one law, independent of the initial condition.
+
+For active cells denote their endpoints and centers by $l_j,r_j,c_j$. Put $\sigma(u)=1/(1+\exp(-u))$ and $k=\sigma'$. This symmetric density has maximum $1/4$, decreases for positive arguments and is bounded by $\exp(-|u|)$. Use Euclidean vector and operator norms in the mechanical estimates.
+
+\section{Euclidean kinetic energy and a global section}
+
+Use canonical pairs $(Q,P)$ and $(x,p)$ with $x,p\in\mathbb{R}^5$. Let $\Pi_j$ project orthogonally onto the difference of the two basis vectors swapped by cell $j$. Then $\mathrm{Id}-2\Pi_j$ performs the swap. Define
+\[
+ r=\sqrt{1+Q^2},\qquad U=r^{1/4},\qquad \lambda=100(r-Q)^{3/2},
+\]
+\[
+ w_j=\sigma(Q-l_j)-\sigma(Q-r_j),\qquad g_j=\frac{x^\top\Pi_j x}{1+\|x\|^2/U},
+\]
+\[
+ V=\lambda+2\pi^2\|x\|^2-\frac{3\pi^2}{2}\sum_j w_j g_j,\qquad
+ H=\frac{P^2+\|p\|^2}{2}+V.
+\]
+The weights integrate $k$ over disjoint cells. Thus $\sum w_j\leq1$ and $\sum|w'_j|\leq\int |k'|=1/2$. In particular $V\geq\lambda+(\pi^2/2)\|x\|^2$. Finite energy bounds all speeds. Positions cannot escape in finite time, so the physical flow is complete. Section 11 proves analyticity and local evaluation for both laws.
+
+\subsection{Commuting integrals}
+
+We have $0\leq g_j\leq U$, $|\partial_Q g_j|\leq|U'|\leq U/8$ and $-\lambda'=150(r-Q)^{3/2}/r$. For $Q\leq0$ this gives
+\[
+ 0<150\sqrt{r}-15(1/2+1/8)U\leq -V_Q\leq500\sqrt{r}.
+\]
+For $Q\geq0$ all active intervals lie to the left of $-100$. Each of $\sum w_j$ and $\sum|w'_j|$ is bounded by $\exp(-100-Q)$ by integration of the tails. Since $r-Q=1/(r+Q)$, the bound $-\lambda'\geq50(1+Q)^{-5/2}$ dominates $15(9/8)U\exp(-100-Q)$. Thus $P'=-V_Q$ is positive with a uniform positive lower bound for all $x$ on each half-line $Q\leq Q_0$.
+
+Every orbit crosses $P=0$ once. From $P>0$ run backward until the crossing, and from $P<0$ run forward. In the indicated direction $Q$ decreases up to the crossing, so the lower acceleration bound applies. Analytic dependence and transversality give an analytic crossing time and analytic values $p_i^*$ of the five register momenta there.
+
+The integrals $H,p_0^*,\ldots,p_4^*$ are independent and commute. On the section, $p_i^*=p_i$ independently of $Q,x$. The unknown $P$ derivatives drop out of the pairwise brackets since the $Q$ derivatives vanish. Independence follows from $H_Q\ne0$ and the identity matrix of the register momentum derivatives. Symplectic flow transports both conclusions to all points.
+
+Here integrability means independence and involution. At energy $E$ the section projects onto $\|p\|^2/2+2\pi^2\|x\|^2<E$ by strict monotonicity in $Q$ and the limiting potential at positive infinity. The auxiliary field of $p_i^*$ preserves the section, translates $x_i$ at unit speed and fixes $p$. It cannot be complete there. We make no claim of a complete joint translation action for these integrals.
+
+\subsection{Stable transfer along the block}
+
+Start at $Q=s$, $P=v$, $x=e_0$, $p=0$. Predict at integer time $L$. In the comparison system $Q=s+vt$ and each cell lasts one time unit. The ideal squared-frequency matrix is $4\pi^2\mathrm{Id}-3\pi^2\Pi_j$ for an active cell. The projected component makes a half turn while the complement makes a full turn. Both position and momentum undergo the transposition. An idle cell is the identity. Thus the ideal final position is $e_1$ for true and $e_0$ for false.
+
+Let $M(Q)$ be the cell projector, zero in idle cells and gaps. Its smoothed version is $\widetilde{M}=k*M$. We compare the whole physical trajectory with the ideal transfer.
+
+\lead{Clock displacement.} While $Q\leq0$ on $[0,L]$, $P$ increases and $r\leq1+|s|\leq B^{36}$. Hence $0<P'\leq B^{19}$ and $0\leq Q(t)-s-vt\leq B^{23}$. As $|s|\geq4Lv$, this excludes a first crossing of zero before the end and gives $|Q|\geq v$ throughout.
+
+\lead{Switching error.} Except when $s+vt$ is within $B^{23}+B$ of a cell boundary, the actual clock lies at least $B$ inside the same cell. The difference $\|\widetilde{M}(Q(t))-M(s+vt)\|$ is then at most $4\exp(-B)$. Use the bound two on the remaining intervals. Including both block endpoints, the integral of the difference is bounded by
+\[
+ \frac{4(L+1)(B^{23}+B)}{B^{32}}+\frac{4L\cdot10!}{B^{10}} \leq 10 B^{-7}.
+\]
+Here $\exp(-B)\leq10!/B^{10}$. In units of $B^{-7}$ the second term is $4\cdot10!/(2^{16}B)<0.109$ by the exact layout and $B\geq2048$. The first term in those units is below one.
+
+\lead{Saturation and accumulation.} We have $U\geq B^8$. Differentiating gives $\|\nabla_x g_j-2\Pi_jx\|\leq4\|x\|^3/U$. The force error from saturation is at most $60000 B^{-8}$ while $\|x\|\leq10$. The ideal propagator between arbitrary times has norm at most 64. Each partial cell has norm at most eight by the oscillator formula at frequencies $\pi,2\pi$, and all intervening full cells are orthogonal. Starting from time zero the ideal state has norm at most eight.
+
+Up to a first exit of the physical register state $(x,p)$ from the ball of radius ten, variation of constants therefore bounds the error by
+\[
+ 64\left(300\cdot10B^{-7}+60000 L B^{-8}\right)<1/100 .
+\]
+The factor 300 bounds $3\pi^2\|x\|$. This estimate precludes the exit. At time $L$, $x_1$ is below $1/100$ for false and above $99/100$ for true. All input numbers have $O(n)$ bits. The register remains uniformly bounded while the energy and spatial extent grow.
+
+\section{Compact regular tori with a variable mass}
+
+\subsection{A moving orthogonal frame}
+
+Use the cycle slots of Section 8. For every nonidentity gate $g_j$ fix a real skew matrix $L_j$ with $\exp L_j=g_j^{-1}$ and $\|L_j\|\leq\pi$. A cyclic permutation of five axes preserves a real line and acts on two real Fourier planes by rotations of angles $2\pi/5$ and $4\pi/5$ up to orientation. Use the opposite rotations and relabel the axes for conjugates. Define
+\[
+ E_j(Q)=\exp(\sigma(c_j-Q)L_j),\qquad O(Q)=\prod_j E_j(Q),\qquad
+ \Omega(Q)=O'(Q)O(Q)^\top.
+\]
+Smaller centers are on the left. Take the limit of finite products over centers at least $-N$ as $N$ tends to infinity. Far-left factors have summable deviations from the identity. The product is orthogonal on the real axis and $\Omega$ is skew. The sharp frame at $Q$ is the permutation product obtained by keeping exactly the gates with centers greater than $Q$, each inverted. Telescoping orthogonal factors gives an operator error at most $\pi\sum_j\exp(-|c_j-Q|)$.
+
+\subsection{Canonical transformation and twist}
+
+For the same six canonical pairs let
+\[
+ V_0(Q)=Q^2/2+\log(1+Q^2)/100,
+\]
+\[
+ H=\frac{(P+p^\top\Omega(Q)x)^2}{2}+\frac{\|p\|^2}{2}
+       +V_0(Q)+\frac{1}{4}\sum_i ((O(Q)^\top x)_i)^4 .
+\]
+The kinetic term is the squared norm of an invertible triangular transformation of the momenta, divided by two. Set
+\[
+ y=O(Q)^\top x,\qquad z=O(Q)^\top p,\qquad \bar{P}=P+p^\top\Omega(Q)x .
+\]
+Direct differentiation gives $P\,dQ+p^\top dx=\bar{P}\,dQ+z^\top dy$. These global analytic canonical coordinates separate $H$ into a clock with potential $V_0$ and five identical quartic oscillators. The individual energies are independent and commute when all six are positive. The corresponding joint levels are compact connected tori. Properness follows from the global diffeomorphism and properness of the separated Hamiltonian. The kinetic metric is flat in the separated coordinates.
+
+For each register the action scales as amplitude cubed and the frequency as amplitude. Thus $d\omega/dI>0$ at positive action. For the clock at amplitude $a>0$,
+\[
+ \frac{V_0(a)-V_0(au)}{a^2}=\frac{1-u^2}{2}+\frac{1}{100}\int_{u^2}^1\frac{dv}{1+a^2v}\qquad(0\leq u<1).
+\]
+This expression has strictly negative derivative in $a$. The period is $2\sqrt{2}$ times the integral from zero to one of its inverse square root. Differentiation of that integrand is dominated locally by a constant times $(1-u^2)^{-1/2}$ since the derivative of the displayed expression is $O(1-u^2)$. Thus the period has positive derivative. Differentiating the area integral gives $dI/dE$ equal to period divided by $2\pi$. The clock has $d\omega/dI<0$. The full frequency derivative is diagonal and nonsingular on the positive joint levels. We claim no lower bound uniform in energy.
+
+\subsection{A fixed-time readout}
+
+Take $Q(0)=s$, $p(0)=0$ and $x(0)=(1,1/8,1/8,1/8,1/8)$. Choose a dyadic $P(0)$ within one of
+\[
+ (s+Lv-s\cos(1))/\sin(1).
+\]
+A fixed number of guard bits beyond the endpoint bit length suffices by Taylor evaluation and $\sin(1)>1/2$. Since $\bar{P}(0)=P(0)$ and the clock acceleration differs from $-Q$ by at most $1/100$, integration against $\sin(1-t)$ gives $|Q(1)-(s+Lv)|<2$. The clock may turn in between. Only the endpoint frames enter the separated solution.
+
+At both endpoints every active center is at distance at least $v/2-2$. Integer separation and the geometric tails bound the frame errors by $10^{-6}$. Let $R$ be the sharp final frame and $G$ the chronological block product. The sharp initial frame is $G^{-1}R$ by the ordering. Thus $y(0)$ is within $2\cdot10^{-6}$ of $R^\top Gx(0)$ and $z(0)=0$. All six initial energies are positive.
+
+Each scalar quartic starting at rest at $a>0$ stays in $[-a,a]$. Integrating $y''=-y^3$ gives $y(1)\geq a-a^3/2$. The component starting near one is above $0.49$ at time one. The other components have magnitudes below $0.126$. Transforming back changes the permutation readout by less than $10^{-5}$. Consequently $x_1(1)$ is at most $1/4$ for false and at least $3/8$ for true. The register is bounded independently of input length. The energy grows with the block address.
+
+\section{Analyticity and the cost of the local laws}
+
+An analytic coefficient could encode a difficult function. In the second construction even the full frame can carry a computationally difficult permutation. We give local evaluators for both fields that avoid computing the cumulative program.
+
+On compact subsets of a sufficiently thin complex strip around the real line, the tails of $\sigma$ toward zero and one and its first two derivatives are bounded by constants times the real exponentials. Take the strip narrower than the distance $\pi$ to a pole. In Section 9 the cell sums converge locally uniformly, using disjointness and the exponential tails. The algebraic factors have holomorphic branches locally around every real point. In Section 10 the sum of norms of far-left deviations from the identity converges locally uniformly. The product bound $\prod(1+a_j)\leq\exp(\sum a_j)$ for $a_j\geq0$ gives the Cauchy criterion for matrix products. Local holomorphic convergence proves real analyticity and justifies differentiation.
+
+Let an input to the local field have rational bit length $L_0$. For error $2^{-m}$ take an integer window radius $D=C(m+L_0+1)$ with a sufficiently large fixed integer $C$. Cell endpoints and centers have integer locations. Test the integers in this window, including its rounded endpoints. Use the address rule in Section 8. This takes polynomial bit time.
+
+In the first system enumerate the distinct cells intersecting the window. Include a cell containing the whole window, even if both its endpoints are distant. The missing integrals of $k$ and $|k'|$ are $O(\exp(-D))$. The saturation terms and their first derivatives multiply errors by at most $2^{O(L_0+1)}$. Replace sigmoid evaluations at distant arguments by their limiting values with the same tail allowance.
+
+In the second system replace far-left factors by the identity and far-right factors by the inverse gates. Keep the partition fixed when differentiating at the input. The truncated matrix is $O_{\mathrm{loc}}R$, with a constant permutation $R$ on the right. Orthogonality cancels $R$ from $\Omega$ and $\Omega'$. The sum of fourth powers and its derivatives also discard $R$ since a permutation only reorders the terms. Only $O_{\mathrm{loc}}$ needs evaluation.
+
+For each replaced factor and its first two derivatives the error is at most $C_1\exp(-|c_j-Q|)$. Sums of derivative norms over all factors have a uniform bound by integer separation. Apply the product rule and telescope each undifferentiated orthogonal subproduct. The resulting errors through order two are $O(\exp(-D))$. Errors in $H$ and its gradient are bounded by this tail times $2^{O(L_0+1)}$.
+
+For the remaining finite operations, use range reduction and convergent series for the logarithm, exponentials, trigonometric functions and $\pi$, and bisection for positive roots. For large positive $Q$ use $r-Q=1/(r+Q)$. Saturation denominators on the real axis are at least one. The matrix exponentials are fixed-plane rotations with bounded angles. Even a fixed exponential-in-$D$ error multiplier for the finite product is covered by $O(D)$ extra bits. Thus both systems have polynomial-time local evaluators. The constant readout gaps complete the reductions of Theorem 3.
+
+\section{An example and the limits of the results}
+
+\subsection{A structured four-dimensional calculation}
+
+For the two quartic oscillators in the introduction, we tested time $2^{30}$ from $(q_1,p_1,q_2,p_2)=(0,1,0,2)$. We also changed coordinates by rotating positions and momenta with rows $(4,3)/5$ and $(-3,4)/5$, then adding the gradient of $Q_1 Q_2^2/32$ to the rotated momenta. This is a canonical transformation. Both phases use the two modes through winding rows $(1,1)$ and $(1,2)$.
+
+For the single oscillator starting at $(1,0)$, the return calculation of Section 2.2 gives a period of approximately $7.41629870920549$. At $t=2^{180}+77$ the printed 24-place state has maximum error between $5.16694$ and $5.16695$ times $10^{-25}$.
+
+For the pair, the accompanying code uses a restricted polynomial basis which incorporates the quartic scaling and the transformation. It solves five rational linear programs per system, with a total of 71 variables and 870 signed rows. Selected grid rows are supplemented by sufficient coefficient bounds for the remaining rows. The action drift vanishes. The bound on each cleared angular residual is below $2.488\cdot10^{-39}$, so $\delta=2^{-120}$ suffices. Decimal Newton iteration recovers a state. A separate estimate bounds the diameter of the endpoint set. This is a test of the mechanism with supplied structure. It does not implement the general candidate search or the fixed-variable decision algorithm.
+
+For a separate check of the printed endpoints, let $A$ denote turning amplitude and $c_k=\binom{2k}{k}/4^k$. From a positive crossing the time of flight to $|q|$ on the rising branch and the full period are respectively
+\[
+ \frac{\sqrt{2}|q|}{A^2}\sum_{k\geq0}\frac{c_k(q^4/A^4)^k}{4k+1},
+ \qquad \frac{2\pi}{A}\sum_{k\geq0} c_k^2 2^{-k}.
+\]
+These follow by integrating $p^2=(A^4-q^4)/2$. For the period substitute $q=A\sin\theta$ and expand $(1-\cos^2\theta/2)^{-1/2}$. The checker first undoes any coordinate mixing, uses the printed position as a rational, and obtains the matching momentum from energy and the branch sign. It adds a half period for a third-quarter point and subtracts a quarter period for a start at the positive turning point. The checked points have $q^4/A^4\leq1/2$. After 400 terms the unscaled tails are at most $2^{-399}$. Rational enclosures of the time discrepancy, followed by Taylor bounds on the physical state, give maximum errors for the printed native and mixed outputs in
+\[
+ [5.414695,5.414696]\cdot10^{-38},\qquad [5.246409,5.246410]\cdot10^{-38}.
+\]
+These bounds concern the printed decimals. The numerical reference comparison in the log uses unrounded predictions, so its last digits differ. With the coupling term $\kappa q_1^2q_2^2$ at $\kappa=1/10$ a subset of the actual action rows is infeasible in the restricted quadratic correction space for both coordinate systems. This rejection is not a test of nonintegrability.
+
+\subsection{Scope}
+
+Suppose a decision problem reduces in polynomial time to prediction on the promise. The reduction must work with any valid answer at the requested precision. Composing it with the selector gives a polynomial-time decision procedure. Thus a PSPACE-hard coordinate threshold with inverse-exponential or larger gap on the fixed promise of Theorem 1 or 2 would imply $\mathrm{P}=\mathrm{PSPACE}$. A sign gap for an arbitrary observable does not guarantee efficient postprocessing. Neither theorem recognizes membership in the promise, and the finite search constants can be large.
+
+The two mechanical examples exploit unbounded spatial extent and a fixed analytic encoding of a long program. The Euclidean example has noncompact joint levels. The compact example has a flat kinetic metric in different coordinates. Can a fixed analytic Hamiltonian with Euclidean kinetic energy and compact regular tori have PSPACE-hard prediction of a bounded position with constant gap when all hard trajectories stay in a common bounded region approaching a singular fiber? The output-length example does not decide this question.
+
+\lead{Reproducibility.} The accompanying supplement includes the rational endpoint checker, the restricted LP experiment and finite tests of the spatial program. The replication guide gives commands and expected outputs. The finite tests do not certify the general reductions or the KAM theorem.
+
+\lead{Use of generative AI.} OpenAI language models assisted with developing the mathematical arguments, drafting the text, writing the computational checks and critiquing earlier drafts. These automated critiques are not external peer review.
+
+\begin{thebibliography}{99}
+
+\bibitem{barrington} D. A. M. Barrington. Bounded-width polynomial-size branching programs recognize exactly those languages in $\mathrm{NC}^1$. Journal of Computer and System Sciences 38 (1989), 150--164. \href{https://doi.org/10.1016/0022-0000(89)90037-8}{doi:10.1016/0022-0000(89)90037-8}.
+
+\bibitem{bartholdi} L. Bartholdi, M. Figelius, M. Lohrey and A. Weiß. Groups with ALOGTIME-hard word problems and PSPACE-complete circuit value problems. CCC 2020, LIPIcs 169, article 29. \href{https://doi.org/10.4230/LIPIcs.CCC.2020.29}{doi:10.4230/LIPIcs.CCC.2020.29}.
+
+\bibitem{bostan} A. Bostan, G. Chèze, T. Cluzeau and J.-A. Weil. Efficient algorithms for computing rational first integrals and Darboux polynomials of planar polynomial vector fields. \href{https://arxiv.org/abs/1310.2778}{arXiv:1310.2778}.
+
+\bibitem{bounemoura} A. Bounemoura. Ergodization time for linear flows on tori via geometry of numbers. Theorem 1. \href{https://arxiv.org/abs/1506.06469}{arXiv:1506.06469}.
+
+\bibitem{bgp} O. Bournez, D. S. Graça and A. Pouly. On the complexity of solving initial value problems. ISSAC 2012, 115--121. \href{https://doi.org/10.1145/2442829.2442849}{doi:10.1145/2442829.2442849}.
+
+\bibitem{das} S. Das, Y. Saiki, E. Sander and J. A. Yorke. Quantitative quasiperiodicity. Nonlinearity 30 (2017), 4111--4140. \href{https://doi.org/10.1088/1361-6544/aa84c2}{doi:10.1088/1361-6544/aa84c2}.
+
+\bibitem{three} I. Doron-Arad and E. Mossel. The three-body problem is computationally hard. Preprint (2026). \href{https://arxiv.org/abs/2612.22767}{arXiv:2612.22767}.
+
+\bibitem{fantuzzi} G. Fantuzzi and D. Goluskin. Bounding extreme events in nonlinear dynamics using convex optimization. SIAM Journal on Applied Dynamical Systems 19 (2020), 1823--1864. \href{https://doi.org/10.1137/19M1277953}{doi:10.1137/19M1277953}.
+
+\bibitem{figueras} J.-L. Figueras, À. Haro and A. Luque. Rigorous computer assisted application of KAM theory: a modern approach. \href{https://arxiv.org/abs/1601.00084}{arXiv:1601.00084}.
+
+\bibitem{kawamura} A. Kawamura, N. T. Müller, C. Rösnick and M. Ziegler. Parameterized uniform complexity in numerics: from smooth to analytic, from NP-hard to polytime. Proposition 4.5. \href{https://arxiv.org/abs/1211.4974}{arXiv:1211.4974}.
+
+\bibitem{ktz} A. Kawamura, H. Thies and M. Ziegler. Average-case polynomial-time computability of Hamiltonian dynamics. MFCS 2018, LIPIcs 117, article 30. \href{https://doi.org/10.4230/LIPIcs.MFCS.2018.30}{doi:10.4230/LIPIcs.MFCS.2018.30}.
+
+\bibitem{khachiyan} L. G. Khachiyan. Polynomial algorithms in linear programming. USSR Computational Mathematics and Mathematical Physics 20 (1980), 53--72. \href{https://doi.org/10.1016/0041-5553(80)90061-0}{doi:10.1016/0041-5553(80)90061-0}.
+
+\bibitem{km} A. Kiesenhofer and E. Miranda. Cotangent models for integrable systems. Theorem 11. \href{https://doi.org/10.1007/s00220-016-2720-x}{doi:10.1007/s00220-016-2720-x}.
+
+\bibitem{mitchell} C. E. Mitchell, R. D. Ryne, K. Hwang, S. Nagaitsev and T. Zolkin. Extracting dynamical frequencies from invariants of motion in finite-dimensional nonlinear integrable systems. Physical Review E 103 (2021), 062216. \href{https://doi.org/10.1103/PhysRevE.103.062216}{doi:10.1103/PhysRevE.103.062216}.
+
+\bibitem{mitev} T. Mitev and G. Popov. Gevrey normal form and effective stability of Lagrangian tori. Discrete and Continuous Dynamical Systems S 3 (2010), 643--666. Theorem 1. \href{https://doi.org/10.3934/dcdss.2010.3.643}{doi:10.3934/dcdss.2010.3.643}.
+
+\bibitem{popov} G. Popov. KAM theorem for Gevrey Hamiltonians. Ergodic Theory and Dynamical Systems 24 (2004), 1753--1786. Corollary 1.2. \href{https://doi.org/10.1017/S0143385704000458}{doi:10.1017/S0143385704000458}.
+
+\bibitem{pouly} A. Pouly and D. S. Graça. Computational complexity of solving polynomial differential equations over unbounded domains. Theoretical Computer Science 626 (2016), 67--82. \href{https://doi.org/10.1016/j.tcs.2016.02.002}{doi:10.1016/j.tcs.2016.02.002}.
+
+\bibitem{renegar} J. Renegar. On the computational complexity and geometry of the first-order theory of the reals. Part I. Journal of Symbolic Computation 13 (1992), 255--299. Proposition 4.2. \href{https://doi.org/10.1016/S0747-7171(10)80003-3}{doi:10.1016/S0747-7171(10)80003-3}.
+
+\bibitem{tqbf} M. Sipser. Introduction to the Theory of Computation. Third edition, Cengage Learning, 2013. Theorem 8.9.
+
+\bibitem{vasiliev} N. N. Vasiliev and D. A. Pavlov. The computational complexity of the initial value problem for the three body problem. Definitions 2 and 3. \href{https://arxiv.org/abs/1704.08762}{arXiv:1704.08762}.
+
+\end{thebibliography}
+\end{document}
