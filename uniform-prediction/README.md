@@ -2,9 +2,23 @@
 
 [Read the paper](output/pdf/prediction.pdf) · [LaTeX source](source/prediction.tex) · [Replication guide](replication/README.md)
 
-Can the equations of motion alone give an efficient way to predict a distant state when the coordinates that linearize the flow are unknown?
+**Can we predict a distant state just because we know that some choice of coordinates makes the motion simple?** The answer depends on what we know about the whole family of inputs.
 
-The paper studies this question for fixed rational polynomial fields on compact sets covered by regular torus charts. It extends the argument to selected Diophantine tori and gives two analytic mechanical examples with PSPACE-hard prediction at high energy. Page 3 states the hypotheses and conclusions of all three results.
+Doron-Arad and Mossel's December 2026 preprint [*The Three-Body Problem is Computationally Hard*](https://arxiv.org/abs/2612.22767) shows that approximating a single distance can be PSPACE-hard for collision-free planar Newtonian motion, even at a fixed observation time. We ask whether integrability rules out this kind of hardness. Our examples show that it can persist even when the system separates globally into independent motions. Our positive results identify conditions under which the existence of regular coordinates alone gives a fast prediction algorithm.
+
+## Three results
+
+[Page 3 of the manuscript](output/pdf/prediction.pdf#page=3) states all three theorems.
+
+1. **Fast prediction without a supplied change of coordinates.** Fix a polynomial vector field with rational coefficients and a compact set of initial states covered by regular torus charts of finite Gevrey order. Analytic action-angle charts suffice. Given the field, initial state, time and requested precision, one algorithm recovers the full state. Its running time is polynomial in the input length, precision and bit length of time. The bound can depend on the fixed field and set. The algorithm needs no formulas for the charts, first integrals or frequencies.
+2. **Selected tori with gaps.** For polynomial Hamiltonians, the same bound holds on selected Diophantine tori with common arithmetic bounds on each patch and a Gevrey normal form whose remainder vanishes to all orders there. A short simulation proposes a region for the calculation. The proof does not assume that every nearby orbit is regular.
+3. **Hard prediction despite integrability.** Two fixed analytic mechanical systems have PSPACE-hard prediction at high energy. One has Euclidean kinetic energy and noncompact joint levels. The other separates globally into six independent motions, has a position-dependent mass matrix and has compact regular tori with nonsingular frequency derivative. In the second system, one position at time 1 to absolute error 1/32 suffices to read the answer to a quantified Boolean formula. The hard inputs range over tori of increasing energy. Both constructions use analytic laws outside the polynomial class of the positive results.
+
+## Why approximate coordinates work
+
+Write $X$ for differentiation along a trajectory. A conserved quantity $I$ satisfies $XI=0$. An angle $\theta$ that advances at a constant rate satisfies $X^2\theta=0$, even when the rate is unknown. Both equations are linear in the function we seek.
+
+Constant functions also pass those tests. The algorithm therefore tries rough coordinate maps and uses linear programming to find small polynomial corrections. It accepts a prediction only after checking confinement and bounding the diameter of the possible endpoint set. The proof shows why a suitable candidate eventually succeeds within a polynomial time bound on the promised inputs. The constants can be large.
 
 ## Check the numerical example
 
