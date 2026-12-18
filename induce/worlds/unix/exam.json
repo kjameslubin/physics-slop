@@ -1,0 +1,6 @@
+[
+  {"argv":["ls"],"files":{"extra":"new\n"}},
+  {"argv":["cat","a.txt"],"files":{"a.txt":"changed\n"}},
+  {"argv":["cat"],"stdin":"different input\n"},
+  {"files":{"new file":"two words\n"},"steps":[{"argv":["ls"]},{"argv":["cat","new file"]}]}
+]

@@ -18,6 +18,7 @@ The introductions below explain the problems and work through examples. Each fol
 | [schmidt-partition-rank/](schmidt-partition-rank/README.md) | Schmidt spectra and approximate (2,2)-partition rank | Dec 2026 | [PDF](schmidt-partition-rank/schmidt-partition-rank.pdf) · [Reading guide](schmidt-partition-rank/index.html) · [Interactive toy](schmidt-partition-rank/toy-visual.html) · [Review checklist](schmidt-partition-rank/REVIEW.md) |
 | [intelligence-density/](intelligence-density/INDEX.md) | Same predictions, different costs of learning | Dec 2026 | [Theory PDF](intelligence-density/sst/subspace-tuning.pdf) · [Experimental note](intelligence-density/sst/EXPERIMENTS.md) · [Worked example](intelligence-density/sst/README.md) · [Interactive guide](intelligence-density/sst/index.html) |
 | [composition-pilots/](composition-pilots/README.md) | Compression, shared references, and bottom-up skill libraries | Dec 2026 | [Computational composition checkpoint](composition-pilots/CHECKPOINT-2026-12-17.md) · [Initial log](composition-pilots/README.md) · [Fork pilot](composition-pilots/fork-pilot/README.md) · [Stream pilot](composition-pilots/stream-pilot/README.md) · [Template pilot](composition-pilots/template-pilot/README.md) · [Review](composition-pilots/composition-review/README.md) |
+| [induce/](induce/README.md) | Learning executable behavior by running experiments | Dec 2026 | [Quillmoth on two commands](induce/referee/QUILLMOTH.md) · [Learner interface](induce/src/api.rs) |
 
 ---
 

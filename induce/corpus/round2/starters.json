@@ -1,0 +1,22 @@
+[
+  {
+    "setup": "CREATE TABLE t(tick INTEGER, delta INTEGER);\nINSERT INTO t VALUES (1,4),(2,7),(3,-2),(4,5);\n",
+    "stdin": "SELECT tick,delta,sum(delta) OVER (ORDER BY tick ASC RANGE BETWEEN 1 PRECEDING AND CURRENT ROW) FROM t ORDER BY tick,rowid;\n"
+  },
+  {
+    "setup": "CREATE TABLE t(tick INTEGER, delta INTEGER);\nINSERT INTO t VALUES (1,4),(2,7),(3,-2),(4,5);\n",
+    "stdin": "SELECT tick,delta,sum(delta) OVER (ORDER BY tick DESC RANGE BETWEEN 1 PRECEDING AND CURRENT ROW) FROM t ORDER BY tick,rowid;\n"
+  },
+  {
+    "setup": "CREATE TABLE t(tick INTEGER, delta INTEGER);\nINSERT INTO t VALUES (6,3),(4,9),(8,6),(5,-1),(7,2);\n",
+    "stdin": "SELECT tick,delta,sum(delta) OVER (ORDER BY tick ASC RANGE BETWEEN 2 PRECEDING AND CURRENT ROW) FROM t ORDER BY tick,rowid;\n"
+  },
+  {
+    "setup": "CREATE TABLE t(tick INTEGER, delta INTEGER);\nINSERT INTO t VALUES (2,-3),(0,8),(1,5),(3,1),(4,7);\n",
+    "stdin": "SELECT tick,delta,sum(delta) OVER (ORDER BY tick DESC RANGE BETWEEN 2 PRECEDING AND CURRENT ROW) FROM t ORDER BY tick,rowid;\n"
+  },
+  {
+    "setup": "CREATE TABLE t(tick INTEGER, delta INTEGER);\nINSERT INTO t VALUES (2,3),(3,8),(4,1);\n",
+    "stdin": "INSERT INTO t VALUES (5,-4);\n"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (5),(2),(8),(5);\n",
+    "stdin": "SELECT rowid,x FROM t WHERE x IN (2,5) ORDER BY rowid;\n"
+  },
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (5),(2),(8),(5);\n",
+    "stdin": "SELECT rowid,x FROM t WHERE x NOT IN (2,5) ORDER BY rowid;\n"
+  },
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (NULL),(0),(-3),(4),(0);\n",
+    "stdin": "SELECT rowid,x FROM t WHERE x NOT IN (4) ORDER BY rowid;\n"
+  },
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (7),(NULL),(1),(6),(3);\n",
+    "stdin": "SELECT rowid,x FROM t WHERE x IN (3,NULL,7) ORDER BY rowid;\n"
+  },
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (6),(1),(6);\n",
+    "stdin": "INSERT INTO t VALUES (9);\n"
+  }
+]

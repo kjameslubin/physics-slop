@@ -1,0 +1,20 @@
+#!/usr/bin/awk -f
+# Print a sequence given three decimal bytes on stdin.
+BEGIN {
+    mode = ARGV[1]
+    if (ARGC != 2 || mode !~ /^[abc]$/) exit 2
+    ARGC = 1
+    if ((getline) != 1 || NF != 3) exit 2
+    for (i = 1; i <= 3; ++i)
+        if ($i !~ /^[0-9]+$/ || $i + 0 > 255) exit 2
+    n = $1 + 0
+    x = $2 + 0
+    d = $3 + 0
+    for (i = 0; i < n; ++i) {
+        offset = (mode == "a" ? 0 : i * d)
+        if (mode == "c") offset += i * (i - 1) / 2
+        printf "%s%d", (i ? " " : ""), (x + offset) % 256
+    }
+    if (n) printf "\n"
+    exit 0
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (9),(4),(2),(9),(1);\n",
+    "steps": [
+      "SELECT rowid,x FROM t WHERE x IN (4,9) ORDER BY rowid;\n"
+    ]
+  },
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (4),(0),(9),(3),(4);\n",
+    "steps": [
+      "SELECT rowid,x FROM t WHERE x IN (4,9) ORDER BY rowid;\n"
+    ]
+  },
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (2),(7),(5),(7),(4),(-2);\n",
+    "steps": [
+      "SELECT rowid,x FROM t WHERE x NOT IN (5,2,4) ORDER BY rowid;\n"
+    ]
+  },
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (-4),(3),(0),(-4),(8);\n",
+    "steps": [
+      "SELECT rowid,x FROM t WHERE x IN (0,-4,-4) ORDER BY rowid;\n"
+    ]
+  },
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (3),(NULL),(6),(0),(NULL),(-1);\n",
+    "steps": [
+      "SELECT rowid,x FROM t WHERE x NOT IN (0,6) ORDER BY rowid;\n"
+    ]
+  },
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (NULL),(8),(2),(NULL),(8),(1);\n",
+    "steps": [
+      "SELECT rowid,x FROM t WHERE x IN (NULL,8) ORDER BY rowid;\n"
+    ]
+  },
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (1),(5),(3),(5);\n",
+    "steps": [
+      "SELECT rowid,x FROM t WHERE x IN (5) ORDER BY rowid;\n",
+      "INSERT INTO t VALUES (5);\n",
+      "SELECT rowid,x FROM t WHERE x IN (5) ORDER BY rowid;\n"
+    ]
+  },
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (7),(-2),(0),(7),(1);\n",
+    "steps": [
+      "SELECT rowid,x FROM t WHERE x NOT IN (-2,9) ORDER BY rowid;\n"
+    ]
+  },
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (6),(2),(NULL),(0),(6);\n",
+    "steps": [
+      "SELECT rowid,x FROM t WHERE x NOT IN (2,NULL) ORDER BY rowid;\n"
+    ]
+  },
+  {
+    "setup": "CREATE TABLE t(x INTEGER);\nINSERT INTO t VALUES (NULL),(5),(-3),(NULL),(5);\n",
+    "steps": [
+      "SELECT rowid,x FROM t WHERE x NOT IN () ORDER BY rowid;\n"
+    ]
+  }
+]
