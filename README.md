@@ -4,7 +4,7 @@ Suppose a model answers a geography question correctly on Monday. On Tuesday you
 
 That happened in an [experiment with a small language model](intelligence-density/sst/EXPERIMENTS.md#did-the-model-forget-berlin). Each paper here starts with a measurement that answers one question well. Then we ask how far we can trust it to answer a second question. Can a short test tell us how long a quantum memory will last? If there are three good ways to compress a table, can we predict how well a mixture of them will work? Can we tell how easily a model will learn its next task by testing everything it can do today?
 
-All three papers give mathematical answers. A separate [experimental note](intelligence-density/sst/EXPERIMENTS.md) tests when protecting old skills helps in a neural network. These are working drafts. None has been submitted or peer reviewed.
+These three papers give mathematical answers. A [fourth paper](uniform-prediction/README.md) asks when the equations of motion let us predict a distant state without simulating every oscillation. A separate [experimental note](intelligence-density/sst/EXPERIMENTS.md) tests when protecting old skills helps in a neural network. These are working drafts. None has been submitted or peer reviewed.
 
 ## Repository layout
 
@@ -17,6 +17,7 @@ The introductions below explain the problems and work through examples. Each fol
 | [surface-memory/](surface-memory/README.md) | Rare spatial fluctuations and the lifetime of a surface-code memory | Dec 2026 | [PDF](surface-memory/surface-memory.pdf) · [1-page guide](surface-memory/illustrated-guide.pdf) · [HTML paper](surface-memory/paper.html) · [Reading guide](surface-memory/index.html) |
 | [schmidt-partition-rank/](schmidt-partition-rank/README.md) | Schmidt spectra and approximate (2,2)-partition rank | Dec 2026 | [PDF](schmidt-partition-rank/schmidt-partition-rank.pdf) · [Reading guide](schmidt-partition-rank/index.html) · [Interactive toy](schmidt-partition-rank/toy-visual.html) · [Review checklist](schmidt-partition-rank/REVIEW.md) |
 | [intelligence-density/](intelligence-density/INDEX.md) | Same predictions, different costs of learning | Dec 2026 | [Theory PDF](intelligence-density/sst/subspace-tuning.pdf) · [Experimental note](intelligence-density/sst/EXPERIMENTS.md) · [Worked example](intelligence-density/sst/README.md) · [Interactive guide](intelligence-density/sst/index.html) |
+| [uniform-prediction/](uniform-prediction/README.md) | Polynomial-Time Prediction Near Regular Liouville Tori | Dec 2026 | [PDF](uniform-prediction/output/pdf/prediction.pdf) · [LaTeX](uniform-prediction/source/prediction.tex) · [Replication guide](uniform-prediction/replication/README.md) |
 | [composition-pilots/](composition-pilots/README.md) | Compression, shared references, and bottom-up skill libraries | Dec 2026 | [Computational composition checkpoint](composition-pilots/CHECKPOINT-2026-12-17.md) · [Initial log](composition-pilots/README.md) · [Fork pilot](composition-pilots/fork-pilot/README.md) · [Stream pilot](composition-pilots/stream-pilot/README.md) · [Template pilot](composition-pilots/template-pilot/README.md) · [Review](composition-pilots/composition-review/README.md) |
 | [induce/](induce/README.md) | Learning executable behavior by running experiments | Dec 2026 | [Quillmoth on two commands](induce/referee/QUILLMOTH.md) · [Learner interface](induce/src/api.rs) |
 
@@ -135,4 +136,23 @@ One machine needs **99 times as much weight change** to learn the same example. 
 cd intelligence-density/sst
 python3 source/reach.py
 python3 cases/summarize.py cases/results
+```
+
+---
+
+## 4. [Polynomial-Time Prediction Near Regular Liouville Tori](uniform-prediction/README.md)
+
+Start two oscillators at the origin. Give the second twice the initial speed of the first. In this example the restoring force is proportional to the cube of the displacement. The second oscillator completes √2 cycles for each cycle of the first. Each returns to its initial state, but they never return together. Where will they be after 1,073,741,824 time units?
+
+For this pair we can use each period separately. What if we only have the equations in coordinates that mix the two motions? The paper asks whether we can still predict a distant state when we know suitable coordinates exist but have no formulas for them.
+
+**What the paper proves.** For a fixed polynomial field with rational coefficients and a fixed compact set covered by suitable torus charts, prediction takes time polynomial in the input length, the requested precision and the number of bits used to write the time. The algorithm searches for approximate coordinates and checks that the possible endpoints lie close together. The paper also treats selected Diophantine tori and gives two analytic mechanical systems with PSPACE-hard prediction at high energy.
+
+**What the experiment checks.** The two-oscillator calculation uses a supplied polynomial basis. It tests the angle advance and recovery of the physical state. The [replication guide](uniform-prediction/replication/README.md) explains which parts of the general search remain untested. A separate rational calculation bounds the error of each printed prediction below 5.42 × 10⁻³⁸.
+
+[Full manuscript (21-page PDF)](uniform-prediction/output/pdf/prediction.pdf) · [LaTeX source](uniform-prediction/source/prediction.tex) · [Results](uniform-prediction/replication/quartic-lp/results.txt)
+
+```sh
+cd uniform-prediction
+python3 -B replication/check_endpoints.py
 ```
