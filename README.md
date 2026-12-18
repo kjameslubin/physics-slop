@@ -154,11 +154,17 @@ The motion stays in a plane and the bodies avoid collisions. Even with a fixed o
 
 Where will they be at time 2³⁰? That is more than a billion time units, but it takes just 31 bits to write the time. If we can see the two oscillators separately, we can reduce the time modulo each period. Now imagine that the equations mix the two motions so thoroughly that we cannot see which variables act as clocks. Is knowing that the clocks exist enough?
 
-### When the equations alone suffice
+### What integrability buys you
 
-**Yes, on a fixed compact region of regular tori under the paper's hypotheses.** A torus here is the set of states obtained by letting the phases of the oscillations vary independently. In suitable coordinates, each phase advances at a constant rate along the motion. For a fixed polynomial field with rational coefficients, the algorithm can recover the full state in time polynomial in the input length, the requested precision and the number of bits in the time. Nobody has to supply the coordinates, the conserved quantities or the frequencies.
+Imagine drawing the two oscillators as hands on two clock faces. Each hand turns at a constant rate. A small error in a rate accumulates in proportion to time. To keep the same accuracy after twice as long, it suffices to halve the error in the rate. **That costs one more bit.** This is the physical intuition behind fast prediction.
 
-The key is that we can test whether a clock runs steadily **without knowing its rate**. Its angle should have zero second derivative along the motion. The equations of motion tell us how to take that derivative. We use linear programming to find approximate clocks and quantities that barely drift. We advance the clocks and check that the orbit stays in the proposed region and that all possible endpoints agree to the requested precision. A [second theorem](uniform-prediction/README.md#three-results) extends the method to selected tori in Kolmogorov–Arnold–Moser (KAM) theory, even with gaps between them.
+For a system with enough independent conserved quantities that commute, the [Liouville–Arnold theorem](https://arxiv.org/pdf/1601.05041#page=8) explains when this picture works. Near a compact connected regular joint level, the state can be described by the settings of the clocks and their angles. Each choice of settings gives a torus. The angles advance at constant rates on it.
+
+There is a computational question hiding in that picture. **What does it cost to turn the laboratory measurements into clock readings and back?** The classical theorem says that suitable coordinates exist. It gives no running time for that calculation.
+
+Our result is that under the [regularity assumptions of Theorem 1](uniform-prediction/README.md#three-results), **the existence of those coordinates is enough for efficient prediction**. Fix a polynomial field with rational coefficients and a compact set of starting states covered by such charts. One algorithm recovers the full state in time polynomial in the input length, the requested precision and the number of bits in the time. Nobody has to supply the coordinates, conserved quantities or frequencies.
+
+The idea is to test whether a clock runs steadily without knowing its rate. Its angle should have zero second derivative along the motion. The equations let us test this. We use linear programming to find approximate clocks and quantities that barely drift. We then check that the orbit stays in the proposed region and that the possible endpoints agree to the requested precision. A second theorem extends the method to selected tori in Kolmogorov–Arnold–Moser (KAM) theory, even with gaps between them.
 
 ### When regular motion is still hard
 
@@ -166,7 +172,9 @@ One of our mechanical systems separates into a clock and five independent oscill
 
 How can both statements hold? The axes of the five oscillators rotate with the clock position. One oscillator starts with a much larger amplitude than the others. A sequence of rotations determines which physical axis it lines up with at the end. Just as in the three-body result, one measurement decides a logic problem. In [our construction](uniform-prediction/output/pdf/prediction.pdf#page=18), the measured coordinate is at most 1/4 for a false formula and at least 3/8 for a true one.
 
-Each torus is compact, but no single compact region covers the whole family. The energy and distance traveled grow with the input size. The mechanical system also uses a position-dependent mass matrix and analytic functions beyond polynomials. So the fast prediction theorem does not apply. Regular motion alone cannot guarantee efficient prediction.
+The local forces are cheap to evaluate. The difficulty lies in keeping track of how the physical axes at the two ends of the trip line up. Each torus is compact, but the family reaches arbitrarily high energies and extends arbitrarily far in space. This system also uses a position-dependent mass matrix and analytic functions beyond polynomials.
+
+So the familiar intuition that integrable motion is easy to predict has a precise range of validity. On a fixed compact set of regular tori with the stated hypotheses, we can exploit the geometry even when the coordinates are unknown. Across a growing family of tori, the relation between simple motion and a laboratory measurement can itself encode a long computation.
 
 **Numerical check.** We predicted the two oscillators at time 2³⁰ in both the original and mixed coordinates. A separate rational calculation bounds each printed state error below 5.42 × 10⁻³⁸. The [experiment](uniform-prediction/replication/README.md) uses a supplied polynomial basis. It tests angle advance and endpoint recovery. The proof addresses the general search for coordinates.
 
