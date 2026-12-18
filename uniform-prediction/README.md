@@ -6,6 +6,22 @@
 
 Doron-Arad and Mossel's December 2026 preprint [*The Three-Body Problem is Computationally Hard*](https://arxiv.org/abs/2612.22767) shows that approximating a single distance can be PSPACE-hard for collision-free planar Newtonian motion, even at a fixed observation time. We ask whether integrability rules out this kind of hardness. Our examples show that it can persist even when the system separates globally into independent motions. Our positive results identify conditions under which the existence of regular coordinates alone gives a fast prediction algorithm.
 
+## What integrability tells us about computation
+
+Once the initial angles and frequencies are known, the action-angle equations give the state at time $t$ directly.
+
+$$
+I(t)=I(0), \qquad \theta(t)=\theta(0)+t\,\omega(I(0)) \pmod{2\pi}.
+$$
+
+If a frequency is wrong by $\epsilon$, the resulting phase error before reduction modulo a turn is $|t|\epsilon$. Doubling the horizon costs one extra bit of frequency precision for the same phase accuracy. This explains why it is reasonable to hope for an algorithm whose cost depends polynomially on the number of digits in the time.
+
+How precisely must we measure the initial physical state? And how much computation does it take to predict the final physical state from those measurements?
+
+Under Theorem 1, for an error tolerance of $2^{-m}$ at time $2^{100}$, it suffices to query the initial state to $m+100+O(1)$ bits per coordinate. The additive constant depends on the fixed system and compact set. The algorithm also uses polynomially many bit operations, even when the only description of the dynamics is the polynomial vector field. The proof uses the existence of regular coordinates to guarantee a successful search for approximate ones.
+
+This is a statement about **computational complexity**. It neither decides which systems are integrable nor establishes that nonintegrable systems must be hard. The high-energy example below shows why integrability alone cannot give the same bound across arbitrary input families unless P = PSPACE.
+
 ## Three results
 
 [Page 3 of the manuscript](output/pdf/prediction.pdf#page=3) states all three theorems.
