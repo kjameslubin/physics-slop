@@ -1,0 +1,1041 @@
+{
+  "oracle_checks": 1248,
+  "tasks": [
+    {
+      "code": [
+        "+0",
+        "-1",
+        "first",
+        "uniq",
+        "count"
+      ],
+      "demos": "020439d586c4703228a92a4a9f90e0a9b8ab02652a21f67489e08bbe74834d50",
+      "family": "positive_and_negative",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "da303effab127d51f9b1e39fbf7e2e00c5f88dede806ac84a7988b1e69eb692b",
+      "shape": "+a -b first uniq count",
+      "tid": "final.00"
+    },
+    {
+      "code": [
+        "+1",
+        "-2",
+        "first",
+        "uniq",
+        "count"
+      ],
+      "demos": "235fdcdc570386a072ad463609ebfde02a8a7eb19b69b72341367265ac597ab2",
+      "family": "positive_and_negative",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "70ac81c2f1fb78ce3ebc9298a8fe3011a516116b1f274de201a0b692b5ab0d8a",
+      "shape": "+a -b first uniq count",
+      "tid": "final.01"
+    },
+    {
+      "code": [
+        "+2",
+        "-0",
+        "first",
+        "uniq",
+        "count"
+      ],
+      "demos": "561ef98c6c28b89cbc794f78169a4ba0106bc9146a9e26e29002527f54213423",
+      "family": "positive_and_negative",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "6d25cc7d5462175f1eaf0e24bbaf1823f732ad7b58e8980d574a00925b07a42a",
+      "shape": "+a -b first uniq count",
+      "tid": "final.02"
+    },
+    {
+      "code": [
+        "+0",
+        "-1",
+        "last",
+        "sort",
+        "uniq"
+      ],
+      "demos": "87aa60ce5ca42f8148a119e8577c1876d523479672fe805730400fdfe98295c5",
+      "family": "positive_and_negative",
+      "goal_sizes": [
+        10,
+        0,
+        5,
+        5,
+        0,
+        15
+      ],
+      "guards": "0167b6ad1eca3911a22e623d846c53693e9b747dbb390f739c7246c02668aa0a",
+      "shape": "+a -b last sort uniq",
+      "tid": "final.03"
+    },
+    {
+      "code": [
+        "+1",
+        "-2",
+        "last",
+        "sort",
+        "uniq"
+      ],
+      "demos": "c07212e44bccdb7fa6c55953c078e4b85df4100c0d43c22b28102aecbd757fe8",
+      "family": "positive_and_negative",
+      "goal_sizes": [
+        5,
+        5,
+        11,
+        10,
+        10,
+        9
+      ],
+      "guards": "a2b1548dcddb8ea8ba2cfbdc586005524bf6edc8567129d3d4f1cbffb0b81294",
+      "shape": "+a -b last sort uniq",
+      "tid": "final.04"
+    },
+    {
+      "code": [
+        "+2",
+        "-0",
+        "last",
+        "sort",
+        "uniq"
+      ],
+      "demos": "7f5404d18875ea3c93d40c7624689fe269b0bc15f3dc82e20299d3658b3fbe3c",
+      "family": "positive_and_negative",
+      "goal_sizes": [
+        13,
+        0,
+        19,
+        16,
+        15,
+        19
+      ],
+      "guards": "d905c7364676dcf7ad00f0ba3bcf76ae264b3c79f809a92ddd49527f88a6bf36",
+      "shape": "+a -b last sort uniq",
+      "tid": "final.05"
+    },
+    {
+      "code": [
+        "first",
+        "+0",
+        "sort",
+        "uniq"
+      ],
+      "demos": "88da91dcb057d928f9bfd9f50b28ff206092fd8d72969056e86de491e4694363",
+      "family": "filter_projected_column",
+      "goal_sizes": [
+        5,
+        8,
+        5,
+        5,
+        6,
+        6
+      ],
+      "guards": "59fc5114c3ab9d9caf32a919aaacae843dbcd14b75359a6afa49975d8f2fe8fc",
+      "shape": "first +a sort uniq",
+      "tid": "final.06"
+    },
+    {
+      "code": [
+        "first",
+        "+1",
+        "sort",
+        "uniq"
+      ],
+      "demos": "94730ebf1c83e5b47106071193c81d710f13026d75e27e084f11b7eb4afab7c8",
+      "family": "filter_projected_column",
+      "goal_sizes": [
+        5,
+        0,
+        6,
+        5,
+        0,
+        5
+      ],
+      "guards": "cebe5a354884cbf5b3857ce1df10b517524cdcf09ca1480a80920edab0c51cbb",
+      "shape": "first +a sort uniq",
+      "tid": "final.07"
+    },
+    {
+      "code": [
+        "first",
+        "+2",
+        "sort",
+        "uniq"
+      ],
+      "demos": "d8801b659f190c81f0dea0896b696a542d4c36162bb5b150823dbb127c1d2cdd",
+      "family": "filter_projected_column",
+      "goal_sizes": [
+        5,
+        0,
+        5,
+        4,
+        0,
+        5
+      ],
+      "guards": "0226a22450662adfe6da0025d953c6811b19a2bcf4d7ada6f9e14c33c2da60e9",
+      "shape": "first +a sort uniq",
+      "tid": "final.08"
+    },
+    {
+      "code": [
+        "last",
+        "+0",
+        "uniq",
+        "count"
+      ],
+      "demos": "cfa044abd77c115cf2a832452a26d9182dc8d68b58fbd5243937edd921304661",
+      "family": "filter_projected_column",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "160030a121984e96fd1bf0d7afa88c3f426616cf5dcb8f0017a8759b9bf25715",
+      "shape": "last +a uniq count",
+      "tid": "final.09"
+    },
+    {
+      "code": [
+        "last",
+        "+1",
+        "uniq",
+        "count"
+      ],
+      "demos": "b965b616284d76bbbdc442c531c96d8f1987257220b10b502a355202d1d07cd9",
+      "family": "filter_projected_column",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "3c2a433f6b5c5b7150b2328fefc312f428a8f5088ceb6a3351f0e46f80bc293b",
+      "shape": "last +a uniq count",
+      "tid": "final.10"
+    },
+    {
+      "code": [
+        "last",
+        "+2",
+        "uniq",
+        "count"
+      ],
+      "demos": "f6caaa29ef722396fecace78429ad6f01d30e28a9445e3144b8dba491bf6d046",
+      "family": "filter_projected_column",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "bb9ce3756212f395290eab695023eafe7b508bb1f302490c693b5c1be28bac8b",
+      "shape": "last +a uniq count",
+      "tid": "final.11"
+    },
+    {
+      "code": [
+        "words",
+        "+0",
+        "uniq",
+        "sort"
+      ],
+      "demos": "42596f2deed2e705c1c9a6c6bbf9c0297a40f250a9abb2d027ba0084097625ab",
+      "family": "tokenize_then_select",
+      "goal_sizes": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "guards": "8a1223cda9026a6cf739c91315d36918b7163f5b039b030bed72b2fcf66c3623",
+      "shape": "words +a uniq sort",
+      "tid": "final.12"
+    },
+    {
+      "code": [
+        "words",
+        "+1",
+        "uniq",
+        "sort"
+      ],
+      "demos": "313cdc0a912ce5a9a70623343050b1d9e356e2fde2f91e52767f1473c6d61c4b",
+      "family": "tokenize_then_select",
+      "goal_sizes": [
+        6,
+        5,
+        5,
+        6,
+        5,
+        6
+      ],
+      "guards": "5b4af82b7ae319cc9d33669463e5ce9c11d7631f0496fbd69496160f7249a4b0",
+      "shape": "words +a uniq sort",
+      "tid": "final.13"
+    },
+    {
+      "code": [
+        "words",
+        "+2",
+        "uniq",
+        "sort"
+      ],
+      "demos": "959cc9f20073432b198110b62a856c399cec3632cfb65df1c7c133567200f73a",
+      "family": "tokenize_then_select",
+      "goal_sizes": [
+        4,
+        0,
+        6,
+        5,
+        5,
+        6
+      ],
+      "guards": "992e99d8d29c8a1a42f921d6ca9a65851b0d9be462a3ecf2059f2b682540c267",
+      "shape": "words +a uniq sort",
+      "tid": "final.14"
+    },
+    {
+      "code": [
+        "words",
+        "-0",
+        "uniq",
+        "count"
+      ],
+      "demos": "b34cf2e6fdbd8786c1130f75397e859fa3c783ce9e2d73dd954d5efb9a46b6e1",
+      "family": "tokenize_then_select",
+      "goal_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "guards": "27ca0feb1a71e6d74e210a04d1ab07dd398d3f99644859802f3adaf1ffd90219",
+      "shape": "words -a uniq count",
+      "tid": "final.15"
+    },
+    {
+      "code": [
+        "words",
+        "-1",
+        "uniq",
+        "count"
+      ],
+      "demos": "49db11e6bec3164c5b1d0b4c1bf71a22d6b85ff814c69e99db0f06d4fe5481d6",
+      "family": "tokenize_then_select",
+      "goal_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "guards": "4439f232f78d276d26125adb32b9495e4faa5b0668c305ead151dae8c02d437b",
+      "shape": "words -a uniq count",
+      "tid": "final.16"
+    },
+    {
+      "code": [
+        "words",
+        "-2",
+        "uniq",
+        "count"
+      ],
+      "demos": "927ea4acff9261fc5195e278637d8966ef79524c9af028f403b351f8a3508ea6",
+      "family": "tokenize_then_select",
+      "goal_sizes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "guards": "5c27ed3b882f552224fe3a58c2536ac77c72b0b83b47b616602417e9f1da7b52",
+      "shape": "words -a uniq count",
+      "tid": "final.17"
+    },
+    {
+      "code": [
+        "skip",
+        "+0",
+        "first",
+        "sort",
+        "uniq"
+      ],
+      "demos": "a3c680cf1892ec0a19c8b6dfba8cf965a696e02cc73a430dc2dd9e91b03b662b",
+      "family": "discard_before_select",
+      "goal_sizes": [
+        20,
+        11,
+        32,
+        37,
+        5,
+        35
+      ],
+      "guards": "96c4220c19f47cd79b9f35b563b1fce7197bffa36ddc40b4a88ed37cfc6ef06e",
+      "shape": "skip +a first sort uniq",
+      "tid": "final.18"
+    },
+    {
+      "code": [
+        "skip",
+        "+1",
+        "first",
+        "sort",
+        "uniq"
+      ],
+      "demos": "91f1f900a19fd67eb83d3544e524d832ea33a029213abf1c229325129c94aa9e",
+      "family": "discard_before_select",
+      "goal_sizes": [
+        20,
+        5,
+        15,
+        14,
+        10,
+        52
+      ],
+      "guards": "7e6c66abecc624858e3a458706e63db3aa685940c43bbc8c8d6986270cd4c5d4",
+      "shape": "skip +a first sort uniq",
+      "tid": "final.19"
+    },
+    {
+      "code": [
+        "skip",
+        "+2",
+        "first",
+        "sort",
+        "uniq"
+      ],
+      "demos": "70b58fe5e1f25ae64ef78290c17467cf063e275db707c082bea3b65cd763c457",
+      "family": "discard_before_select",
+      "goal_sizes": [
+        21,
+        5,
+        28,
+        38,
+        5,
+        45
+      ],
+      "guards": "65214b2d9db42d0d5fe99511484972a56140e98cf87bdf49272f75cd49142959",
+      "shape": "skip +a first sort uniq",
+      "tid": "final.20"
+    },
+    {
+      "code": [
+        "init",
+        "+0",
+        "last",
+        "uniq",
+        "count"
+      ],
+      "demos": "ac8d29e72a94c99cb09fe0963f2064786b902fa80a16b638be55c78e166193bb",
+      "family": "discard_before_select",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "b0233ad23df49097bcca3f840a9f9c88afd55ea69052af1c35e809ffbeddc11e",
+      "shape": "init +a last uniq count",
+      "tid": "final.21"
+    },
+    {
+      "code": [
+        "init",
+        "+1",
+        "last",
+        "uniq",
+        "count"
+      ],
+      "demos": "ccddef35061dc795526b8c11752a9ec2b7031a6b234aee2caf999ba114731efe",
+      "family": "discard_before_select",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "a5aa52b8905a8e066204c4afcd6c8ae68e3eab6f5033a0d3924dfdc5f29fd7da",
+      "shape": "init +a last uniq count",
+      "tid": "final.22"
+    },
+    {
+      "code": [
+        "init",
+        "+2",
+        "last",
+        "uniq",
+        "count"
+      ],
+      "demos": "a41e3caf1cc89249538c4f67f95f473ba2243e5adb721ff422138d30a6b827e9",
+      "family": "discard_before_select",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "ee554e75149f0947bfd7ef60b38ecd0d61b69c9e5a4d1812b1580796c2c3521f",
+      "shape": "init +a last uniq count",
+      "tid": "final.23"
+    },
+    {
+      "code": [
+        "low",
+        "+0",
+        "sort",
+        "uniq"
+      ],
+      "demos": "6a2e3ae2d9b059eeab3dc223bb71774b0c204da228a55d9898d8e5e6d6e844d4",
+      "family": "normalize_before_select",
+      "goal_sizes": [
+        71,
+        0,
+        142,
+        188,
+        0,
+        268
+      ],
+      "guards": "86a4b6c0f6180765060f80244b93ea6ba5b86f76a2d22294fb4f0ea6f4bcf4ce",
+      "shape": "low +a sort uniq",
+      "tid": "final.24"
+    },
+    {
+      "code": [
+        "low",
+        "+1",
+        "sort",
+        "uniq"
+      ],
+      "demos": "d25e2038bce1b120b234e360c9c2987b4d6e69811893f98ede93141b991cb629",
+      "family": "normalize_before_select",
+      "goal_sizes": [
+        124,
+        0,
+        159,
+        228,
+        0,
+        218
+      ],
+      "guards": "800aa394dfffcdc0a9460121afbf4f1baaf180f4fd7e8df45ae463651ccf1fe9",
+      "shape": "low +a sort uniq",
+      "tid": "final.25"
+    },
+    {
+      "code": [
+        "low",
+        "+2",
+        "sort",
+        "uniq"
+      ],
+      "demos": "697e7ad84496e0e63d8ad7e123a110ed3c5de03ec3361e27dab02e6e14633a27",
+      "family": "normalize_before_select",
+      "goal_sizes": [
+        125,
+        0,
+        144,
+        120,
+        0,
+        267
+      ],
+      "guards": "2cab1340f96f610e673748485d4fd5694218f06304e1cce5ddf6a8a72c0dd94a",
+      "shape": "low +a sort uniq",
+      "tid": "final.26"
+    },
+    {
+      "code": [
+        "up",
+        "+0",
+        "first",
+        "uniq",
+        "count"
+      ],
+      "demos": "37bfa5b26539b68859d92512829bf26f91e705410a0dbcb6db7c111e72d62b12",
+      "family": "normalize_before_select",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "91380c99de4c915d9ce79e874117bb71ff23b301472eb4368a78468538faf362",
+      "shape": "up +a first uniq count",
+      "tid": "final.27"
+    },
+    {
+      "code": [
+        "up",
+        "+1",
+        "first",
+        "uniq",
+        "count"
+      ],
+      "demos": "bdf02dab7276faca15a77ca6225bc66c79ec1e151582765da2ef76d03f70d5a3",
+      "family": "normalize_before_select",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "0cd9291443369c9041e5efb81fded6a145d4f40c17af8676f8788416d53e18eb",
+      "shape": "up +a first uniq count",
+      "tid": "final.28"
+    },
+    {
+      "code": [
+        "up",
+        "+2",
+        "first",
+        "uniq",
+        "count"
+      ],
+      "demos": "a7acfbe7bd7de7a34522b766854430f3bd8fa4cf37b136a2545c36988a64ad4a",
+      "family": "normalize_before_select",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "343a27fc8a8562475e6c6bb6974df01d9edd8df0e46cec36e90756eee838489d",
+      "shape": "up +a first uniq count",
+      "tid": "final.29"
+    },
+    {
+      "code": [
+        "+0",
+        "sort",
+        "uniq",
+        "skip",
+        "head"
+      ],
+      "demos": "03b2b96441111944b6a0348a8962accfc4db2733327469fd5f3bde3f4d9b34d1",
+      "family": "rank_distinct",
+      "goal_sizes": [
+        26,
+        0,
+        20,
+        31,
+        20,
+        15
+      ],
+      "guards": "50800be80732ce4312007b90e10b3e1e35760cb722d05e77f4f08c8ee877d695",
+      "shape": "+a sort uniq skip head",
+      "tid": "final.30"
+    },
+    {
+      "code": [
+        "+1",
+        "sort",
+        "uniq",
+        "skip",
+        "head"
+      ],
+      "demos": "f6db20df799828dc75f3ce25fe6533118d4d2323a93ac422595541175162e9fa",
+      "family": "rank_distinct",
+      "goal_sizes": [
+        31,
+        0,
+        15,
+        24,
+        0,
+        20
+      ],
+      "guards": "c7827264ae0de949ca0ca44023f88d9fc7efbb8ecae300a865f34f1039d1301c",
+      "shape": "+a sort uniq skip head",
+      "tid": "final.31"
+    },
+    {
+      "code": [
+        "+2",
+        "sort",
+        "uniq",
+        "skip",
+        "head"
+      ],
+      "demos": "882adea7a0fdd6d230807faf847690d74dae6ab5c27b58af9662dec9bf68c9fa",
+      "family": "rank_distinct",
+      "goal_sizes": [
+        31,
+        0,
+        19,
+        38,
+        0,
+        30
+      ],
+      "guards": "fa0b1f3ff072382d9ad1e929da377b7c0f92ad79a1a6427463dbbf5fa970a40e",
+      "shape": "+a sort uniq skip head",
+      "tid": "final.32"
+    },
+    {
+      "code": [
+        "-0",
+        "sort",
+        "uniq",
+        "init",
+        "tail"
+      ],
+      "demos": "e4fe17e3850f7016b590fc560e095bc574515b85d166a1c417e202552873c78d",
+      "family": "rank_distinct",
+      "goal_sizes": [
+        14,
+        25,
+        18,
+        14,
+        15,
+        19
+      ],
+      "guards": "af36a9c3621bfe4da08ec93f1ed01625a6f6462336a51e643625be4aaa38701d",
+      "shape": "-a sort uniq init tail",
+      "tid": "final.33"
+    },
+    {
+      "code": [
+        "-1",
+        "sort",
+        "uniq",
+        "init",
+        "tail"
+      ],
+      "demos": "8db805c01207e9999a19faa4ab5cc5f2804a2ee3d4016191fcf4aef83d7bed74",
+      "family": "rank_distinct",
+      "goal_sizes": [
+        15,
+        21,
+        16,
+        21,
+        25,
+        15
+      ],
+      "guards": "6c95896a9a93f500cc5c7799b68eb8c0c4e78ac0be42f718567dc09d595da51b",
+      "shape": "-a sort uniq init tail",
+      "tid": "final.34"
+    },
+    {
+      "code": [
+        "-2",
+        "sort",
+        "uniq",
+        "init",
+        "tail"
+      ],
+      "demos": "3220c46e4e4800fd29d8fac433bfc39b733607b88a020afe996ecc34b7d335c6",
+      "family": "rank_distinct",
+      "goal_sizes": [
+        32,
+        23,
+        29,
+        15,
+        20,
+        15
+      ],
+      "guards": "76a3901adce0f413097c55a3c7b7d74bbf15d9aa16597ce0394e1bcc44153f98",
+      "shape": "-a sort uniq init tail",
+      "tid": "final.35"
+    },
+    {
+      "code": [
+        "+0",
+        "+1",
+        "-2",
+        "count"
+      ],
+      "demos": "4eb80cbfbe866f9dcbf28973c4702905c066c69c02fc63d313889df6fc7faad4",
+      "family": "three_arguments",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "cace41f6015313fdd15e6d7d28f17088169f76ba859f7b65ad5753ee8a1e6da8",
+      "shape": "+a +b -c count",
+      "tid": "final.36"
+    },
+    {
+      "code": [
+        "+1",
+        "+2",
+        "-0",
+        "count"
+      ],
+      "demos": "e6985e90549d916861fb963eae9d9b46761949244d1e8617c8ca451bc7af831a",
+      "family": "three_arguments",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "ec2e8ab3ec1d8e7b0e36ca14d82604d65bc72964ca0666236734903fb7a9f4c0",
+      "shape": "+a +b -c count",
+      "tid": "final.37"
+    },
+    {
+      "code": [
+        "+2",
+        "+0",
+        "-1",
+        "count"
+      ],
+      "demos": "909f496061a00ad2f5f4a9def65b0fdc8df81d73baef7ccf443a53839b224a3b",
+      "family": "three_arguments",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "guards": "3a382b06ee8814b51a914fb6e86ebf82edbcd3d4b8c0db4ae1196337e05d7c64",
+      "shape": "+a +b -c count",
+      "tid": "final.38"
+    },
+    {
+      "code": [
+        "+0",
+        "-1",
+        "-2",
+        "sort"
+      ],
+      "demos": "390043abf7e01c321e1de5b3afe0fba6a047a3cb55d201570c7d0eaa47ed1f35",
+      "family": "three_arguments",
+      "goal_sizes": [
+        0,
+        0,
+        98,
+        83,
+        0,
+        131
+      ],
+      "guards": "0b4c077a6742ff3fa0c1c3030836a7992dbba45ec8624d35c3ce15834a97764a",
+      "shape": "+a -b -c sort",
+      "tid": "final.39"
+    },
+    {
+      "code": [
+        "+1",
+        "-2",
+        "-0",
+        "sort"
+      ],
+      "demos": "c42d0a4d53f664f2685b6aa970dc6b2015cfab281b6c4fdb8b3c1fa1cf2a75a7",
+      "family": "three_arguments",
+      "goal_sizes": [
+        35,
+        27,
+        66,
+        0,
+        0,
+        0
+      ],
+      "guards": "12ef34354c6471765571fefe6cf15ddabbabe43791c2d3a3a98f850055beb0fb",
+      "shape": "+a -b -c sort",
+      "tid": "final.40"
+    },
+    {
+      "code": [
+        "+2",
+        "-0",
+        "-1",
+        "sort"
+      ],
+      "demos": "bea4f76855ed53a8df74d17ceb71568f650a65e5eb4f461173e73e85cac79033",
+      "family": "three_arguments",
+      "goal_sizes": [
+        0,
+        0,
+        0,
+        62,
+        0,
+        113
+      ],
+      "guards": "6112da901d1447d4e1204cf3b7196d899f8520f430b376ba4bcf5ad6ca17547a",
+      "shape": "+a -b -c sort",
+      "tid": "final.41"
+    },
+    {
+      "code": [
+        "-0",
+        "low",
+        "first",
+        "uniq",
+        "sort"
+      ],
+      "demos": "f10a8cdd27f5cd2057ea53e1c1b2db7162c5c6576f7202d757f55d92e3d81096",
+      "family": "negative_then_normalize",
+      "goal_sizes": [
+        29,
+        43,
+        33,
+        34,
+        50,
+        55
+      ],
+      "guards": "a899e4c590aaf112827f23d256e0915473c147148652d84832e39ae783efd0ff",
+      "shape": "-a low first uniq sort",
+      "tid": "final.42"
+    },
+    {
+      "code": [
+        "-1",
+        "low",
+        "first",
+        "uniq",
+        "sort"
+      ],
+      "demos": "31e274aa10a4023a7d40e40e8034e1c6541364f617b64be8f7281444502feef6",
+      "family": "negative_then_normalize",
+      "goal_sizes": [
+        22,
+        41,
+        40,
+        25,
+        57,
+        47
+      ],
+      "guards": "b05fb0d99d4af465ce5f70e702df844117a5b08b4b66d2db781fec3a482480e6",
+      "shape": "-a low first uniq sort",
+      "tid": "final.43"
+    },
+    {
+      "code": [
+        "-2",
+        "low",
+        "first",
+        "uniq",
+        "sort"
+      ],
+      "demos": "4f332062addf42aacbfae4a33b785113042f01b0376c1a00a6a50acafc62f289",
+      "family": "negative_then_normalize",
+      "goal_sizes": [
+        16,
+        37,
+        47,
+        34,
+        54,
+        54
+      ],
+      "guards": "b83068a752390e8a198708ae56326c0ae3f8da97190872f6f98360d6cdae1d4f",
+      "shape": "-a low first uniq sort",
+      "tid": "final.44"
+    },
+    {
+      "code": [
+        "-0",
+        "up",
+        "last",
+        "uniq",
+        "count"
+      ],
+      "demos": "e7518eca00029230d58b441807cf34b29339071b6a0b8eede31573b07647f4b3",
+      "family": "negative_then_normalize",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        2
+      ],
+      "guards": "8bb6f40a25638d4030c47ba99f0ab54dd03fa05e984fe570b607e9c408a9c713",
+      "shape": "-a up last uniq count",
+      "tid": "final.45"
+    },
+    {
+      "code": [
+        "-1",
+        "up",
+        "last",
+        "uniq",
+        "count"
+      ],
+      "demos": "31c3efd0457e913eeae554273c63dbdda561babfb5ad2b80e5705bd07992e5f1",
+      "family": "negative_then_normalize",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "guards": "bca8d1743e8ad247fc3463769dccf510fa449e4b01c617c54302d5219c2f6f1d",
+      "shape": "-a up last uniq count",
+      "tid": "final.46"
+    },
+    {
+      "code": [
+        "-2",
+        "up",
+        "last",
+        "uniq",
+        "count"
+      ],
+      "demos": "38f319a1fd171bc565d795aa61aa93e1af542e337c7868be127e5f91a07317b1",
+      "family": "negative_then_normalize",
+      "goal_sizes": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "guards": "6e59d36f9300cbd64c7304544dcfa71be4b9e787523be010fc734b1bce22ef1b",
+      "shape": "-a up last uniq count",
+      "tid": "final.47"
+    }
+  ],
+  "teacher_ms": 9336.948292016983
+}

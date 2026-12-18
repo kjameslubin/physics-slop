@@ -1,0 +1,1537 @@
+{
+ "transfer": [
+  {
+   "task": "all",
+   "flip": false,
+   "method": "base_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "all",
+   "flip": false,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "all",
+   "flip": false,
+   "method": "base_recent_10k",
+   "correct_by_fit": [
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "all",
+   "flip": false,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "direct",
+   "flip": false,
+   "method": "base_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "direct",
+   "flip": false,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "direct",
+   "flip": false,
+   "method": "base_recent_10k",
+   "correct_by_fit": [],
+   "winner": null,
+   "matches": null,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "direct",
+   "flip": false,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "dirs",
+   "flip": false,
+   "method": "base_recent",
+   "correct_by_fit": [
+    6,
+    6,
+    0,
+    6
+   ],
+   "winner": 2,
+   "matches": 0,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "dirs",
+   "flip": false,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    6,
+    6,
+    0,
+    6,
+    6
+   ],
+   "winner": 2,
+   "matches": 0,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "dirs",
+   "flip": false,
+   "method": "base_recent_10k",
+   "correct_by_fit": [],
+   "winner": null,
+   "matches": null,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "dirs",
+   "flip": false,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    6
+   ],
+   "winner": 0,
+   "matches": 6,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "labels",
+   "flip": false,
+   "method": "base_recent",
+   "correct_by_fit": [
+    0,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 0,
+   "all24": false,
+   "ordinary": true,
+   "example": {
+    "goal": [
+     ".secret.rs",
+     "alpha.rs",
+     "same.rs",
+     "zulu.rs"
+    ],
+    "prediction": [
+     ".secret.rs",
+     "zulu.rs",
+     "same.rs",
+     "alpha.rs"
+    ]
+   },
+   "edited_query": {
+    "index": 0,
+    "winner": 1,
+    "success": true,
+    "code": [
+     "f10",
+     "f12",
+     "f8",
+     "map(base)",
+     "sort",
+     "unique"
+    ],
+    "split": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "task": "labels",
+   "flip": false,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    0,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 0,
+   "all24": false,
+   "ordinary": true,
+   "example": {
+    "goal": [
+     ".secret.rs",
+     "alpha.rs",
+     "same.rs",
+     "zulu.rs"
+    ],
+    "prediction": [
+     ".secret.rs",
+     "zulu.rs",
+     "same.rs",
+     "alpha.rs"
+    ]
+   },
+   "edited_query": {
+    "index": 0,
+    "winner": 1,
+    "success": true,
+    "code": [
+     "f14",
+     "f8",
+     "map(base)",
+     "sort",
+     "unique"
+    ],
+    "split": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "task": "labels",
+   "flip": false,
+   "method": "base_recent_10k",
+   "correct_by_fit": [
+    0
+   ],
+   "winner": 0,
+   "matches": 0,
+   "all24": false,
+   "ordinary": true,
+   "example": {
+    "goal": [
+     ".secret.rs",
+     "alpha.rs",
+     "same.rs",
+     "zulu.rs"
+    ],
+    "prediction": [
+     ".secret.rs",
+     "zulu.rs",
+     "same.rs",
+     "alpha.rs"
+    ]
+   },
+   "edited_query": {
+    "index": 0,
+    "winner": null,
+    "success": false,
+    "code": null,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "task": "labels",
+   "flip": false,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    0
+   ],
+   "winner": 0,
+   "matches": 0,
+   "all24": false,
+   "ordinary": true,
+   "example": {
+    "goal": [
+     ".secret.rs",
+     "alpha.rs",
+     "same.rs",
+     "zulu.rs"
+    ],
+    "prediction": [
+     ".secret.rs",
+     "zulu.rs",
+     "same.rs",
+     "alpha.rs"
+    ]
+   },
+   "edited_query": {
+    "index": 0,
+    "winner": null,
+    "success": false,
+    "code": null,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "task": "distinct",
+   "flip": false,
+   "method": "base_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "distinct",
+   "flip": false,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "distinct",
+   "flip": false,
+   "method": "base_recent_10k",
+   "correct_by_fit": [],
+   "winner": null,
+   "matches": null,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "distinct",
+   "flip": false,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "casefold",
+   "flip": false,
+   "method": "base_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "casefold",
+   "flip": false,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "casefold",
+   "flip": false,
+   "method": "base_recent_10k",
+   "correct_by_fit": [],
+   "winner": null,
+   "matches": null,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "casefold",
+   "flip": false,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "basename",
+   "flip": false,
+   "method": "base_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24,
+    0,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "basename",
+   "flip": false,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24,
+    0,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "basename",
+   "flip": false,
+   "method": "base_recent_10k",
+   "correct_by_fit": [
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "basename",
+   "flip": false,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "lines",
+   "flip": false,
+   "method": "base_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "lines",
+   "flip": false,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "lines",
+   "flip": false,
+   "method": "base_recent_10k",
+   "correct_by_fit": [],
+   "winner": null,
+   "matches": null,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "lines",
+   "flip": false,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "all",
+   "flip": true,
+   "method": "base_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "all",
+   "flip": true,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "all",
+   "flip": true,
+   "method": "base_recent_10k",
+   "correct_by_fit": [
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "all",
+   "flip": true,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "direct",
+   "flip": true,
+   "method": "base_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "direct",
+   "flip": true,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "direct",
+   "flip": true,
+   "method": "base_recent_10k",
+   "correct_by_fit": [],
+   "winner": null,
+   "matches": null,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "direct",
+   "flip": true,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "dirs",
+   "flip": true,
+   "method": "base_recent",
+   "correct_by_fit": [
+    6,
+    6,
+    0,
+    6
+   ],
+   "winner": 2,
+   "matches": 0,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "dirs",
+   "flip": true,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    6,
+    6,
+    0,
+    6,
+    6
+   ],
+   "winner": 2,
+   "matches": 0,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "dirs",
+   "flip": true,
+   "method": "base_recent_10k",
+   "correct_by_fit": [],
+   "winner": null,
+   "matches": null,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "dirs",
+   "flip": true,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    6
+   ],
+   "winner": 0,
+   "matches": 6,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "labels",
+   "flip": true,
+   "method": "base_recent",
+   "correct_by_fit": [
+    0,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 0,
+   "all24": false,
+   "ordinary": true,
+   "example": {
+    "goal": [
+     ".secret.rs",
+     "alpha.rs",
+     "same.rs",
+     "zulu.rs"
+    ],
+    "prediction": [
+     ".secret.rs",
+     "zulu.rs",
+     "same.rs",
+     "alpha.rs"
+    ]
+   },
+   "edited_query": {
+    "index": 0,
+    "winner": 1,
+    "success": true,
+    "code": [
+     "f11",
+     "f13",
+     "f9",
+     "map(base)",
+     "sort",
+     "unique"
+    ],
+    "split": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "task": "labels",
+   "flip": true,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    0,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 0,
+   "all24": false,
+   "ordinary": true,
+   "example": {
+    "goal": [
+     ".secret.rs",
+     "alpha.rs",
+     "same.rs",
+     "zulu.rs"
+    ],
+    "prediction": [
+     ".secret.rs",
+     "zulu.rs",
+     "same.rs",
+     "alpha.rs"
+    ]
+   },
+   "edited_query": {
+    "index": 0,
+    "winner": 1,
+    "success": true,
+    "code": [
+     "f15",
+     "f9",
+     "map(base)",
+     "sort",
+     "unique"
+    ],
+    "split": [
+     4,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "task": "labels",
+   "flip": true,
+   "method": "base_recent_10k",
+   "correct_by_fit": [
+    0
+   ],
+   "winner": 0,
+   "matches": 0,
+   "all24": false,
+   "ordinary": true,
+   "example": {
+    "goal": [
+     ".secret.rs",
+     "alpha.rs",
+     "same.rs",
+     "zulu.rs"
+    ],
+    "prediction": [
+     ".secret.rs",
+     "zulu.rs",
+     "same.rs",
+     "alpha.rs"
+    ]
+   },
+   "edited_query": {
+    "index": 0,
+    "winner": null,
+    "success": false,
+    "code": null,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "task": "labels",
+   "flip": true,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    0
+   ],
+   "winner": 0,
+   "matches": 0,
+   "all24": false,
+   "ordinary": true,
+   "example": {
+    "goal": [
+     ".secret.rs",
+     "alpha.rs",
+     "same.rs",
+     "zulu.rs"
+    ],
+    "prediction": [
+     ".secret.rs",
+     "zulu.rs",
+     "same.rs",
+     "alpha.rs"
+    ]
+   },
+   "edited_query": {
+    "index": 0,
+    "winner": null,
+    "success": false,
+    "code": null,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "task": "distinct",
+   "flip": true,
+   "method": "base_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "distinct",
+   "flip": true,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "distinct",
+   "flip": true,
+   "method": "base_recent_10k",
+   "correct_by_fit": [],
+   "winner": null,
+   "matches": null,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "distinct",
+   "flip": true,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "casefold",
+   "flip": true,
+   "method": "base_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "casefold",
+   "flip": true,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "casefold",
+   "flip": true,
+   "method": "base_recent_10k",
+   "correct_by_fit": [],
+   "winner": null,
+   "matches": null,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "casefold",
+   "flip": true,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "basename",
+   "flip": true,
+   "method": "base_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24,
+    0,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "basename",
+   "flip": true,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24,
+    0,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "basename",
+   "flip": true,
+   "method": "base_recent_10k",
+   "correct_by_fit": [
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "basename",
+   "flip": true,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "lines",
+   "flip": true,
+   "method": "base_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "lines",
+   "flip": true,
+   "method": "plus_recent",
+   "correct_by_fit": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  },
+  {
+   "task": "lines",
+   "flip": true,
+   "method": "base_recent_10k",
+   "correct_by_fit": [],
+   "winner": null,
+   "matches": null,
+   "all24": false,
+   "ordinary": false
+  },
+  {
+   "task": "lines",
+   "flip": true,
+   "method": "plus_recent_10k",
+   "correct_by_fit": [
+    24
+   ],
+   "winner": 0,
+   "matches": 24,
+   "all24": true,
+   "ordinary": true
+  }
+ ],
+ "primary": {
+  "counts": {
+   "passing_occurrences": 104,
+   "lost_occurrences": 12,
+   "winners_retained": 24
+  },
+  "detail": [
+   {
+    "seed": 82507,
+    "flip": 0,
+    "condition": "ambiguous",
+    "method": "defined",
+    "failed": [
+     {
+      "index": 10,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "filter(base contains1)",
+       "count"
+      ],
+      "mismatches": 24
+     }
+    ]
+   },
+   {
+    "seed": 82507,
+    "flip": 0,
+    "condition": "ambiguous",
+    "method": "defined_uniform",
+    "failed": [
+     {
+      "index": 9,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "filter(base contains1)",
+       "count"
+      ],
+      "mismatches": 24
+     }
+    ]
+   },
+   {
+    "seed": 82507,
+    "flip": 0,
+    "condition": "ordinary",
+    "method": "defined",
+    "failed": []
+   },
+   {
+    "seed": 82507,
+    "flip": 0,
+    "condition": "ordinary",
+    "method": "defined_uniform",
+    "failed": []
+   },
+   {
+    "seed": 82507,
+    "flip": 1,
+    "condition": "ambiguous",
+    "method": "defined",
+    "failed": [
+     {
+      "index": 11,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "filter(base contains0)",
+       "count"
+      ],
+      "mismatches": 24
+     }
+    ]
+   },
+   {
+    "seed": 82507,
+    "flip": 1,
+    "condition": "ambiguous",
+    "method": "defined_uniform",
+    "failed": [
+     {
+      "index": 9,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "filter(base contains0)",
+       "count"
+      ],
+      "mismatches": 24
+     }
+    ]
+   },
+   {
+    "seed": 82507,
+    "flip": 1,
+    "condition": "ordinary",
+    "method": "defined",
+    "failed": []
+   },
+   {
+    "seed": 82507,
+    "flip": 1,
+    "condition": "ordinary",
+    "method": "defined_uniform",
+    "failed": []
+   },
+   {
+    "seed": 88241,
+    "flip": 0,
+    "condition": "ambiguous",
+    "method": "defined",
+    "failed": [
+     {
+      "index": 10,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "filter(base contains1)",
+       "count"
+      ],
+      "mismatches": 24
+     }
+    ]
+   },
+   {
+    "seed": 88241,
+    "flip": 0,
+    "condition": "ambiguous",
+    "method": "defined_uniform",
+    "failed": [
+     {
+      "index": 9,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "filter(base contains1)",
+       "count"
+      ],
+      "mismatches": 24
+     }
+    ]
+   },
+   {
+    "seed": 88241,
+    "flip": 0,
+    "condition": "ordinary",
+    "method": "defined",
+    "failed": []
+   },
+   {
+    "seed": 88241,
+    "flip": 0,
+    "condition": "ordinary",
+    "method": "defined_uniform",
+    "failed": []
+   },
+   {
+    "seed": 88241,
+    "flip": 1,
+    "condition": "ambiguous",
+    "method": "defined",
+    "failed": [
+     {
+      "index": 11,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "filter(base contains0)",
+       "count"
+      ],
+      "mismatches": 24
+     }
+    ]
+   },
+   {
+    "seed": 88241,
+    "flip": 1,
+    "condition": "ambiguous",
+    "method": "defined_uniform",
+    "failed": [
+     {
+      "index": 9,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "filter(base contains0)",
+       "count"
+      ],
+      "mismatches": 24
+     }
+    ]
+   },
+   {
+    "seed": 88241,
+    "flip": 1,
+    "condition": "ordinary",
+    "method": "defined",
+    "failed": []
+   },
+   {
+    "seed": 88241,
+    "flip": 1,
+    "condition": "ordinary",
+    "method": "defined_uniform",
+    "failed": []
+   },
+   {
+    "seed": 91721,
+    "flip": 0,
+    "condition": "ambiguous",
+    "method": "defined",
+    "failed": [
+     {
+      "index": 10,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "filter(base contains1)",
+       "count"
+      ],
+      "mismatches": 24
+     }
+    ]
+   },
+   {
+    "seed": 91721,
+    "flip": 0,
+    "condition": "ambiguous",
+    "method": "defined_uniform",
+    "failed": [
+     {
+      "index": 9,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "filter(base contains1)",
+       "count"
+      ],
+      "mismatches": 24
+     }
+    ]
+   },
+   {
+    "seed": 91721,
+    "flip": 0,
+    "condition": "ordinary",
+    "method": "defined",
+    "failed": []
+   },
+   {
+    "seed": 91721,
+    "flip": 0,
+    "condition": "ordinary",
+    "method": "defined_uniform",
+    "failed": []
+   },
+   {
+    "seed": 91721,
+    "flip": 1,
+    "condition": "ambiguous",
+    "method": "defined",
+    "failed": [
+     {
+      "index": 11,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "filter(base contains0)",
+       "count"
+      ],
+      "mismatches": 24
+     }
+    ]
+   },
+   {
+    "seed": 91721,
+    "flip": 1,
+    "condition": "ambiguous",
+    "method": "defined_uniform",
+    "failed": [
+     {
+      "index": 9,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "filter(base contains0)",
+       "count"
+      ],
+      "mismatches": 24
+     }
+    ]
+   },
+   {
+    "seed": 91721,
+    "flip": 1,
+    "condition": "ordinary",
+    "method": "defined",
+    "failed": []
+   },
+   {
+    "seed": 91721,
+    "flip": 1,
+    "condition": "ordinary",
+    "method": "defined_uniform",
+    "failed": []
+   }
+  ]
+ }
+}

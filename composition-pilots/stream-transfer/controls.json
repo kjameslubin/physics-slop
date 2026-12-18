@@ -1,0 +1,2580 @@
+{
+  "cache_only": {
+    "plain": [
+      {
+        "A": {
+          "work": {
+            "attempts": 2158,
+            "valid": 2053,
+            "scored": 926,
+            "skipped_type_errors": 4037
+          },
+          "seconds": 0.017702958022709936,
+          "program": null
+        },
+        "B": {
+          "work": {
+            "attempts": 2300,
+            "valid": 2195,
+            "scored": 881,
+            "skipped_type_errors": 3895
+          },
+          "seconds": 0.017074875009711832,
+          "program": null
+        },
+        "C": {
+          "work": {
+            "attempts": 1752,
+            "valid": 1647,
+            "scored": 497,
+            "skipped_type_errors": 4443
+          },
+          "seconds": 0.012049666984239593,
+          "program": null
+        },
+        "D": {
+          "work": {
+            "attempts": 634,
+            "valid": 529,
+            "scored": 357,
+            "skipped_type_errors": 1096
+          },
+          "seconds": 0.007874665985582396,
+          "program": [
+            "arg0",
+            "has",
+            "keep",
+            "sort",
+            "unique"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 1893,
+            "valid": 1788,
+            "scored": 1178,
+            "skipped_type_errors": 4302
+          },
+          "seconds": 0.02369416700094007,
+          "program": null
+        },
+        "F": {
+          "work": {
+            "attempts": 693,
+            "valid": 588,
+            "scored": 380,
+            "skipped_type_errors": 1047
+          },
+          "seconds": 0.011016999982530251,
+          "program": [
+            "unique",
+            "arg0",
+            "has",
+            "reject",
+            "sort"
+          ]
+        },
+        "G": {
+          "work": {
+            "attempts": 153,
+            "valid": 111,
+            "scored": 23,
+            "skipped_type_errors": 65
+          },
+          "seconds": 0.001617208996322006,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 411,
+            "valid": 306,
+            "scored": 200,
+            "skipped_type_errors": 209
+          },
+          "seconds": 0.004706834006356075,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 2298,
+            "valid": 2193,
+            "scored": 1051,
+            "skipped_type_errors": 3897
+          },
+          "seconds": 0.022845416999189183,
+          "program": null
+        },
+        "J": {
+          "work": {
+            "attempts": 4,
+            "valid": 4
+          },
+          "seconds": 6.191598367877305e-05,
+          "program": [
+            "countLF"
+          ]
+        }
+      },
+      {
+        "A": {
+          "work": {
+            "attempts": 2073,
+            "valid": 1968,
+            "scored": 843,
+            "skipped_type_errors": 4122
+          },
+          "seconds": 0.016794833005405962,
+          "program": null
+        },
+        "B": {
+          "work": {
+            "attempts": 1773,
+            "valid": 1668,
+            "scored": 515,
+            "skipped_type_errors": 4422
+          },
+          "seconds": 0.01240083298762329,
+          "program": null
+        },
+        "C": {
+          "work": {
+            "attempts": 1642,
+            "valid": 1537,
+            "scored": 490,
+            "skipped_type_errors": 4553
+          },
+          "seconds": 0.011823082983028144,
+          "program": null
+        },
+        "D": {
+          "work": {
+            "attempts": 701,
+            "valid": 596,
+            "scored": 382,
+            "skipped_type_errors": 1590
+          },
+          "seconds": 0.011317166005028412,
+          "program": [
+            "unique",
+            "reverse",
+            "arg0",
+            "has",
+            "keep",
+            "sort"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 1908,
+            "valid": 1803,
+            "scored": 1179,
+            "skipped_type_errors": 4287
+          },
+          "seconds": 0.022020707983756438,
+          "program": null
+        },
+        "F": {
+          "work": {
+            "attempts": 1720,
+            "valid": 1615,
+            "scored": 1066,
+            "skipped_type_errors": 4475
+          },
+          "seconds": 0.021682916005374864,
+          "program": null
+        },
+        "G": {
+          "work": {
+            "attempts": 205,
+            "valid": 130,
+            "scored": 23,
+            "skipped_type_errors": 77
+          },
+          "seconds": 0.0020095420186407864,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 443,
+            "valid": 338,
+            "scored": 207,
+            "skipped_type_errors": 168
+          },
+          "seconds": 0.0054774589953012764,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 2195,
+            "valid": 2090,
+            "scored": 957,
+            "skipped_type_errors": 4000
+          },
+          "seconds": 0.021313499979441985,
+          "program": null
+        },
+        "J": {
+          "work": {
+            "attempts": 27,
+            "valid": 20
+          },
+          "seconds": 0.00039545801701024175,
+          "program": [
+            "length"
+          ]
+        }
+      },
+      {
+        "A": {
+          "work": {
+            "attempts": 2050,
+            "valid": 1945,
+            "scored": 859,
+            "skipped_type_errors": 4145
+          },
+          "seconds": 0.01969187500071712,
+          "program": null
+        },
+        "B": {
+          "work": {
+            "attempts": 1982,
+            "valid": 1877,
+            "scored": 724,
+            "skipped_type_errors": 4213
+          },
+          "seconds": 0.014814374997513369,
+          "program": null
+        },
+        "C": {
+          "work": {
+            "attempts": 1556,
+            "valid": 1451,
+            "scored": 445,
+            "skipped_type_errors": 4254
+          },
+          "seconds": 0.010863333009183407,
+          "program": null
+        },
+        "D": {
+          "work": {
+            "attempts": 641,
+            "valid": 536,
+            "scored": 348,
+            "skipped_type_errors": 1086
+          },
+          "seconds": 0.007720624998910353,
+          "program": [
+            "unique",
+            "arg0",
+            "has",
+            "keep",
+            "sort"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 2070,
+            "valid": 1965,
+            "scored": 1285,
+            "skipped_type_errors": 4125
+          },
+          "seconds": 0.02416033300687559,
+          "program": null
+        },
+        "F": {
+          "work": {
+            "attempts": 1448,
+            "valid": 1343,
+            "scored": 862,
+            "skipped_type_errors": 4747
+          },
+          "seconds": 0.020279582997318357,
+          "program": null
+        },
+        "G": {
+          "work": {
+            "attempts": 148,
+            "valid": 106,
+            "scored": 23,
+            "skipped_type_errors": 65
+          },
+          "seconds": 0.0016355419938918203,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 402,
+            "valid": 297,
+            "scored": 197,
+            "skipped_type_errors": 205
+          },
+          "seconds": 0.005015959002776071,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 2171,
+            "valid": 2066,
+            "scored": 974,
+            "skipped_type_errors": 4024
+          },
+          "seconds": 0.020370040991110727,
+          "program": null
+        },
+        "J": {
+          "work": {
+            "attempts": 18,
+            "valid": 12
+          },
+          "seconds": 0.00023241699091158807,
+          "program": [
+            "countLF"
+          ]
+        }
+      }
+    ],
+    "learned": [
+      {
+        "A": {
+          "work": {
+            "attempts": 556,
+            "valid": 468,
+            "tool_calls": 912,
+            "loop_calls": 812,
+            "loop_steps": 15608,
+            "old_steps": 20098,
+            "old_reads": 6370,
+            "scored": 292,
+            "skipped_type_errors": 181
+          },
+          "seconds": 0.011395375011488795,
+          "program": [
+            "grep0",
+            "grep1",
+            "countLF"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 1068,
+            "valid": 980,
+            "tool_calls": 1936,
+            "loop_calls": 1545,
+            "loop_steps": 17582,
+            "old_steps": 25689,
+            "old_reads": 8064,
+            "scored": 510,
+            "skipped_type_errors": 357
+          },
+          "seconds": 0.017504000017652288,
+          "program": [
+            "grep1",
+            "grep0",
+            "grep2",
+            "countLF"
+          ]
+        },
+        "C": {
+          "work": {
+            "attempts": 941,
+            "valid": 812,
+            "tool_calls": 1552,
+            "loop_calls": 1379,
+            "loop_steps": 18480,
+            "old_steps": 25682,
+            "old_reads": 8098,
+            "scored": 444,
+            "skipped_type_errors": 484
+          },
+          "seconds": 0.016264707985101268,
+          "program": [
+            "grep2",
+            "grep1",
+            "unique",
+            "countLF"
+          ]
+        },
+        "D": {
+          "work": {
+            "attempts": 506,
+            "valid": 415,
+            "tool_calls": 800,
+            "loop_calls": 749,
+            "loop_steps": 19106,
+            "old_steps": 23575,
+            "old_reads": 7426,
+            "scored": 256,
+            "skipped_type_errors": 244
+          },
+          "seconds": 0.012675125006353483,
+          "program": [
+            "grep0",
+            "sort",
+            "unique"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 77,
+            "valid": 66,
+            "tool_calls": 136,
+            "loop_calls": 122,
+            "loop_steps": 2292,
+            "old_steps": 2860,
+            "old_reads": 897,
+            "scored": 29,
+            "skipped_type_errors": 11
+          },
+          "seconds": 0.0017067919834516943,
+          "program": [
+            "grep2",
+            "first1"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 900,
+            "valid": 809,
+            "tool_calls": 1464,
+            "loop_calls": 1416,
+            "loop_steps": 36185,
+            "old_steps": 43281,
+            "old_reads": 13699,
+            "scored": 492,
+            "skipped_type_errors": 1239
+          },
+          "seconds": 0.024008375010453165,
+          "program": [
+            "unique",
+            "arg0",
+            "has",
+            "reject",
+            "sort"
+          ]
+        },
+        "G": {
+          "work": {
+            "attempts": 197,
+            "valid": 147,
+            "tool_calls": 288,
+            "loop_calls": 288,
+            "loop_steps": 8806,
+            "old_steps": 10170,
+            "old_reads": 3215,
+            "scored": 29,
+            "skipped_type_errors": 73
+          },
+          "seconds": 0.005279832985252142,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 558,
+            "valid": 429,
+            "tool_calls": 824,
+            "loop_calls": 815,
+            "loop_steps": 35838,
+            "old_steps": 39591,
+            "old_reads": 13111,
+            "scored": 274,
+            "skipped_type_errors": 205
+          },
+          "seconds": 0.017556874983711168,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 910,
+            "valid": 781,
+            "tool_calls": 1488,
+            "loop_calls": 1405,
+            "loop_steps": 38865,
+            "old_steps": 47267,
+            "old_reads": 15250,
+            "scored": 495,
+            "skipped_type_errors": 515
+          },
+          "seconds": 0.02630762499757111,
+          "program": [
+            "grep2",
+            "right",
+            "unique",
+            "countLF"
+          ]
+        },
+        "J": {
+          "work": {
+            "attempts": 6,
+            "valid": 6,
+            "tool_calls": 16,
+            "loop_calls": 16,
+            "loop_steps": 483,
+            "old_steps": 567,
+            "old_reads": 163
+          },
+          "seconds": 0.0002602500026114285,
+          "program": [
+            "countLF"
+          ]
+        }
+      },
+      {
+        "A": {
+          "work": {
+            "attempts": 562,
+            "tool_calls": 840,
+            "loop_calls": 748,
+            "loop_steps": 13150,
+            "old_steps": 17332,
+            "old_reads": 5441,
+            "valid": 433,
+            "scored": 273,
+            "skipped_type_errors": 170
+          },
+          "seconds": 0.01006208299077116,
+          "program": [
+            "grep0",
+            "grep1",
+            "wc"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 1074,
+            "tool_calls": 1864,
+            "loop_calls": 1461,
+            "loop_steps": 15133,
+            "old_steps": 23153,
+            "old_reads": 7181,
+            "valid": 945,
+            "scored": 510,
+            "skipped_type_errors": 346
+          },
+          "seconds": 0.016783791012130678,
+          "program": [
+            "grep1",
+            "grep0",
+            "grep2",
+            "wc"
+          ]
+        },
+        "C": {
+          "work": {
+            "attempts": 875,
+            "tool_calls": 1416,
+            "loop_calls": 1259,
+            "loop_steps": 15716,
+            "old_steps": 22416,
+            "old_reads": 7010,
+            "valid": 746,
+            "scored": 409,
+            "skipped_type_errors": 545
+          },
+          "seconds": 0.014651083998614922,
+          "program": [
+            "grep2",
+            "grep1",
+            "unique",
+            "wc"
+          ]
+        },
+        "D": {
+          "work": {
+            "attempts": 501,
+            "tool_calls": 784,
+            "loop_calls": 741,
+            "loop_steps": 18980,
+            "old_steps": 23161,
+            "old_reads": 7332,
+            "valid": 410,
+            "scored": 256,
+            "skipped_type_errors": 242
+          },
+          "seconds": 0.012474084011046216,
+          "program": [
+            "grep0",
+            "sort",
+            "unique"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 93,
+            "tool_calls": 160,
+            "loop_calls": 146,
+            "loop_steps": 2705,
+            "old_steps": 3369,
+            "old_reads": 1073,
+            "valid": 82,
+            "scored": 29,
+            "skipped_type_errors": 14
+          },
+          "seconds": 0.002057667006738484,
+          "program": [
+            "grep2",
+            "first1"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 2157,
+            "tool_calls": 3456,
+            "loop_calls": 3368,
+            "loop_steps": 73319,
+            "old_steps": 89193,
+            "old_reads": 28354,
+            "valid": 2066,
+            "scored": 1281,
+            "skipped_type_errors": 5454
+          },
+          "seconds": 0.05388741698698141,
+          "program": null
+        },
+        "G": {
+          "work": {
+            "attempts": 263,
+            "tool_calls": 336,
+            "loop_calls": 336,
+            "loop_steps": 10336,
+            "old_steps": 11880,
+            "old_reads": 3816,
+            "valid": 172,
+            "scored": 29,
+            "skipped_type_errors": 85
+          },
+          "seconds": 0.006146959000034258,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 547,
+            "tool_calls": 792,
+            "loop_calls": 783,
+            "loop_steps": 33788,
+            "old_steps": 37338,
+            "old_reads": 12393,
+            "valid": 418,
+            "scored": 262,
+            "skipped_type_errors": 203
+          },
+          "seconds": 0.01692224998259917,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 901,
+            "tool_calls": 1480,
+            "loop_calls": 1397,
+            "loop_steps": 37261,
+            "old_steps": 45637,
+            "old_reads": 14690,
+            "valid": 772,
+            "scored": 483,
+            "skipped_type_errors": 519
+          },
+          "seconds": 0.023020166001515463,
+          "program": [
+            "grep2",
+            "right",
+            "unique",
+            "wc"
+          ]
+        },
+        "J": {
+          "work": {
+            "attempts": 1,
+            "tool_calls": 8,
+            "loop_calls": 8,
+            "loop_steps": 276,
+            "old_steps": 300,
+            "old_reads": 142,
+            "valid": 1
+          },
+          "seconds": 0.00010254199150949717,
+          "program": [
+            "wc"
+          ]
+        }
+      },
+      {
+        "A": {
+          "work": {
+            "attempts": 561,
+            "valid": 473,
+            "tool_calls": 912,
+            "loop_calls": 820,
+            "loop_steps": 15706,
+            "old_steps": 20107,
+            "old_reads": 6374,
+            "scored": 288,
+            "skipped_type_errors": 185
+          },
+          "seconds": 0.011566291010240093,
+          "program": [
+            "grep0",
+            "grep1",
+            "wc"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 1073,
+            "valid": 985,
+            "tool_calls": 1936,
+            "loop_calls": 1561,
+            "loop_steps": 17911,
+            "old_steps": 26011,
+            "old_reads": 8169,
+            "scored": 506,
+            "skipped_type_errors": 361
+          },
+          "seconds": 0.017878707993077114,
+          "program": [
+            "grep1",
+            "grep0",
+            "grep2",
+            "wc"
+          ]
+        },
+        "C": {
+          "work": {
+            "attempts": 915,
+            "valid": 786,
+            "tool_calls": 1488,
+            "loop_calls": 1345,
+            "loop_steps": 18380,
+            "old_steps": 25218,
+            "old_reads": 7971,
+            "scored": 424,
+            "skipped_type_errors": 519
+          },
+          "seconds": 0.018416707986034453,
+          "program": [
+            "grep2",
+            "grep1",
+            "unique",
+            "wc"
+          ]
+        },
+        "D": {
+          "work": {
+            "attempts": 501,
+            "valid": 410,
+            "tool_calls": 768,
+            "loop_calls": 725,
+            "loop_steps": 18815,
+            "old_steps": 22949,
+            "old_reads": 7248,
+            "scored": 256,
+            "skipped_type_errors": 243
+          },
+          "seconds": 0.011803082976257429,
+          "program": [
+            "grep0",
+            "sort",
+            "unique"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 90,
+            "valid": 79,
+            "tool_calls": 160,
+            "loop_calls": 146,
+            "loop_steps": 2925,
+            "old_steps": 3581,
+            "old_reads": 1149,
+            "scored": 29,
+            "skipped_type_errors": 17
+          },
+          "seconds": 0.0020530420006252825,
+          "program": [
+            "grep2",
+            "first1"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 1781,
+            "valid": 1690,
+            "tool_calls": 2624,
+            "loop_calls": 2552,
+            "loop_steps": 58141,
+            "old_steps": 70470,
+            "old_reads": 22386,
+            "scored": 1019,
+            "skipped_type_errors": 5830
+          },
+          "seconds": 0.04257537500234321,
+          "program": null
+        },
+        "G": {
+          "work": {
+            "attempts": 188,
+            "valid": 138,
+            "tool_calls": 256,
+            "loop_calls": 256,
+            "loop_steps": 7915,
+            "old_steps": 9107,
+            "old_reads": 2892,
+            "scored": 29,
+            "skipped_type_errors": 73
+          },
+          "seconds": 0.004691915994044393,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 503,
+            "valid": 415,
+            "tool_calls": 768,
+            "loop_calls": 759,
+            "loop_steps": 33130,
+            "old_steps": 36616,
+            "old_reads": 12122,
+            "scored": 275,
+            "skipped_type_errors": 240
+          },
+          "seconds": 0.0163335409888532,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 888,
+            "valid": 759,
+            "tool_calls": 1424,
+            "loop_calls": 1341,
+            "loop_steps": 35348,
+            "old_steps": 43392,
+            "old_reads": 14003,
+            "scored": 480,
+            "skipped_type_errors": 546
+          },
+          "seconds": 0.02221858300617896,
+          "program": [
+            "grep2",
+            "right",
+            "unique",
+            "wc"
+          ]
+        },
+        "J": {
+          "work": {
+            "attempts": 15,
+            "valid": 12,
+            "tool_calls": 16,
+            "loop_calls": 16,
+            "loop_steps": 686,
+            "old_steps": 726,
+            "old_reads": 284
+          },
+          "seconds": 0.0004062919761054218,
+          "program": [
+            "wc"
+          ]
+        }
+      }
+    ],
+    "fused": [
+      {
+        "A": {
+          "work": {
+            "attempts": 451,
+            "valid": 373,
+            "scored": 262,
+            "skipped_type_errors": 199
+          },
+          "seconds": 0.005040374991949648,
+          "program": [
+            "where0",
+            "where1",
+            "countLF"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 838,
+            "valid": 760,
+            "scored": 466,
+            "skipped_type_errors": 420
+          },
+          "seconds": 0.008042000001296401,
+          "program": [
+            "where1",
+            "where0",
+            "where2",
+            "countLF"
+          ]
+        },
+        "C": {
+          "work": {
+            "attempts": 781,
+            "valid": 667,
+            "scored": 416,
+            "skipped_type_errors": 477
+          },
+          "seconds": 0.007591625006170943,
+          "program": [
+            "where2",
+            "where1",
+            "unique",
+            "countLF"
+          ]
+        },
+        "D": {
+          "work": {
+            "attempts": 433,
+            "valid": 352,
+            "scored": 243,
+            "skipped_type_errors": 229
+          },
+          "seconds": 0.005147583986399695,
+          "program": [
+            "where0",
+            "sort",
+            "unique"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 424,
+            "valid": 343,
+            "scored": 243,
+            "skipped_type_errors": 225
+          },
+          "seconds": 0.005063249991508201,
+          "program": [
+            "where2",
+            "where1",
+            "first"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 775,
+            "valid": 694,
+            "scored": 468,
+            "skipped_type_errors": 1114
+          },
+          "seconds": 0.010753540991572663,
+          "program": [
+            "unique",
+            "arg0",
+            "has",
+            "reject",
+            "sort"
+          ]
+        },
+        "G": {
+          "work": {
+            "attempts": 169,
+            "valid": 124,
+            "scored": 26,
+            "skipped_type_errors": 68
+          },
+          "seconds": 0.002133250003680587,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 478,
+            "valid": 364,
+            "scored": 251,
+            "skipped_type_errors": 195
+          },
+          "seconds": 0.008877499989466742,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 778,
+            "valid": 664,
+            "scored": 462,
+            "skipped_type_errors": 480
+          },
+          "seconds": 0.009073749999515712,
+          "program": [
+            "where2",
+            "right",
+            "unique",
+            "countLF"
+          ]
+        },
+        "J": {
+          "work": {
+            "attempts": 4,
+            "valid": 4
+          },
+          "seconds": 4.841599729843438e-05,
+          "program": [
+            "countLF"
+          ]
+        }
+      },
+      {
+        "A": {
+          "work": {
+            "attempts": 501,
+            "valid": 387,
+            "scored": 251,
+            "skipped_type_errors": 175
+          },
+          "seconds": 0.005131417012307793,
+          "program": [
+            "where0",
+            "where1",
+            "length"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 860,
+            "valid": 746,
+            "scored": 443,
+            "skipped_type_errors": 424
+          },
+          "seconds": 0.008081750012934208,
+          "program": [
+            "where1",
+            "where0",
+            "where2",
+            "length"
+          ]
+        },
+        "C": {
+          "work": {
+            "attempts": 769,
+            "valid": 655,
+            "scored": 385,
+            "skipped_type_errors": 515
+          },
+          "seconds": 0.007093666004948318,
+          "program": [
+            "where2",
+            "where1",
+            "unique",
+            "length"
+          ]
+        },
+        "D": {
+          "work": {
+            "attempts": 430,
+            "valid": 349,
+            "scored": 243,
+            "skipped_type_errors": 227
+          },
+          "seconds": 0.00558291599736549,
+          "program": [
+            "where0",
+            "sort",
+            "unique"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 441,
+            "valid": 360,
+            "scored": 243,
+            "skipped_type_errors": 231
+          },
+          "seconds": 0.005104541021864861,
+          "program": [
+            "where2",
+            "where1",
+            "first"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 1877,
+            "valid": 1796,
+            "scored": 1211,
+            "skipped_type_errors": 4849
+          },
+          "seconds": 0.024990125006297603,
+          "program": null
+        },
+        "G": {
+          "work": {
+            "attempts": 226,
+            "valid": 145,
+            "scored": 26,
+            "skipped_type_errors": 80
+          },
+          "seconds": 0.0024400840047746897,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 492,
+            "valid": 378,
+            "scored": 252,
+            "skipped_type_errors": 171
+          },
+          "seconds": 0.006674000003840774,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 815,
+            "valid": 701,
+            "scored": 458,
+            "skipped_type_errors": 469
+          },
+          "seconds": 0.009567375003825873,
+          "program": [
+            "where2",
+            "right",
+            "unique",
+            "length"
+          ]
+        },
+        "J": {
+          "work": {
+            "attempts": 30,
+            "valid": 23
+          },
+          "seconds": 0.0004457079921849072,
+          "program": [
+            "length"
+          ]
+        }
+      },
+      {
+        "A": {
+          "work": {
+            "attempts": 462,
+            "valid": 384,
+            "scored": 268,
+            "skipped_type_errors": 205
+          },
+          "seconds": 0.005309333006152883,
+          "program": [
+            "where0",
+            "where1",
+            "countLF"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 826,
+            "valid": 748,
+            "scored": 475,
+            "skipped_type_errors": 449
+          },
+          "seconds": 0.008268167002825066,
+          "program": [
+            "where1",
+            "where0",
+            "where2",
+            "countLF"
+          ]
+        },
+        "C": {
+          "work": {
+            "attempts": 766,
+            "valid": 652,
+            "scored": 400,
+            "skipped_type_errors": 509
+          },
+          "seconds": 0.009760291985003278,
+          "program": [
+            "where2",
+            "where1",
+            "unique",
+            "countLF"
+          ]
+        },
+        "D": {
+          "work": {
+            "attempts": 432,
+            "valid": 351,
+            "scored": 243,
+            "skipped_type_errors": 228
+          },
+          "seconds": 0.00519133300986141,
+          "program": [
+            "where0",
+            "sort",
+            "unique"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 440,
+            "valid": 359,
+            "scored": 243,
+            "skipped_type_errors": 234
+          },
+          "seconds": 0.005427083000540733,
+          "program": [
+            "where2",
+            "where1",
+            "first"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 1566,
+            "valid": 1485,
+            "scored": 969,
+            "skipped_type_errors": 5160
+          },
+          "seconds": 0.02076583300367929,
+          "program": null
+        },
+        "G": {
+          "work": {
+            "attempts": 163,
+            "valid": 118,
+            "scored": 26,
+            "skipped_type_errors": 68
+          },
+          "seconds": 0.001952749997144565,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 434,
+            "valid": 356,
+            "scored": 250,
+            "skipped_type_errors": 225
+          },
+          "seconds": 0.006396249984391034,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 766,
+            "valid": 652,
+            "scored": 446,
+            "skipped_type_errors": 509
+          },
+          "seconds": 0.008910333999665454,
+          "program": [
+            "where2",
+            "right",
+            "unique",
+            "countLF"
+          ]
+        },
+        "J": {
+          "work": {
+            "attempts": 21,
+            "valid": 15
+          },
+          "seconds": 0.00030745798721909523,
+          "program": [
+            "countLF"
+          ]
+        }
+      }
+    ]
+  },
+  "finish_only": {
+    "plain": [
+      {
+        "A": {
+          "work": {
+            "attempts": 7144,
+            "valid": 865,
+            "scored": 378
+          },
+          "seconds": 0.010472958005266264,
+          "program": [
+            "arg0",
+            "has",
+            "keep",
+            "arg1",
+            "has",
+            "keep",
+            "countLF"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1354,
+            "scored": 354
+          },
+          "seconds": 0.013447499979520217,
+          "program": null
+        },
+        "C": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1224,
+            "scored": 392
+          },
+          "seconds": 0.014520500000799075,
+          "program": null
+        },
+        "D": {
+          "work": {
+            "attempts": 8625,
+            "valid": 981,
+            "scored": 402
+          },
+          "seconds": 0.02317416699952446,
+          "program": [
+            "arg0",
+            "has",
+            "keep",
+            "sort",
+            "unique"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 8438,
+            "valid": 963,
+            "scored": 400
+          },
+          "seconds": 0.01362104099825956,
+          "program": [
+            "arg2",
+            "has",
+            "keep",
+            "arg1",
+            "has",
+            "keep",
+            "first"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 8520,
+            "valid": 975,
+            "scored": 402
+          },
+          "seconds": 0.014119166997261345,
+          "program": [
+            "arg0",
+            "has",
+            "reject",
+            "sort",
+            "unique"
+          ]
+        },
+        "G": {
+          "work": {
+            "attempts": 4733,
+            "valid": 531,
+            "scored": 37
+          },
+          "seconds": 0.007988582976395264,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 7515,
+            "valid": 901,
+            "scored": 382
+          },
+          "seconds": 0.01531845799763687,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1158,
+            "scored": 382
+          },
+          "seconds": 0.01568774998304434,
+          "program": null
+        },
+        "J": {
+          "work": {
+            "attempts": 179,
+            "valid": 16
+          },
+          "seconds": 0.00024695901083759964,
+          "program": [
+            "countLF"
+          ]
+        }
+      },
+      {
+        "A": {
+          "work": {
+            "attempts": 7237,
+            "valid": 887,
+            "scored": 378
+          },
+          "seconds": 0.010654125013388693,
+          "program": [
+            "arg0",
+            "has",
+            "keep",
+            "arg1",
+            "has",
+            "keep",
+            "length"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1350,
+            "scored": 354
+          },
+          "seconds": 0.013150416983989999,
+          "program": null
+        },
+        "C": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1218,
+            "scored": 392
+          },
+          "seconds": 0.014690750016598031,
+          "program": null
+        },
+        "D": {
+          "work": {
+            "attempts": 8655,
+            "valid": 980,
+            "scored": 402
+          },
+          "seconds": 0.016755165997892618,
+          "program": [
+            "arg0",
+            "has",
+            "keep",
+            "sort",
+            "unique"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 8493,
+            "valid": 979,
+            "scored": 400
+          },
+          "seconds": 0.013974041008623317,
+          "program": [
+            "arg2",
+            "has",
+            "keep",
+            "arg1",
+            "has",
+            "keep",
+            "first"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 8655,
+            "valid": 980,
+            "scored": 402
+          },
+          "seconds": 0.015471542021259665,
+          "program": [
+            "arg0",
+            "has",
+            "reject",
+            "sort",
+            "unique"
+          ]
+        },
+        "G": {
+          "work": {
+            "attempts": 5077,
+            "valid": 572,
+            "scored": 37
+          },
+          "seconds": 0.009524791996227577,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 7506,
+            "valid": 894,
+            "scored": 382
+          },
+          "seconds": 0.01578891699318774,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1155,
+            "scored": 399
+          },
+          "seconds": 0.017578416998730972,
+          "program": null
+        },
+        "J": {
+          "work": {
+            "attempts": 377,
+            "valid": 44
+          },
+          "seconds": 0.0008270840044133365,
+          "program": [
+            "length"
+          ]
+        }
+      },
+      {
+        "A": {
+          "work": {
+            "attempts": 7263,
+            "valid": 881,
+            "scored": 378
+          },
+          "seconds": 0.011570375005248934,
+          "program": [
+            "arg0",
+            "has",
+            "keep",
+            "arg1",
+            "has",
+            "keep",
+            "countLF"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1362,
+            "scored": 354
+          },
+          "seconds": 0.01736837500357069,
+          "program": null
+        },
+        "C": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1225,
+            "scored": 393
+          },
+          "seconds": 0.015601333987433463,
+          "program": null
+        },
+        "D": {
+          "work": {
+            "attempts": 8763,
+            "valid": 990,
+            "scored": 402
+          },
+          "seconds": 0.015620833000866696,
+          "program": [
+            "arg0",
+            "has",
+            "keep",
+            "sort",
+            "unique"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 8705,
+            "valid": 994,
+            "scored": 400
+          },
+          "seconds": 0.015756125008920208,
+          "program": [
+            "arg2",
+            "has",
+            "keep",
+            "arg1",
+            "has",
+            "keep",
+            "first"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 8658,
+            "valid": 984,
+            "scored": 402
+          },
+          "seconds": 0.015508584008784965,
+          "program": [
+            "arg0",
+            "has",
+            "reject",
+            "sort",
+            "unique"
+          ]
+        },
+        "G": {
+          "work": {
+            "attempts": 4553,
+            "valid": 514,
+            "scored": 37
+          },
+          "seconds": 0.007988167024450377,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 7502,
+            "valid": 892,
+            "scored": 382
+          },
+          "seconds": 0.018076750013278797,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1167,
+            "scored": 384
+          },
+          "seconds": 0.01683249999769032,
+          "program": null
+        },
+        "J": {
+          "work": {
+            "attempts": 333,
+            "valid": 34
+          },
+          "seconds": 0.001082583999959752,
+          "program": [
+            "countLF"
+          ]
+        }
+      }
+    ],
+    "learned": [
+      {
+        "A": {
+          "work": {
+            "attempts": 8434,
+            "valid": 979,
+            "tool_calls": 1040,
+            "loop_calls": 882,
+            "loop_steps": 11203,
+            "old_steps": 16193,
+            "old_reads": 5069,
+            "scored": 379
+          },
+          "seconds": 0.017399624979589134,
+          "program": [
+            "arg0",
+            "has",
+            "keep",
+            "grep1",
+            "countLF"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1250,
+            "tool_calls": 1400,
+            "loop_calls": 1111,
+            "loop_steps": 10335,
+            "old_steps": 16441,
+            "old_reads": 5126,
+            "scored": 377
+          },
+          "seconds": 0.02043479200801812,
+          "program": null
+        },
+        "C": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1140,
+            "tool_calls": 1208,
+            "loop_calls": 1047,
+            "loop_steps": 15329,
+            "old_steps": 21578,
+            "old_reads": 6748,
+            "scored": 396
+          },
+          "seconds": 0.02146758302114904,
+          "program": null
+        },
+        "D": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1060,
+            "tool_calls": 1072,
+            "loop_calls": 1057,
+            "loop_steps": 30101,
+            "old_steps": 35368,
+            "old_reads": 11261,
+            "scored": 40
+          },
+          "seconds": 0.027502624987391755,
+          "program": null
+        },
+        "E": {
+          "work": {
+            "attempts": 1077,
+            "valid": 124,
+            "tool_calls": 136,
+            "loop_calls": 122,
+            "loop_steps": 2292,
+            "old_steps": 2860,
+            "old_reads": 897,
+            "scored": 40
+          },
+          "seconds": 0.0027807499864138663,
+          "program": [
+            "grep2",
+            "first1"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1045,
+            "tool_calls": 1032,
+            "loop_calls": 1012,
+            "loop_steps": 28976,
+            "old_steps": 34271,
+            "old_reads": 10879,
+            "scored": 40
+          },
+          "seconds": 0.03045841699349694,
+          "program": null
+        },
+        "G": {
+          "work": {
+            "attempts": 5817,
+            "valid": 607,
+            "tool_calls": 608,
+            "loop_calls": 608,
+            "loop_steps": 18600,
+            "old_steps": 21517,
+            "old_reads": 6824,
+            "scored": 40
+          },
+          "seconds": 0.015980166994268075,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 9234,
+            "valid": 1036,
+            "tool_calls": 1080,
+            "loop_calls": 1067,
+            "loop_steps": 39827,
+            "old_steps": 44937,
+            "old_reads": 14751,
+            "scored": 412
+          },
+          "seconds": 0.030569666996598244,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1071,
+            "tool_calls": 1080,
+            "loop_calls": 1040,
+            "loop_steps": 27718,
+            "old_steps": 33689,
+            "old_reads": 10691,
+            "scored": 406
+          },
+          "seconds": 0.02711216697935015,
+          "program": null
+        },
+        "J": {
+          "work": {
+            "attempts": 221,
+            "valid": 18,
+            "tool_calls": 16,
+            "loop_calls": 16,
+            "loop_steps": 483,
+            "old_steps": 567,
+            "old_reads": 163
+          },
+          "seconds": 0.0004954159958288074,
+          "program": [
+            "countLF"
+          ]
+        }
+      },
+      {
+        "A": {
+          "work": {
+            "attempts": 8214,
+            "tool_calls": 1032,
+            "loop_calls": 882,
+            "loop_steps": 11232,
+            "old_steps": 16127,
+            "old_reads": 5061,
+            "valid": 962,
+            "scored": 379
+          },
+          "seconds": 0.017023583000991493,
+          "program": [
+            "grep0",
+            "arg1",
+            "has",
+            "keep",
+            "wc"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 10000,
+            "tool_calls": 1408,
+            "loop_calls": 1119,
+            "loop_steps": 10354,
+            "old_steps": 16478,
+            "old_reads": 5137,
+            "valid": 1256,
+            "scored": 377
+          },
+          "seconds": 0.019141833996400237,
+          "program": null
+        },
+        "C": {
+          "work": {
+            "attempts": 10000,
+            "tool_calls": 1208,
+            "loop_calls": 1048,
+            "loop_steps": 15261,
+            "old_steps": 21461,
+            "old_reads": 6712,
+            "valid": 1142,
+            "scored": 396
+          },
+          "seconds": 0.02090495900483802,
+          "program": null
+        },
+        "D": {
+          "work": {
+            "attempts": 10000,
+            "tool_calls": 1040,
+            "loop_calls": 1026,
+            "loop_steps": 29317,
+            "old_steps": 34450,
+            "old_reads": 10979,
+            "valid": 1050,
+            "scored": 40
+          },
+          "seconds": 0.026196874998277053,
+          "program": null
+        },
+        "E": {
+          "work": {
+            "attempts": 1354,
+            "tool_calls": 160,
+            "loop_calls": 146,
+            "loop_steps": 2705,
+            "old_steps": 3369,
+            "old_reads": 1073,
+            "valid": 154,
+            "scored": 40
+          },
+          "seconds": 0.0031414999975822866,
+          "program": [
+            "arg2",
+            "has",
+            "keep",
+            "first1"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 10000,
+            "tool_calls": 1056,
+            "loop_calls": 1035,
+            "loop_steps": 29395,
+            "old_steps": 34848,
+            "old_reads": 11077,
+            "valid": 1061,
+            "scored": 40
+          },
+          "seconds": 0.02882825001142919,
+          "program": null
+        },
+        "G": {
+          "work": {
+            "attempts": 6239,
+            "tool_calls": 656,
+            "loop_calls": 656,
+            "loop_steps": 20130,
+            "old_steps": 23227,
+            "old_reads": 7425,
+            "valid": 654,
+            "scored": 40
+          },
+          "seconds": 0.01681587498751469,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 9221,
+            "tool_calls": 1048,
+            "loop_calls": 1035,
+            "loop_steps": 38843,
+            "old_steps": 43844,
+            "old_reads": 14394,
+            "valid": 1025,
+            "scored": 412
+          },
+          "seconds": 0.02884174999780953,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 10000,
+            "tool_calls": 1056,
+            "loop_calls": 1025,
+            "loop_steps": 27322,
+            "old_steps": 32967,
+            "old_reads": 10477,
+            "valid": 1067,
+            "scored": 406
+          },
+          "seconds": 0.025093917007325217,
+          "program": null
+        },
+        "J": {
+          "work": {
+            "attempts": 1,
+            "tool_calls": 8,
+            "loop_calls": 8,
+            "loop_steps": 276,
+            "old_steps": 300,
+            "old_reads": 142,
+            "valid": 1
+          },
+          "seconds": 0.00010508301784284413,
+          "program": [
+            "wc"
+          ]
+        }
+      },
+      {
+        "A": {
+          "work": {
+            "attempts": 8572,
+            "valid": 993,
+            "tool_calls": 1040,
+            "loop_calls": 890,
+            "loop_steps": 11294,
+            "old_steps": 16205,
+            "old_reads": 5087,
+            "scored": 379
+          },
+          "seconds": 0.016403790999902412,
+          "program": [
+            "arg0",
+            "has",
+            "keep",
+            "arg1",
+            "has",
+            "keep",
+            "wc"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1243,
+            "tool_calls": 1376,
+            "loop_calls": 1100,
+            "loop_steps": 10302,
+            "old_steps": 16312,
+            "old_reads": 5086,
+            "scored": 377
+          },
+          "seconds": 0.01829383400036022,
+          "program": null
+        },
+        "C": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1125,
+            "tool_calls": 1152,
+            "loop_calls": 1001,
+            "loop_steps": 14792,
+            "old_steps": 20658,
+            "old_reads": 6468,
+            "scored": 396
+          },
+          "seconds": 0.022229791997233406,
+          "program": null
+        },
+        "D": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1049,
+            "tool_calls": 1024,
+            "loop_calls": 1010,
+            "loop_steps": 29141,
+            "old_steps": 34226,
+            "old_reads": 10887,
+            "scored": 40
+          },
+          "seconds": 0.025694417010527104,
+          "program": null
+        },
+        "E": {
+          "work": {
+            "attempts": 1483,
+            "valid": 159,
+            "tool_calls": 160,
+            "loop_calls": 146,
+            "loop_steps": 2925,
+            "old_steps": 3581,
+            "old_reads": 1149,
+            "scored": 40
+          },
+          "seconds": 0.0032191250065807253,
+          "program": [
+            "arg2",
+            "has",
+            "keep",
+            "first1"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1050,
+            "tool_calls": 1024,
+            "loop_calls": 1004,
+            "loop_steps": 28719,
+            "old_steps": 33998,
+            "old_reads": 10788,
+            "scored": 40
+          },
+          "seconds": 0.02591062500141561,
+          "program": null
+        },
+        "G": {
+          "work": {
+            "attempts": 5593,
+            "valid": 586,
+            "tool_calls": 576,
+            "loop_calls": 576,
+            "loop_steps": 17709,
+            "old_steps": 20454,
+            "old_reads": 6501,
+            "scored": 40
+          },
+          "seconds": 0.014872166997520253,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 9214,
+            "valid": 1020,
+            "tool_calls": 1024,
+            "loop_calls": 1011,
+            "loop_steps": 38249,
+            "old_steps": 43168,
+            "old_reads": 14147,
+            "scored": 412
+          },
+          "seconds": 0.02841683299629949,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1066,
+            "tool_calls": 1056,
+            "loop_calls": 1034,
+            "loop_steps": 29151,
+            "old_steps": 34470,
+            "old_reads": 11027,
+            "scored": 409
+          },
+          "seconds": 0.024920249998103827,
+          "program": null
+        },
+        "J": {
+          "work": {
+            "attempts": 402,
+            "valid": 34,
+            "tool_calls": 16,
+            "loop_calls": 16,
+            "loop_steps": 686,
+            "old_steps": 726,
+            "old_reads": 284
+          },
+          "seconds": 0.0008051659970078617,
+          "program": [
+            "wc"
+          ]
+        }
+      }
+    ],
+    "fused": [
+      {
+        "A": {
+          "work": {
+            "attempts": 7756,
+            "valid": 913,
+            "scored": 378
+          },
+          "seconds": 0.01360775000648573,
+          "program": [
+            "arg0",
+            "has",
+            "keep",
+            "where1",
+            "countLF"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1309,
+            "scored": 354
+          },
+          "seconds": 0.013201499998103827,
+          "program": null
+        },
+        "C": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1160,
+            "scored": 392
+          },
+          "seconds": 0.014390750002348796,
+          "program": null
+        },
+        "D": {
+          "work": {
+            "attempts": 9364,
+            "valid": 1033,
+            "scored": 402
+          },
+          "seconds": 0.015557290986180305,
+          "program": [
+            "arg0",
+            "has",
+            "keep",
+            "sort",
+            "unique"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 9161,
+            "valid": 1014,
+            "scored": 400
+          },
+          "seconds": 0.014708959002746269,
+          "program": [
+            "arg2",
+            "has",
+            "keep",
+            "where1",
+            "first"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 9250,
+            "valid": 1027,
+            "scored": 402
+          },
+          "seconds": 0.01517374999821186,
+          "program": [
+            "arg0",
+            "has",
+            "reject",
+            "sort",
+            "unique"
+          ]
+        },
+        "G": {
+          "work": {
+            "attempts": 5139,
+            "valid": 559,
+            "scored": 37
+          },
+          "seconds": 0.00856745897908695,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 8159,
+            "valid": 951,
+            "scored": 382
+          },
+          "seconds": 0.01794958399841562,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1116,
+            "scored": 382
+          },
+          "seconds": 0.015877500001806766,
+          "program": null
+        },
+        "J": {
+          "work": {
+            "attempts": 194,
+            "valid": 16
+          },
+          "seconds": 0.00025304200244136155,
+          "program": [
+            "countLF"
+          ]
+        }
+      },
+      {
+        "A": {
+          "work": {
+            "attempts": 7858,
+            "valid": 938,
+            "scored": 378
+          },
+          "seconds": 0.011687833000905812,
+          "program": [
+            "where0",
+            "arg1",
+            "has",
+            "keep",
+            "length"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1307,
+            "scored": 354
+          },
+          "seconds": 0.01322741701733321,
+          "program": null
+        },
+        "C": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1156,
+            "scored": 392
+          },
+          "seconds": 0.014497958007268608,
+          "program": null
+        },
+        "D": {
+          "work": {
+            "attempts": 9397,
+            "valid": 1032,
+            "scored": 402
+          },
+          "seconds": 0.015602041006786749,
+          "program": [
+            "where0",
+            "sort",
+            "unique"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 9222,
+            "valid": 1033,
+            "scored": 400
+          },
+          "seconds": 0.01485675000003539,
+          "program": [
+            "where2",
+            "arg1",
+            "has",
+            "keep",
+            "first"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 9397,
+            "valid": 1032,
+            "scored": 402
+          },
+          "seconds": 0.018129957985365763,
+          "program": [
+            "arg0",
+            "has",
+            "reject",
+            "sort",
+            "unique"
+          ]
+        },
+        "G": {
+          "work": {
+            "attempts": 5512,
+            "valid": 602,
+            "scored": 37
+          },
+          "seconds": 0.00928712499444373,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 8149,
+            "valid": 943,
+            "scored": 382
+          },
+          "seconds": 0.015597499994328246,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1121,
+            "scored": 399
+          },
+          "seconds": 0.01612854198901914,
+          "program": null
+        },
+        "J": {
+          "work": {
+            "attempts": 410,
+            "valid": 47
+          },
+          "seconds": 0.0007973749889060855,
+          "program": [
+            "length"
+          ]
+        }
+      },
+      {
+        "A": {
+          "work": {
+            "attempts": 7887,
+            "valid": 932,
+            "scored": 378
+          },
+          "seconds": 0.01155933301197365,
+          "program": [
+            "where0",
+            "arg1",
+            "has",
+            "keep",
+            "countLF"
+          ]
+        },
+        "B": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1307,
+            "scored": 354
+          },
+          "seconds": 0.01324237501830794,
+          "program": null
+        },
+        "C": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1161,
+            "scored": 393
+          },
+          "seconds": 0.01464854201185517,
+          "program": null
+        },
+        "D": {
+          "work": {
+            "attempts": 9514,
+            "valid": 1042,
+            "scored": 402
+          },
+          "seconds": 0.017975458991713822,
+          "program": [
+            "where0",
+            "sort",
+            "unique"
+          ]
+        },
+        "E": {
+          "work": {
+            "attempts": 9452,
+            "valid": 1048,
+            "scored": 400
+          },
+          "seconds": 0.024204458022722974,
+          "program": [
+            "where2",
+            "arg1",
+            "has",
+            "keep",
+            "first"
+          ]
+        },
+        "F": {
+          "work": {
+            "attempts": 9400,
+            "valid": 1036,
+            "scored": 402
+          },
+          "seconds": 0.015508542011957616,
+          "program": [
+            "arg0",
+            "has",
+            "reject",
+            "sort",
+            "unique"
+          ]
+        },
+        "G": {
+          "work": {
+            "attempts": 4943,
+            "valid": 541,
+            "scored": 37
+          },
+          "seconds": 0.008425708016147837,
+          "program": [
+            "sort",
+            "last"
+          ]
+        },
+        "H": {
+          "work": {
+            "attempts": 8145,
+            "valid": 941,
+            "scored": 382
+          },
+          "seconds": 0.015297874982934445,
+          "program": [
+            "left",
+            "unique",
+            "sort"
+          ]
+        },
+        "I": {
+          "work": {
+            "attempts": 10000,
+            "valid": 1123,
+            "scored": 384
+          },
+          "seconds": 0.017272583005251363,
+          "program": null
+        },
+        "J": {
+          "work": {
+            "attempts": 363,
+            "valid": 37
+          },
+          "seconds": 0.0006672499876003712,
+          "program": [
+            "countLF"
+          ]
+        }
+      }
+    ]
+  }
+}

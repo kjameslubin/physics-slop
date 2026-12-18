@@ -1,0 +1,403 @@
+{
+  "cases": [
+    [
+      [
+        "AX BY\n"
+      ],
+      [
+        "AX",
+        "BY",
+        "CZ"
+      ]
+    ],
+    [
+      [
+        "AX CZ\n"
+      ],
+      [
+        "AX",
+        "BY",
+        "CZ"
+      ]
+    ],
+    [
+      [
+        "BY AX\n"
+      ],
+      [
+        "AX",
+        "BY",
+        "CZ"
+      ]
+    ],
+    [
+      [
+        "BY CZ\n"
+      ],
+      [
+        "AX",
+        "BY",
+        "CZ"
+      ]
+    ],
+    [
+      [
+        "CZ AX\n"
+      ],
+      [
+        "AX",
+        "BY",
+        "CZ"
+      ]
+    ],
+    [
+      [
+        "CZ BY\n"
+      ],
+      [
+        "AX",
+        "BY",
+        "CZ"
+      ]
+    ],
+    [
+      [
+        "ax by\n"
+      ],
+      [
+        "ax",
+        "by",
+        "cz"
+      ]
+    ],
+    [
+      [
+        "ax cz\n"
+      ],
+      [
+        "ax",
+        "by",
+        "cz"
+      ]
+    ],
+    [
+      [
+        "by ax\n"
+      ],
+      [
+        "ax",
+        "by",
+        "cz"
+      ]
+    ],
+    [
+      [
+        "by cz\n"
+      ],
+      [
+        "ax",
+        "by",
+        "cz"
+      ]
+    ],
+    [
+      [
+        "cz ax\n"
+      ],
+      [
+        "ax",
+        "by",
+        "cz"
+      ]
+    ],
+    [
+      [
+        "cz by\n"
+      ],
+      [
+        "ax",
+        "by",
+        "cz"
+      ]
+    ]
+  ],
+  "posthoc": true,
+  "rejected": {
+    "primitive/restart/blind": {},
+    "primitive/restart/blind_active": {},
+    "primitive/restart/designed": {},
+    "primitive/restart/learned": {},
+    "primitive/restart/learned_active": {},
+    "primitive/restart/random": {},
+    "primitive/restart/six": {},
+    "primitive/reuse/blind": {},
+    "primitive/reuse/blind_active": {},
+    "primitive/reuse/designed": {},
+    "primitive/reuse/learned": {},
+    "primitive/reuse/learned_active": {},
+    "primitive/reuse/random": {},
+    "screened/restart/blind": {},
+    "screened/restart/blind_active": {},
+    "screened/restart/designed": {},
+    "screened/restart/learned": {},
+    "screened/restart/learned_active": {},
+    "screened/restart/random": {},
+    "screened/restart/six": {},
+    "screened/reuse/blind": {},
+    "screened/reuse/blind_active": {
+      "892631.48": {
+        "case": 2,
+        "expected": "1\n",
+        "got": "0\n",
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "arg1",
+          "equal",
+          "reject",
+          "arg1",
+          "prefix",
+          "reject",
+          "lower",
+          "arg1",
+          "has",
+          "reject",
+          "length"
+        ]
+      }
+    },
+    "screened/reuse/designed": {},
+    "screened/reuse/learned": {
+      "892631.48": {
+        "case": 2,
+        "expected": "1\n",
+        "got": "0\n",
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "arg1",
+          "equal",
+          "reject",
+          "arg1",
+          "prefix",
+          "reject",
+          "lower",
+          "arg1",
+          "has",
+          "reject",
+          "length"
+        ]
+      }
+    },
+    "screened/reuse/learned_active": {
+      "892631.48": {
+        "case": 2,
+        "expected": "1\n",
+        "got": "0\n",
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "arg1",
+          "equal",
+          "reject",
+          "arg1",
+          "prefix",
+          "reject",
+          "lower",
+          "arg1",
+          "has",
+          "reject",
+          "length"
+        ]
+      }
+    },
+    "screened/reuse/random": {},
+    "unscreened/restart/blind": {},
+    "unscreened/restart/blind_active": {},
+    "unscreened/restart/designed": {},
+    "unscreened/restart/learned": {},
+    "unscreened/restart/learned_active": {},
+    "unscreened/restart/random": {},
+    "unscreened/restart/six": {},
+    "unscreened/reuse/blind": {},
+    "unscreened/reuse/blind_active": {},
+    "unscreened/reuse/designed": {},
+    "unscreened/reuse/learned": {},
+    "unscreened/reuse/learned_active": {},
+    "unscreened/reuse/random": {}
+  },
+  "totals": {
+    "primitive/restart": {
+      "blind": [
+        49,
+        49
+      ],
+      "blind_active": [
+        60,
+        60
+      ],
+      "designed": [
+        71,
+        71
+      ],
+      "learned": [
+        50,
+        50
+      ],
+      "learned_active": [
+        60,
+        60
+      ],
+      "random": [
+        41,
+        41
+      ],
+      "six": [
+        40,
+        40
+      ]
+    },
+    "primitive/reuse": {
+      "blind": [
+        54,
+        54
+      ],
+      "blind_active": [
+        69,
+        69
+      ],
+      "designed": [
+        75,
+        75
+      ],
+      "learned": [
+        64,
+        64
+      ],
+      "learned_active": [
+        71,
+        71
+      ],
+      "random": [
+        44,
+        44
+      ]
+    },
+    "screened/restart": {
+      "blind": [
+        41,
+        41
+      ],
+      "blind_active": [
+        51,
+        51
+      ],
+      "designed": [
+        62,
+        62
+      ],
+      "learned": [
+        43,
+        43
+      ],
+      "learned_active": [
+        53,
+        53
+      ],
+      "random": [
+        36,
+        36
+      ],
+      "six": [
+        35,
+        35
+      ]
+    },
+    "screened/reuse": {
+      "blind": [
+        46,
+        46
+      ],
+      "blind_active": [
+        60,
+        59
+      ],
+      "designed": [
+        62,
+        62
+      ],
+      "learned": [
+        56,
+        55
+      ],
+      "learned_active": [
+        63,
+        62
+      ],
+      "random": [
+        38,
+        38
+      ]
+    },
+    "unscreened/restart": {
+      "blind": [
+        41,
+        41
+      ],
+      "blind_active": [
+        52,
+        52
+      ],
+      "designed": [
+        63,
+        63
+      ],
+      "learned": [
+        43,
+        43
+      ],
+      "learned_active": [
+        55,
+        55
+      ],
+      "random": [
+        36,
+        36
+      ],
+      "six": [
+        33,
+        33
+      ]
+    },
+    "unscreened/reuse": {
+      "blind": [
+        46,
+        46
+      ],
+      "blind_active": [
+        61,
+        61
+      ],
+      "designed": [
+        62,
+        62
+      ],
+      "learned": [
+        54,
+        54
+      ],
+      "learned_active": [
+        63,
+        63
+      ],
+      "random": [
+        38,
+        38
+      ]
+    }
+  },
+  "unix_checks": 720
+}

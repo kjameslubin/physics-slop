@@ -1,0 +1,413 @@
+{
+  "seeds": "0..99",
+  "probe_seed": 449,
+  "probe_ms": 0.4263330192770809,
+  "grow": [
+    "(s | out(s))",
+    "(s | in(s))"
+  ],
+  "biggest": [
+    "out(in(out(s)))",
+    "in(out(in(s)))"
+  ],
+  "empty": [
+    {
+      "predicted": [
+        "root",
+        "root/full"
+      ],
+      "expected": [
+        "root",
+        "root/full"
+      ]
+    },
+    {
+      "predicted": [
+        "root",
+        "root/full"
+      ],
+      "expected": [
+        "root",
+        "root/empty",
+        "root/full"
+      ]
+    }
+  ],
+  "match_grow": 100,
+  "match_biggest": 4,
+  "trials": [
+    {
+      "split": 0,
+      "method": "grow",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 1078,
+      "distinct": 590,
+      "steps": 1107,
+      "ms": 13.497625011950731
+    },
+    {
+      "split": 0,
+      "method": "biggest",
+      "build": null,
+      "deep": null,
+      "program": null,
+      "text": null,
+      "price": null,
+      "attempts": 250000,
+      "distinct": 73487,
+      "steps": 121507,
+      "ms": 544.9622080195695
+    },
+    {
+      "split": 1,
+      "method": "grow",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 1094,
+      "distinct": 618,
+      "steps": 1092,
+      "ms": 12.477959011448547
+    },
+    {
+      "split": 1,
+      "method": "biggest",
+      "build": null,
+      "deep": null,
+      "program": null,
+      "text": null,
+      "price": null,
+      "attempts": 250000,
+      "distinct": 79219,
+      "steps": 202006,
+      "ms": 717.7709169918671
+    },
+    {
+      "split": 2,
+      "method": "grow",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 1078,
+      "distinct": 607,
+      "steps": 1138,
+      "ms": 14.39395800116472
+    },
+    {
+      "split": 2,
+      "method": "biggest",
+      "build": null,
+      "deep": null,
+      "program": null,
+      "text": null,
+      "price": null,
+      "attempts": 250000,
+      "distinct": 79599,
+      "steps": 150882,
+      "ms": 644.8707910021767
+    },
+    {
+      "split": 3,
+      "method": "grow",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 1090,
+      "distinct": 604,
+      "steps": 1187,
+      "ms": 12.523875018814579
+    },
+    {
+      "split": 3,
+      "method": "biggest",
+      "build": null,
+      "deep": null,
+      "program": null,
+      "text": null,
+      "price": null,
+      "attempts": 250000,
+      "distinct": 75417,
+      "steps": 135208,
+      "ms": 524.015540984692
+    },
+    {
+      "split": 4,
+      "method": "grow",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 1070,
+      "distinct": 582,
+      "steps": 956,
+      "ms": 13.666292012203485
+    },
+    {
+      "split": 4,
+      "method": "biggest",
+      "build": null,
+      "deep": null,
+      "program": null,
+      "text": null,
+      "price": null,
+      "attempts": 250000,
+      "distinct": 76788,
+      "steps": 140530,
+      "ms": 583.2584580057301
+    }
+  ],
+  "example": {
+    "change": [
+      "os"
+    ],
+    "goal": [
+      "glob"
+    ],
+    "affected": [
+      "_android_support",
+      "_ast_unparse",
+      "_colorize",
+      "_osx_support",
+      "_pyio",
+      "_strptime",
+      "_threading_local",
+      "antigravity",
+      "argparse",
+      "bdb",
+      "bz2",
+      "code",
+      "compileall",
+      "configparser",
+      "contextlib",
+      "dataclasses",
+      "doctest",
+      "filecmp",
+      "fileinput",
+      "fnmatch",
+      "ftplib",
+      "genericpath",
+      "getopt",
+      "getpass",
+      "gettext",
+      "glob",
+      "gzip",
+      "imaplib",
+      "inspect",
+      "lzma",
+      "mailbox",
+      "modulefinder",
+      "netrc",
+      "ntpath",
+      "optparse",
+      "os",
+      "pdb",
+      "pkgutil",
+      "platform",
+      "plistlib",
+      "poplib",
+      "posixpath",
+      "pstats",
+      "pty",
+      "py_compile",
+      "pydoc",
+      "queue",
+      "random",
+      "rlcompleter",
+      "runpy",
+      "sched",
+      "secrets",
+      "shutil",
+      "site",
+      "sitecustomize",
+      "smtplib",
+      "socket",
+      "socketserver",
+      "ssl",
+      "statistics",
+      "subprocess",
+      "tabnanny",
+      "tarfile",
+      "tempfile",
+      "threading",
+      "trace",
+      "traceback",
+      "tracemalloc",
+      "turtle",
+      "uuid",
+      "webbrowser",
+      "zipapp"
+    ],
+    "needed": [
+      "_collections_abc",
+      "abc",
+      "contextlib",
+      "fnmatch",
+      "functools",
+      "genericpath",
+      "glob",
+      "operator",
+      "os",
+      "posixpath",
+      "reprlib",
+      "stat",
+      "types"
+    ],
+    "output": [
+      "contextlib",
+      "fnmatch",
+      "genericpath",
+      "glob",
+      "os",
+      "posixpath"
+    ],
+    "actual": [
+      "contextlib",
+      "fnmatch",
+      "genericpath",
+      "glob",
+      "os",
+      "posixpath"
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+[
+ {
+  "cases": 54,
+  "code": [
+   "f14",
+   "f7",
+   "count"
+  ],
+  "flip": false,
+  "name": "all"
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f14",
+   "entries",
+   "filter(file)",
+   "filter(base ends1)",
+   "count"
+  ],
+  "flip": false,
+  "name": "direct"
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f14",
+   "closure(entries)",
+   "filter(dir)",
+   "count",
+   "minus1"
+  ],
+  "flip": false,
+  "name": "dirs"
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f14",
+   "f8",
+   "map(base)",
+   "unique",
+   "sort"
+  ],
+  "flip": false,
+  "name": "labels"
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f14",
+   "f8",
+   "map(base)",
+   "unique",
+   "count"
+  ],
+  "flip": false,
+  "name": "distinct",
+  "trace": [
+   {
+    "depth": 1,
+    "kept": true,
+    "order": 17,
+    "step": 1,
+    "total": 17,
+    "via": [
+     "f14"
+    ]
+   },
+   {
+    "depth": 2,
+    "kept": true,
+    "order": 134,
+    "step": 2,
+    "total": 135,
+    "via": [
+     "f14",
+     "f8"
+    ]
+   },
+   {
+    "depth": 3,
+    "kept": false,
+    "order": 677,
+    "step": 3,
+    "total": 679,
+    "via": [
+     "f14",
+     "f8",
+     "map(base)"
+    ]
+   }
+  ]
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f14",
+   "f7",
+   "map(base)",
+   "map(lower)",
+   "filter(ends1)",
+   "count"
+  ],
+  "flip": false,
+  "name": "casefold"
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f14",
+   "base"
+  ],
+  "flip": false,
+  "name": "basename"
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f14",
+   "read",
+   "lines",
+   "filter(contains1)",
+   "count"
+  ],
+  "flip": false,
+  "name": "lines"
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f15",
+   "f7",
+   "count"
+  ],
+  "flip": true,
+  "name": "all"
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f15",
+   "entries",
+   "filter(file)",
+   "filter(base ends0)",
+   "count"
+  ],
+  "flip": true,
+  "name": "direct"
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f15",
+   "closure(entries)",
+   "filter(dir)",
+   "count",
+   "minus1"
+  ],
+  "flip": true,
+  "name": "dirs"
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f15",
+   "f9",
+   "map(base)",
+   "unique",
+   "sort"
+  ],
+  "flip": true,
+  "name": "labels"
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f15",
+   "f9",
+   "map(base)",
+   "unique",
+   "count"
+  ],
+  "flip": true,
+  "name": "distinct"
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f15",
+   "f7",
+   "map(base)",
+   "map(lower)",
+   "filter(ends0)",
+   "count"
+  ],
+  "flip": true,
+  "name": "casefold"
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f15",
+   "base"
+  ],
+  "flip": true,
+  "name": "basename"
+ },
+ {
+  "cases": 54,
+  "code": [
+   "f15",
+   "read",
+   "lines",
+   "filter(contains0)",
+   "count"
+  ],
+  "flip": true,
+  "name": "lines"
+ }
+]

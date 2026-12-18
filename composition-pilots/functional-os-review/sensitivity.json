@@ -1,0 +1,1998 @@
+{
+ "task": "distinct",
+ "seed": 727423,
+ "rows": [
+  {
+   "order": [
+    "f15",
+    "closure(join0)",
+    "f8",
+    "f5",
+    "f4",
+    "f10",
+    "f2",
+    "join1",
+    "f9",
+    "f0",
+    "read",
+    "f1",
+    "f6",
+    "dir",
+    "file",
+    "f13",
+    "f14",
+    "join0",
+    "closure(join1)",
+    "entries",
+    "closure(entries)",
+    "up",
+    "f12",
+    "f7",
+    "f11",
+    "closure(up)",
+    "base",
+    "f3",
+    "cd"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 184087,
+      "inner": 578561,
+      "requests": 162831,
+      "uncached": 4368
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 192543,
+      "inner": 625654,
+      "requests": 183744,
+      "uncached": 4397
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "read",
+    "up",
+    "f6",
+    "closure(up)",
+    "f7",
+    "f14",
+    "closure(entries)",
+    "base",
+    "f15",
+    "dir",
+    "closure(join0)",
+    "f1",
+    "f8",
+    "f5",
+    "f12",
+    "cd",
+    "closure(join1)",
+    "f3",
+    "f0",
+    "join1",
+    "f10",
+    "f4",
+    "f9",
+    "file",
+    "f2",
+    "f13",
+    "entries",
+    "join0",
+    "f11"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 191759,
+      "inner": 1459092,
+      "requests": 418482,
+      "uncached": 3715
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 204587,
+      "inner": 1450636,
+      "requests": 428510,
+      "uncached": 3708
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "f5",
+    "f14",
+    "f4",
+    "up",
+    "f12",
+    "f2",
+    "dir",
+    "read",
+    "f0",
+    "f6",
+    "f1",
+    "closure(entries)",
+    "entries",
+    "f9",
+    "file",
+    "closure(join0)",
+    "f8",
+    "f10",
+    "closure(join1)",
+    "join1",
+    "f3",
+    "f15",
+    "cd",
+    "base",
+    "f13",
+    "closure(up)",
+    "f7",
+    "join0",
+    "f11"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 191137,
+      "inner": 1214302,
+      "requests": 362710,
+      "uncached": 3646
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 201030,
+      "inner": 1233007,
+      "requests": 358660,
+      "uncached": 4892
+     },
+     "nfits": 4,
+     "valid": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "count"
+       ],
+       "at": 9237,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "count"
+       ],
+       "at": 13621,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "count"
+       ],
+       "at": 18005,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "map(resolve)",
+        "count"
+       ],
+       "at": 22517,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "order": [
+    "f6",
+    "closure(join1)",
+    "f9",
+    "file",
+    "f5",
+    "f15",
+    "closure(up)",
+    "f11",
+    "f3",
+    "f10",
+    "dir",
+    "f1",
+    "read",
+    "f7",
+    "cd",
+    "base",
+    "f14",
+    "f4",
+    "closure(entries)",
+    "f13",
+    "entries",
+    "up",
+    "f2",
+    "join0",
+    "f12",
+    "f0",
+    "closure(join0)",
+    "join1",
+    "f8"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 185386,
+      "inner": 701081,
+      "requests": 200077,
+      "uncached": 4866
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 193948,
+      "inner": 643005,
+      "requests": 192493,
+      "uncached": 4546
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "f3",
+    "f13",
+    "closure(up)",
+    "f10",
+    "entries",
+    "f6",
+    "closure(entries)",
+    "f4",
+    "f14",
+    "closure(join1)",
+    "f11",
+    "f0",
+    "join1",
+    "f9",
+    "up",
+    "f7",
+    "f8",
+    "cd",
+    "file",
+    "closure(join0)",
+    "read",
+    "f2",
+    "f5",
+    "f15",
+    "f1",
+    "join0",
+    "base",
+    "dir",
+    "f12"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 187614,
+      "inner": 1578710,
+      "requests": 326384,
+      "uncached": 4853
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 198359,
+      "inner": 1649923,
+      "requests": 355621,
+      "uncached": 4735
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "read",
+    "base",
+    "up",
+    "entries",
+    "f11",
+    "f0",
+    "f6",
+    "join1",
+    "closure(join0)",
+    "f3",
+    "closure(join1)",
+    "f14",
+    "cd",
+    "closure(entries)",
+    "f13",
+    "join0",
+    "f10",
+    "f12",
+    "file",
+    "f4",
+    "dir",
+    "f2",
+    "f8",
+    "f15",
+    "f9",
+    "closure(up)",
+    "f7",
+    "f1",
+    "f5"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 186849,
+      "inner": 794150,
+      "requests": 225099,
+      "uncached": 5190
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 194448,
+      "inner": 829212,
+      "requests": 239861,
+      "uncached": 4897
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "dir",
+    "join0",
+    "f13",
+    "f0",
+    "f9",
+    "read",
+    "entries",
+    "closure(join1)",
+    "f11",
+    "f14",
+    "f7",
+    "closure(up)",
+    "f4",
+    "f5",
+    "f15",
+    "f6",
+    "f1",
+    "f2",
+    "closure(join0)",
+    "f12",
+    "up",
+    "f3",
+    "f8",
+    "f10",
+    "cd",
+    "closure(entries)",
+    "file",
+    "base",
+    "join1"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 182663,
+      "inner": 546855,
+      "requests": 149976,
+      "uncached": 4540
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 189119,
+      "inner": 662524,
+      "requests": 179026,
+      "uncached": 5239
+     },
+     "nfits": 4,
+     "valid": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "count"
+       ],
+       "at": 9237,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "count"
+       ],
+       "at": 13845,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "count"
+       ],
+       "at": 18421,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "map(resolve)",
+        "count"
+       ],
+       "at": 23445,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "order": [
+    "closure(up)",
+    "f0",
+    "base",
+    "f5",
+    "f11",
+    "f12",
+    "closure(join1)",
+    "f15",
+    "closure(entries)",
+    "file",
+    "join0",
+    "cd",
+    "f2",
+    "up",
+    "f1",
+    "f8",
+    "f4",
+    "f13",
+    "join1",
+    "f7",
+    "f10",
+    "f3",
+    "dir",
+    "f9",
+    "closure(join0)",
+    "read",
+    "f6",
+    "f14",
+    "entries"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 185795,
+      "inner": 1637710,
+      "requests": 335143,
+      "uncached": 6118
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 194677,
+      "inner": 1702327,
+      "requests": 364240,
+      "uncached": 6617
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "f0",
+    "f11",
+    "file",
+    "join0",
+    "f10",
+    "f5",
+    "f4",
+    "f2",
+    "f6",
+    "f9",
+    "closure(join0)",
+    "f13",
+    "f8",
+    "cd",
+    "join1",
+    "closure(join1)",
+    "f7",
+    "read",
+    "f12",
+    "f14",
+    "closure(entries)",
+    "f15",
+    "f1",
+    "entries",
+    "dir",
+    "up",
+    "f3",
+    "closure(up)",
+    "base"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 183470,
+      "inner": 734796,
+      "requests": 199547,
+      "uncached": 5429
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 189207,
+      "inner": 757952,
+      "requests": 210612,
+      "uncached": 5090
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "base",
+    "read",
+    "f8",
+    "f14",
+    "join1",
+    "closure(up)",
+    "f12",
+    "join0",
+    "closure(join1)",
+    "f7",
+    "f4",
+    "f5",
+    "closure(entries)",
+    "f10",
+    "dir",
+    "entries",
+    "f1",
+    "f0",
+    "f13",
+    "f15",
+    "f9",
+    "f2",
+    "up",
+    "cd",
+    "file",
+    "f3",
+    "f6",
+    "f11",
+    "closure(join0)"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 182520,
+      "inner": 681611,
+      "requests": 172970,
+      "uncached": 5810
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 190780,
+      "inner": 884645,
+      "requests": 231244,
+      "uncached": 6651
+     },
+     "nfits": 4,
+     "valid": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "count"
+       ],
+       "at": 9237,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "count"
+       ],
+       "at": 13877,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "count"
+       ],
+       "at": 18503,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "map(resolve)",
+        "count"
+       ],
+       "at": 23591,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "order": [
+    "f2",
+    "closure(join0)",
+    "f14",
+    "f8",
+    "f6",
+    "f1",
+    "up",
+    "f12",
+    "file",
+    "read",
+    "base",
+    "closure(join1)",
+    "entries",
+    "f5",
+    "closure(entries)",
+    "f9",
+    "closure(up)",
+    "f0",
+    "f7",
+    "f15",
+    "join0",
+    "f4",
+    "f11",
+    "dir",
+    "cd",
+    "f13",
+    "f10",
+    "f3",
+    "join1"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 187717,
+      "inner": 466685,
+      "requests": 146518,
+      "uncached": 3259
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 199492,
+      "inner": 645189,
+      "requests": 209170,
+      "uncached": 4776
+     },
+     "nfits": 4,
+     "valid": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "count"
+       ],
+       "at": 9291,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "count"
+       ],
+       "at": 13979,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "count"
+       ],
+       "at": 18622,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "map(resolve)",
+        "count"
+       ],
+       "at": 23294,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "order": [
+    "f11",
+    "f14",
+    "f4",
+    "file",
+    "closure(up)",
+    "f9",
+    "f0",
+    "closure(join0)",
+    "f2",
+    "f5",
+    "join1",
+    "closure(entries)",
+    "up",
+    "dir",
+    "f13",
+    "f10",
+    "f7",
+    "entries",
+    "f3",
+    "f8",
+    "f6",
+    "f1",
+    "base",
+    "f12",
+    "cd",
+    "read",
+    "join0",
+    "closure(join1)",
+    "f15"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 185543,
+      "inner": 906334,
+      "requests": 239378,
+      "uncached": 4868
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 197558,
+      "inner": 1304939,
+      "requests": 330877,
+      "uncached": 5943
+     },
+     "nfits": 4,
+     "valid": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "count"
+       ],
+       "at": 9237,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "count"
+       ],
+       "at": 13853,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "count"
+       ],
+       "at": 18333,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "map(resolve)",
+        "count"
+       ],
+       "at": 23229,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "order": [
+    "f10",
+    "join0",
+    "up",
+    "closure(up)",
+    "f2",
+    "file",
+    "closure(join1)",
+    "closure(join0)",
+    "read",
+    "f11",
+    "f12",
+    "base",
+    "f14",
+    "f5",
+    "f6",
+    "dir",
+    "f3",
+    "f8",
+    "entries",
+    "f0",
+    "cd",
+    "f15",
+    "closure(entries)",
+    "f4",
+    "f7",
+    "f1",
+    "join1",
+    "f9",
+    "f13"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 186047,
+      "inner": 997583,
+      "requests": 270412,
+      "uncached": 5569
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 194248,
+      "inner": 964884,
+      "requests": 264127,
+      "uncached": 5576
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "f7",
+    "closure(entries)",
+    "f9",
+    "join1",
+    "dir",
+    "f10",
+    "f6",
+    "f14",
+    "f12",
+    "file",
+    "closure(up)",
+    "closure(join0)",
+    "f0",
+    "f11",
+    "closure(join1)",
+    "f3",
+    "f8",
+    "f4",
+    "read",
+    "entries",
+    "f2",
+    "f5",
+    "f15",
+    "up",
+    "cd",
+    "base",
+    "f13",
+    "join0",
+    "f1"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 185238,
+      "inner": 697102,
+      "requests": 179702,
+      "uncached": 4065
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 194295,
+      "inner": 751907,
+      "requests": 204640,
+      "uncached": 4000
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "file",
+    "f1",
+    "f4",
+    "base",
+    "f10",
+    "f2",
+    "f13",
+    "f3",
+    "f14",
+    "f7",
+    "f0",
+    "f5",
+    "closure(entries)",
+    "f15",
+    "closure(join0)",
+    "f11",
+    "closure(up)",
+    "f12",
+    "read",
+    "closure(join1)",
+    "join1",
+    "up",
+    "join0",
+    "cd",
+    "f8",
+    "f6",
+    "dir",
+    "entries",
+    "f9"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 184711,
+      "inner": 962626,
+      "requests": 238393,
+      "uncached": 5479
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 192206,
+      "inner": 959673,
+      "requests": 245502,
+      "uncached": 5714
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "f0",
+    "f5",
+    "dir",
+    "closure(entries)",
+    "f10",
+    "f8",
+    "f9",
+    "closure(join1)",
+    "join1",
+    "f6",
+    "f7",
+    "f12",
+    "closure(join0)",
+    "base",
+    "read",
+    "f2",
+    "f14",
+    "f15",
+    "closure(up)",
+    "up",
+    "f1",
+    "f3",
+    "f13",
+    "join0",
+    "entries",
+    "f4",
+    "f11",
+    "file",
+    "cd"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 184905,
+      "inner": 882161,
+      "requests": 212050,
+      "uncached": 4806
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 193882,
+      "inner": 921529,
+      "requests": 231710,
+      "uncached": 4504
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "f12",
+    "f2",
+    "closure(entries)",
+    "cd",
+    "f13",
+    "f0",
+    "closure(join1)",
+    "f7",
+    "dir",
+    "f4",
+    "f8",
+    "file",
+    "join0",
+    "up",
+    "closure(up)",
+    "f1",
+    "f9",
+    "f6",
+    "closure(join0)",
+    "join1",
+    "read",
+    "f5",
+    "f14",
+    "f3",
+    "entries",
+    "f10",
+    "base",
+    "f15",
+    "f11"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 187080,
+      "inner": 543007,
+      "requests": 149718,
+      "uncached": 3553
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196883,
+      "inner": 590073,
+      "requests": 174666,
+      "uncached": 3473
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "f8",
+    "closure(up)",
+    "f13",
+    "f2",
+    "f5",
+    "join0",
+    "f0",
+    "f6",
+    "read",
+    "up",
+    "f4",
+    "base",
+    "f1",
+    "f9",
+    "f10",
+    "f3",
+    "entries",
+    "closure(join1)",
+    "file",
+    "f11",
+    "join1",
+    "closure(join0)",
+    "f14",
+    "f15",
+    "f7",
+    "f12",
+    "cd",
+    "closure(entries)",
+    "dir"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 185796,
+      "inner": 727996,
+      "requests": 197389,
+      "uncached": 3963
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 194711,
+      "inner": 776177,
+      "requests": 220559,
+      "uncached": 4121
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "f5",
+    "f6",
+    "f4",
+    "f8",
+    "join1",
+    "join0",
+    "closure(join0)",
+    "read",
+    "dir",
+    "cd",
+    "f12",
+    "f11",
+    "f0",
+    "f2",
+    "closure(entries)",
+    "f10",
+    "f9",
+    "file",
+    "f13",
+    "f14",
+    "closure(up)",
+    "f7",
+    "up",
+    "base",
+    "closure(join1)",
+    "f3",
+    "entries",
+    "f15",
+    "f1"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 183749,
+      "inner": 679237,
+      "requests": 169472,
+      "uncached": 4489
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 191454,
+      "inner": 732418,
+      "requests": 194270,
+      "uncached": 4552
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "read",
+    "f3",
+    "closure(entries)",
+    "f12",
+    "f6",
+    "f2",
+    "up",
+    "join1",
+    "f5",
+    "f9",
+    "closure(up)",
+    "closure(join0)",
+    "file",
+    "f0",
+    "f15",
+    "dir",
+    "f4",
+    "f10",
+    "closure(join1)",
+    "f13",
+    "f8",
+    "f11",
+    "f14",
+    "f1",
+    "f7",
+    "cd",
+    "join0",
+    "entries",
+    "base"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 186133,
+      "inner": 736251,
+      "requests": 194820,
+      "uncached": 3910
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196281,
+      "inner": 795271,
+      "requests": 224588,
+      "uncached": 3971
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "entries",
+    "f8",
+    "f15",
+    "cd",
+    "join1",
+    "base",
+    "f14",
+    "join0",
+    "closure(join0)",
+    "dir",
+    "f11",
+    "f3",
+    "f13",
+    "f9",
+    "f1",
+    "f10",
+    "closure(join1)",
+    "f0",
+    "file",
+    "f2",
+    "up",
+    "closure(entries)",
+    "closure(up)",
+    "f7",
+    "f4",
+    "f6",
+    "f12",
+    "read",
+    "f5"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 180965,
+      "inner": 560871,
+      "requests": 155472,
+      "uncached": 3899
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 190033,
+      "inner": 669048,
+      "requests": 193986,
+      "uncached": 4739
+     },
+     "nfits": 4,
+     "valid": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "count"
+       ],
+       "at": 9237,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "count"
+       ],
+       "at": 13877,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "count"
+       ],
+       "at": 18421,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "map(resolve)",
+        "count"
+       ],
+       "at": 23413,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "order": [
+    "f9",
+    "f2",
+    "f0",
+    "join0",
+    "up",
+    "f10",
+    "closure(entries)",
+    "f3",
+    "base",
+    "closure(join1)",
+    "read",
+    "join1",
+    "f12",
+    "dir",
+    "f11",
+    "f7",
+    "f15",
+    "file",
+    "cd",
+    "f5",
+    "f4",
+    "closure(up)",
+    "f1",
+    "closure(join0)",
+    "entries",
+    "f14",
+    "f6",
+    "f13",
+    "f8"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 182951,
+      "inner": 469294,
+      "requests": 155750,
+      "uncached": 4230
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 191606,
+      "inner": 511485,
+      "requests": 173870,
+      "uncached": 4126
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "f4",
+    "f3",
+    "f12",
+    "f0",
+    "join0",
+    "entries",
+    "closure(up)",
+    "join1",
+    "f9",
+    "closure(join1)",
+    "dir",
+    "f6",
+    "f15",
+    "f14",
+    "up",
+    "closure(entries)",
+    "f8",
+    "cd",
+    "f7",
+    "f2",
+    "f11",
+    "closure(join0)",
+    "base",
+    "read",
+    "f5",
+    "file",
+    "f1",
+    "f13",
+    "f10"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 182732,
+      "inner": 610533,
+      "requests": 160321,
+      "uncached": 4655
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 187861,
+      "inner": 669493,
+      "requests": 180812,
+      "uncached": 4555
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  },
+  {
+   "order": [
+    "base",
+    "closure(entries)",
+    "f0",
+    "f7",
+    "f4",
+    "up",
+    "f8",
+    "dir",
+    "closure(up)",
+    "cd",
+    "file",
+    "f11",
+    "join1",
+    "f5",
+    "f1",
+    "f13",
+    "read",
+    "f14",
+    "f12",
+    "join0",
+    "f6",
+    "f10",
+    "closure(join1)",
+    "closure(join0)",
+    "f3",
+    "entries",
+    "f9",
+    "f15",
+    "f2"
+   ],
+   "runs": {
+    "base": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 183897,
+      "inner": 789623,
+      "requests": 191667,
+      "uncached": 4671
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    },
+    "plus": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 191239,
+      "inner": 811744,
+      "requests": 208768,
+      "uncached": 4789
+     },
+     "nfits": 0,
+     "valid": [],
+     "first": false,
+     "active": null,
+     "winner": null,
+     "success": false,
+     "random": 0.0,
+     "fits": []
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+  "presence": false,
+  "depth": 20,
+  "ops": [
+    "next",
+    "step",
+    "save",
+    "mask",
+    "negate",
+    "pop"
+  ],
+  "program": [
+    "next",
+    "next",
+    "step",
+    "next",
+    "next",
+    "next",
+    "save",
+    "step",
+    "step",
+    "next",
+    "mask",
+    "step",
+    "negate",
+    "pop",
+    "pop",
+    "pop",
+    "pop",
+    "pop"
+  ],
+  "rounds": [
+    {
+      "status": "match",
+      "program": [
+        "next",
+        "next",
+        "step",
+        "next",
+        "next",
+        "next",
+        "step",
+        "step",
+        "next",
+        "step",
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "pop"
+      ],
+      "proposals": 19494,
+      "states": 5885,
+      "map_groups": 484,
+      "examples": [
+        312
+      ],
+      "failure": {
+        "q": 564,
+        "got": [
+          1,
+          10,
+          22,
+          34,
+          35
+        ],
+        "expected": [
+          69,
+          92,
+          112,
+          156,
+          513
+        ]
+      }
+    },
+    {
+      "status": "match",
+      "program": [
+        "next",
+        "next",
+        "step",
+        "next",
+        "next",
+        "next",
+        "step",
+        "step",
+        "next",
+        "step",
+        "negate",
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "pop"
+      ],
+      "proposals": 57936,
+      "states": 16768,
+      "map_groups": 1175,
+      "examples": [
+        312,
+        564
+      ],
+      "failure": {
+        "q": 541,
+        "got": [
+          314,
+          541,
+          451,
+          522,
+          16
+        ],
+        "expected": [
+          314,
+          451,
+          522,
+          16,
+          42
+        ]
+      }
+    },
+    {
+      "status": "match",
+      "program": [
+        "next",
+        "next",
+        "step",
+        "next",
+        "next",
+        "next",
+        "save",
+        "step",
+        "step",
+        "next",
+        "mask",
+        "step",
+        "negate",
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "pop"
+      ],
+      "proposals": 103368,
+      "states": 17391,
+      "map_groups": 2104,
+      "examples": [
+        312,
+        564,
+        541
+      ]
+    }
+  ],
+  "proposals": 180798,
+  "verifier_queries": 309,
+  "fit_ms": 749.9607499921694
+}

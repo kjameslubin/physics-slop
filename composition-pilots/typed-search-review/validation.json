@@ -1,0 +1,2144 @@
+{
+ "rounds": [
+  {
+   "candidate": "f14+f15",
+   "control": "base",
+   "before": [
+    11,
+    345584
+   ],
+   "after": [
+    15,
+    272436
+   ],
+   "accept": true,
+   "original": true
+  },
+  {
+   "candidate": "f16+f17",
+   "control": "f14+f15",
+   "before": [
+    15,
+    272436
+   ],
+   "after": [
+    15,
+    263087
+   ],
+   "accept": true,
+   "original": true
+  },
+  {
+   "candidate": "f18+f19",
+   "control": "f16+f17",
+   "before": [
+    15,
+    263087
+   ],
+   "after": [
+    15,
+    263594
+   ],
+   "accept": false,
+   "original": false
+  },
+  {
+   "candidate": "f20",
+   "control": "f16+f17",
+   "before": [
+    15,
+    263087
+   ],
+   "after": [
+    15,
+    263719
+   ],
+   "accept": false,
+   "original": false
+  },
+  {
+   "candidate": "f21+f22",
+   "control": "f16+f17",
+   "before": [
+    15,
+    263087
+   ],
+   "after": [
+    15,
+    264589
+   ],
+   "accept": false,
+   "original": false
+  },
+  {
+   "candidate": "f23",
+   "control": "f16+f17",
+   "before": [
+    15,
+    263087
+   ],
+   "after": [
+    15,
+    263658
+   ],
+   "accept": false,
+   "original": false
+  },
+  {
+   "candidate": "f24",
+   "control": "f16+f17",
+   "before": [
+    15,
+    263087
+   ],
+   "after": [
+    15,
+    263192
+   ],
+   "accept": false,
+   "original": false
+  }
+ ],
+ "rows": [
+  {
+   "task": "last_path_name",
+   "flip": false,
+   "runs": {
+    "base": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": null
+    },
+    "f14+f15": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f14",
+      "f2",
+      "last"
+     ]
+    },
+    "f16+f17": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f14",
+      "f2",
+      "last"
+     ]
+    },
+    "f18+f19": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f14",
+      "f2",
+      "last"
+     ]
+    },
+    "f20": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f14",
+      "f2",
+      "last"
+     ]
+    },
+    "f21+f22": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f14",
+      "f2",
+      "last"
+     ]
+    },
+    "f23": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f14",
+      "f2",
+      "last"
+     ]
+    },
+    "f24": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f14",
+      "f2",
+      "last"
+     ]
+    }
+   }
+  },
+  {
+   "task": "miss",
+   "flip": false,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f10",
+      "f7",
+      "map(base)",
+      "filter(ends1 not)",
+      "count",
+      "minus1",
+      "minus1"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 10016,
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "filter(ends1 not)",
+      "count"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 10090,
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "filter(ends1 not)",
+      "count"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 10208,
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "filter(ends1 not)",
+      "count"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 10208,
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "filter(ends1 not)",
+      "count"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 10380,
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "filter(ends1 not)",
+      "count"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 10186,
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "filter(ends1 not)",
+      "count"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 10130,
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "filter(ends1 not)",
+      "count"
+     ]
+    }
+   }
+  },
+  {
+   "task": "root_dirs",
+   "flip": false,
+   "runs": {
+    "base": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": null
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 4868,
+     "code": [
+      "f14",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 4886,
+     "code": [
+      "f14",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 4940,
+     "code": [
+      "f14",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 4961,
+     "code": [
+      "f14",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 5068,
+     "code": [
+      "f14",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 4955,
+     "code": [
+      "f14",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 4895,
+     "code": [
+      "f14",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    }
+   }
+  },
+  {
+   "task": "last_path_name",
+   "flip": true,
+   "runs": {
+    "base": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": null
+    },
+    "f14+f15": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f15",
+      "f2",
+      "last"
+     ]
+    },
+    "f16+f17": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f15",
+      "f2",
+      "last"
+     ]
+    },
+    "f18+f19": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f15",
+      "f2",
+      "last"
+     ]
+    },
+    "f20": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f15",
+      "f2",
+      "last"
+     ]
+    },
+    "f21+f22": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f15",
+      "f2",
+      "last"
+     ]
+    },
+    "f23": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f15",
+      "f2",
+      "last"
+     ]
+    },
+    "f24": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f15",
+      "f2",
+      "last"
+     ]
+    }
+   }
+  },
+  {
+   "task": "miss",
+   "flip": true,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f11",
+      "f7",
+      "map(base)",
+      "filter(contains1 not)",
+      "filter(ends0 not)",
+      "count",
+      "minus1"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 11955,
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "filter(ends0 not)",
+      "count"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 12096,
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "filter(ends0 not)",
+      "count"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 12211,
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "filter(ends0 not)",
+      "count"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 12238,
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "filter(ends0 not)",
+      "count"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 12360,
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "filter(ends0 not)",
+      "count"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 12229,
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "filter(ends0 not)",
+      "count"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 12135,
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "filter(ends0 not)",
+      "count"
+     ]
+    }
+   }
+  },
+  {
+   "task": "root_dirs",
+   "flip": true,
+   "runs": {
+    "base": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": null
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 5236,
+     "code": [
+      "f15",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 5248,
+     "code": [
+      "f15",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 5300,
+     "code": [
+      "f15",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 5317,
+     "code": [
+      "f15",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 5442,
+     "code": [
+      "f15",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 5322,
+     "code": [
+      "f15",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 5257,
+     "code": [
+      "f15",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    }
+   }
+  },
+  {
+   "task": "selected",
+   "flip": false,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": true,
+     "charge": 13727,
+     "code": [
+      "f10",
+      "f12",
+      "read",
+      "lines",
+      "filter(contains1)"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 9023,
+     "code": [
+      "f14",
+      "read",
+      "lines",
+      "filter(contains1)"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 4139,
+     "code": [
+      "f14",
+      "read",
+      "f16"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 4190,
+     "code": [
+      "f14",
+      "read",
+      "f16"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 4204,
+     "code": [
+      "f14",
+      "read",
+      "f16"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 4292,
+     "code": [
+      "f14",
+      "read",
+      "f16"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 4190,
+     "code": [
+      "f14",
+      "read",
+      "f16"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 4139,
+     "code": [
+      "f14",
+      "read",
+      "f16"
+     ]
+    }
+   }
+  },
+  {
+   "task": "selected",
+   "flip": true,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": true,
+     "charge": 13532,
+     "code": [
+      "f11",
+      "f13",
+      "read",
+      "lines",
+      "filter(trim contains0)"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 8933,
+     "code": [
+      "f15",
+      "read",
+      "lines",
+      "filter(trim contains0)"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 4196,
+     "code": [
+      "f15",
+      "read",
+      "f17"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 4247,
+     "code": [
+      "f15",
+      "read",
+      "f17"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 4262,
+     "code": [
+      "f15",
+      "read",
+      "f17"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 4352,
+     "code": [
+      "f15",
+      "read",
+      "f17"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 4249,
+     "code": [
+      "f15",
+      "read",
+      "f17"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 4193,
+     "code": [
+      "f15",
+      "read",
+      "f17"
+     ]
+    }
+   }
+  },
+  {
+   "task": "local_dirs",
+   "flip": false,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": true,
+     "charge": 2702,
+     "code": [
+      "f0",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 2734,
+     "code": [
+      "f0",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 2744,
+     "code": [
+      "f0",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 2774,
+     "code": [
+      "f0",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 2789,
+     "code": [
+      "f0",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 2869,
+     "code": [
+      "f0",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 2790,
+     "code": [
+      "f0",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 2749,
+     "code": [
+      "f0",
+      "entries",
+      "filter(file not)",
+      "count"
+     ]
+    }
+   }
+  },
+  {
+   "task": "local_reverse",
+   "flip": false,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "reverse"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "reverse"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "reverse"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "reverse"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "reverse"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "reverse"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "reverse"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "reverse"
+     ]
+    }
+   }
+  },
+  {
+   "task": "local_stems",
+   "flip": false,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f8",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    }
+   }
+  },
+  {
+   "task": "local_total",
+   "flip": false,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f7",
+      "count",
+      "minus1"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f7",
+      "count",
+      "minus1"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f7",
+      "count",
+      "minus1"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f7",
+      "count",
+      "minus1"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f7",
+      "count",
+      "minus1"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f7",
+      "count",
+      "minus1"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f7",
+      "count",
+      "minus1"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f7",
+      "count",
+      "minus1"
+     ]
+    }
+   }
+  },
+  {
+   "task": "local_dirs",
+   "flip": true,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": true,
+     "charge": 2680,
+     "code": [
+      "join1",
+      "entries",
+      "filter(dir)",
+      "count"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 2712,
+     "code": [
+      "join1",
+      "entries",
+      "filter(dir)",
+      "count"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 2722,
+     "code": [
+      "join1",
+      "entries",
+      "filter(dir)",
+      "count"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 2752,
+     "code": [
+      "join1",
+      "entries",
+      "filter(dir)",
+      "count"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 2767,
+     "code": [
+      "join1",
+      "entries",
+      "filter(dir)",
+      "count"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 2847,
+     "code": [
+      "join1",
+      "entries",
+      "filter(dir)",
+      "count"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 2767,
+     "code": [
+      "join1",
+      "entries",
+      "filter(dir)",
+      "count"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 2727,
+     "code": [
+      "join1",
+      "entries",
+      "filter(dir)",
+      "count"
+     ]
+    }
+   }
+  },
+  {
+   "task": "local_reverse",
+   "flip": true,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "reverse",
+      "map(base)"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "reverse",
+      "map(base)"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "reverse",
+      "map(base)"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "reverse",
+      "map(base)"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "reverse",
+      "map(base)"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "reverse",
+      "map(base)"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "reverse",
+      "map(base)"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "reverse",
+      "map(base)"
+     ]
+    }
+   }
+  },
+  {
+   "task": "local_stems",
+   "flip": true,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f9",
+      "map(base)",
+      "unique",
+      "sort"
+     ]
+    }
+   }
+  },
+  {
+   "task": "local_total",
+   "flip": true,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": true,
+     "charge": 414,
+     "code": [
+      "join1",
+      "f7",
+      "count"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 422,
+     "code": [
+      "join1",
+      "f7",
+      "count"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 424,
+     "code": [
+      "join1",
+      "f7",
+      "count"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 426,
+     "code": [
+      "join1",
+      "f7",
+      "count"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 431,
+     "code": [
+      "join1",
+      "f7",
+      "count"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 438,
+     "code": [
+      "join1",
+      "f7",
+      "count"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 431,
+     "code": [
+      "join1",
+      "f7",
+      "count"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 425,
+     "code": [
+      "join1",
+      "f7",
+      "count"
+     ]
+    }
+   }
+  },
+  {
+   "task": "log_first",
+   "flip": false,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": true,
+     "charge": 60,
+     "code": [
+      "f3",
+      "first"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 62,
+     "code": [
+      "f3",
+      "first"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 61,
+     "code": [
+      "f3",
+      "first"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 61,
+     "code": [
+      "f3",
+      "first"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 61,
+     "code": [
+      "f3",
+      "first"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 61,
+     "code": [
+      "f3",
+      "first"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 61,
+     "code": [
+      "f3",
+      "first"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 61,
+     "code": [
+      "f3",
+      "first"
+     ]
+    }
+   }
+  },
+  {
+   "task": "log_lower",
+   "flip": false,
+   "runs": {
+    "base": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f3"
+     ]
+    },
+    "f14+f15": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f3"
+     ]
+    },
+    "f16+f17": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f3"
+     ]
+    },
+    "f18+f19": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f3"
+     ]
+    },
+    "f20": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f3"
+     ]
+    },
+    "f21+f22": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f3"
+     ]
+    },
+    "f23": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f3"
+     ]
+    },
+    "f24": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f3"
+     ]
+    }
+   }
+  },
+  {
+   "task": "log_reverse",
+   "flip": false,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": true,
+     "charge": 134,
+     "code": [
+      "f3",
+      "reverse"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 136,
+     "code": [
+      "f3",
+      "reverse"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 138,
+     "code": [
+      "f3",
+      "reverse"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 140,
+     "code": [
+      "f3",
+      "reverse"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 137,
+     "code": [
+      "f3",
+      "reverse"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 137,
+     "code": [
+      "f3",
+      "reverse"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 138,
+     "code": [
+      "f3",
+      "reverse"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 138,
+     "code": [
+      "f3",
+      "reverse"
+     ]
+    }
+   }
+  },
+  {
+   "task": "log_total",
+   "flip": false,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": true,
+     "charge": 1,
+     "code": [
+      "f5"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 1,
+     "code": [
+      "f5"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 1,
+     "code": [
+      "f5"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 1,
+     "code": [
+      "f5"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 1,
+     "code": [
+      "f5"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 1,
+     "code": [
+      "f5"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 1,
+     "code": [
+      "f5"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 1,
+     "code": [
+      "f5"
+     ]
+    }
+   }
+  },
+  {
+   "task": "log_first",
+   "flip": true,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": true,
+     "charge": 105,
+     "code": [
+      "f4",
+      "first"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 107,
+     "code": [
+      "f4",
+      "first"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 109,
+     "code": [
+      "f4",
+      "first"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 109,
+     "code": [
+      "f4",
+      "first"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 109,
+     "code": [
+      "f4",
+      "first"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 109,
+     "code": [
+      "f4",
+      "first"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 107,
+     "code": [
+      "f4",
+      "first"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 109,
+     "code": [
+      "f4",
+      "first"
+     ]
+    }
+   }
+  },
+  {
+   "task": "log_lower",
+   "flip": true,
+   "runs": {
+    "base": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f4"
+     ]
+    },
+    "f14+f15": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f4"
+     ]
+    },
+    "f16+f17": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f4"
+     ]
+    },
+    "f18+f19": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f4"
+     ]
+    },
+    "f20": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f4"
+     ]
+    },
+    "f21+f22": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f4"
+     ]
+    },
+    "f23": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f4"
+     ]
+    },
+    "f24": {
+     "was": false,
+     "now": false,
+     "charge": 24000,
+     "code": [
+      "f4"
+     ]
+    }
+   }
+  },
+  {
+   "task": "log_reverse",
+   "flip": true,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": true,
+     "charge": 227,
+     "code": [
+      "f4",
+      "reverse"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 229,
+     "code": [
+      "f4",
+      "reverse"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 231,
+     "code": [
+      "f4",
+      "reverse"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 233,
+     "code": [
+      "f4",
+      "reverse"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 232,
+     "code": [
+      "f4",
+      "reverse"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 231,
+     "code": [
+      "f4",
+      "reverse"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 230,
+     "code": [
+      "f4",
+      "reverse"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 231,
+     "code": [
+      "f4",
+      "reverse"
+     ]
+    }
+   }
+  },
+  {
+   "task": "log_total",
+   "flip": true,
+   "runs": {
+    "base": {
+     "was": true,
+     "now": true,
+     "charge": 2,
+     "code": [
+      "f6"
+     ]
+    },
+    "f14+f15": {
+     "was": true,
+     "now": true,
+     "charge": 2,
+     "code": [
+      "f6"
+     ]
+    },
+    "f16+f17": {
+     "was": true,
+     "now": true,
+     "charge": 2,
+     "code": [
+      "f6"
+     ]
+    },
+    "f18+f19": {
+     "was": true,
+     "now": true,
+     "charge": 2,
+     "code": [
+      "f6"
+     ]
+    },
+    "f20": {
+     "was": true,
+     "now": true,
+     "charge": 2,
+     "code": [
+      "f6"
+     ]
+    },
+    "f21+f22": {
+     "was": true,
+     "now": true,
+     "charge": 2,
+     "code": [
+      "f6"
+     ]
+    },
+    "f23": {
+     "was": true,
+     "now": true,
+     "charge": 2,
+     "code": [
+      "f6"
+     ]
+    },
+    "f24": {
+     "was": true,
+     "now": true,
+     "charge": 2,
+     "code": [
+      "f6"
+     ]
+    }
+   }
+  }
+ ]
+}

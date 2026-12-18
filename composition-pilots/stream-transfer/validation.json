@@ -1,0 +1,2576 @@
+{
+  "groups": {
+    "generated": 24,
+    "edge": 8,
+    "stdlib": 16
+  },
+  "case_hashes": [
+    "4f8eab80f1a9388a8ffd742f03d6e381f5032a699b23830b00630cbc134e990a",
+    "520e7b3d60721c760cb55aec8c3d8486fa6960abbd60b5db46f1a4a20adb678e",
+    "c6fbb2a874e668b8a44719e1dce3e494658b6a8cde9f237014f92c49c1fb34c6",
+    "15bbab6da423aff1a78bd9dc3c57f65cfe981fa6432f0dc2d05fefca0dc6487c",
+    "8d737abc13ba13dba440f1ec0daaeac58c71a1faa0dd0a3899ff4cfe30fb8cb8",
+    "a6b12a17fe3cac6800c0e87f1f53ea64a5fc05f9b868ca26abaf3669779be90c",
+    "54b339287ed8558e2e704d4b123fbf076957a9f19a396efee2787291ee65d094",
+    "e4f086a88d8d83086833ff78d36a2ea0bc28e07c4497a79a1d6463cff7902cb1",
+    "c020dec3425c4fab42955cb48012d508930d794f78225b480fc06905ceaeeb11",
+    "2f0373c2ee2ce8255327c786d67e6dc21e2f025ca2b9009118eca3cfbb8de2f7",
+    "bdeb2b7cc159890f34acdac24c4b804cc45d1b6302483558dd6f73bac66034f9",
+    "3af4e0191454f2f8901e625e4fc99e86867e1524197fe27e83349cef6e99bece",
+    "92a3a13a7f5bc3ef01c48bb1792218b5c7ef21a16a14022bf396ba7e949bfce6",
+    "74973f95292eb47862ab7448ba6d8297308dd8699a3c9239828ff735c3c5cd6c",
+    "a77da574951cbbf008c388603b9a4031e3ae7b888021acc7f2307e26a8b5167f",
+    "c981df19e3ae489a4cce228609f641de0d48735eba837f169b85e3d8b3f2a83b",
+    "5dfaab884dc3bcff1c56b295c0956fb83ab866b7ebfe8c8973af3a167dd21a23",
+    "209d1189400538a1dc5ac231e82f86710b7e8eefeaee70befc2acd6ef4d48fa0",
+    "24cb58cf835f23167d826fa19cea0aee3e7eff06924860c996c6c9c4a4aa5928",
+    "ada4a42c66559bb2e0c0b0762e02dd365a30ad7a83ef195ecadadf1209978d15",
+    "a3124b3cec213d4ecf501e2cc4fe15e5829a2a8e420d0e7718d70073a6ebf397",
+    "2847c52907825aeb52ccf9636e5abb51b995a58d2ef5003bb4f6ce2a88a9d079",
+    "08c3f2af3203c970efdfd9168f7d42e623a295f882dd16ff23f453789e0c5362",
+    "3949c3161c03e0dceee26911d9e28c0846edf5bbc5cda153b950aa055e3241cb",
+    "339cda2478f7564746eee51dcd224d1a5d22fb68e4133f943bc970e6bafcb3ec",
+    "c11f9ea6821c84c1c70c3809eda3178b58d22039f7135ad4310a7d8e5a039856",
+    "d8ec2c1c307b17c5dc38072484dc839f8e8f6fc77bc1ed9f2d62a84691debec2",
+    "0a9f1ea2b00007bf462db2bd90eb0f61b30782add384843c65218031c489d8cf",
+    "389e0b960a8e3c266f94555d70eb561c0992c87326e1c1e281f095948fe63105",
+    "37754ba4e559b542a80e97c40dbf32f2b2f7cc668956837663cf97bf6626d9f2",
+    "0ade1d03ae86986228af6008879d01716d54eb9434bb807b3dd1988c998588d6",
+    "b5e6a3984b740516396b51646f265a812a0826da445d899a11964eb4d9dd8c4a",
+    "fb84369fc22801e816ba36fb6c01514f8b2c94084bfd4368649be83f931ccf51",
+    "0dd49dcf2d57f48dffe1dbae49f9a45136b4fc9d41c92637f449b299f6f99799",
+    "951f6b49b2da74c29b59bb03df6fe49b9e02d08ad4bb4fccc3917d33082ceb2d",
+    "76f3504c213dd8c515e591dc0f5a67178f1eff98e3da1159969e1e830c555744",
+    "81b08808b4bfdb95c20efe5591216b57c82f69f2f340f92fc3513a4d6fd3fc68",
+    "3380fabab95bcd32f7ac213df1ea4d394cb6ceed631111ec72a5f08fc2546d1b",
+    "23e5ce339d1cd161ebb68d981414bfe06505579f02a20d3c4e320306ab54a076",
+    "b25dc1d84a7d98b91b8786acb3e86ecbf62f591962d500e6f717055f96c6769d",
+    "ccbb87dc23e4ee69936b1059fdd954d7ce6d07e9a997638a6652ca7f62f8e7f5",
+    "65172de1b2ad149e852f41157276a8d5228c621ff56f0a73f7060acca742c85d",
+    "678caafaba38cb1c2d060a50ba7c80743c9403ee5a74e4cef30e8fd2b770f79c",
+    "9eb9021fc6f060ecb36192fdf734f8c3b588f0eaff944a39fde8bf8f1880617c",
+    "8fb5289e7b7dc92730b0e3ea144fb3947b797330acb575f10c583a3e13c30538",
+    "ee6a5a7a96b7d3547e7d017e9a212e1470cfb1c31fcb5deffe7fa3f7ffe83390",
+    "17f49a3eae0d2278ee4fb03061381f5651489ba5c86f2d99344262f82b3bad2f",
+    "3ab6cfca7d0a338254e125557825c456ae3c598b3cfad81ea8e2ce3e47c5dbdc"
+  ],
+  "report": {
+    "blind": {
+      "plain": [
+        {
+          "proposals": 140000,
+          "seconds": 0.49743579200003296,
+          "solved": [
+            "D",
+            "F",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 140000,
+          "seconds": 0.5185445829993114,
+          "solved": [
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 140000,
+          "seconds": 0.5004982910177205,
+          "solved": [
+            "D",
+            "F",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "I"
+          ],
+          "false_fits": []
+        }
+      ],
+      "learned": [
+        {
+          "proposals": 140000,
+          "seconds": 1.4177989999880083,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "I"
+          ],
+          "miss": [
+            "F"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 140000,
+          "seconds": 1.4606061670056079,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "J"
+          ],
+          "miss": [
+            "F",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 140000,
+          "seconds": 1.3889698749990202,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "I",
+            "J"
+          ],
+          "miss": [
+            "F"
+          ],
+          "false_fits": []
+        }
+      ],
+      "fused": [
+        {
+          "proposals": 140000,
+          "seconds": 0.46845120799844153,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [],
+          "false_fits": []
+        },
+        {
+          "proposals": 140000,
+          "seconds": 0.538036000012653,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "F"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 140000,
+          "seconds": 0.48374583400436677,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "F"
+          ],
+          "false_fits": []
+        }
+      ],
+      "extended": [
+        {
+          "proposals": 450000,
+          "seconds": 1.527145541011123,
+          "solved": [
+            "D",
+            "F",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 450000,
+          "seconds": 1.6671148329915013,
+          "solved": [
+            "D",
+            "F",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 450000,
+          "seconds": 1.5962037080025766,
+          "solved": [
+            "D",
+            "F",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "I"
+          ],
+          "false_fits": []
+        }
+      ]
+    },
+    "beam-heuristic": {
+      "plain": [
+        {
+          "proposals": 35287,
+          "seconds": 0.11599041605950333,
+          "solved": [
+            "D",
+            "F",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 40381,
+          "seconds": 0.12616174900904298,
+          "solved": [
+            "D",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "F",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 39350,
+          "seconds": 0.12557670901878737,
+          "solved": [
+            "D",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "F",
+            "I"
+          ],
+          "false_fits": []
+        }
+      ],
+      "learned": [
+        {
+          "proposals": 9028,
+          "seconds": 0.13595941706444137,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "I"
+          ],
+          "miss": [],
+          "false_fits": []
+        },
+        {
+          "proposals": 14552,
+          "seconds": 0.16728983199573122,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "I",
+            "J"
+          ],
+          "miss": [
+            "F"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 14529,
+          "seconds": 0.15253924997523427,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "I",
+            "J"
+          ],
+          "miss": [
+            "F"
+          ],
+          "false_fits": []
+        }
+      ],
+      "fused": [
+        {
+          "proposals": 8538,
+          "seconds": 0.06169958505779505,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [],
+          "false_fits": []
+        },
+        {
+          "proposals": 13582,
+          "seconds": 0.07710070902248845,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "F"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 13463,
+          "seconds": 0.07140091495239176,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "F"
+          ],
+          "false_fits": []
+        }
+      ]
+    },
+    "beam-neural": {
+      "plain": [
+        {
+          "proposals": 43542,
+          "seconds": 0.11181104197748937,
+          "solved": [
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 44495,
+          "seconds": 0.11209067000891082,
+          "solved": [
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 43993,
+          "seconds": 0.11078316604834981,
+          "solved": [
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "I"
+          ],
+          "false_fits": []
+        }
+      ],
+      "learned": [
+        {
+          "proposals": 22026,
+          "seconds": 0.1568736670014914,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "I"
+          ],
+          "miss": [
+            "F",
+            "G"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 22037,
+          "seconds": 0.15845545698539354,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "I",
+            "J"
+          ],
+          "miss": [
+            "F",
+            "G"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 22093,
+          "seconds": 0.16518095901119523,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "I",
+            "J"
+          ],
+          "miss": [
+            "F",
+            "G"
+          ],
+          "false_fits": []
+        }
+      ],
+      "fused": [
+        {
+          "proposals": 19767,
+          "seconds": 0.08043495699530467,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "E",
+            "F"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 26062,
+          "seconds": 0.08877641599974595,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "E",
+            "F",
+            "G"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 19856,
+          "seconds": 0.07657391604152508,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "E",
+            "F"
+          ],
+          "false_fits": []
+        }
+      ]
+    },
+    "complete-heuristic": {
+      "plain": [
+        {
+          "proposals": 13510,
+          "seconds": 0.14084337602253072,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 13853,
+          "seconds": 0.14486283401492983,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 13628,
+          "seconds": 0.14913879302912392,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B"
+          ],
+          "false_fits": []
+        }
+      ],
+      "learned": [
+        {
+          "proposals": 15591,
+          "seconds": 0.2668420000409242,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "C",
+            "E",
+            "I"
+          ],
+          "miss": [
+            "B"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 15479,
+          "seconds": 0.24752712599001825,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "I",
+            "J"
+          ],
+          "miss": [
+            "B"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 15599,
+          "seconds": 0.2555694570473861,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "C",
+            "E",
+            "I",
+            "J"
+          ],
+          "miss": [
+            "B"
+          ],
+          "false_fits": []
+        }
+      ],
+      "fused": [
+        {
+          "proposals": 14412,
+          "seconds": 0.1516462499566842,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 16188,
+          "seconds": 0.1618036660074722,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 15949,
+          "seconds": 0.1586841260723304,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B"
+          ],
+          "false_fits": []
+        }
+      ]
+    },
+    "complete-neural": {
+      "plain": [
+        {
+          "proposals": 20964,
+          "seconds": 0.16702062397962436,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "F",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B",
+            "E",
+            "G"
+          ],
+          "false_fits": [
+            [
+              "I",
+              26
+            ]
+          ]
+        },
+        {
+          "proposals": 20926,
+          "seconds": 0.18066212502890266,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "F",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B",
+            "E",
+            "G"
+          ],
+          "false_fits": [
+            [
+              "I",
+              26
+            ]
+          ]
+        },
+        {
+          "proposals": 20031,
+          "seconds": 0.15841054104384966,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "F",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B",
+            "E",
+            "G"
+          ],
+          "false_fits": []
+        }
+      ],
+      "learned": [
+        {
+          "proposals": 20601,
+          "seconds": 0.276088292041095,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "H",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "C",
+            "E"
+          ],
+          "miss": [
+            "B",
+            "G"
+          ],
+          "false_fits": [
+            [
+              "I",
+              26
+            ]
+          ]
+        },
+        {
+          "proposals": 21023,
+          "seconds": 0.28478171001188457,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "H",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "J"
+          ],
+          "miss": [
+            "B",
+            "G"
+          ],
+          "false_fits": [
+            [
+              "I",
+              26
+            ]
+          ]
+        },
+        {
+          "proposals": 20612,
+          "seconds": 0.2736861270677764,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "E",
+            "F",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "C",
+            "E",
+            "I",
+            "J"
+          ],
+          "miss": [
+            "B",
+            "G"
+          ],
+          "false_fits": []
+        }
+      ],
+      "fused": [
+        {
+          "proposals": 24910,
+          "seconds": 0.2073631249659229,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "F",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B",
+            "E",
+            "G"
+          ],
+          "false_fits": [
+            [
+              "I",
+              26
+            ]
+          ]
+        },
+        {
+          "proposals": 23247,
+          "seconds": 0.19515920901903883,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "F",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B",
+            "E",
+            "G"
+          ],
+          "false_fits": [
+            [
+              "I",
+              26
+            ]
+          ]
+        },
+        {
+          "proposals": 22173,
+          "seconds": 0.18565362598747015,
+          "solved": [
+            "A",
+            "C",
+            "D",
+            "F",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B",
+            "E",
+            "G"
+          ],
+          "false_fits": []
+        }
+      ]
+    },
+    "control-cache_only": {
+      "plain": [
+        {
+          "proposals": 12296,
+          "seconds": 0.11864470897126012,
+          "solved": [
+            "D",
+            "F",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 12687,
+          "seconds": 0.1252354979806114,
+          "solved": [
+            "D",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "F",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 12486,
+          "seconds": 0.1247840829892084,
+          "solved": [
+            "D",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "F",
+            "I"
+          ],
+          "false_fits": []
+        }
+      ],
+      "learned": [
+        {
+          "proposals": 5719,
+          "seconds": 0.13295895798364654,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "I"
+          ],
+          "miss": [],
+          "false_fits": []
+        },
+        {
+          "proposals": 6974,
+          "seconds": 0.15610804298194125,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "I",
+            "J"
+          ],
+          "miss": [
+            "F"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 6515,
+          "seconds": 0.14794353893375956,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "I",
+            "J"
+          ],
+          "miss": [
+            "F"
+          ],
+          "false_fits": []
+        }
+      ],
+      "fused": [
+        {
+          "proposals": 5131,
+          "seconds": 0.061771290958859026,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [],
+          "false_fits": []
+        },
+        {
+          "proposals": 6441,
+          "seconds": 0.07511158206034452,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "F"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 5876,
+          "seconds": 0.07228883297648281,
+          "solved": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "F"
+          ],
+          "false_fits": []
+        }
+      ]
+    },
+    "control-finish_only": {
+      "plain": [
+        {
+          "proposals": 75154,
+          "seconds": 0.128597082948545,
+          "solved": [
+            "A",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B",
+            "C",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 76000,
+          "seconds": 0.12841525103431195,
+          "solved": [
+            "A",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B",
+            "C",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 75777,
+          "seconds": 0.1354056270502042,
+          "solved": [
+            "A",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B",
+            "C",
+            "I"
+          ],
+          "false_fits": []
+        }
+      ],
+      "learned": [
+        {
+          "proposals": 74783,
+          "seconds": 0.19420120894210413,
+          "solved": [
+            "A",
+            "E",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "E"
+          ],
+          "miss": [
+            "B",
+            "C",
+            "D",
+            "F",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 75029,
+          "seconds": 0.18609362602001056,
+          "solved": [
+            "A",
+            "E",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "E",
+            "J"
+          ],
+          "miss": [
+            "B",
+            "C",
+            "D",
+            "F",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 75264,
+          "seconds": 0.1807660000049509,
+          "solved": [
+            "A",
+            "E",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [
+            "A",
+            "E",
+            "J"
+          ],
+          "miss": [
+            "B",
+            "C",
+            "D",
+            "F",
+            "I"
+          ],
+          "false_fits": []
+        }
+      ],
+      "fused": [
+        {
+          "proposals": 79023,
+          "seconds": 0.12928758497582749,
+          "solved": [
+            "A",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B",
+            "C",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 79945,
+          "seconds": 0.12981249898439273,
+          "solved": [
+            "A",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B",
+            "C",
+            "I"
+          ],
+          "false_fits": []
+        },
+        {
+          "proposals": 79704,
+          "seconds": 0.1388021250604652,
+          "solved": [
+            "A",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "J"
+          ],
+          "loop_solved": [],
+          "miss": [
+            "B",
+            "C",
+            "I"
+          ],
+          "false_fits": []
+        }
+      ]
+    }
+  },
+  "examples": {
+    "where0 arg1 has keep length": {
+      "wanted": "13\n",
+      "answer": "13\n",
+      "work": {
+        "ops": 5
+      }
+    },
+    "arg0 has keep arg1 has keep length": {
+      "wanted": "13\n",
+      "answer": "13\n",
+      "work": {
+        "ops": 7
+      }
+    },
+    "where0 arg1 has keep countLF": {
+      "wanted": "13\n",
+      "answer": "13\n",
+      "work": {
+        "ops": 5
+      }
+    },
+    "grep0 grep1 countLF": {
+      "wanted": "13\n",
+      "answer": "13\n",
+      "work": {
+        "ops": 3,
+        "tool_calls": 2,
+        "loop_calls": 2,
+        "loop_steps": 237,
+        "old_steps": 245,
+        "old_reads": 71
+      }
+    },
+    "arg0 has keep arg1 has keep countLF": {
+      "wanted": "13\n",
+      "answer": "13\n",
+      "work": {
+        "ops": 7
+      }
+    },
+    "where0 where1 length": {
+      "wanted": "13\n",
+      "answer": "13\n",
+      "work": {
+        "ops": 3
+      }
+    },
+    "grep0 arg1 has keep wc": {
+      "wanted": "13\n",
+      "answer": "13\n",
+      "work": {
+        "ops": 5,
+        "tool_calls": 2,
+        "loop_calls": 2,
+        "loop_steps": 195,
+        "old_steps": 202,
+        "old_reads": 65
+      }
+    },
+    "where1 where0 length": {
+      "wanted": "13\n",
+      "answer": "13\n",
+      "work": {
+        "ops": 3
+      }
+    },
+    "arg0 has keep arg1 has keep wc": {
+      "wanted": "13\n",
+      "answer": "13\n",
+      "work": {
+        "ops": 7,
+        "tool_calls": 1,
+        "loop_calls": 1,
+        "loop_steps": 27,
+        "old_steps": 30,
+        "old_reads": 14
+      }
+    },
+    "where0 where1 countLF": {
+      "wanted": "13\n",
+      "answer": "13\n",
+      "work": {
+        "ops": 3
+      }
+    },
+    "arg0 has keep grep1 countLF": {
+      "wanted": "13\n",
+      "answer": "13\n",
+      "work": {
+        "ops": 5,
+        "tool_calls": 1,
+        "loop_calls": 1,
+        "loop_steps": 69,
+        "old_steps": 73,
+        "old_reads": 20
+      }
+    },
+    "grep0 grep1 wc": {
+      "wanted": "13\n",
+      "answer": "13\n",
+      "work": {
+        "ops": 3,
+        "tool_calls": 3,
+        "loop_calls": 3,
+        "loop_steps": 264,
+        "old_steps": 275,
+        "old_reads": 85
+      }
+    },
+    "arg0 has keep where1 countLF": {
+      "wanted": "13\n",
+      "answer": "13\n",
+      "work": {
+        "ops": 5
+      }
+    },
+    "where1 where0 countLF": {
+      "wanted": "13\n",
+      "answer": "13\n",
+      "work": {
+        "ops": 3
+      }
+    },
+    "grep1 grep0 grep2 wc": {
+      "wanted": "5\n",
+      "answer": "5\n",
+      "work": {
+        "ops": 4,
+        "tool_calls": 4,
+        "loop_calls": 4,
+        "loop_steps": 339,
+        "old_steps": 366,
+        "old_reads": 106
+      }
+    },
+    "where1 where0 where2 countLF": {
+      "wanted": "5\n",
+      "answer": "5\n",
+      "work": {
+        "ops": 4
+      }
+    },
+    "arg0 has keep arg1 has keep arg2 has keep countLF": {
+      "wanted": "5\n",
+      "answer": "5\n",
+      "work": {
+        "ops": 10
+      }
+    },
+    "where0 where1 where2 countLF": {
+      "wanted": "5\n",
+      "answer": "5\n",
+      "work": {
+        "ops": 4
+      }
+    },
+    "grep0 grep1 grep2 wc": {
+      "wanted": "5\n",
+      "answer": "5\n",
+      "work": {
+        "ops": 4,
+        "tool_calls": 4,
+        "loop_calls": 4,
+        "loop_steps": 283,
+        "old_steps": 306,
+        "old_reads": 91
+      }
+    },
+    "where2 where1 where0 length": {
+      "wanted": "5\n",
+      "answer": "5\n",
+      "work": {
+        "ops": 4
+      }
+    },
+    "grep1 grep0 grep2 countLF": {
+      "wanted": "5\n",
+      "answer": "5\n",
+      "work": {
+        "ops": 4,
+        "tool_calls": 3,
+        "loop_calls": 3,
+        "loop_steps": 328,
+        "old_steps": 352,
+        "old_reads": 100
+      }
+    },
+    "where1 where0 where2 length": {
+      "wanted": "5\n",
+      "answer": "5\n",
+      "work": {
+        "ops": 4
+      }
+    },
+    "grep0 grep2 grep1 wc": {
+      "wanted": "5\n",
+      "answer": "5\n",
+      "work": {
+        "ops": 4,
+        "tool_calls": 4,
+        "loop_calls": 3,
+        "loop_steps": 240,
+        "old_steps": 274,
+        "old_reads": 83
+      }
+    },
+    "grep0 grep1 grep2 countLF": {
+      "wanted": "5\n",
+      "answer": "5\n",
+      "work": {
+        "ops": 4,
+        "tool_calls": 3,
+        "loop_calls": 3,
+        "loop_steps": 272,
+        "old_steps": 292,
+        "old_reads": 85
+      }
+    }
+  },
+  "costs": {
+    "A": {
+      "arg0 has keep arg1 has keep countLF": {
+        "ops": 336,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg0 has keep arg1 has keep length": {
+        "ops": 336,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg0 has keep arg1 has keep wc": {
+        "ops": 336,
+        "tool_calls": 48,
+        "loop_calls": 48,
+        "loop_steps": 9504,
+        "old_steps": 9648,
+        "old_reads": 4776,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "arg0 has keep grep1 countLF": {
+        "ops": 240,
+        "tool_calls": 48,
+        "loop_calls": 37,
+        "loop_steps": 23740,
+        "old_steps": 24957,
+        "old_reads": 6743,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 37
+      },
+      "arg0 has keep where1 countLF": {
+        "ops": 240,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "grep0 arg1 has keep wc": {
+        "ops": 240,
+        "tool_calls": 96,
+        "loop_calls": 95,
+        "loop_steps": 78684,
+        "old_steps": 79163,
+        "old_reads": 25716,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "grep0 grep1 countLF": {
+        "ops": 144,
+        "tool_calls": 96,
+        "loop_calls": 84,
+        "loop_steps": 92920,
+        "old_steps": 94472,
+        "old_reads": 27683,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 47
+      },
+      "grep0 grep1 wc": {
+        "ops": 144,
+        "tool_calls": 144,
+        "loop_calls": 132,
+        "loop_steps": 102424,
+        "old_steps": 104120,
+        "old_reads": 32459,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "where0 arg1 has keep countLF": {
+        "ops": 240,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where0 arg1 has keep length": {
+        "ops": 240,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where0 where1 countLF": {
+        "ops": 144,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where0 where1 length": {
+        "ops": 144,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where1 where0 countLF": {
+        "ops": 144,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where1 where0 length": {
+        "ops": 144,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      }
+    },
+    "B": {
+      "arg0 has keep arg1 has keep arg2 has keep countLF": {
+        "ops": 480,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "grep0 grep1 grep2 countLF": {
+        "ops": 192,
+        "tool_calls": 144,
+        "loop_calls": 121,
+        "loop_steps": 109568,
+        "old_steps": 112373,
+        "old_reads": 32459,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 47
+      },
+      "grep0 grep1 grep2 wc": {
+        "ops": 192,
+        "tool_calls": 192,
+        "loop_calls": 169,
+        "loop_steps": 116762,
+        "old_steps": 119711,
+        "old_reads": 36080,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "grep0 grep2 grep1 wc": {
+        "ops": 192,
+        "tool_calls": 192,
+        "loop_calls": 170,
+        "loop_steps": 115397,
+        "old_steps": 118815,
+        "old_reads": 35856,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "grep1 grep0 grep2 countLF": {
+        "ops": 192,
+        "tool_calls": 144,
+        "loop_calls": 123,
+        "loop_steps": 101758,
+        "old_steps": 117561,
+        "old_reads": 33756,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 47
+      },
+      "grep1 grep0 grep2 wc": {
+        "ops": 192,
+        "tool_calls": 192,
+        "loop_calls": 171,
+        "loop_steps": 108952,
+        "old_steps": 124899,
+        "old_reads": 37377,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "where0 where1 where2 countLF": {
+        "ops": 192,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where1 where0 where2 countLF": {
+        "ops": 192,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where1 where0 where2 length": {
+        "ops": 192,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where2 where1 where0 length": {
+        "ops": 192,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      }
+    },
+    "C": {
+      "arg1 has keep arg2 has keep sort unique countLF": {
+        "ops": 432,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg1 has keep arg2 has keep unique countLF": {
+        "ops": 384,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg1 has keep arg2 has keep unique length": {
+        "ops": 384,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg1 has keep arg2 has keep unique wc": {
+        "ops": 384,
+        "tool_calls": 48,
+        "loop_calls": 48,
+        "loop_steps": 8062,
+        "old_steps": 8206,
+        "old_reads": 4055,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "arg1 has keep where2 unique countLF": {
+        "ops": 288,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg1 has keep where2 unique length": {
+        "ops": 288,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg2 has keep arg1 has keep unique countLF": {
+        "ops": 384,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg2 has keep arg1 has keep unique length": {
+        "ops": 384,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg2 has keep arg1 has keep unique wc": {
+        "ops": 384,
+        "tool_calls": 48,
+        "loop_calls": 48,
+        "loop_steps": 8062,
+        "old_steps": 8206,
+        "old_reads": 4055,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "arg2 has keep where1 unique countLF": {
+        "ops": 288,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "grep1 grep2 unique countLF": {
+        "ops": 192,
+        "tool_calls": 96,
+        "loop_calls": 89,
+        "loop_steps": 98487,
+        "old_steps": 99520,
+        "old_reads": 28980,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 47
+      },
+      "grep1 grep2 unique wc": {
+        "ops": 192,
+        "tool_calls": 144,
+        "loop_calls": 137,
+        "loop_steps": 106549,
+        "old_steps": 107726,
+        "old_reads": 33035,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "grep2 grep1 unique countLF": {
+        "ops": 192,
+        "tool_calls": 96,
+        "loop_calls": 89,
+        "loop_steps": 96007,
+        "old_steps": 97496,
+        "old_reads": 28474,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 47
+      },
+      "grep2 grep1 unique wc": {
+        "ops": 192,
+        "tool_calls": 144,
+        "loop_calls": 137,
+        "loop_steps": 104069,
+        "old_steps": 105702,
+        "old_reads": 32529,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "unique grep1 grep2 countLF": {
+        "ops": 192,
+        "tool_calls": 96,
+        "loop_calls": 89,
+        "loop_steps": 75622,
+        "old_steps": 76587,
+        "old_reads": 21883,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 47
+      },
+      "unique grep1 grep2 wc": {
+        "ops": 192,
+        "tool_calls": 144,
+        "loop_calls": 137,
+        "loop_steps": 83684,
+        "old_steps": 84793,
+        "old_reads": 25938,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "unique grep2 grep1 wc": {
+        "ops": 192,
+        "tool_calls": 144,
+        "loop_calls": 137,
+        "loop_steps": 81076,
+        "old_steps": 82625,
+        "old_reads": 25396,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "unique where1 where2 countLF": {
+        "ops": 192,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where1 arg2 has keep unique countLF": {
+        "ops": 288,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where1 unique where2 countLF": {
+        "ops": 192,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where1 where2 unique countLF": {
+        "ops": 192,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where1 where2 unique length": {
+        "ops": 192,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where2 arg1 has keep unique countLF": {
+        "ops": 288,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where2 arg1 has keep unique length": {
+        "ops": 288,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where2 unique where1 length": {
+        "ops": 192,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where2 where1 unique countLF": {
+        "ops": 192,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where2 where1 unique length": {
+        "ops": 192,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      }
+    },
+    "D": {
+      "arg0 has keep sort unique": {
+        "ops": 240,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg0 has keep unique sort": {
+        "ops": 240,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "grep0 sort unique": {
+        "ops": 144,
+        "tool_calls": 48,
+        "loop_calls": 47,
+        "loop_steps": 69180,
+        "old_steps": 69515,
+        "old_reads": 20940,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 47
+      },
+      "grep0 unique sort": {
+        "ops": 144,
+        "tool_calls": 48,
+        "loop_calls": 47,
+        "loop_steps": 69180,
+        "old_steps": 69515,
+        "old_reads": 20940,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 47
+      },
+      "sort unique grep0": {
+        "ops": 144,
+        "tool_calls": 48,
+        "loop_calls": 47,
+        "loop_steps": 49904,
+        "old_steps": 50255,
+        "old_reads": 14904,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 47
+      },
+      "unique arg0 has keep sort": {
+        "ops": 240,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "unique grep0 sort": {
+        "ops": 144,
+        "tool_calls": 48,
+        "loop_calls": 47,
+        "loop_steps": 49920,
+        "old_steps": 50255,
+        "old_reads": 14904,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 47
+      },
+      "unique reverse arg0 has keep sort": {
+        "ops": 288,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "unique sort arg0 has keep": {
+        "ops": 240,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "unique sort where0": {
+        "ops": 144,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "unique where0 sort": {
+        "ops": 144,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where0 sort unique": {
+        "ops": 144,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where0 unique sort": {
+        "ops": 144,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      }
+    },
+    "E": {
+      "arg1 has keep arg2 has keep first": {
+        "ops": 336,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg2 has keep arg1 has keep first": {
+        "ops": 336,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg2 has keep first1": {
+        "ops": 192,
+        "tool_calls": 48,
+        "loop_calls": 48,
+        "loop_steps": 498,
+        "old_steps": 639,
+        "old_reads": 183,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "arg2 has keep where1 first": {
+        "ops": 240,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "grep1 first2": {
+        "ops": 96,
+        "tool_calls": 96,
+        "loop_calls": 94,
+        "loop_steps": 70758,
+        "old_steps": 71337,
+        "old_reads": 21085,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "grep2 first1": {
+        "ops": 96,
+        "tool_calls": 96,
+        "loop_calls": 94,
+        "loop_steps": 70350,
+        "old_steps": 70945,
+        "old_reads": 21123,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "where1 where2 first": {
+        "ops": 144,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where2 arg1 has keep first": {
+        "ops": 240,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where2 where1 first": {
+        "ops": 144,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      }
+    },
+    "F": {
+      "arg0 has reject sort unique": {
+        "ops": 240,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg0 has reject unique sort": {
+        "ops": 240,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "unique arg0 has reject sort": {
+        "ops": 240,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "unique sort arg0 has reject": {
+        "ops": 240,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      }
+    },
+    "G": {
+      "sort last": {
+        "ops": 96,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "sort unique reverse first": {
+        "ops": 192,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      }
+    },
+    "H": {
+      "left sort unique": {
+        "ops": 144,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "left unique sort": {
+        "ops": 144,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      }
+    },
+    "I": {
+      "arg2 has keep right sort unique countLF": {
+        "ops": 336,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg2 has keep right unique countLF": {
+        "ops": 288,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg2 has keep right unique length": {
+        "ops": 288,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg2 has keep right unique wc": {
+        "ops": 288,
+        "tool_calls": 48,
+        "loop_calls": 48,
+        "loop_steps": 8500,
+        "old_steps": 8644,
+        "old_reads": 4274,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "arg2 has keep unique arg2 suffix reject right unique countLF": {
+        "ops": 480,
+        "exact": 26,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg2 has keep unique arg2 suffix reject right unique length": {
+        "ops": 480,
+        "exact": 26,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "arg2 has keep unique arg2 suffix reject right unique wc": {
+        "ops": 480,
+        "tool_calls": 48,
+        "loop_calls": 48,
+        "loop_steps": 6974,
+        "old_steps": 7118,
+        "old_reads": 3511,
+        "exact": 26,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "grep2 right unique countLF": {
+        "ops": 192,
+        "tool_calls": 48,
+        "loop_calls": 46,
+        "loop_steps": 69852,
+        "old_steps": 70306,
+        "old_reads": 20940,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 46
+      },
+      "grep2 right unique wc": {
+        "ops": 192,
+        "tool_calls": 96,
+        "loop_calls": 94,
+        "loop_steps": 78352,
+        "old_steps": 78950,
+        "old_reads": 25214,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      },
+      "grep2 unique arg2 suffix reject right unique countLF": {
+        "ops": 384,
+        "tool_calls": 48,
+        "loop_calls": 46,
+        "loop_steps": 69852,
+        "old_steps": 70306,
+        "old_reads": 20940,
+        "exact": 26,
+        "cases": 48,
+        "loop_cases": 46
+      },
+      "where2 right unique countLF": {
+        "ops": 192,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where2 right unique length": {
+        "ops": 192,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "where2 unique arg2 suffix reject right unique length": {
+        "ops": 384,
+        "exact": 26,
+        "cases": 48,
+        "loop_cases": 0
+      }
+    },
+    "J": {
+      "countLF": {
+        "ops": 48,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "length": {
+        "ops": 48,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 0
+      },
+      "wc": {
+        "ops": 48,
+        "tool_calls": 48,
+        "loop_calls": 48,
+        "loop_steps": 41832,
+        "old_steps": 41976,
+        "old_reads": 20940,
+        "exact": 48,
+        "cases": 48,
+        "loop_cases": 48
+      }
+    }
+  }
+}

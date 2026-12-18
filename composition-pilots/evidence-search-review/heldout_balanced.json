@@ -1,0 +1,12854 @@
+{
+ "summary": {
+  "old": {
+   "normal_scalar": {
+    "n": 16,
+    "correct": 16,
+    "charge": 120557,
+    "first": 7,
+    "clear": 4,
+    "tied8": 12,
+    "inner": 11056512,
+    "features": 2080
+   },
+   "normal_lists": {
+    "n": 16,
+    "correct": 16,
+    "charge": 120557,
+    "first": 7,
+    "clear": 4,
+    "tied8": 12,
+    "inner": 11056512,
+    "features": 2064
+   },
+   "balanced_scalar": {
+    "n": 16,
+    "correct": 16,
+    "charge": 36589,
+    "first": 15,
+    "clear": 12,
+    "tied8": 0,
+    "inner": 3587310,
+    "features": 4688
+   },
+   "balanced_lists": {
+    "n": 16,
+    "correct": 16,
+    "charge": 19181,
+    "first": 16,
+    "clear": 16,
+    "tied8": 0,
+    "inner": 1961185,
+    "features": 2064
+   },
+   "bag": {
+    "n": 16,
+    "correct": 16,
+    "charge": 19181,
+    "first": 16,
+    "clear": 16,
+    "tied8": 0,
+    "inner": 1961185,
+    "features": 512
+   }
+  },
+  "new": {
+   "normal_scalar": {
+    "n": 16,
+    "correct": 5,
+    "charge": 327590,
+    "first": 1,
+    "clear": 0,
+    "tied8": 15,
+    "inner": 29036875,
+    "features": 2080
+   },
+   "normal_lists": {
+    "n": 16,
+    "correct": 5,
+    "charge": 327590,
+    "first": 1,
+    "clear": 0,
+    "tied8": 15,
+    "inner": 29036875,
+    "features": 2064
+   },
+   "balanced_scalar": {
+    "n": 16,
+    "correct": 8,
+    "charge": 222975,
+    "first": 8,
+    "clear": 14,
+    "tied8": 0,
+    "inner": 19914159,
+    "features": 4688
+   },
+   "balanced_lists": {
+    "n": 16,
+    "correct": 13,
+    "charge": 144919,
+    "first": 13,
+    "clear": 12,
+    "tied8": 4,
+    "inner": 13017855,
+    "features": 2064
+   },
+   "bag": {
+    "n": 16,
+    "correct": 13,
+    "charge": 144919,
+    "first": 13,
+    "clear": 12,
+    "tied8": 4,
+    "inner": 13017855,
+    "features": 512
+   }
+  },
+  "all": {
+   "normal_scalar": {
+    "n": 32,
+    "correct": 21,
+    "charge": 448147,
+    "first": 8,
+    "clear": 4,
+    "tied8": 27,
+    "inner": 40093387,
+    "features": 4160
+   },
+   "normal_lists": {
+    "n": 32,
+    "correct": 21,
+    "charge": 448147,
+    "first": 8,
+    "clear": 4,
+    "tied8": 27,
+    "inner": 40093387,
+    "features": 4128
+   },
+   "balanced_scalar": {
+    "n": 32,
+    "correct": 24,
+    "charge": 259564,
+    "first": 23,
+    "clear": 26,
+    "tied8": 0,
+    "inner": 23501469,
+    "features": 9376
+   },
+   "balanced_lists": {
+    "n": 32,
+    "correct": 29,
+    "charge": 164100,
+    "first": 29,
+    "clear": 28,
+    "tied8": 4,
+    "inner": 14979040,
+    "features": 4128
+   },
+   "bag": {
+    "n": 32,
+    "correct": 29,
+    "charge": 164100,
+    "first": 29,
+    "clear": 28,
+    "tied8": 4,
+    "inner": 14979040,
+    "features": 1024
+   }
+  }
+ },
+ "rows": [
+  {
+   "seed": 9217843,
+   "flip": false,
+   "name": "fold_hits",
+   "idx": 3,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 76943,
+      "inner": 832185,
+      "requests": 272995,
+      "uncached": 14945
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 9287,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 3,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       543
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 9287
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 76943,
+      "inner": 832185,
+      "requests": 272995,
+      "uncached": 14945
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 9287,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 3,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       543
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 9287
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 10458,
+      "inner": 108555,
+      "requests": 47995,
+      "uncached": 5072
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1095,
+     "order": [
+      3,
+      6,
+      0,
+      1,
+      2,
+      4,
+      5,
+      7
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      1.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.5,
+      0.16666666666666666
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 3,
+     "stages": [
+      [
+       3,
+       1055
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1095
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 10458,
+      "inner": 108555,
+      "requests": 47995,
+      "uncached": 5072
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1095,
+     "order": [
+      3,
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 3,
+     "stages": [
+      [
+       3,
+       1055
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1095
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 10458,
+      "inner": 108555,
+      "requests": 47995,
+      "uncached": 5072
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1095,
+     "order": [
+      3,
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 3,
+     "stages": [
+      [
+       3,
+       1055
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1095
+    }
+   }
+  },
+  {
+   "seed": 9217843,
+   "flip": false,
+   "name": "reverse_all",
+   "idx": 4,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 90271,
+      "inner": 974875,
+      "requests": 304499,
+      "uncached": 16621
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 10992,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       712
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 10992
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 90271,
+      "inner": 974875,
+      "requests": 304499,
+      "uncached": 16621
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 10992,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       712
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 10992
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 11824,
+      "inner": 123675,
+      "requests": 52278,
+      "uncached": 5464
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1264,
+     "order": [
+      4,
+      1,
+      2,
+      5,
+      6,
+      7,
+      0,
+      3
+     ],
+     "scores": [
+      0.16666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.16666666666666666,
+      1.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       4,
+       1224
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1264
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 11824,
+      "inner": 123675,
+      "requests": 52278,
+      "uncached": 5464
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1264,
+     "order": [
+      4,
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       4,
+       1224
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1264
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 11824,
+      "inner": 123675,
+      "requests": 52278,
+      "uncached": 5464
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1264,
+     "order": [
+      4,
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       4,
+       1224
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1264
+    }
+   }
+  },
+  {
+   "seed": 9217843,
+   "flip": false,
+   "name": "sort_all",
+   "idx": 0,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 43020,
+      "inner": 480840,
+      "requests": 198360,
+      "uncached": 11540
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 4943,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       807
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 4943
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 43020,
+      "inner": 480840,
+      "requests": 198360,
+      "uncached": 11540
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 4943,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       807
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 4943
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 43020,
+      "inner": 480840,
+      "requests": 198360,
+      "uncached": 11540
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 4943,
+     "order": [
+      0,
+      4,
+      7,
+      2,
+      3,
+      5,
+      6,
+      1
+     ],
+     "scores": [
+      0.5,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.5,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.5
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       0,
+       807
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 4943
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 12514,
+      "inner": 144236,
+      "requests": 54987,
+      "uncached": 5474
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1359,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       1319
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1359
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 12514,
+      "inner": 144236,
+      "requests": 54987,
+      "uncached": 5474
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1359,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       1319
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1359
+    }
+   }
+  },
+  {
+   "seed": 9217843,
+   "flip": false,
+   "name": "unique_hits",
+   "idx": 7,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 10370,
+      "inner": 109445,
+      "requests": 48747,
+      "uncached": 5104
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1084,
+     "order": [
+      7,
+      6,
+      1,
+      3,
+      0,
+      2,
+      5,
+      4
+     ],
+     "scores": [
+      0.16666666666666666,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.0,
+      0.16666666666666666,
+      0.5,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 7,
+     "stages": [
+      [
+       7,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 10370,
+      "inner": 109445,
+      "requests": 48747,
+      "uncached": 5104
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1084,
+     "order": [
+      7,
+      6,
+      1,
+      3,
+      0,
+      5,
+      2,
+      4
+     ],
+     "scores": [
+      0.16666666666666666,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.16666666666666666,
+      0.5,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 7,
+     "stages": [
+      [
+       7,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 10370,
+      "inner": 109445,
+      "requests": 48747,
+      "uncached": 5104
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1084,
+     "order": [
+      7,
+      0,
+      1,
+      2,
+      5,
+      6,
+      3,
+      4
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 7,
+     "stages": [
+      [
+       7,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 10370,
+      "inner": 109445,
+      "requests": 48747,
+      "uncached": 5104
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1084,
+     "order": [
+      7,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 7,
+     "stages": [
+      [
+       7,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 10370,
+      "inner": 109445,
+      "requests": 48747,
+      "uncached": 5104
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1084,
+     "order": [
+      7,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 7,
+     "stages": [
+      [
+       7,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    }
+   }
+  },
+  {
+   "seed": 9217843,
+   "flip": false,
+   "name": "upper_all",
+   "idx": 6,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 115017,
+      "inner": 1256545,
+      "requests": 361134,
+      "uncached": 19167
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 14175,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       823
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 14175
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 115017,
+      "inner": 1256545,
+      "requests": 361134,
+      "uncached": 19167
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 14175,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       823
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 14175
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 12642,
+      "inner": 147855,
+      "requests": 54759,
+      "uncached": 5462
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1375,
+     "order": [
+      6,
+      0,
+      5,
+      2,
+      1,
+      4,
+      7,
+      3
+     ],
+     "scores": [
+      0.5,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.0,
+      0.16666666666666666,
+      0.5,
+      1.0,
+      0.16666666666666666
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       6,
+       1335
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1375
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 12642,
+      "inner": 147855,
+      "requests": 54759,
+      "uncached": 5462
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1375,
+     "order": [
+      6,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       6,
+       1335
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1375
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 12642,
+      "inner": 147855,
+      "requests": 54759,
+      "uncached": 5462
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 1375,
+     "order": [
+      6,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       6,
+       1335
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1375
+    }
+   }
+  },
+  {
+   "seed": 9217843,
+   "flip": false,
+   "name": "reverse_sorted_hits",
+   "idx": 5,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 190865,
+      "inner": 2072064,
+      "requests": 543621,
+      "uncached": 23452
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 190865,
+      "inner": 2072064,
+      "requests": 543621,
+      "uncached": 23452
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 190865,
+      "inner": 2072064,
+      "requests": 543621,
+      "uncached": 23452
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      3
+     ],
+     "scores": [
+      0.5,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       8192
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 47094,
+      "inner": 525197,
+      "requests": 140266,
+      "uncached": 6775
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 5842,
+     "order": [
+      5,
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "sort",
+      "reverse"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       5,
+       5802
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5842
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 47094,
+      "inner": 525197,
+      "requests": 140266,
+      "uncached": 6775
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 5842,
+     "order": [
+      5,
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "sort",
+      "reverse"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       5,
+       5802
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5842
+    }
+   }
+  },
+  {
+   "seed": 9217843,
+   "flip": false,
+   "name": "reverse_unique_all",
+   "idx": 1,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 190865,
+      "inner": 2072064,
+      "requests": 543621,
+      "uncached": 23452
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 190865,
+      "inner": 2072064,
+      "requests": 543621,
+      "uncached": 23452
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 52050,
+      "inner": 587597,
+      "requests": 142254,
+      "uncached": 6748
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 6422,
+     "order": [
+      1,
+      2,
+      0,
+      4,
+      5,
+      6,
+      3,
+      7
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.8333333333333334,
+      0.6666666666666666,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.16666666666666666
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "unique",
+      "reverse"
+     ],
+     "winner": 1,
+     "stages": [
+      [
+       1,
+       6382
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 6422
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 190865,
+      "inner": 2072064,
+      "requests": 543621,
+      "uncached": 23452
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 190865,
+      "inner": 2072064,
+      "requests": 543621,
+      "uncached": 23452
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "seed": 9217843,
+   "flip": false,
+   "name": "lower_sorted_hits",
+   "idx": 2,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 190865,
+      "inner": 2072064,
+      "requests": 543621,
+      "uncached": 23452
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 190865,
+      "inner": 2072064,
+      "requests": 543621,
+      "uncached": 23452
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 190926,
+      "inner": 2070598,
+      "requests": 542908,
+      "uncached": 23465
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 24000,
+     "order": [
+      4,
+      0,
+      1,
+      2,
+      5,
+      6,
+      7,
+      3
+     ],
+     "scores": [
+      0.5,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       4,
+       8192
+      ],
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       0,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 47199,
+      "inner": 527329,
+      "requests": 140285,
+      "uncached": 6783
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 5852,
+     "order": [
+      2,
+      6,
+      0,
+      1,
+      3,
+      4,
+      5,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.16666666666666666,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "sort",
+      "map(lower)"
+     ],
+     "winner": 2,
+     "stages": [
+      [
+       2,
+       5812
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5852
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 47199,
+      "inner": 527329,
+      "requests": 140285,
+      "uncached": 6783
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22815,
+      "requests": 16442,
+      "uncached": 4074
+     },
+     "attempts": 5852,
+     "order": [
+      2,
+      6,
+      0,
+      1,
+      3,
+      4,
+      5,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.16666666666666666,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "sort",
+      "map(lower)"
+     ],
+     "winner": 2,
+     "stages": [
+      [
+       2,
+       5812
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5852
+    }
+   }
+  },
+  {
+   "seed": 4735207,
+   "flip": true,
+   "name": "fold_hits",
+   "idx": 5,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 100841,
+      "inner": 1096608,
+      "requests": 327632,
+      "uncached": 17708
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 12359,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       543
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 12359
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 100841,
+      "inner": 1096608,
+      "requests": 327632,
+      "uncached": 17708
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 12359,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       543
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 12359
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 10458,
+      "inner": 108299,
+      "requests": 47776,
+      "uncached": 5072
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1095,
+     "order": [
+      5,
+      3,
+      1,
+      2,
+      4,
+      0,
+      6,
+      7
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.5,
+      0.5,
+      0.6666666666666666,
+      0.5,
+      1.0,
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       5,
+       1055
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1095
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 10458,
+      "inner": 108299,
+      "requests": 47776,
+      "uncached": 5072
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1095,
+     "order": [
+      5,
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "scores": [
+      0.16666666666666666,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       5,
+       1055
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1095
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 10458,
+      "inner": 108299,
+      "requests": 47776,
+      "uncached": 5072
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1095,
+     "order": [
+      5,
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "scores": [
+      0.16666666666666666,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       5,
+       1055
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1095
+    }
+   }
+  },
+  {
+   "seed": 4735207,
+   "flip": true,
+   "name": "reverse_all",
+   "idx": 4,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 90215,
+      "inner": 980906,
+      "requests": 304789,
+      "uncached": 16785
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 10992,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       712
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 10992
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 90215,
+      "inner": 980906,
+      "requests": 304789,
+      "uncached": 16785
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 10992,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       712
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 10992
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 11824,
+      "inner": 124928,
+      "requests": 52910,
+      "uncached": 5492
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1264,
+     "order": [
+      4,
+      0,
+      1,
+      2,
+      3,
+      6,
+      7,
+      5
+     ],
+     "scores": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1.0,
+      0.16666666666666666,
+      0.5,
+      0.5
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       4,
+       1224
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1264
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 11824,
+      "inner": 124928,
+      "requests": 52910,
+      "uncached": 5492
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1264,
+     "order": [
+      4,
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       4,
+       1224
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1264
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 11824,
+      "inner": 124928,
+      "requests": 52910,
+      "uncached": 5492
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1264,
+     "order": [
+      4,
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       4,
+       1224
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1264
+    }
+   }
+  },
+  {
+   "seed": 4735207,
+   "flip": true,
+   "name": "sort_all",
+   "idx": 0,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 43020,
+      "inner": 481761,
+      "requests": 198288,
+      "uncached": 11582
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 4943,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       807
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 4943
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 43020,
+      "inner": 481761,
+      "requests": 198288,
+      "uncached": 11582
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 4943,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       807
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 4943
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 43020,
+      "inner": 481761,
+      "requests": 198288,
+      "uncached": 11582
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 4943,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7,
+      4,
+      5
+     ],
+     "scores": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.5,
+      0.5
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       0,
+       807
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 4943
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 12514,
+      "inner": 145119,
+      "requests": 55641,
+      "uncached": 5505
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1359,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       1319
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1359
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 12514,
+      "inner": 145119,
+      "requests": 55641,
+      "uncached": 5505
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1359,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       1319
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1359
+    }
+   }
+  },
+  {
+   "seed": 4735207,
+   "flip": true,
+   "name": "unique_hits",
+   "idx": 6,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 10370,
+      "inner": 105259,
+      "requests": 47327,
+      "uncached": 5053
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1084,
+     "order": [
+      6,
+      1,
+      5,
+      7,
+      0,
+      2,
+      3,
+      4
+     ],
+     "scores": [
+      0.16666666666666666,
+      0.5,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.3333333333333333,
+      1.0,
+      0.3333333333333333
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       6,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 10370,
+      "inner": 105259,
+      "requests": 47327,
+      "uncached": 5053
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1084,
+     "order": [
+      6,
+      1,
+      0,
+      2,
+      3,
+      5,
+      7,
+      4
+     ],
+     "scores": [
+      0.16666666666666666,
+      0.5,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.0,
+      0.16666666666666666,
+      1.0,
+      0.16666666666666666
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       6,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 10370,
+      "inner": 105259,
+      "requests": 47327,
+      "uncached": 5053
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1084,
+     "order": [
+      6,
+      3,
+      1,
+      2,
+      0,
+      5,
+      7,
+      4
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.5,
+      0.5,
+      0.6666666666666666,
+      0.16666666666666666,
+      0.3333333333333333,
+      1.0,
+      0.3333333333333333
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       6,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 10370,
+      "inner": 105259,
+      "requests": 47327,
+      "uncached": 5053
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1084,
+     "order": [
+      6,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       6,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 10370,
+      "inner": 105259,
+      "requests": 47327,
+      "uncached": 5053
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1084,
+     "order": [
+      6,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       6,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    }
+   }
+  },
+  {
+   "seed": 4735207,
+   "flip": true,
+   "name": "upper_all",
+   "idx": 1,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 55111,
+      "inner": 618776,
+      "requests": 225843,
+      "uncached": 12938
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 6495,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 1,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       823
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 6495
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 55111,
+      "inner": 618776,
+      "requests": 225843,
+      "uncached": 12938
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 6495,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 1,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       823
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 6495
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 12642,
+      "inner": 147932,
+      "requests": 54948,
+      "uncached": 5476
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1375,
+     "order": [
+      1,
+      0,
+      2,
+      3,
+      6,
+      7,
+      4,
+      5
+     ],
+     "scores": [
+      0.5,
+      1.0,
+      0.5,
+      0.5,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.5,
+      0.5
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 1,
+     "stages": [
+      [
+       1,
+       1335
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1375
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 12642,
+      "inner": 147932,
+      "requests": 54948,
+      "uncached": 5476
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1375,
+     "order": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 1,
+     "stages": [
+      [
+       1,
+       1335
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1375
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 12642,
+      "inner": 147932,
+      "requests": 54948,
+      "uncached": 5476
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 1375,
+     "order": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 1,
+     "stages": [
+      [
+       1,
+       1335
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1375
+    }
+   }
+  },
+  {
+   "seed": 4735207,
+   "flip": true,
+   "name": "reverse_sorted_hits",
+   "idx": 2,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 190981,
+      "inner": 2103588,
+      "requests": 547850,
+      "uncached": 23662
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 190981,
+      "inner": 2103588,
+      "requests": 547850,
+      "uncached": 23662
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 190951,
+      "inner": 2090455,
+      "requests": 543274,
+      "uncached": 23611
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 24000,
+     "order": [
+      3,
+      1,
+      2,
+      0,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.5,
+      0.5,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       3,
+       8192
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       0,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 47091,
+      "inner": 518933,
+      "requests": 139170,
+      "uncached": 6750
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 5842,
+     "order": [
+      2,
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "sort",
+      "reverse"
+     ],
+     "winner": 2,
+     "stages": [
+      [
+       2,
+       5802
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5842
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 47091,
+      "inner": 518933,
+      "requests": 139170,
+      "uncached": 6750
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 5842,
+     "order": [
+      2,
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "sort",
+      "reverse"
+     ],
+     "winner": 2,
+     "stages": [
+      [
+       2,
+       5802
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5842
+    }
+   }
+  },
+  {
+   "seed": 4735207,
+   "flip": true,
+   "name": "reverse_unique_all",
+   "idx": 3,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 190981,
+      "inner": 2103588,
+      "requests": 547850,
+      "uncached": 23662
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 190981,
+      "inner": 2103588,
+      "requests": 547850,
+      "uncached": 23662
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 51075,
+      "inner": 583349,
+      "requests": 139018,
+      "uncached": 6786
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 6324,
+     "order": [
+      3,
+      0,
+      1,
+      2,
+      6,
+      7,
+      4,
+      5
+     ],
+     "scores": [
+      0.5,
+      0.5,
+      0.5,
+      1.0,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.5,
+      0.5
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "unique",
+      "reverse"
+     ],
+     "winner": 3,
+     "stages": [
+      [
+       3,
+       6284
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 6324
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 190981,
+      "inner": 2103588,
+      "requests": 547850,
+      "uncached": 23662
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 190981,
+      "inner": 2103588,
+      "requests": 547850,
+      "uncached": 23662
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "seed": 4735207,
+   "flip": true,
+   "name": "lower_sorted_hits",
+   "idx": 7,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 190981,
+      "inner": 2103588,
+      "requests": 547850,
+      "uncached": 23662
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 190981,
+      "inner": 2103588,
+      "requests": 547850,
+      "uncached": 23662
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 190951,
+      "inner": 2090455,
+      "requests": 543274,
+      "uncached": 23611
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 24000,
+     "order": [
+      3,
+      1,
+      2,
+      4,
+      5,
+      7,
+      0,
+      6
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.5,
+      0.5,
+      0.6666666666666666,
+      0.5,
+      0.5,
+      0.3333333333333333,
+      0.5
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       3,
+       8192
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 46903,
+      "inner": 527411,
+      "requests": 138847,
+      "uncached": 6824
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 5825,
+     "order": [
+      7,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "sort",
+      "map(lower)"
+     ],
+     "winner": 7,
+     "stages": [
+      [
+       7,
+       5785
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5825
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 46903,
+      "inner": 527411,
+      "requests": 138847,
+      "uncached": 6824
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 22861,
+      "requests": 16530,
+      "uncached": 4078
+     },
+     "attempts": 5825,
+     "order": [
+      7,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "sort",
+      "map(lower)"
+     ],
+     "winner": 7,
+     "stages": [
+      [
+       7,
+       5785
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5825
+    }
+   }
+  },
+  {
+   "seed": 6704259,
+   "flip": false,
+   "name": "fold_hits",
+   "idx": 4,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 88746,
+      "inner": 990523,
+      "requests": 307702,
+      "uncached": 16674
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 10823,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       543
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 10823
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 88746,
+      "inner": 990523,
+      "requests": 307702,
+      "uncached": 16674
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 10823,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       543
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 10823
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 10458,
+      "inner": 109814,
+      "requests": 48617,
+      "uncached": 5167
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1095,
+     "order": [
+      4,
+      6,
+      2,
+      3,
+      5,
+      7,
+      0,
+      1
+     ],
+     "scores": [
+      0.16666666666666666,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      1.0,
+      0.3333333333333333,
+      0.5,
+      0.3333333333333333
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       4,
+       1055
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1095
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 10458,
+      "inner": 109814,
+      "requests": 48617,
+      "uncached": 5167
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1095,
+     "order": [
+      4,
+      6,
+      7,
+      0,
+      1,
+      2,
+      3,
+      5
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.16666666666666666,
+      0.16666666666666666
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       4,
+       1055
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1095
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 10458,
+      "inner": 109814,
+      "requests": 48617,
+      "uncached": 5167
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1095,
+     "order": [
+      4,
+      6,
+      7,
+      0,
+      1,
+      2,
+      3,
+      5
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.16666666666666666,
+      0.16666666666666666
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       4,
+       1055
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1095
+    }
+   }
+  },
+  {
+   "seed": 6704259,
+   "flip": false,
+   "name": "reverse_all",
+   "idx": 7,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 126049,
+      "inner": 1401872,
+      "requests": 396079,
+      "uncached": 20970
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 15600,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 7,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       712
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 15600
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 126049,
+      "inner": 1401872,
+      "requests": 396079,
+      "uncached": 20970
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 15600,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 7,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       712
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 15600
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 11824,
+      "inner": 129062,
+      "requests": 54320,
+      "uncached": 5623
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1264,
+     "order": [
+      7,
+      6,
+      5,
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.5,
+      0.6666666666666666,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 7,
+     "stages": [
+      [
+       7,
+       1224
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1264
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 11824,
+      "inner": 129062,
+      "requests": 54320,
+      "uncached": 5623
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1264,
+     "order": [
+      7,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 7,
+     "stages": [
+      [
+       7,
+       1224
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1264
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 11824,
+      "inner": 129062,
+      "requests": 54320,
+      "uncached": 5623
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1264,
+     "order": [
+      7,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 7,
+     "stages": [
+      [
+       7,
+       1224
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1264
+    }
+   }
+  },
+  {
+   "seed": 6704259,
+   "flip": false,
+   "name": "sort_all",
+   "idx": 2,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 66664,
+      "inner": 761488,
+      "requests": 259628,
+      "uncached": 14448
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 7988,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 2,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       780
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 7988
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 66664,
+      "inner": 761488,
+      "requests": 259628,
+      "uncached": 14448
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 7988,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 2,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       780
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 7988
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 66789,
+      "inner": 758277,
+      "requests": 259765,
+      "uncached": 14408
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 7988,
+     "order": [
+      6,
+      7,
+      2,
+      5,
+      0,
+      1,
+      3,
+      4
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.5,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.5,
+      0.6666666666666666,
+      0.6666666666666666
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 2,
+     "stages": [
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       2,
+       780
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 7988
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 12242,
+      "inner": 149813,
+      "requests": 57089,
+      "uncached": 5644
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1332,
+     "order": [
+      2,
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 2,
+     "stages": [
+      [
+       2,
+       1292
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1332
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 12242,
+      "inner": 149813,
+      "requests": 57089,
+      "uncached": 5644
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1332,
+     "order": [
+      2,
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 2,
+     "stages": [
+      [
+       2,
+       1292
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1332
+    }
+   }
+  },
+  {
+   "seed": 6704259,
+   "flip": false,
+   "name": "unique_hits",
+   "idx": 5,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 10370,
+      "inner": 112012,
+      "requests": 49576,
+      "uncached": 5210
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1084,
+     "order": [
+      5,
+      2,
+      7,
+      0,
+      3,
+      4,
+      6,
+      1
+     ],
+     "scores": [
+      0.5,
+      0.16666666666666666,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      1.0,
+      0.3333333333333333,
+      0.6666666666666666
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       5,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 10370,
+      "inner": 112012,
+      "requests": 49576,
+      "uncached": 5210
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1084,
+     "order": [
+      5,
+      3,
+      4,
+      6,
+      0,
+      1,
+      2,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      1.0,
+      0.16666666666666666,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       5,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 10370,
+      "inner": 112012,
+      "requests": 49576,
+      "uncached": 5210
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1084,
+     "order": [
+      5,
+      2,
+      7,
+      0,
+      6,
+      1,
+      3,
+      4
+     ],
+     "scores": [
+      0.5,
+      0.3333333333333333,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      1.0,
+      0.5,
+      0.6666666666666666
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       5,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 10370,
+      "inner": 112012,
+      "requests": 49576,
+      "uncached": 5210
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1084,
+     "order": [
+      5,
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       5,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 10370,
+      "inner": 112012,
+      "requests": 49576,
+      "uncached": 5210
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1084,
+     "order": [
+      5,
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       5,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    }
+   }
+  },
+  {
+   "seed": 6704259,
+   "flip": false,
+   "name": "upper_all",
+   "idx": 6,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 114858,
+      "inner": 1297808,
+      "requests": 370981,
+      "uncached": 19714
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 14175,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       823
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 14175
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 114858,
+      "inner": 1297808,
+      "requests": 370981,
+      "uncached": 19714
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 14175,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       823
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 14175
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 12642,
+      "inner": 151622,
+      "requests": 56124,
+      "uncached": 5603
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1375,
+     "order": [
+      6,
+      5,
+      7,
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.5,
+      1.0,
+      0.5
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       6,
+       1335
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1375
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 12642,
+      "inner": 151622,
+      "requests": 56124,
+      "uncached": 5603
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1375,
+     "order": [
+      6,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       6,
+       1335
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1375
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 12642,
+      "inner": 151622,
+      "requests": 56124,
+      "uncached": 5603
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 1375,
+     "order": [
+      6,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       6,
+       1335
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1375
+    }
+   }
+  },
+  {
+   "seed": 6704259,
+   "flip": false,
+   "name": "reverse_sorted_hits",
+   "idx": 1,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 190874,
+      "inner": 2136182,
+      "requests": 558944,
+      "uncached": 24019
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 190874,
+      "inner": 2136182,
+      "requests": 558944,
+      "uncached": 24019
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 190640,
+      "inner": 2165151,
+      "requests": 565834,
+      "uncached": 24082
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 24000,
+     "order": [
+      2,
+      5,
+      6,
+      7,
+      0,
+      3,
+      1,
+      4
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.16666666666666666,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       2,
+       8192
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 47090,
+      "inner": 528254,
+      "requests": 141190,
+      "uncached": 6860
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 5842,
+     "order": [
+      1,
+      0,
+      7,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "scores": [
+      0.16666666666666666,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.16666666666666666
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "sort",
+      "reverse"
+     ],
+     "winner": 1,
+     "stages": [
+      [
+       1,
+       5802
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5842
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 47090,
+      "inner": 528254,
+      "requests": 141190,
+      "uncached": 6860
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 5842,
+     "order": [
+      1,
+      0,
+      7,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "scores": [
+      0.16666666666666666,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.16666666666666666
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "sort",
+      "reverse"
+     ],
+     "winner": 1,
+     "stages": [
+      [
+       1,
+       5802
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5842
+    }
+   }
+  },
+  {
+   "seed": 6704259,
+   "flip": false,
+   "name": "reverse_unique_all",
+   "idx": 0,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 165933,
+      "inner": 1889367,
+      "requests": 490221,
+      "uncached": 22358
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 20714,
+     "order": [
+      0,
+      2,
+      1,
+      6,
+      7,
+      3,
+      4,
+      5
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.16666666666666666,
+      0.16666666666666666
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "unique",
+      "reverse"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       0,
+       4290
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 20714
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 165933,
+      "inner": 1889367,
+      "requests": 490221,
+      "uncached": 22358
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 20714,
+     "order": [
+      0,
+      2,
+      1,
+      6,
+      7,
+      3,
+      4,
+      5
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.16666666666666666,
+      0.16666666666666666
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "unique",
+      "reverse"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       0,
+       4290
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 20714
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 51630,
+      "inner": 618425,
+      "requests": 148450,
+      "uncached": 7044
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 6378,
+     "order": [
+      0,
+      6,
+      5,
+      7,
+      1,
+      2,
+      3,
+      4
+     ],
+     "scores": [
+      1.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.5,
+      0.6666666666666666,
+      0.5
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "unique",
+      "reverse"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       6338
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 6378
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 165933,
+      "inner": 1889367,
+      "requests": 490221,
+      "uncached": 22358
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 20714,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "unique",
+      "reverse"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       4290
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 20714
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 165933,
+      "inner": 1889367,
+      "requests": 490221,
+      "uncached": 22358
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 20714,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "unique",
+      "reverse"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       4290
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 20714
+    }
+   }
+  },
+  {
+   "seed": 6704259,
+   "flip": false,
+   "name": "lower_sorted_hits",
+   "idx": 3,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 190874,
+      "inner": 2136182,
+      "requests": 558944,
+      "uncached": 24019
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 190874,
+      "inner": 2136182,
+      "requests": 558944,
+      "uncached": 24019
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 190640,
+      "inner": 2165151,
+      "requests": 565834,
+      "uncached": 24082
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 24000,
+     "order": [
+      2,
+      5,
+      7,
+      6,
+      0,
+      3,
+      1,
+      4
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.16666666666666666,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.6666666666666666,
+      0.5,
+      0.6666666666666666
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       2,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       0,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       2,
+       6144
+      ],
+      [
+       5,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 46495,
+      "inner": 521988,
+      "requests": 138209,
+      "uncached": 6825
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 5781,
+     "order": [
+      3,
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "sort",
+      "map(lower)"
+     ],
+     "winner": 3,
+     "stages": [
+      [
+       3,
+       5741
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5781
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 46495,
+      "inner": 521988,
+      "requests": 138209,
+      "uncached": 6825
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23396,
+      "requests": 16894,
+      "uncached": 4176
+     },
+     "attempts": 5781,
+     "order": [
+      3,
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "sort",
+      "map(lower)"
+     ],
+     "winner": 3,
+     "stages": [
+      [
+       3,
+       5741
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5781
+    }
+   }
+  },
+  {
+   "seed": 2583279,
+   "flip": true,
+   "name": "fold_hits",
+   "idx": 5,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 100960,
+      "inner": 1121653,
+      "requests": 334286,
+      "uncached": 17894
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 12359,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       543
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 12359
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 100960,
+      "inner": 1121653,
+      "requests": 334286,
+      "uncached": 17894
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 12359,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       543
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 12359
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 10458,
+      "inner": 109976,
+      "requests": 48553,
+      "uncached": 5139
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1095,
+     "order": [
+      5,
+      0,
+      1,
+      3,
+      6,
+      2,
+      4,
+      7
+     ],
+     "scores": [
+      0.6666666666666666,
+      0.5,
+      0.3333333333333333,
+      0.5,
+      0.16666666666666666,
+      1.0,
+      0.5,
+      0.16666666666666666
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       5,
+       1055
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1095
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 10458,
+      "inner": 109976,
+      "requests": 48553,
+      "uncached": 5139
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1095,
+     "order": [
+      5,
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       5,
+       1055
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1095
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 10458,
+      "inner": 109976,
+      "requests": 48553,
+      "uncached": 5139
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1095,
+     "order": [
+      5,
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "map(lower)"
+     ],
+     "winner": 5,
+     "stages": [
+      [
+       5,
+       1055
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1095
+    }
+   }
+  },
+  {
+   "seed": 2583279,
+   "flip": true,
+   "name": "reverse_all",
+   "idx": 4,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 90340,
+      "inner": 1007254,
+      "requests": 311532,
+      "uncached": 17026
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 10992,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       712
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 10992
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 90340,
+      "inner": 1007254,
+      "requests": 311532,
+      "uncached": 17026
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 10992,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       712
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 10992
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 11824,
+      "inner": 125576,
+      "requests": 53021,
+      "uncached": 5538
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1264,
+     "order": [
+      4,
+      0,
+      3,
+      5,
+      1,
+      2,
+      6,
+      7
+     ],
+     "scores": [
+      0.6666666666666666,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.5,
+      1.0,
+      0.5,
+      0.16666666666666666,
+      0.16666666666666666
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       4,
+       1224
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1264
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 11824,
+      "inner": 125576,
+      "requests": 53021,
+      "uncached": 5538
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1264,
+     "order": [
+      4,
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       4,
+       1224
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1264
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 11824,
+      "inner": 125576,
+      "requests": 53021,
+      "uncached": 5538
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1264,
+     "order": [
+      4,
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "reverse",
+      "map(base)"
+     ],
+     "winner": 4,
+     "stages": [
+      [
+       4,
+       1224
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1264
+    }
+   }
+  },
+  {
+   "seed": 2583279,
+   "flip": true,
+   "name": "sort_all",
+   "idx": 0,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 43020,
+      "inner": 490982,
+      "requests": 201659,
+      "uncached": 11731
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 4943,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       807
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 4943
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 43020,
+      "inner": 490982,
+      "requests": 201659,
+      "uncached": 11731
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 4943,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       807
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 4943
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 43020,
+      "inner": 490982,
+      "requests": 201659,
+      "uncached": 11731
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 4943,
+     "order": [
+      0,
+      2,
+      5,
+      3,
+      6,
+      1,
+      4,
+      7
+     ],
+     "scores": [
+      0.6666666666666666,
+      0.3333333333333333,
+      0.6666666666666666,
+      0.5,
+      0.3333333333333333,
+      0.6666666666666666,
+      0.5,
+      0.16666666666666666
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       807
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 4943
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 12514,
+      "inner": 146567,
+      "requests": 55833,
+      "uncached": 5552
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1359,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       1319
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1359
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 12514,
+      "inner": 146567,
+      "requests": 55833,
+      "uncached": 5552
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1359,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "sort"
+     ],
+     "winner": 0,
+     "stages": [
+      [
+       0,
+       1319
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1359
+    }
+   }
+  },
+  {
+   "seed": 2583279,
+   "flip": true,
+   "name": "unique_hits",
+   "idx": 1,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 10370,
+      "inner": 108849,
+      "requests": 48440,
+      "uncached": 5136
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1084,
+     "order": [
+      1,
+      5,
+      4,
+      0,
+      2,
+      6,
+      3,
+      7
+     ],
+     "scores": [
+      0.16666666666666666,
+      1.0,
+      0.16666666666666666,
+      0.0,
+      0.3333333333333333,
+      0.5,
+      0.16666666666666666,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 1,
+     "stages": [
+      [
+       1,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 10370,
+      "inner": 108849,
+      "requests": 48440,
+      "uncached": 5136
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1084,
+     "order": [
+      1,
+      4,
+      5,
+      6,
+      0,
+      2,
+      3,
+      7
+     ],
+     "scores": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 1,
+     "stages": [
+      [
+       1,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 10370,
+      "inner": 108849,
+      "requests": 48440,
+      "uncached": 5136
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1084,
+     "order": [
+      1,
+      0,
+      5,
+      3,
+      4,
+      7,
+      2,
+      6
+     ],
+     "scores": [
+      0.6666666666666666,
+      1.0,
+      0.16666666666666666,
+      0.5,
+      0.3333333333333333,
+      0.6666666666666666,
+      0.16666666666666666,
+      0.3333333333333333
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 1,
+     "stages": [
+      [
+       1,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 10370,
+      "inner": 108849,
+      "requests": 48440,
+      "uncached": 5136
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1084,
+     "order": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 1,
+     "stages": [
+      [
+       1,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 10370,
+      "inner": 108849,
+      "requests": 48440,
+      "uncached": 5136
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1084,
+     "order": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "unique"
+     ],
+     "winner": 1,
+     "stages": [
+      [
+       1,
+       1044
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1084
+    }
+   }
+  },
+  {
+   "seed": 2583279,
+   "flip": true,
+   "name": "upper_all",
+   "idx": 2,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 67134,
+      "inner": 762715,
+      "requests": 257639,
+      "uncached": 14343
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 8031,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 2,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       823
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 8031
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 67134,
+      "inner": 762715,
+      "requests": 257639,
+      "uncached": 14343
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 8031,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 2,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       823
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 8031
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 12642,
+      "inner": 152565,
+      "requests": 56387,
+      "uncached": 5570
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1375,
+     "order": [
+      2,
+      0,
+      3,
+      4,
+      5,
+      6,
+      1,
+      7
+     ],
+     "scores": [
+      0.6666666666666666,
+      0.3333333333333333,
+      1.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.16666666666666666
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 2,
+     "stages": [
+      [
+       2,
+       1335
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1375
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 12642,
+      "inner": 152565,
+      "requests": 56387,
+      "uncached": 5570
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1375,
+     "order": [
+      2,
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 2,
+     "stages": [
+      [
+       2,
+       1335
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1375
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 12642,
+      "inner": 152565,
+      "requests": 56387,
+      "uncached": 5570
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 1375,
+     "order": [
+      2,
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "map(upper)"
+     ],
+     "winner": 2,
+     "stages": [
+      [
+       2,
+       1335
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 1375
+    }
+   }
+  },
+  {
+   "seed": 2583279,
+   "flip": true,
+   "name": "reverse_sorted_hits",
+   "idx": 6,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 191337,
+      "inner": 2137448,
+      "requests": 557536,
+      "uncached": 23806
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 191337,
+      "inner": 2137448,
+      "requests": 557536,
+      "uncached": 23806
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 191337,
+      "inner": 2137370,
+      "requests": 558347,
+      "uncached": 23814
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      2,
+      5,
+      3,
+      4,
+      1,
+      6,
+      7
+     ],
+     "scores": [
+      0.6666666666666666,
+      0.3333333333333333,
+      0.6666666666666666,
+      0.5,
+      0.5,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.16666666666666666
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       2,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 47361,
+      "inner": 533384,
+      "requests": 142089,
+      "uncached": 6897
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 5869,
+     "order": [
+      6,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "sort",
+      "reverse"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       6,
+       5829
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5869
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 47361,
+      "inner": 533384,
+      "requests": 142089,
+      "uncached": 6897
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 5869,
+     "order": [
+      6,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "sort",
+      "reverse"
+     ],
+     "winner": 6,
+     "stages": [
+      [
+       6,
+       5829
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5869
+    }
+   }
+  },
+  {
+   "seed": 2583279,
+   "flip": true,
+   "name": "reverse_unique_all",
+   "idx": 7,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 191337,
+      "inner": 2137448,
+      "requests": 557536,
+      "uncached": 23806
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 191337,
+      "inner": 2137448,
+      "requests": 557536,
+      "uncached": 23806
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 51371,
+      "inner": 601065,
+      "requests": 144244,
+      "uncached": 6933
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 6351,
+     "order": [
+      7,
+      0,
+      3,
+      5,
+      1,
+      2,
+      6,
+      4
+     ],
+     "scores": [
+      0.6666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.5,
+      0.0,
+      0.5,
+      0.3333333333333333,
+      1.0
+     ],
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "unique",
+      "reverse"
+     ],
+     "winner": 7,
+     "stages": [
+      [
+       7,
+       6311
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 6351
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 191337,
+      "inner": 2137448,
+      "requests": 557536,
+      "uncached": 23806
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 191337,
+      "inner": 2137448,
+      "requests": 557536,
+      "uncached": 23806
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "seed": 2583279,
+   "flip": true,
+   "name": "lower_sorted_hits",
+   "idx": 3,
+   "balanced": true,
+   "runs": {
+    "normal_scalar": {
+     "features": 130,
+     "costs": {
+      "steps": 191337,
+      "inner": 2137448,
+      "requests": 557536,
+      "uncached": 23806
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "normal_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 191337,
+      "inner": 2137448,
+      "requests": 557536,
+      "uncached": 23806
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 24000,
+     "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       0,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       2,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       2,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       6144
+      ],
+      [
+       1,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_scalar": {
+     "features": 293,
+     "costs": {
+      "steps": 191432,
+      "inner": 2132505,
+      "requests": 554151,
+      "uncached": 23333
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 24000,
+     "order": [
+      2,
+      0,
+      5,
+      3,
+      4,
+      6,
+      1,
+      7
+     ],
+     "scores": [
+      0.6666666666666666,
+      0.3333333333333333,
+      1.0,
+      0.5,
+      0.5,
+      0.6666666666666666,
+      0.5,
+      0.3333333333333333
+     ],
+     "code": null,
+     "winner": null,
+     "stages": [
+      [
+       2,
+       8192
+      ],
+      [
+       0,
+       512
+      ],
+      [
+       5,
+       512
+      ],
+      [
+       3,
+       512
+      ],
+      [
+       4,
+       512
+      ],
+      [
+       6,
+       512
+      ],
+      [
+       1,
+       512
+      ],
+      [
+       7,
+       512
+      ],
+      [
+       0,
+       1536
+      ],
+      [
+       5,
+       1536
+      ],
+      [
+       3,
+       1536
+      ],
+      [
+       4,
+       1536
+      ],
+      [
+       6,
+       1536
+      ],
+      [
+       1,
+       1536
+      ],
+      [
+       7,
+       1536
+      ],
+      [
+       0,
+       1432
+      ]
+     ],
+     "matches": 0,
+     "ok": false,
+     "charge": 24000
+    },
+    "balanced_lists": {
+     "features": 129,
+     "costs": {
+      "steps": 47184,
+      "inner": 532918,
+      "requests": 141814,
+      "uncached": 6875
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 5852,
+     "order": [
+      3,
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "sort",
+      "map(lower)"
+     ],
+     "winner": 3,
+     "stages": [
+      [
+       3,
+       5812
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5852
+    },
+    "bag": {
+     "features": 32,
+     "costs": {
+      "steps": 47184,
+      "inner": 532918,
+      "requests": 141814,
+      "uncached": 6875
+     },
+     "probe": {
+      "steps": 1664,
+      "inner": 23185,
+      "requests": 16754,
+      "uncached": 4134
+     },
+     "attempts": 5852,
+     "order": [
+      3,
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "scores": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "sort",
+      "map(lower)"
+     ],
+     "winner": 3,
+     "stages": [
+      [
+       3,
+       5812
+      ]
+     ],
+     "matches": 24,
+     "ok": true,
+     "charge": 5852
+    }
+   }
+  }
+ ]
+}

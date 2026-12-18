@@ -1,0 +1,36 @@
+{
+  "training_case": 0,
+  "subset": [
+    "1",
+    "2"
+  ],
+  "candidates": [
+    "mango\npine\nBell\n",
+    "mango\npine\nBell\n",
+    "Bell\npine\nmango\n",
+    "Bell\npine\nmango\n",
+    "mango\npine\nBell\n",
+    "Bell\npine\nmango\n"
+  ],
+  "answer": "Bell\npine\nmango\n",
+  "retained": [
+    [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    [
+      "0",
+      "3",
+      "2",
+      "1"
+    ]
+  ]
+}

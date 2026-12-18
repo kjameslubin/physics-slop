@@ -1,0 +1,100 @@
+{
+  "presence": false,
+  "depth": 20,
+  "ops": [
+    "next",
+    "step",
+    "save",
+    "mask",
+    "negate",
+    "pop"
+  ],
+  "program": [
+    "next",
+    "step",
+    "next",
+    "save",
+    "step",
+    "step",
+    "next",
+    "next",
+    "next",
+    "mask",
+    "step",
+    "negate",
+    "pop",
+    "pop",
+    "pop"
+  ],
+  "rounds": [
+    {
+      "status": "match",
+      "program": [
+        "next",
+        "step",
+        "next",
+        "step",
+        "step",
+        "next",
+        "next",
+        "next",
+        "step",
+        "negate",
+        "pop",
+        "step",
+        "step",
+        "pop",
+        "pop"
+      ],
+      "proposals": 71820,
+      "states": 21430,
+      "map_groups": 1585,
+      "examples": [
+        346
+      ],
+      "failure": {
+        "q": 170,
+        "got": [
+          20,
+          561,
+          206
+        ],
+        "expected": [
+          20,
+          21,
+          64
+        ]
+      }
+    },
+    {
+      "status": "match",
+      "program": [
+        "next",
+        "step",
+        "next",
+        "save",
+        "step",
+        "step",
+        "next",
+        "next",
+        "next",
+        "mask",
+        "step",
+        "negate",
+        "pop",
+        "pop",
+        "pop"
+      ],
+      "proposals": 80148,
+      "states": 23914,
+      "map_groups": 1763,
+      "examples": [
+        346,
+        170
+      ]
+    }
+  ],
+  "proposals": 151968,
+  "verifier_queries": 256,
+  "fit_ms": 442.5241250137333
+}

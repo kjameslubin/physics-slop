@@ -1,0 +1,79 @@
+<div id="future-search-decisions">
+  <h3>Which candidates survived the top-eight cutoff?</h3>
+  <div class="text-small text-muted">Primary run · Six demonstrations · 20 verification cases</div>
+  <hr>
+  <div class="viz-controls">
+    <label class="form-label">Task
+      <select class="form-select" id="decision-choice">
+        <option value="32">32 · Second smallest match</option>
+        <option value="34">34 · Second largest nonmatch</option>
+        <option value="35">35 · Sort before filtering</option>
+        <option value="42">42 · A useful filter displaced</option>
+      </select>
+    </label>
+  </div>
+  <div aria-live="polite">
+    <div class="viz-row"><span class="text-small text-muted">Intermediate program</span><code id="decision-path"></code></div>
+    <table class="table table-sm tabular-nums">
+      <thead><tr><th scope="col">Measure</th><th scope="col" class="text-end">Primitives</th><th scope="col" class="text-end">With calls</th></tr></thead>
+      <tbody id="decision-measures"></tbody>
+    </table>
+    <div class="text-small text-muted" id="decision-caption"></div>
+    <div id="decision-program"></div>
+  </div>
+</div>
+<script>
+(()=>{
+  const host=document.getElementById('future-search-decisions');
+  const find=name=>host.querySelector('#decision-'+name);
+  const choice=find('choice');
+  const cases={
+    '32':['arg2 has keep → unique → sort',1.11142,[3,36,175,1600,23.35],[2,3,220,881,14.53],'arg2 has keep → [unique sort] → dropfirst → first'],
+    '34':['arg1 has reject → unique → sort',0.97891,[3,25,165,1600,23.49],[2,7,218,862,14.77],'arg1 has reject → [unique sort] → droplast → last'],
+    '35':['unique → sort',0.90387,[2,12,201,1600,26.27],[1,2,39,872,15.94],'[unique sort] → arg2 has reject → droplast → last'],
+    '42':['arg0 has reject',-0.07948,[1,8,36,1209,20.44],[1,9,39,1600,23.61],'arg0 has reject → left → lower → unique → sort']
+  };
+  function paint(state) {
+    const id=String(state?.modelContent?.task ?? '32');
+    choice.value=Object.hasOwn(cases,id)?id:'32';
+    const [path,score,x,y,program]=cases[choice.value];
+    find('path').textContent=path;
+    const body=find('measures');
+    body.replaceChildren();
+    function row(label,format,mark=false) {
+      const tr=document.createElement('tr');
+      const key=document.createElement('th');
+      key.scope='row';
+      key.textContent=label;
+      tr.append(key);
+      for(const entry of [x,y]){
+        const td=document.createElement('td');
+        td.className='text-end';
+        td.textContent=format(entry);
+        if(mark) td.style.backgroundColor='color-mix(in srgb, var(--'+(entry[1]<=8?'green':'red')+') 13%, transparent)';
+        tr.append(td);
+      }
+      body.append(tr);
+    }
+    row('Depth',v=>v[0]);
+    row('Score',()=>score.toFixed(5));
+    row('Rank',v=>v[1]+' of '+v[2]);
+    row('Decision',v=>v[1]<=8?'Kept':'Dropped',true);
+    row('Proposals',v=>v[3].toLocaleString('en-US'));
+    row('Search time',v=>v[4].toFixed(2)+' ms');
+    row('Final result',v=>v[1]<=8?'Verified':'No fit');
+    find('caption').textContent=x[1]<=8?'Verified program using primitives':'Verified program with the mined call in brackets';
+    find('program').textContent=program;
+  }
+  paint(window.openai?.widgetState);
+  choice.addEventListener('change',()=>{
+    const snapshot={modelContent:{task:choice.value},privateContent:null};
+    paint(snapshot);
+    window.openai?.setWidgetState?.(snapshot).catch(()=>{});
+  });
+  window.addEventListener('openai:set_globals',event=>{
+    const globals=event.detail?.globals;
+    if(globals && Object.hasOwn(globals,'widgetState'))paint(globals.widgetState);
+  });
+})();
+</script>

@@ -1,0 +1,58 @@
+<!doctype html><html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>When does compiler search pay off?</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f5f5ef;color:#132e30;font:16px/1.5 system-ui,sans-serif}
+main{margin:32px auto;width:min(92vw,800px)} h1{font:500 clamp(32px,5vw,47px)/1.05 Georgia,serif;letter-spacing:-.03em;margin:14px 0}
+p{margin:10px 0;color:#465d5c}small{font-size:12px;font-weight:700;color:#10604d;letter-spacing:.12em;text-transform:uppercase}
+section{background:white;border:1px solid #d6e2dc;border-radius:16px;padding:clamp(12px,3vw,24px);margin-top:18px}
+.flex{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.price{font-size:clamp(17px,3vw,23px);font-weight:650;font-variant-numeric:tabular-nums}.price span{font-size:14px;display:block}
+.amber{color:#a14518}.green{color:#076454} .m2{stroke:#b95421}.m3{stroke:#087363}
+svg{display:block;width:100%;margin:10px 0}polyline{fill:none;stroke-width:3.5;stroke-linejoin:round}svg text{font:14px system-ui,sans-serif;fill:#455b5c}
+line{stroke:#d9e0df}input{width:100%;accent-color:#136857;margin:14px 0}button{padding:7px 12px;color:inherit;background:#f5f9f6;border:1px solid #c7d6d1;font:inherit;font-size:14px;border-radius:7px;cursor:pointer}
+button:hover{background:#d4ebe4}#answer{font-weight:650;font-size:18px;margin-top:12px}footer{font-size:14px;color:#506564;margin:16px 0}
+</style>
+<main><small>Computation lab &nbsp; / &nbsp; 02 &nbsp; · &nbsp; measured replay</small>
+<h1>When does compiler search pay off?</h1>
+<p>Two compilers run the same file query. Both use a fast way to select five results. One also searches for a faster way to count them. Each refresh adds 32 commits and runs the query for every file in the current history.</p>
+<section>
+<div class="flex"><div class="price amber"><span>Simple compiler</span><output id="base"></output></div>
+<div class="price green"><span>Compiler with search</span><output id="tuned"></output></div></div>
+<svg viewBox="0 0 664 326" role="img" aria-label="Cumulative cost in seconds for two compilers across 64 updates">
+<g stroke-width="1"><line x1="56" x2="632" y1="286" y2="286"/><line x1="56" x2="632" y1="229" y2="229"/>
+<line x1="56" x2="632" y1="172" y2="172"/><line x1="56" x2="632" y1="115" y2="115"/><line x1="56" x2="632" y1="57" y2="57"/></g>
+<g text-anchor="end"><text x="45" y="291">0 s</text><text x="45" y="234">1 s</text><text x="45" y="177">2 s</text><text x="45" y="120">3 s</text><text x="45" y="62">4 s</text></g>
+<g text-anchor="middle"><text x="56" y="309">0</text><text x="200" y="309">16</text><text x="344" y="309">32</text><text x="488" y="309">48</text><text x="632" y="309">64</text></g>
+<line id="threshold" y1="34" y2="286" style="stroke:#659890;stroke-dasharray:5 5"/>
+<text id="cross" y="22" text-anchor="middle"></text>
+<polyline class="m2" points="56,264.54 65,261.24 74,258.09 83,254.91 92,251.72 101,248.53 110,245.24 119,241.98 128,238.83 137,235.59 146,232.41 155,229.15 164,225.97 173,222.74 182,219.56 191,216.35 200,213.12 209,209.80 218,206.61 227,203.43 236,200.21 245,196.94 254,193.65 263,190.35 272,187.06 281,183.66 290,180.31 299,177.05 308,173.79 317,170.40 326,167.07 335,163.80 344,160.42 353,157.14 362,153.87 371,150.53 380,147.23 389,143.91 398,140.62 407,137.33 416,133.90 425,130.53 434,127.20 443,123.82 452,120.53 461,117.15 470,113.88 479,110.50 488,107.22 497,103.92 506,100.44 515,96.90 524,93.30 533,89.75 542,86.28 551,82.72 560,79.11 569,75.56 578,72.01 587,67.77 596,63.55 605,59.31 614,55.12 623,50.92 632,46.78" />
+<polyline class="m3" points="56,230.92 65,228.44 74,226.01 83,223.57 92,221.02 101,218.52 110,216.02 119,213.51 128,211.01 137,208.53 146,206.08 155,203.62 164,201.13 173,198.67 182,196.15 191,193.64 200,191.18 209,188.63 218,186.15 227,183.68 236,181.15 245,178.65 254,176.10 263,173.56 272,171.03 281,168.41 290,165.83 299,163.28 308,160.75 317,158.16 326,155.58 335,153.04 344,150.47 353,147.93 362,145.31 371,142.77 380,140.18 389,137.61 398,135.06 407,132.47 416,129.81 425,127.25 434,124.65 443,122.09 452,119.55 461,116.90 470,114.28 479,111.55 488,108.96 497,106.37 506,103.56 515,100.88 524,98.17 533,95.49 542,92.76 551,89.98 560,87.18 569,84.43 578,81.56 587,78.26 596,74.98 605,71.74 614,68.42 623,65.13 632,61.90" />
+<line id="pointer" y1="35" y2="286" style="stroke:#142f33;stroke-dasharray:2 3"/>
+<circle id="dot2" class="m2" r="5" stroke-width="3" fill="white"/><circle id="dot3" class="m3" r="5" stroke-width="3" fill="white"/>
+</svg>
+<div class="flex"><label for="at"><b id="tick"></b></label><span id="queries"></span></div>
+<input type="range" value="64" min="0" max="64" id="at" aria-label="Number of completed refreshes">
+<div class="flex"><button id="start">Before any queries</button><button id="before">Just before payback</button><button id="after">First gain</button><button id="end">Full run</button></div>
+<div id="answer" aria-live="polite"></div>
+</section>
+<footer>Times include compilation, verification, any optimization search, index construction and queries. Both start with the same previously learned program. Each version rebuilds the indexes. No answers are cached. The two methods agreed on every result. This is one local run on overlapping versions of STRATO history.</footer>
+</main>
+<script>
+const rows=[[0, 0, 375.578125, 963.8771659731865], [1, 9779, 433.23941600322723, 1007.2511250078678], [2, 19564, 488.3799159824848, 1049.8431670069695], [3, 29363, 544.0463739931583, 1092.5528340041637], [4, 39162, 599.8762899935246, 1137.1500840187073], [5, 48962, 655.6631230413914, 1180.972834020853], [6, 58788, 713.2287060618401, 1224.7000840008259], [7, 68614, 770.42499807477, 1268.6503340303898], [8, 78456, 825.4909980595112, 1312.4078750312328], [9, 88299, 882.2331230342388, 1355.7255000174046], [10, 98144, 937.7466650307178, 1398.6517910063267], [11, 107989, 994.836373001337, 1441.7171660363674], [12, 117851, 1050.5023730099201, 1485.288166075945], [13, 127729, 1106.9704980254173, 1528.3488321006298], [14, 137614, 1162.7158310115337, 1572.4535401165485], [15, 147500, 1218.8314980268478, 1616.274248123169], [16, 157403, 1275.4420810341835, 1659.3124151229858], [17, 167308, 1333.4873730242252, 1703.916415154934], [18, 177214, 1389.3099139928818, 1747.3745821416378], [19, 187131, 1445.0400809943676, 1790.6627901494503], [20, 197049, 1501.2891639769077, 1834.9329151809216], [21, 206972, 1558.524621963501, 1878.6459151804447], [22, 216913, 1616.1014549732208, 1923.286456167698], [23, 226862, 1673.8039959669113, 1967.658706188202], [24, 236826, 1731.4090789854527, 2012.0013732016087], [25, 246793, 1790.8910789489746, 2057.8846651613712], [26, 256784, 1849.6519959568977, 2102.9558731615543], [27, 266787, 1906.7021209597588, 2147.5980811715126], [28, 276794, 1963.595703959465, 2191.796206176281], [29, 286806, 2023.0772039294243, 2237.112914144993], [30, 296877, 2081.3078289330006, 2282.2962061464787], [31, 306956, 2138.5231209099293, 2326.8199151158333], [32, 317035, 2197.592745900154, 2371.6900401115417], [33, 327116, 2255.0657458901405, 2416.298415094614], [34, 337202, 2312.2527039051056, 2462.047665089369], [35, 347299, 2370.6974129080772, 2506.53666511178], [36, 357411, 2428.482703924179, 2551.870374083519], [37, 367562, 2486.6549119353294, 2596.83554109931], [38, 377714, 2544.1434119343758, 2641.4662071168423], [39, 387870, 2601.8088699281216, 2686.7884991168976], [40, 398060, 2661.6944119036198, 2733.2554581165314], [41, 408253, 2720.7421198785305, 2778.1267080903053], [42, 418458, 2779.071161866188, 2823.653583109379], [43, 428671, 2838.0892458856106, 2868.4715831279755], [44, 438890, 2895.7389128804207, 2912.901458144188], [45, 449121, 2954.908828884363, 2959.2114991545677], [46, 459376, 3012.027828872204, 3005.107415139675], [47, 469638, 3071.312703847885, 3052.9335401654243], [48, 479911, 3128.714995831251, 3098.284832149744], [49, 490193, 3186.361370831728, 3143.5939571261406], [50, 500907, 3247.2202878296375, 3192.7347491383553], [51, 511644, 3309.2146208286285, 3239.59220713377], [52, 522381, 3372.2502878308296, 3287.0047901272774], [53, 533164, 3434.3707458376884, 3333.879582107067], [54, 543956, 3495.0332458019257, 3381.779416114092], [55, 554750, 3557.4020367860794, 3430.3014160990715], [56, 565597, 3620.565953761339, 3479.43058308959], [57, 576474, 3682.721453756094, 3527.529041081667], [58, 587356, 3744.8974127471447, 3577.7109991014004], [59, 599146, 3819.0547037422657, 3635.480791091919], [60, 610952, 3892.873161762953, 3692.808125078678], [61, 622800, 3967.162203758955, 3749.5699170827866], [62, 634706, 4040.3673697710037, 3807.731542110443], [63, 646651, 4113.885244756937, 3865.1810840964317], [64, 658633, 4186.435578733683, 3921.751125097275]],cut=46,g=id=>document.getElementById(id);
+function place(id,i){const x=56+9*i;for(const a of ['x1','x2'])g(id).setAttribute(a,x)}
+function update(n){
+ const [i,q,a,b]=rows[n];g('at').value=n;
+ g('base').textContent=a.toFixed(1)+' ms';g('tuned').textContent=b.toFixed(1)+' ms';
+ g('queries').textContent=q.toLocaleString('en-US')+' queries so far';
+ g('tick').textContent=i+' of 64 refreshes';
+ g('answer').textContent=(b>a?'Simple compilation leads by ':'Search has saved ')+Math.abs(a-b).toFixed(1)+' ms.';
+ place('pointer',i);
+ for(let j=2;j<=3;j++){g('dot'+j).setAttribute('cx',56+9*i);g('dot'+j).setAttribute('cy',286-rows[n][j]/17.5)}
+}
+place('threshold',cut);g('cross').setAttribute('x',56+9*cut);g('cross').textContent='Payback at '+cut;
+g('at').oninput=e=>update(Number(e.target.value));
+for(const [id,n] of [['start',0],['before',cut-1],['after',cut],['end',64]])g(id).onclick=()=>update(n);
+update(64);
+</script></html>

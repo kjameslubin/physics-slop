@@ -1,0 +1,6640 @@
+{
+ "additions": [
+  [
+   [
+    "f10",
+    "f12"
+   ],
+   [
+    "all",
+    "basename",
+    "project"
+   ]
+  ],
+  [
+   [
+    "f11",
+    "f13"
+   ],
+   [
+    "all",
+    "basename",
+    "project"
+   ]
+  ]
+ ],
+ "rows": [
+  {
+   "base": {
+    "active": 3,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1703554,
+     "requests": 401032,
+     "steps": 188806,
+     "uncached": 8816
+    },
+    "elapsed_ms": 677.9743340015411,
+    "first": true,
+    "fits": [
+     {
+      "at": 4074,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "count"
+      ]
+     },
+     {
+      "at": 8922,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "reverse",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "count"
+      ]
+     },
+     {
+      "at": 13466,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "reverse",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 17786,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 21941,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "map(up)",
+       "first",
+       "f7",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(up)",
+       "first",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "count"
+      ]
+     },
+     {
+      "at": 22106,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 23792,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "map(up)",
+       "first",
+       "f7",
+       "map(read)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(up)",
+       "first",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(read)",
+       "count"
+      ]
+     }
+    ],
+    "grading_ms": 48.607208997011185,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      1
+     ],
+     [
+      13460,
+      192,
+      2
+     ],
+     [
+      17780,
+      192,
+      3
+     ],
+     [
+      22100,
+      192,
+      5
+     ]
+    ],
+    "predictions": [
+     [
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+     ],
+     [
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      4,
+      9,
+      4
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      3,
+      11,
+      3
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     [
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31
+     ],
+     [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      3,
+      14,
+      3
+     ]
+    ],
+    "probe_cost": {
+     "inner": 13656,
+     "requests": 10217,
+     "steps": 2048,
+     "uncached": 1055
+    },
+    "probe_ms": 20.70041599869728,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     20,
+     20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20
+    ],
+    "success": true,
+    "valid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "winner": 0
+   },
+   "expanded": {
+    "active": 0,
+    "attempts": 24000,
+    "costs": {
+     "inner": 2117091,
+     "requests": 467936,
+     "steps": 197841,
+     "uncached": 10737
+    },
+    "elapsed_ms": 805.5170840024948,
+    "first": true,
+    "fits": [
+     {
+      "at": 505,
+      "code": [
+       "f14",
+       "f7",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "count"
+      ]
+     },
+     {
+      "at": 4565,
+      "code": [
+       "f14",
+       "f7",
+       "reverse",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "count"
+      ]
+     },
+     {
+      "at": 4781,
+      "code": [
+       "f14",
+       "cd",
+       "f7",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "cd",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "count"
+      ]
+     },
+     {
+      "at": 9333,
+      "code": [
+       "f14",
+       "f7",
+       "reverse",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 10107,
+      "code": [
+       "f14",
+       "cd",
+       "f7",
+       "reverse",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "cd",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "count"
+      ]
+     },
+     {
+      "at": 13845,
+      "code": [
+       "f14",
+       "f7",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 15447,
+      "code": [
+       "f14",
+       "cd",
+       "f7",
+       "reverse",
+       "map(base)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "cd",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(base)",
+       "count"
+      ]
+     },
+     {
+      "at": 18165,
+      "code": [
+       "f14",
+       "f7",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 19851,
+      "code": [
+       "f14",
+       "cd",
+       "f7",
+       "reverse",
+       "map(base)",
+       "map(lower)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "cd",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(base)",
+       "map(lower)",
+       "count"
+      ]
+     },
+     {
+      "at": 22709,
+      "code": [
+       "f14",
+       "f7",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ]
+     }
+    ],
+    "grading_ms": 14.546499997377396,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      135,
+      0
+     ],
+     [
+      4559,
+      192,
+      1
+     ],
+     [
+      9327,
+      192,
+      3
+     ],
+     [
+      13839,
+      192,
+      5
+     ],
+     [
+      18159,
+      192,
+      7
+     ],
+     [
+      22703,
+      192,
+      9
+     ]
+    ],
+    "predictions": [
+     [
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+     ],
+     [
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     [
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31
+     ],
+     [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ]
+    ],
+    "probe_cost": {
+     "inner": 16892,
+     "requests": 11754,
+     "steps": 2960,
+     "uncached": 831
+    },
+    "probe_ms": 15.443832993507385,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": true,
+    "valid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "winner": 0
+   },
+   "flip": false,
+   "task": "all"
+  },
+  {
+   "base": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1165142,
+     "requests": 351731,
+     "steps": 189820,
+     "uncached": 4004
+    },
+    "elapsed_ms": 466.4263749718666,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0019159913063049316,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22100,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.059417009353637695,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "expanded": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1161610,
+     "requests": 365240,
+     "steps": 203123,
+     "uncached": 3617
+    },
+    "elapsed_ms": 468.5703330039978,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0007499754428863525,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      135,
+      0
+     ],
+     [
+      4559,
+      192,
+      0
+     ],
+     [
+      9327,
+      192,
+      0
+     ],
+     [
+      13839,
+      192,
+      0
+     ],
+     [
+      18063,
+      192,
+      0
+     ],
+     [
+      22287,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.02324998378753662,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "flip": false,
+   "task": "direct"
+  },
+  {
+   "base": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1165142,
+     "requests": 351731,
+     "steps": 189820,
+     "uncached": 4004
+    },
+    "elapsed_ms": 474.5457089841366,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0021670162677764893,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22100,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.018749982118606567,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "expanded": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1161610,
+     "requests": 365240,
+     "steps": 203123,
+     "uncached": 3617
+    },
+    "elapsed_ms": 472.37204200029373,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006659924983978271,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      135,
+      0
+     ],
+     [
+      4559,
+      192,
+      0
+     ],
+     [
+      9327,
+      192,
+      0
+     ],
+     [
+      13839,
+      192,
+      0
+     ],
+     [
+      18063,
+      192,
+      0
+     ],
+     [
+      22287,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.017709016799926758,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "flip": false,
+   "task": "dirs"
+  },
+  {
+   "base": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1165142,
+     "requests": 351731,
+     "steps": 189820,
+     "uncached": 4004
+    },
+    "elapsed_ms": 467.503958016634,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0016669929027557373,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22100,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.018750011920928955,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "expanded": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1161610,
+     "requests": 365240,
+     "steps": 203123,
+     "uncached": 3617
+    },
+    "elapsed_ms": 463.78558298945427,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0007500052452087402,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      135,
+      0
+     ],
+     [
+      4559,
+      192,
+      0
+     ],
+     [
+      9327,
+      192,
+      0
+     ],
+     [
+      13839,
+      192,
+      0
+     ],
+     [
+      18063,
+      192,
+      0
+     ],
+     [
+      22287,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.017958015203475952,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "flip": false,
+   "task": "labels"
+  },
+  {
+   "base": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1165142,
+     "requests": 351731,
+     "steps": 189820,
+     "uncached": 4004
+    },
+    "elapsed_ms": 464.90304097533226,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0017079710960388184,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22100,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.021584004163742065,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "expanded": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1161610,
+     "requests": 365240,
+     "steps": 203123,
+     "uncached": 3617
+    },
+    "elapsed_ms": 456.02325001358986,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0007079839706420898,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      135,
+      0
+     ],
+     [
+      4559,
+      192,
+      0
+     ],
+     [
+      9327,
+      192,
+      0
+     ],
+     [
+      13839,
+      192,
+      0
+     ],
+     [
+      18063,
+      192,
+      0
+     ],
+     [
+      22287,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.01862502098083496,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "flip": false,
+   "task": "distinct"
+  },
+  {
+   "base": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1165142,
+     "requests": 351731,
+     "steps": 189820,
+     "uncached": 4004
+    },
+    "elapsed_ms": 466.64679101109505,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0015839934349060059,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22100,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.01675000786781311,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "expanded": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1161610,
+     "requests": 365240,
+     "steps": 203123,
+     "uncached": 3617
+    },
+    "elapsed_ms": 462.05924996733665,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0009579956531524658,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      135,
+      0
+     ],
+     [
+      4559,
+      192,
+      0
+     ],
+     [
+      9327,
+      192,
+      0
+     ],
+     [
+      13839,
+      192,
+      0
+     ],
+     [
+      18063,
+      192,
+      0
+     ],
+     [
+      22287,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.019583016633987427,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "flip": false,
+   "task": "casefold"
+  },
+  {
+   "base": {
+    "active": 0,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1162831,
+     "requests": 351898,
+     "steps": 189771,
+     "uncached": 4004
+    },
+    "elapsed_ms": 472.0625840127468,
+    "first": true,
+    "fits": [
+     {
+      "at": 3189,
+      "code": [
+       "f10",
+       "f12",
+       "base"
+      ],
+      "matches": 24,
+      "outputs": [
+       "assets",
+       "assets",
+       "assets",
+       "code",
+       "src dir",
+       "code",
+       "src dir",
+       "src dir",
+       "area",
+       "lib",
+       "assets",
+       "src dir",
+       "lib",
+       "lib",
+       "lib",
+       "src dir",
+       "area",
+       "area",
+       "code",
+       "lib",
+       "src dir",
+       "src dir",
+       "lib",
+       "lib"
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "base"
+      ]
+     }
+    ],
+    "grading_ms": 0.36970797181129456,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      1
+     ],
+     [
+      8932,
+      192,
+      1
+     ],
+     [
+      13476,
+      192,
+      1
+     ],
+     [
+      17796,
+      192,
+      1
+     ],
+     [
+      22116,
+      192,
+      1
+     ]
+    ],
+    "predictions": [
+     [
+      "src dir"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "lib"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "area"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "src dir"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ]
+    ],
+    "probe_cost": {
+     "inner": 315,
+     "requests": 162,
+     "steps": 176,
+     "uncached": 149
+    },
+    "probe_ms": 1.708708018064499,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": true,
+    "valid": [
+     0
+    ],
+    "winner": 0
+   },
+   "expanded": {
+    "active": 0,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1163880,
+     "requests": 366054,
+     "steps": 203025,
+     "uncached": 3617
+    },
+    "elapsed_ms": 470.6794579923153,
+    "first": true,
+    "fits": [
+     {
+      "at": 476,
+      "code": [
+       "f14",
+       "base"
+      ],
+      "matches": 24,
+      "outputs": [
+       "assets",
+       "assets",
+       "assets",
+       "code",
+       "src dir",
+       "code",
+       "src dir",
+       "src dir",
+       "area",
+       "lib",
+       "assets",
+       "src dir",
+       "lib",
+       "lib",
+       "lib",
+       "src dir",
+       "area",
+       "area",
+       "code",
+       "lib",
+       "src dir",
+       "src dir",
+       "lib",
+       "lib"
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "base"
+      ]
+     },
+     {
+      "at": 3388,
+      "code": [
+       "f14",
+       "cd",
+       "base"
+      ],
+      "matches": 24,
+      "outputs": [
+       "assets",
+       "assets",
+       "assets",
+       "code",
+       "src dir",
+       "code",
+       "src dir",
+       "src dir",
+       "area",
+       "lib",
+       "assets",
+       "src dir",
+       "lib",
+       "lib",
+       "lib",
+       "src dir",
+       "area",
+       "area",
+       "code",
+       "lib",
+       "src dir",
+       "src dir",
+       "lib",
+       "lib"
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "cd",
+       "base"
+      ]
+     }
+    ],
+    "grading_ms": 0.6699170172214508,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      134,
+      1
+     ],
+     [
+      4542,
+      192,
+      2
+     ],
+     [
+      9342,
+      192,
+      2
+     ],
+     [
+      13854,
+      192,
+      2
+     ],
+     [
+      18078,
+      192,
+      2
+     ],
+     [
+      22302,
+      192,
+      2
+     ]
+    ],
+    "predictions": [
+     [
+      "src dir",
+      "src dir"
+     ],
+     [
+      "assets",
+      "assets"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "lib",
+      "lib"
+     ],
+     [
+      "assets",
+      "assets"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "area",
+      "area"
+     ],
+     [
+      "assets",
+      "assets"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "src dir",
+      "src dir"
+     ],
+     [
+      "assets",
+      "assets"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "code",
+      "code"
+     ]
+    ],
+    "probe_cost": {
+     "inner": 630,
+     "requests": 340,
+     "steps": 400,
+     "uncached": 165
+    },
+    "probe_ms": 1.916583001613617,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": true,
+    "valid": [
+     0,
+     1
+    ],
+    "winner": 0
+   },
+   "flip": false,
+   "task": "basename"
+  },
+  {
+   "base": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1028330,
+     "requests": 295395,
+     "steps": 190026,
+     "uncached": 3510
+    },
+    "elapsed_ms": 405.7321669757366,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0016250014305114746,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      123,
+      0
+     ],
+     [
+      4101,
+      192,
+      0
+     ],
+     [
+      8933,
+      192,
+      0
+     ],
+     [
+      13413,
+      192,
+      0
+     ],
+     [
+      17669,
+      192,
+      0
+     ],
+     [
+      21925,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.0160830020904541,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "expanded": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1025812,
+     "requests": 315562,
+     "steps": 201976,
+     "uncached": 3284
+    },
+    "elapsed_ms": 410.97575002908707,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006250143051147461,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      131,
+      0
+     ],
+     [
+      4406,
+      192,
+      0
+     ],
+     [
+      9174,
+      192,
+      0
+     ],
+     [
+      13718,
+      192,
+      0
+     ],
+     [
+      18038,
+      192,
+      0
+     ],
+     [
+      22358,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.017624974250793457,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "flip": false,
+   "task": "lines"
+  },
+  {
+   "base": {
+    "active": 3,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1709317,
+     "requests": 400911,
+     "steps": 188833,
+     "uncached": 8816
+    },
+    "elapsed_ms": 645.9292920231819,
+    "first": true,
+    "fits": [
+     {
+      "at": 4074,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "count"
+      ]
+     },
+     {
+      "at": 8922,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "reverse",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "count"
+      ]
+     },
+     {
+      "at": 13466,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "reverse",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 17786,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 21942,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "map(up)",
+       "first",
+       "f7",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(up)",
+       "first",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "count"
+      ]
+     },
+     {
+      "at": 22074,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 23760,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "map(up)",
+       "first",
+       "f7",
+       "map(read)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(up)",
+       "first",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(read)",
+       "count"
+      ]
+     }
+    ],
+    "grading_ms": 47.7265419960022,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      1
+     ],
+     [
+      13460,
+      192,
+      2
+     ],
+     [
+      17780,
+      192,
+      3
+     ],
+     [
+      22068,
+      192,
+      5
+     ]
+    ],
+    "predictions": [
+     [
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+     ],
+     [
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      4,
+      9,
+      4
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      3,
+      11,
+      3
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     [
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31
+     ],
+     [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      3,
+      14,
+      3
+     ]
+    ],
+    "probe_cost": {
+     "inner": 13656,
+     "requests": 10217,
+     "steps": 2048,
+     "uncached": 1055
+    },
+    "probe_ms": 19.218791991472244,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     20,
+     20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20
+    ],
+    "success": true,
+    "valid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "winner": 0
+   },
+   "expanded": {
+    "active": 0,
+    "attempts": 24000,
+    "costs": {
+     "inner": 2118575,
+     "requests": 466432,
+     "steps": 197883,
+     "uncached": 10737
+    },
+    "elapsed_ms": 795.0392920076847,
+    "first": true,
+    "fits": [
+     {
+      "at": 505,
+      "code": [
+       "f15",
+       "f7",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "count"
+      ]
+     },
+     {
+      "at": 4565,
+      "code": [
+       "f15",
+       "f7",
+       "reverse",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "count"
+      ]
+     },
+     {
+      "at": 4781,
+      "code": [
+       "f15",
+       "cd",
+       "f7",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "cd",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "count"
+      ]
+     },
+     {
+      "at": 9333,
+      "code": [
+       "f15",
+       "f7",
+       "reverse",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 10107,
+      "code": [
+       "f15",
+       "cd",
+       "f7",
+       "reverse",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "cd",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "count"
+      ]
+     },
+     {
+      "at": 13845,
+      "code": [
+       "f15",
+       "f7",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 15447,
+      "code": [
+       "f15",
+       "cd",
+       "f7",
+       "reverse",
+       "map(base)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "cd",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(base)",
+       "count"
+      ]
+     },
+     {
+      "at": 18165,
+      "code": [
+       "f15",
+       "f7",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 19809,
+      "code": [
+       "f15",
+       "cd",
+       "f7",
+       "reverse",
+       "map(base)",
+       "map(lower)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "cd",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(base)",
+       "map(lower)",
+       "count"
+      ]
+     },
+     {
+      "at": 22677,
+      "code": [
+       "f15",
+       "f7",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       13,
+       13,
+       10,
+       11,
+       15,
+       18,
+       11,
+       23,
+       15,
+       15,
+       23,
+       25,
+       31,
+       18,
+       31,
+       30,
+       35,
+       39,
+       44,
+       45,
+       21,
+       45,
+       48
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ]
+     }
+    ],
+    "grading_ms": 14.028375029563904,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      135,
+      0
+     ],
+     [
+      4559,
+      192,
+      1
+     ],
+     [
+      9327,
+      192,
+      3
+     ],
+     [
+      13839,
+      192,
+      5
+     ],
+     [
+      18159,
+      192,
+      7
+     ],
+     [
+      22671,
+      192,
+      9
+     ]
+    ],
+    "predictions": [
+     [
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+     ],
+     [
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     [
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31
+     ],
+     [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ]
+    ],
+    "probe_cost": {
+     "inner": 16892,
+     "requests": 11754,
+     "steps": 2960,
+     "uncached": 831
+    },
+    "probe_ms": 14.30491703748703,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": true,
+    "valid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "winner": 0
+   },
+   "flip": true,
+   "task": "all"
+  },
+  {
+   "base": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1172973,
+     "requests": 351586,
+     "steps": 189847,
+     "uncached": 4004
+    },
+    "elapsed_ms": 472.95366701483727,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0016659796237945557,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22068,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.06800001859664917,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "expanded": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1156076,
+     "requests": 363206,
+     "steps": 203102,
+     "uncached": 3617
+    },
+    "elapsed_ms": 454.8262500166893,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006660223007202148,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      135,
+      0
+     ],
+     [
+      4559,
+      192,
+      0
+     ],
+     [
+      9327,
+      192,
+      0
+     ],
+     [
+      13839,
+      192,
+      0
+     ],
+     [
+      18063,
+      192,
+      0
+     ],
+     [
+      22255,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.017209023237228394,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "flip": true,
+   "task": "direct"
+  },
+  {
+   "base": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1172973,
+     "requests": 351586,
+     "steps": 189847,
+     "uncached": 4004
+    },
+    "elapsed_ms": 470.33483400940895,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0018329918384552002,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22068,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.021833986043930054,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "expanded": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1156076,
+     "requests": 363206,
+     "steps": 203102,
+     "uncached": 3617
+    },
+    "elapsed_ms": 474.33579099178314,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006249547004699707,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      135,
+      0
+     ],
+     [
+      4559,
+      192,
+      0
+     ],
+     [
+      9327,
+      192,
+      0
+     ],
+     [
+      13839,
+      192,
+      0
+     ],
+     [
+      18063,
+      192,
+      0
+     ],
+     [
+      22255,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.017375022172927856,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "flip": true,
+   "task": "dirs"
+  },
+  {
+   "base": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1172973,
+     "requests": 351586,
+     "steps": 189847,
+     "uncached": 4004
+    },
+    "elapsed_ms": 458.9876670241356,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0017919838428497314,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22068,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.01820799708366394,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "expanded": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1156076,
+     "requests": 363206,
+     "steps": 203102,
+     "uncached": 3617
+    },
+    "elapsed_ms": 457.731458991766,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006250143051147461,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      135,
+      0
+     ],
+     [
+      4559,
+      192,
+      0
+     ],
+     [
+      9327,
+      192,
+      0
+     ],
+     [
+      13839,
+      192,
+      0
+     ],
+     [
+      18063,
+      192,
+      0
+     ],
+     [
+      22255,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.016874998807907104,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "flip": true,
+   "task": "labels"
+  },
+  {
+   "base": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1172973,
+     "requests": 351586,
+     "steps": 189847,
+     "uncached": 4004
+    },
+    "elapsed_ms": 470.2037500143051,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0020000338554382324,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22068,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.01887500286102295,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "expanded": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1156076,
+     "requests": 363206,
+     "steps": 203102,
+     "uncached": 3617
+    },
+    "elapsed_ms": 451.54199999570847,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006660223007202148,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      135,
+      0
+     ],
+     [
+      4559,
+      192,
+      0
+     ],
+     [
+      9327,
+      192,
+      0
+     ],
+     [
+      13839,
+      192,
+      0
+     ],
+     [
+      18063,
+      192,
+      0
+     ],
+     [
+      22255,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.019166022539138794,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "flip": true,
+   "task": "distinct"
+  },
+  {
+   "base": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1172973,
+     "requests": 351586,
+     "steps": 189847,
+     "uncached": 4004
+    },
+    "elapsed_ms": 471.3401669859886,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0019170045852661133,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22068,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.016874998807907104,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "expanded": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1156076,
+     "requests": 363206,
+     "steps": 203102,
+     "uncached": 3617
+    },
+    "elapsed_ms": 462.1101250052452,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006250143051147461,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      135,
+      0
+     ],
+     [
+      4559,
+      192,
+      0
+     ],
+     [
+      9327,
+      192,
+      0
+     ],
+     [
+      13839,
+      192,
+      0
+     ],
+     [
+      18063,
+      192,
+      0
+     ],
+     [
+      22255,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.01804196834564209,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "flip": true,
+   "task": "casefold"
+  },
+  {
+   "base": {
+    "active": 0,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1169650,
+     "requests": 351673,
+     "steps": 189798,
+     "uncached": 4004
+    },
+    "elapsed_ms": 449.59670799970627,
+    "first": true,
+    "fits": [
+     {
+      "at": 3189,
+      "code": [
+       "f11",
+       "f13",
+       "base"
+      ],
+      "matches": 24,
+      "outputs": [
+       "assets",
+       "assets",
+       "assets",
+       "code",
+       "src dir",
+       "code",
+       "src dir",
+       "src dir",
+       "area",
+       "lib",
+       "assets",
+       "src dir",
+       "lib",
+       "lib",
+       "lib",
+       "src dir",
+       "area",
+       "area",
+       "code",
+       "lib",
+       "src dir",
+       "src dir",
+       "lib",
+       "lib"
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "base"
+      ]
+     }
+    ],
+    "grading_ms": 0.37358400225639343,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      1
+     ],
+     [
+      8932,
+      192,
+      1
+     ],
+     [
+      13476,
+      192,
+      1
+     ],
+     [
+      17796,
+      192,
+      1
+     ],
+     [
+      22084,
+      192,
+      1
+     ]
+    ],
+    "predictions": [
+     [
+      "src dir"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "lib"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "area"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "src dir"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ]
+    ],
+    "probe_cost": {
+     "inner": 315,
+     "requests": 162,
+     "steps": 176,
+     "uncached": 149
+    },
+    "probe_ms": 1.6315419971942902,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": true,
+    "valid": [
+     0
+    ],
+    "winner": 0
+   },
+   "expanded": {
+    "active": 0,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1158437,
+     "requests": 364249,
+     "steps": 203053,
+     "uncached": 3617
+    },
+    "elapsed_ms": 445.25216698646545,
+    "first": true,
+    "fits": [
+     {
+      "at": 476,
+      "code": [
+       "f15",
+       "base"
+      ],
+      "matches": 24,
+      "outputs": [
+       "assets",
+       "assets",
+       "assets",
+       "code",
+       "src dir",
+       "code",
+       "src dir",
+       "src dir",
+       "area",
+       "lib",
+       "assets",
+       "src dir",
+       "lib",
+       "lib",
+       "lib",
+       "src dir",
+       "area",
+       "area",
+       "code",
+       "lib",
+       "src dir",
+       "src dir",
+       "lib",
+       "lib"
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "base"
+      ]
+     },
+     {
+      "at": 3388,
+      "code": [
+       "f15",
+       "cd",
+       "base"
+      ],
+      "matches": 24,
+      "outputs": [
+       "assets",
+       "assets",
+       "assets",
+       "code",
+       "src dir",
+       "code",
+       "src dir",
+       "src dir",
+       "area",
+       "lib",
+       "assets",
+       "src dir",
+       "lib",
+       "lib",
+       "lib",
+       "src dir",
+       "area",
+       "area",
+       "code",
+       "lib",
+       "src dir",
+       "src dir",
+       "lib",
+       "lib"
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "cd",
+       "base"
+      ]
+     }
+    ],
+    "grading_ms": 0.6745420098304749,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      134,
+      1
+     ],
+     [
+      4542,
+      192,
+      2
+     ],
+     [
+      9342,
+      192,
+      2
+     ],
+     [
+      13854,
+      192,
+      2
+     ],
+     [
+      18078,
+      192,
+      2
+     ],
+     [
+      22270,
+      192,
+      2
+     ]
+    ],
+    "predictions": [
+     [
+      "src dir",
+      "src dir"
+     ],
+     [
+      "assets",
+      "assets"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "lib",
+      "lib"
+     ],
+     [
+      "assets",
+      "assets"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "area",
+      "area"
+     ],
+     [
+      "assets",
+      "assets"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "src dir",
+      "src dir"
+     ],
+     [
+      "assets",
+      "assets"
+     ],
+     [
+      "code",
+      "code"
+     ],
+     [
+      "code",
+      "code"
+     ]
+    ],
+    "probe_cost": {
+     "inner": 630,
+     "requests": 340,
+     "steps": 400,
+     "uncached": 165
+    },
+    "probe_ms": 1.8445830047130585,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": true,
+    "valid": [
+     0,
+     1
+    ],
+    "winner": 0
+   },
+   "flip": true,
+   "task": "basename"
+  },
+  {
+   "base": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1012471,
+     "requests": 292845,
+     "steps": 190135,
+     "uncached": 3510
+    },
+    "elapsed_ms": 412.8167089819908,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0018750131130218506,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      123,
+      0
+     ],
+     [
+      4101,
+      192,
+      0
+     ],
+     [
+      8933,
+      192,
+      0
+     ],
+     [
+      13413,
+      192,
+      0
+     ],
+     [
+      17669,
+      192,
+      0
+     ],
+     [
+      21893,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.0207500159740448,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "expanded": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1016512,
+     "requests": 312510,
+     "steps": 201966,
+     "uncached": 3284
+    },
+    "elapsed_ms": 429.85991698503494,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006670057773590088,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      29,
+      17,
+      0
+     ],
+     [
+      499,
+      131,
+      0
+     ],
+     [
+      4406,
+      192,
+      0
+     ],
+     [
+      9174,
+      192,
+      0
+     ],
+     [
+      13718,
+      192,
+      0
+     ],
+     [
+      18038,
+      192,
+      0
+     ],
+     [
+      22326,
+      192,
+      0
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.018290996551513672,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "valid": [],
+    "winner": null
+   },
+   "flip": true,
+   "task": "lines"
+  }
+ ]
+}

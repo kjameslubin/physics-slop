@@ -1,0 +1,12483 @@
+{
+ "counts": {
+  "original": 58,
+  "random": 60,
+  "active": 64
+ },
+ "rows": [
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 87,
+   "vm": {
+    "steps": 6740,
+    "inner": 28829,
+    "requests": 17417,
+    "uncached": 828
+   },
+   "ms": 35.43745799106546,
+   "candidates": [
+    [
+     "f14",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f14",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "f10",
+     "f14",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "up",
+     "f14",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "join0",
+     "f14",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "join1",
+     "f14",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "cd",
+     "f14",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "cd",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "unique",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "sort",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(up dir)",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(file)",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(dir not)",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base contains1)",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base ends1)",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "first",
+     "base",
+     "trim"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": false,
+   "name": "first_name",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 2,
+   "split": [
+    0,
+    0,
+    20,
+    0,
+    20,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   "proposals": 64,
+   "vm": {
+    "steps": 1983,
+    "inner": 19840,
+    "requests": 12656,
+    "uncached": 913
+   },
+   "ms": 31.915250001475215,
+   "candidates": [
+    [
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "f7",
+     "first",
+     "base"
+    ],
+    [
+     "cd",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "unique",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "sort",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "filter(up dir)",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "filter(file)",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "filter(dir not)",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "filter(base contains1)",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "filter(base ends1)",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "first",
+     "base",
+     "trim"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/CbQ.other",
+     "project/cwd/JC.md",
+     "project/cwd/Wod.other",
+     "project/cwd/i.other",
+     "project/cwd/tgS.md",
+     "project/cwd/ypwz.md",
+     "project/dest/Hs.md",
+     "project/dest/LVeO.md",
+     "project/dest/SR.md",
+     "project/dest/WMkL",
+     "project/dest/YOro/i.md",
+     "project/dest/m/imD.other",
+     "project/start.cfg"
+    ],
+    "args": [
+     "start.cfg",
+     ".md"
+    ],
+    "answer": [
+     "S",
+     "JC.md"
+    ],
+    "first": [
+     "S",
+     "JC.md"
+    ]
+   },
+   "seed": 31247531,
+   "flip": false,
+   "name": "first_name",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 259,
+   "vm": {
+    "steps": 23643,
+    "inner": 109750,
+    "requests": 58218,
+    "uncached": 831
+   },
+   "ms": 62.52412497997284,
+   "candidates": [
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f10",
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "up",
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "join0",
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "join1",
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "cd",
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "cd",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "unique",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "reverse",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "sort",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(up dir)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(file)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(dir not)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base contains1)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base ends1)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "reverse",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "sort",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "map(trim)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(trim contains1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(trim ends1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(lower contains1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(lower ends1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(contains0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(ends0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(prefix0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(contains1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(ends1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(prefix1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "reverse",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "map(trim)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(trim contains1)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(trim ends1)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(lower contains1)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(lower ends1)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(contains0 not)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(ends0 not)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(prefix0 not)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(contains1)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(ends1)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(prefix1 not)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "unique"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "map(trim)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim contains1)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim ends1)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower contains1)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower ends1)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains0 not)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends0 not)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains1)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends1)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": false,
+   "name": "sorted_distinct",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 236,
+   "vm": {
+    "steps": 9447,
+    "inner": 89932,
+    "requests": 47684,
+    "uncached": 632
+   },
+   "ms": 49.43033299059607,
+   "candidates": [
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "cd",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "unique",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "reverse",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "sort",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "filter(up dir)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "filter(file)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "filter(dir not)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "filter(base contains1)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "filter(base ends1)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "reverse",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "sort",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "map(trim)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(trim contains1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(trim ends1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(lower contains1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(lower ends1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(contains0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(ends0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(prefix0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(contains1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(ends1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(prefix1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "reverse",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "map(trim)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(trim contains1)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(trim ends1)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(lower contains1)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(lower ends1)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(contains0 not)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(ends0 not)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(prefix0 not)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(contains1)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(ends1)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(prefix1 not)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "unique"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "map(trim)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim contains1)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim ends1)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower contains1)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower ends1)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains0 not)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends0 not)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains1)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends1)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": false,
+   "name": "sorted_distinct",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 127,
+   "vm": {
+    "steps": 7675,
+    "inner": 18153,
+    "requests": 9215,
+    "uncached": 463
+   },
+   "ms": 28.689415979897603,
+   "candidates": [
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "f14",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f10",
+     "f14",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "up",
+     "f14",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "join0",
+     "f14",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "join1",
+     "f14",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "cd",
+     "f14",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "cd",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(dir)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "unique",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "reverse",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "sort",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(up dir)",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(dir)",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "unique",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "reverse",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "sort",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "filter(dir)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": false,
+   "name": "directories",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 129,
+   "vm": {
+    "steps": 3050,
+    "inner": 17148,
+    "requests": 4227,
+    "uncached": 403
+   },
+   "ms": 27.09908300312236,
+   "candidates": [
+    [
+     "f2",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "cd",
+     "f2",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "unique",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "reverse",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "sort",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "map(trim)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "map(lower)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "map(upper)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(contains0 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(ends0 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(prefix0 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(prefix1 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "unique",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "reverse",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "sort",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "map(trim)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "map(lower)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "map(upper)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(contains0 not)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(ends0 not)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(prefix0 not)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(prefix1 not)",
+     "count"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": false,
+   "name": "directories",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 70,
+   "vm": {
+    "steps": 6032,
+    "inner": 21866,
+    "requests": 16847,
+    "uncached": 836
+   },
+   "ms": 35.020125011214986,
+   "candidates": [
+    [
+     "f14",
+     "f7",
+     "count"
+    ],
+    [
+     "f14",
+     "f14",
+     "f7",
+     "count"
+    ],
+    [
+     "f10",
+     "f14",
+     "f7",
+     "count"
+    ],
+    [
+     "up",
+     "f14",
+     "f7",
+     "count"
+    ],
+    [
+     "join0",
+     "f14",
+     "f7",
+     "count"
+    ],
+    [
+     "join1",
+     "f14",
+     "f7",
+     "count"
+    ],
+    [
+     "cd",
+     "f14",
+     "f7",
+     "count"
+    ],
+    [
+     "f14",
+     "cd",
+     "f7",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "unique",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "reverse",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "sort",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": false,
+   "name": "total_files",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 47,
+   "vm": {
+    "steps": 1347,
+    "inner": 11810,
+    "requests": 9894,
+    "uncached": 634
+   },
+   "ms": 27.611791010713205,
+   "candidates": [
+    [
+     "f7",
+     "count"
+    ],
+    [
+     "cd",
+     "f7",
+     "count"
+    ],
+    [
+     "f7",
+     "unique",
+     "count"
+    ],
+    [
+     "f7",
+     "reverse",
+     "count"
+    ],
+    [
+     "f7",
+     "sort",
+     "count"
+    ],
+    [
+     "f7",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f7",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f7",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f7",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f7",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f7",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": false,
+   "name": "total_files",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 1,
+   "split": [
+    0,
+    38,
+    38,
+    0,
+    38,
+    0,
+    0,
+    38,
+    38,
+    0,
+    38,
+    38
+   ],
+   "proposals": 92,
+   "vm": {
+    "steps": 8576,
+    "inner": 35069,
+    "requests": 21274,
+    "uncached": 888
+   },
+   "ms": 39.819917001295835,
+   "candidates": [
+    [
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f10",
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "up",
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "join0",
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "join1",
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "cd",
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f7",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "cd",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "unique",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "sort",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(up dir)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(file)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(dir not)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base contains1)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base ends1)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "trim",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "upper",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower",
+     "trim"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/Pqtf.md",
+     "project/cwd/Y",
+     "project/cwd/ZT/pg.md",
+     "project/dest/Lah.md",
+     "project/dest/up",
+     "project/start.cfg"
+    ],
+    "args": [
+     "start.cfg",
+     ".md"
+    ],
+    "answer": [
+     "S",
+     "lah.md"
+    ],
+    "first": [
+     "S",
+     "lah.md"
+    ]
+   },
+   "seed": 31247531,
+   "flip": false,
+   "name": "lower_last",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 6,
+   "split": [
+    52,
+    0,
+    0,
+    0,
+    28,
+    28,
+    54,
+    28,
+    52,
+    0,
+    52,
+    0
+   ],
+   "proposals": 69,
+   "vm": {
+    "steps": 2675,
+    "inner": 21603,
+    "requests": 13727,
+    "uncached": 629
+   },
+   "ms": 29.425624990835786,
+   "candidates": [
+    [
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f7",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "closure(entries)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "cd",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "unique",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "sort",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "filter(up dir)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "filter(file)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "filter(dir not)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "filter(base contains1)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "filter(base ends1)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "last",
+     "base",
+     "trim",
+     "lower"
+    ],
+    [
+     "f8",
+     "last",
+     "base",
+     "lower",
+     "lower"
+    ],
+    [
+     "f8",
+     "last",
+     "base",
+     "upper",
+     "lower"
+    ],
+    [
+     "f8",
+     "last",
+     "base",
+     "lower",
+     "trim"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/E.md",
+     "project/cwd/Nv/xi",
+     "project/cwd/WodF/BoX.md",
+     "project/cwd/h/lt.other",
+     "project/cwd/nzg",
+     "project/dest/EcA/pkGw.md",
+     "project/dest/kGQ.md",
+     "project/dest/ojS.md",
+     "project/start.cfg"
+    ],
+    "args": [
+     "start.cfg",
+     ".md"
+    ],
+    "answer": [
+     "S",
+     "box.md"
+    ],
+    "first": [
+     "S",
+     "box.md"
+    ]
+   },
+   "seed": 31247531,
+   "flip": false,
+   "name": "lower_last",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 182,
+   "vm": {
+    "steps": 10780,
+    "inner": 52783,
+    "requests": 30720,
+    "uncached": 854
+   },
+   "ms": 45.58183398330584,
+   "candidates": [
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f10",
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "up",
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "join0",
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "join1",
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "cd",
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "cd",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "unique",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "sort",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "filter(up dir)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "filter(file)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "filter(dir not)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(trim)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(upper)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "filter(contains0 not)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "filter(ends0 not)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "filter(prefix0 not)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "filter(prefix1 not)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(trim)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(contains0 not)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(ends0 not)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": false,
+   "name": "fold_names",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 159,
+   "vm": {
+    "steps": 3267,
+    "inner": 40392,
+    "requests": 23980,
+    "uncached": 650
+   },
+   "ms": 34.4641660049092,
+   "candidates": [
+    [
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "cd",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "unique",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "sort",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "filter(up dir)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "filter(file)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "filter(dir not)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(trim)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(upper)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(contains0 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(ends0 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(prefix0 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(prefix1 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(trim)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(contains0 not)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(ends0 not)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": false,
+   "name": "fold_names",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 1,
+   "split": [
+    0,
+    30,
+    30,
+    0,
+    30,
+    0,
+    0,
+    30,
+    30,
+    0,
+    30,
+    30
+   ],
+   "proposals": 83,
+   "vm": {
+    "steps": 6407,
+    "inner": 28389,
+    "requests": 17667,
+    "uncached": 888
+   },
+   "ms": 35.97245897981338,
+   "candidates": [
+    [
+     "f14",
+     "f8",
+     "last"
+    ],
+    [
+     "f14",
+     "f14",
+     "f8",
+     "last"
+    ],
+    [
+     "f10",
+     "f14",
+     "f8",
+     "last"
+    ],
+    [
+     "up",
+     "f14",
+     "f8",
+     "last"
+    ],
+    [
+     "join0",
+     "f14",
+     "f8",
+     "last"
+    ],
+    [
+     "join1",
+     "f14",
+     "f8",
+     "last"
+    ],
+    [
+     "cd",
+     "f14",
+     "f8",
+     "last"
+    ],
+    [
+     "f14",
+     "f7",
+     "last"
+    ],
+    [
+     "f14",
+     "cd",
+     "f8",
+     "last"
+    ],
+    [
+     "f14",
+     "f8",
+     "unique",
+     "last"
+    ],
+    [
+     "f14",
+     "f8",
+     "sort",
+     "last"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(up dir)",
+     "last"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(file)",
+     "last"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(dir not)",
+     "last"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base contains1)",
+     "last"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base ends1)",
+     "last"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/Pqtf.md",
+     "project/cwd/Y",
+     "project/cwd/ZT/pg.md",
+     "project/dest/Lah.md",
+     "project/dest/up",
+     "project/start.cfg"
+    ],
+    "args": [
+     "start.cfg",
+     ".md"
+    ],
+    "answer": [
+     "P",
+     [
+      "project",
+      "dest",
+      "up"
+     ]
+    ],
+    "first": [
+     "P",
+     [
+      "project",
+      "dest",
+      "Lah.md"
+     ]
+    ]
+   },
+   "seed": 31247531,
+   "flip": false,
+   "name": "last_file",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 7,
+    "random": 0
+   },
+   "matches": {
+    "original": 68,
+    "active": 72,
+    "random": 68
+   }
+  },
+  {
+   "choice": 6,
+   "split": [
+    36,
+    0,
+    0,
+    0,
+    20,
+    20,
+    38,
+    20,
+    36,
+    0,
+    36,
+    0
+   ],
+   "proposals": 60,
+   "vm": {
+    "steps": 1563,
+    "inner": 16223,
+    "requests": 10647,
+    "uncached": 629
+   },
+   "ms": 26.035624992800876,
+   "candidates": [
+    [
+     "f8",
+     "last"
+    ],
+    [
+     "f7",
+     "last"
+    ],
+    [
+     "closure(entries)",
+     "last"
+    ],
+    [
+     "cd",
+     "f8",
+     "last"
+    ],
+    [
+     "f8",
+     "unique",
+     "last"
+    ],
+    [
+     "f8",
+     "sort",
+     "last"
+    ],
+    [
+     "f8",
+     "filter(up dir)",
+     "last"
+    ],
+    [
+     "f8",
+     "filter(file)",
+     "last"
+    ],
+    [
+     "f8",
+     "filter(dir not)",
+     "last"
+    ],
+    [
+     "f8",
+     "filter(base contains1)",
+     "last"
+    ],
+    [
+     "f8",
+     "filter(base ends1)",
+     "last"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/E.md",
+     "project/cwd/Nv/xi",
+     "project/cwd/WodF/BoX.md",
+     "project/cwd/h/lt.other",
+     "project/cwd/nzg",
+     "project/dest/EcA/pkGw.md",
+     "project/dest/kGQ.md",
+     "project/dest/ojS.md",
+     "project/start.cfg"
+    ],
+    "args": [
+     "start.cfg",
+     ".md"
+    ],
+    "answer": [
+     "P",
+     [
+      "project",
+      "cwd",
+      "nzg"
+     ]
+    ],
+    "first": [
+     "P",
+     [
+      "project",
+      "cwd",
+      "WodF",
+      "BoX.md"
+     ]
+    ]
+   },
+   "seed": 31247531,
+   "flip": false,
+   "name": "last_file",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 1,
+    "random": 1
+   },
+   "matches": {
+    "original": 68,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 72,
+   "vm": {
+    "steps": 6996,
+    "inner": 30361,
+    "requests": 18257,
+    "uncached": 824
+   },
+   "ms": 34.97337500448339,
+   "candidates": [
+    [
+     "f14",
+     "f8",
+     "count"
+    ],
+    [
+     "f14",
+     "f14",
+     "f8",
+     "count"
+    ],
+    [
+     "f10",
+     "f14",
+     "f8",
+     "count"
+    ],
+    [
+     "up",
+     "f14",
+     "f8",
+     "count"
+    ],
+    [
+     "join0",
+     "f14",
+     "f8",
+     "count"
+    ],
+    [
+     "join1",
+     "f14",
+     "f8",
+     "count"
+    ],
+    [
+     "cd",
+     "f14",
+     "f8",
+     "count"
+    ],
+    [
+     "f14",
+     "cd",
+     "f8",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "unique",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "reverse",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "sort",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base contains1)",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base ends1)",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": false,
+   "name": "count_suffix",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 49,
+   "vm": {
+    "steps": 1819,
+    "inner": 17857,
+    "requests": 11042,
+    "uncached": 625
+   },
+   "ms": 27.318459004163742,
+   "candidates": [
+    [
+     "f8",
+     "count"
+    ],
+    [
+     "cd",
+     "f8",
+     "count"
+    ],
+    [
+     "f8",
+     "unique",
+     "count"
+    ],
+    [
+     "f8",
+     "reverse",
+     "count"
+    ],
+    [
+     "f8",
+     "sort",
+     "count"
+    ],
+    [
+     "f8",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f8",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f8",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f8",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f8",
+     "filter(base contains1)",
+     "count"
+    ],
+    [
+     "f8",
+     "filter(base ends1)",
+     "count"
+    ],
+    [
+     "f8",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f8",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": false,
+   "name": "count_suffix",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 87,
+   "vm": {
+    "steps": 6740,
+    "inner": 28829,
+    "requests": 17417,
+    "uncached": 828
+   },
+   "ms": 35.71637498680502,
+   "candidates": [
+    [
+     "f15",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f15",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "f11",
+     "f15",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "up",
+     "f15",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "join0",
+     "f15",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "join1",
+     "f15",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "cd",
+     "f15",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "cd",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "unique",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "sort",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(up dir)",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(file)",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(dir not)",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base contains0)",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base ends0)",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "first",
+     "base",
+     "trim"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": true,
+   "name": "first_name",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 2,
+   "split": [
+    0,
+    0,
+    20,
+    0,
+    20,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   "proposals": 64,
+   "vm": {
+    "steps": 1983,
+    "inner": 19840,
+    "requests": 12656,
+    "uncached": 913
+   },
+   "ms": 32.20204100944102,
+   "candidates": [
+    [
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "f7",
+     "first",
+     "base"
+    ],
+    [
+     "cd",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "unique",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "sort",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "filter(up dir)",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "filter(file)",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "filter(dir not)",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "filter(base contains0)",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "filter(base ends0)",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "first",
+     "base",
+     "trim"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/CbQ.other",
+     "project/cwd/JC.md",
+     "project/cwd/Wod.other",
+     "project/cwd/i.other",
+     "project/cwd/tgS.md",
+     "project/cwd/ypwz.md",
+     "project/dest/Hs.md",
+     "project/dest/LVeO.md",
+     "project/dest/SR.md",
+     "project/dest/WMkL",
+     "project/dest/YOro/i.md",
+     "project/dest/m/imD.other",
+     "project/start.cfg"
+    ],
+    "args": [
+     ".md",
+     "start.cfg"
+    ],
+    "answer": [
+     "S",
+     "JC.md"
+    ],
+    "first": [
+     "S",
+     "JC.md"
+    ]
+   },
+   "seed": 31247531,
+   "flip": true,
+   "name": "first_name",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 259,
+   "vm": {
+    "steps": 23643,
+    "inner": 109750,
+    "requests": 58218,
+    "uncached": 831
+   },
+   "ms": 62.416458007646725,
+   "candidates": [
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f11",
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "up",
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "join0",
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "join1",
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "cd",
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "cd",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "unique",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "reverse",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "sort",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(up dir)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(file)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(dir not)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base contains0)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base ends0)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "reverse",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "sort",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "map(trim)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(trim contains0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(trim ends0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(lower contains0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(lower ends0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(contains0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(ends0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(prefix0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(contains1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(ends1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(prefix1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "reverse",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "map(trim)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(trim contains0)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(trim ends0)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(lower contains0)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(lower ends0)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(contains0)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(ends0)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(prefix0 not)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(contains1 not)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(ends1 not)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(prefix1 not)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "unique"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "map(trim)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim contains0)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim ends0)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower contains0)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower ends0)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains0)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends0)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains1 not)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends1 not)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": true,
+   "name": "sorted_distinct",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 236,
+   "vm": {
+    "steps": 9447,
+    "inner": 89932,
+    "requests": 47684,
+    "uncached": 632
+   },
+   "ms": 49.05537501326762,
+   "candidates": [
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "cd",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "unique",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "reverse",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "sort",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "filter(up dir)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "filter(file)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "filter(dir not)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "filter(base contains0)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "filter(base ends0)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "reverse",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "sort",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "map(trim)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(trim contains0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(trim ends0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(lower contains0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(lower ends0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(contains0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(ends0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(prefix0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(contains1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(ends1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(prefix1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "reverse",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "map(trim)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(trim contains0)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(trim ends0)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(lower contains0)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(lower ends0)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(contains0)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(ends0)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(prefix0 not)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(contains1 not)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(ends1 not)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(prefix1 not)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "unique"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "map(trim)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim contains0)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim ends0)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower contains0)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower ends0)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains0)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends0)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains1 not)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends1 not)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": true,
+   "name": "sorted_distinct",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 127,
+   "vm": {
+    "steps": 7675,
+    "inner": 18153,
+    "requests": 9215,
+    "uncached": 463
+   },
+   "ms": 28.382457996485755,
+   "candidates": [
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "f15",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f11",
+     "f15",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "up",
+     "f15",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "join0",
+     "f15",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "join1",
+     "f15",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "cd",
+     "f15",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "cd",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(dir)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "unique",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "reverse",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "sort",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(up dir)",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(dir)",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "unique",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "reverse",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "sort",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "filter(dir)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": true,
+   "name": "directories",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 129,
+   "vm": {
+    "steps": 3050,
+    "inner": 17148,
+    "requests": 4227,
+    "uncached": 403
+   },
+   "ms": 27.2978340217378,
+   "candidates": [
+    [
+     "f2",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "cd",
+     "f2",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "unique",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "reverse",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "sort",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "map(trim)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "map(lower)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "map(upper)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(prefix0 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(contains1 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(ends1 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(prefix1 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "unique",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "reverse",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "sort",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "map(trim)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "map(lower)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "map(upper)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(prefix0 not)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(contains1 not)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(ends1 not)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(prefix1 not)",
+     "count"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": true,
+   "name": "directories",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 70,
+   "vm": {
+    "steps": 6032,
+    "inner": 21866,
+    "requests": 16847,
+    "uncached": 836
+   },
+   "ms": 34.84450001269579,
+   "candidates": [
+    [
+     "f15",
+     "f7",
+     "count"
+    ],
+    [
+     "f15",
+     "f15",
+     "f7",
+     "count"
+    ],
+    [
+     "f11",
+     "f15",
+     "f7",
+     "count"
+    ],
+    [
+     "up",
+     "f15",
+     "f7",
+     "count"
+    ],
+    [
+     "join0",
+     "f15",
+     "f7",
+     "count"
+    ],
+    [
+     "join1",
+     "f15",
+     "f7",
+     "count"
+    ],
+    [
+     "cd",
+     "f15",
+     "f7",
+     "count"
+    ],
+    [
+     "f15",
+     "cd",
+     "f7",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "unique",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "reverse",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "sort",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": true,
+   "name": "total_files",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 47,
+   "vm": {
+    "steps": 1347,
+    "inner": 11810,
+    "requests": 9894,
+    "uncached": 634
+   },
+   "ms": 27.375042001949623,
+   "candidates": [
+    [
+     "f7",
+     "count"
+    ],
+    [
+     "cd",
+     "f7",
+     "count"
+    ],
+    [
+     "f7",
+     "unique",
+     "count"
+    ],
+    [
+     "f7",
+     "reverse",
+     "count"
+    ],
+    [
+     "f7",
+     "sort",
+     "count"
+    ],
+    [
+     "f7",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f7",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f7",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f7",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f7",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f7",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": true,
+   "name": "total_files",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 1,
+   "split": [
+    0,
+    38,
+    38,
+    0,
+    38,
+    0,
+    0,
+    38,
+    38,
+    0,
+    38,
+    38
+   ],
+   "proposals": 92,
+   "vm": {
+    "steps": 8576,
+    "inner": 35069,
+    "requests": 21274,
+    "uncached": 888
+   },
+   "ms": 39.98758300440386,
+   "candidates": [
+    [
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f11",
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "up",
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "join0",
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "join1",
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "cd",
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f7",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "cd",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "unique",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "sort",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(up dir)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(file)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(dir not)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base contains0)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base ends0)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "trim",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "upper",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower",
+     "trim"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/Pqtf.md",
+     "project/cwd/Y",
+     "project/cwd/ZT/pg.md",
+     "project/dest/Lah.md",
+     "project/dest/up",
+     "project/start.cfg"
+    ],
+    "args": [
+     ".md",
+     "start.cfg"
+    ],
+    "answer": [
+     "S",
+     "lah.md"
+    ],
+    "first": [
+     "S",
+     "lah.md"
+    ]
+   },
+   "seed": 31247531,
+   "flip": true,
+   "name": "lower_last",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 6,
+   "split": [
+    52,
+    0,
+    0,
+    0,
+    28,
+    28,
+    54,
+    28,
+    52,
+    0,
+    52,
+    0
+   ],
+   "proposals": 69,
+   "vm": {
+    "steps": 2675,
+    "inner": 21603,
+    "requests": 13727,
+    "uncached": 629
+   },
+   "ms": 29.51520899659954,
+   "candidates": [
+    [
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f7",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "closure(entries)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "cd",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "unique",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "sort",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "filter(up dir)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "filter(file)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "filter(dir not)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "filter(base contains0)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "filter(base ends0)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "last",
+     "base",
+     "trim",
+     "lower"
+    ],
+    [
+     "f9",
+     "last",
+     "base",
+     "lower",
+     "lower"
+    ],
+    [
+     "f9",
+     "last",
+     "base",
+     "upper",
+     "lower"
+    ],
+    [
+     "f9",
+     "last",
+     "base",
+     "lower",
+     "trim"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/E.md",
+     "project/cwd/Nv/xi",
+     "project/cwd/WodF/BoX.md",
+     "project/cwd/h/lt.other",
+     "project/cwd/nzg",
+     "project/dest/EcA/pkGw.md",
+     "project/dest/kGQ.md",
+     "project/dest/ojS.md",
+     "project/start.cfg"
+    ],
+    "args": [
+     ".md",
+     "start.cfg"
+    ],
+    "answer": [
+     "S",
+     "box.md"
+    ],
+    "first": [
+     "S",
+     "box.md"
+    ]
+   },
+   "seed": 31247531,
+   "flip": true,
+   "name": "lower_last",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 182,
+   "vm": {
+    "steps": 10780,
+    "inner": 52783,
+    "requests": 30720,
+    "uncached": 854
+   },
+   "ms": 45.76758400071412,
+   "candidates": [
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f11",
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "up",
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "join0",
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "join1",
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "cd",
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "cd",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "unique",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "sort",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "filter(up dir)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "filter(file)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "filter(dir not)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(trim)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(upper)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "filter(prefix0 not)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "filter(contains1 not)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "filter(ends1 not)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "filter(prefix1 not)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(trim)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(contains1 not)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(ends1 not)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": true,
+   "name": "fold_names",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 159,
+   "vm": {
+    "steps": 3267,
+    "inner": 40392,
+    "requests": 23980,
+    "uncached": 650
+   },
+   "ms": 34.62779099936597,
+   "candidates": [
+    [
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "cd",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "unique",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "sort",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "filter(up dir)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "filter(file)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "filter(dir not)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(trim)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(upper)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(prefix0 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(contains1 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(ends1 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(prefix1 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(trim)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(contains1 not)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(ends1 not)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": true,
+   "name": "fold_names",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 1,
+   "split": [
+    0,
+    30,
+    30,
+    0,
+    30,
+    0,
+    0,
+    30,
+    30,
+    0,
+    30,
+    30
+   ],
+   "proposals": 83,
+   "vm": {
+    "steps": 6407,
+    "inner": 28389,
+    "requests": 17667,
+    "uncached": 888
+   },
+   "ms": 34.586167021188885,
+   "candidates": [
+    [
+     "f15",
+     "f9",
+     "last"
+    ],
+    [
+     "f15",
+     "f15",
+     "f9",
+     "last"
+    ],
+    [
+     "f11",
+     "f15",
+     "f9",
+     "last"
+    ],
+    [
+     "up",
+     "f15",
+     "f9",
+     "last"
+    ],
+    [
+     "join0",
+     "f15",
+     "f9",
+     "last"
+    ],
+    [
+     "join1",
+     "f15",
+     "f9",
+     "last"
+    ],
+    [
+     "cd",
+     "f15",
+     "f9",
+     "last"
+    ],
+    [
+     "f15",
+     "f7",
+     "last"
+    ],
+    [
+     "f15",
+     "cd",
+     "f9",
+     "last"
+    ],
+    [
+     "f15",
+     "f9",
+     "unique",
+     "last"
+    ],
+    [
+     "f15",
+     "f9",
+     "sort",
+     "last"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(up dir)",
+     "last"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(file)",
+     "last"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(dir not)",
+     "last"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base contains0)",
+     "last"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base ends0)",
+     "last"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/Pqtf.md",
+     "project/cwd/Y",
+     "project/cwd/ZT/pg.md",
+     "project/dest/Lah.md",
+     "project/dest/up",
+     "project/start.cfg"
+    ],
+    "args": [
+     ".md",
+     "start.cfg"
+    ],
+    "answer": [
+     "P",
+     [
+      "project",
+      "dest",
+      "up"
+     ]
+    ],
+    "first": [
+     "P",
+     [
+      "project",
+      "dest",
+      "Lah.md"
+     ]
+    ]
+   },
+   "seed": 31247531,
+   "flip": true,
+   "name": "last_file",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 7,
+    "random": 0
+   },
+   "matches": {
+    "original": 68,
+    "active": 72,
+    "random": 68
+   }
+  },
+  {
+   "choice": 6,
+   "split": [
+    36,
+    0,
+    0,
+    0,
+    20,
+    20,
+    38,
+    20,
+    36,
+    0,
+    36,
+    0
+   ],
+   "proposals": 60,
+   "vm": {
+    "steps": 1563,
+    "inner": 16223,
+    "requests": 10647,
+    "uncached": 629
+   },
+   "ms": 26.28816699143499,
+   "candidates": [
+    [
+     "f9",
+     "last"
+    ],
+    [
+     "f7",
+     "last"
+    ],
+    [
+     "closure(entries)",
+     "last"
+    ],
+    [
+     "cd",
+     "f9",
+     "last"
+    ],
+    [
+     "f9",
+     "unique",
+     "last"
+    ],
+    [
+     "f9",
+     "sort",
+     "last"
+    ],
+    [
+     "f9",
+     "filter(up dir)",
+     "last"
+    ],
+    [
+     "f9",
+     "filter(file)",
+     "last"
+    ],
+    [
+     "f9",
+     "filter(dir not)",
+     "last"
+    ],
+    [
+     "f9",
+     "filter(base contains0)",
+     "last"
+    ],
+    [
+     "f9",
+     "filter(base ends0)",
+     "last"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/E.md",
+     "project/cwd/Nv/xi",
+     "project/cwd/WodF/BoX.md",
+     "project/cwd/h/lt.other",
+     "project/cwd/nzg",
+     "project/dest/EcA/pkGw.md",
+     "project/dest/kGQ.md",
+     "project/dest/ojS.md",
+     "project/start.cfg"
+    ],
+    "args": [
+     ".md",
+     "start.cfg"
+    ],
+    "answer": [
+     "P",
+     [
+      "project",
+      "cwd",
+      "nzg"
+     ]
+    ],
+    "first": [
+     "P",
+     [
+      "project",
+      "cwd",
+      "WodF",
+      "BoX.md"
+     ]
+    ]
+   },
+   "seed": 31247531,
+   "flip": true,
+   "name": "last_file",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 1,
+    "random": 1
+   },
+   "matches": {
+    "original": 68,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 72,
+   "vm": {
+    "steps": 6996,
+    "inner": 30361,
+    "requests": 18257,
+    "uncached": 824
+   },
+   "ms": 34.699250012636185,
+   "candidates": [
+    [
+     "f15",
+     "f9",
+     "count"
+    ],
+    [
+     "f15",
+     "f15",
+     "f9",
+     "count"
+    ],
+    [
+     "f11",
+     "f15",
+     "f9",
+     "count"
+    ],
+    [
+     "up",
+     "f15",
+     "f9",
+     "count"
+    ],
+    [
+     "join0",
+     "f15",
+     "f9",
+     "count"
+    ],
+    [
+     "join1",
+     "f15",
+     "f9",
+     "count"
+    ],
+    [
+     "cd",
+     "f15",
+     "f9",
+     "count"
+    ],
+    [
+     "f15",
+     "cd",
+     "f9",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "unique",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "reverse",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "sort",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base contains0)",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base ends0)",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": true,
+   "name": "count_suffix",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 49,
+   "vm": {
+    "steps": 1819,
+    "inner": 17857,
+    "requests": 11042,
+    "uncached": 625
+   },
+   "ms": 27.415208984166384,
+   "candidates": [
+    [
+     "f9",
+     "count"
+    ],
+    [
+     "cd",
+     "f9",
+     "count"
+    ],
+    [
+     "f9",
+     "unique",
+     "count"
+    ],
+    [
+     "f9",
+     "reverse",
+     "count"
+    ],
+    [
+     "f9",
+     "sort",
+     "count"
+    ],
+    [
+     "f9",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f9",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f9",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f9",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f9",
+     "filter(base contains0)",
+     "count"
+    ],
+    [
+     "f9",
+     "filter(base ends0)",
+     "count"
+    ],
+    [
+     "f9",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f9",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 31247531,
+   "flip": true,
+   "name": "count_suffix",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 0,
+   "split": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+   ],
+   "proposals": 87,
+   "vm": {
+    "steps": 7085,
+    "inner": 34553,
+    "requests": 21241,
+    "uncached": 1056
+   },
+   "ms": 40.40516697568819,
+   "candidates": [
+    [
+     "f14",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f14",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "f10",
+     "f14",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "up",
+     "f14",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "join0",
+     "f14",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "join1",
+     "f14",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "cd",
+     "f14",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "up",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "cd",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "unique",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "sort",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(up dir)",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(file)",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(dir not)",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base contains1)",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base ends1)",
+     "first",
+     "base"
+    ],
+    [
+     "f14",
+     "f8",
+     "first",
+     "base",
+     "trim"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/m.md",
+     "project/cwd/ov.other",
+     "project/cwd/w.md",
+     "project/dest/KVtQ/dEa",
+     "project/dest/M.md",
+     "project/dest/c/qdd.md",
+     "project/start.cfg"
+    ],
+    "args": [
+     "start.cfg",
+     ".md"
+    ],
+    "answer": [
+     "S",
+     "M.md"
+    ],
+    "first": [
+     "S",
+     "M.md"
+    ]
+   },
+   "seed": 44061331,
+   "flip": false,
+   "name": "first_name",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 64,
+   "vm": {
+    "steps": 1812,
+    "inner": 18418,
+    "requests": 11640,
+    "uncached": 625
+   },
+   "ms": 39.254624978639185,
+   "candidates": [
+    [
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "cd",
+     "f8",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "unique",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "sort",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "filter(up dir)",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "filter(file)",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "filter(dir not)",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "filter(base contains1)",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "filter(base ends1)",
+     "first",
+     "base"
+    ],
+    [
+     "f8",
+     "first",
+     "base",
+     "trim"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": false,
+   "name": "first_name",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 0,
+   "split": [
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110
+   ],
+   "proposals": 259,
+   "vm": {
+    "steps": 23963,
+    "inner": 127329,
+    "requests": 68175,
+    "uncached": 1007
+   },
+   "ms": 70.53170801373199,
+   "candidates": [
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f10",
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "up",
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "join0",
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "join1",
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "cd",
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "up",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "cd",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "unique",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "reverse",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "sort",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(up dir)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(file)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(dir not)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base contains1)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base ends1)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "reverse",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "sort",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "map(trim)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(trim contains1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(trim ends1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(lower contains1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(lower ends1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(contains0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(ends0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(prefix0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(contains1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(ends1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "filter(prefix1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "reverse",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "map(trim)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(trim contains1)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(trim ends1)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(lower contains1)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(lower ends1)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(contains0 not)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(ends0 not)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(prefix0 not)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(contains1)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(ends1)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(prefix1 not)",
+     "sort"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "unique"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "map(trim)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim contains1)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim ends1)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower contains1)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower ends1)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains0 not)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends0 not)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains1)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends1)"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/m.md",
+     "project/cwd/ov.other",
+     "project/cwd/w.md",
+     "project/dest/KVtQ/dEa",
+     "project/dest/M.md",
+     "project/dest/c/qdd.md",
+     "project/start.cfg"
+    ],
+    "args": [
+     "start.cfg",
+     ".md"
+    ],
+    "answer": [
+     "SS",
+     [
+      "M.md",
+      "qdd.md"
+     ]
+    ],
+    "first": [
+     "SS",
+     [
+      "M.md",
+      "qdd.md"
+     ]
+    ]
+   },
+   "seed": 44061331,
+   "flip": false,
+   "name": "sorted_distinct",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 236,
+   "vm": {
+    "steps": 9438,
+    "inner": 95143,
+    "requests": 50816,
+    "uncached": 626
+   },
+   "ms": 54.67595800291747,
+   "candidates": [
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "cd",
+     "f8",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "unique",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "reverse",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "sort",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "filter(up dir)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "filter(file)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "filter(dir not)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "filter(base contains1)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "filter(base ends1)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "reverse",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "sort",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "map(trim)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(trim contains1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(trim ends1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(lower contains1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(lower ends1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(contains0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(ends0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(prefix0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(contains1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(ends1)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "filter(prefix1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "reverse",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "map(trim)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(trim contains1)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(trim ends1)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(lower contains1)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(lower ends1)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(contains0 not)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(ends0 not)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(prefix0 not)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(contains1)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(ends1)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "filter(prefix1 not)",
+     "sort"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "unique"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "map(trim)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim contains1)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim ends1)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower contains1)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower ends1)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains0 not)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends0 not)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains1)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends1)"
+    ],
+    [
+     "f8",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": false,
+   "name": "sorted_distinct",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 127,
+   "vm": {
+    "steps": 7661,
+    "inner": 19586,
+    "requests": 9922,
+    "uncached": 518
+   },
+   "ms": 31.076790997758508,
+   "candidates": [
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "f14",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f10",
+     "f14",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "up",
+     "f14",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "join0",
+     "f14",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "join1",
+     "f14",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "cd",
+     "f14",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "cd",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(dir)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "unique",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "reverse",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "sort",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(up dir)",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(dir)",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "unique",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "reverse",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "sort",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "filter(dir)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f14",
+     "entries",
+     "filter(file not)",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": false,
+   "name": "directories",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 129,
+   "vm": {
+    "steps": 3036,
+    "inner": 17700,
+    "requests": 4327,
+    "uncached": 423
+   },
+   "ms": 27.007958007743582,
+   "candidates": [
+    [
+     "f2",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "cd",
+     "f2",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "unique",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "reverse",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "sort",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "map(trim)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "map(lower)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "map(upper)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(contains0 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(ends0 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(prefix0 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(prefix1 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "unique",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "reverse",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "sort",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "map(trim)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "map(lower)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "map(upper)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(contains0 not)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(ends0 not)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(prefix0 not)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(prefix1 not)",
+     "count"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": false,
+   "name": "directories",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 0,
+   "split": [
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34
+   ],
+   "proposals": 70,
+   "vm": {
+    "steps": 6291,
+    "inner": 25063,
+    "requests": 19617,
+    "uncached": 1008
+   },
+   "ms": 38.74304101918824,
+   "candidates": [
+    [
+     "f14",
+     "f7",
+     "count"
+    ],
+    [
+     "f14",
+     "f14",
+     "f7",
+     "count"
+    ],
+    [
+     "f10",
+     "f14",
+     "f7",
+     "count"
+    ],
+    [
+     "up",
+     "f14",
+     "f7",
+     "count"
+    ],
+    [
+     "join0",
+     "f14",
+     "f7",
+     "count"
+    ],
+    [
+     "join1",
+     "f14",
+     "f7",
+     "count"
+    ],
+    [
+     "cd",
+     "f14",
+     "f7",
+     "count"
+    ],
+    [
+     "f14",
+     "up",
+     "f7",
+     "count"
+    ],
+    [
+     "f14",
+     "cd",
+     "f7",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "unique",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "reverse",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "sort",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/m.md",
+     "project/cwd/ov.other",
+     "project/cwd/w.md",
+     "project/dest/KVtQ/dEa",
+     "project/dest/M.md",
+     "project/dest/c/qdd.md",
+     "project/start.cfg"
+    ],
+    "args": [
+     "start.cfg",
+     ".md"
+    ],
+    "answer": [
+     "I",
+     3
+    ],
+    "first": [
+     "I",
+     3
+    ]
+   },
+   "seed": 44061331,
+   "flip": false,
+   "name": "total_files",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 47,
+   "vm": {
+    "steps": 1341,
+    "inner": 12540,
+    "requests": 10549,
+    "uncached": 633
+   },
+   "ms": 29.422208986943588,
+   "candidates": [
+    [
+     "f7",
+     "count"
+    ],
+    [
+     "cd",
+     "f7",
+     "count"
+    ],
+    [
+     "f7",
+     "unique",
+     "count"
+    ],
+    [
+     "f7",
+     "reverse",
+     "count"
+    ],
+    [
+     "f7",
+     "sort",
+     "count"
+    ],
+    [
+     "f7",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f7",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f7",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f7",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f7",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f7",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": false,
+   "name": "total_files",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 1,
+   "split": [
+    0,
+    40,
+    40,
+    0,
+    40,
+    40,
+    40,
+    40,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 92,
+   "vm": {
+    "steps": 8767,
+    "inner": 39505,
+    "requests": 24161,
+    "uncached": 1000
+   },
+   "ms": 42.57316599250771,
+   "candidates": [
+    [
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f10",
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "up",
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "join0",
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "join1",
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "cd",
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f7",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "up",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "cd",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "unique",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "sort",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(up dir)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(file)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(dir not)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base contains1)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base ends1)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "trim",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "upper",
+     "lower"
+    ],
+    [
+     "f14",
+     "f8",
+     "last",
+     "base",
+     "lower",
+     "trim"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/DZxX/Yk",
+     "project/cwd/EX.md",
+     "project/cwd/IUKA/QTHD.md",
+     "project/cwd/QSZ",
+     "project/cwd/Woz.md",
+     "project/cwd/gJoZ.md",
+     "project/dest/MSN.md",
+     "project/dest/dq",
+     "project/start.cfg"
+    ],
+    "args": [
+     "start.cfg",
+     ".md"
+    ],
+    "answer": [
+     "S",
+     "msn.md"
+    ],
+    "first": [
+     "S",
+     "msn.md"
+    ]
+   },
+   "seed": 44061331,
+   "flip": false,
+   "name": "lower_last",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 1,
+   "split": [
+    0,
+    26,
+    0,
+    26,
+    26,
+    0,
+    26,
+    0,
+    26,
+    26,
+    0,
+    26
+   ],
+   "proposals": 69,
+   "vm": {
+    "steps": 2602,
+    "inner": 23109,
+    "requests": 14743,
+    "uncached": 686
+   },
+   "ms": 31.85437500360422,
+   "candidates": [
+    [
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "closure(entries)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "cd",
+     "f8",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "unique",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "sort",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "filter(up dir)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "filter(file)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "filter(dir not)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "filter(base contains1)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "filter(base ends1)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f8",
+     "last",
+     "base",
+     "trim",
+     "lower"
+    ],
+    [
+     "f8",
+     "last",
+     "base",
+     "lower",
+     "lower"
+    ],
+    [
+     "f8",
+     "last",
+     "base",
+     "upper",
+     "lower"
+    ],
+    [
+     "f8",
+     "last",
+     "base",
+     "lower",
+     "trim"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/DZxX/Yk",
+     "project/cwd/EX.md",
+     "project/cwd/IUKA/QTHD.md",
+     "project/cwd/QSZ",
+     "project/cwd/Woz.md",
+     "project/cwd/gJoZ.md",
+     "project/dest/MSN.md",
+     "project/dest/dq",
+     "project/start.cfg"
+    ],
+    "args": [
+     "start.cfg",
+     ".md"
+    ],
+    "answer": [
+     "S",
+     "gjoz.md"
+    ],
+    "first": [
+     "S",
+     "gjoz.md"
+    ]
+   },
+   "seed": 44061331,
+   "flip": false,
+   "name": "lower_last",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 0,
+   "split": [
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50
+   ],
+   "proposals": 182,
+   "vm": {
+    "steps": 11068,
+    "inner": 63283,
+    "requests": 37508,
+    "uncached": 1029
+   },
+   "ms": 49.68454100890085,
+   "candidates": [
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f10",
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "up",
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "join0",
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "join1",
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "cd",
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "up",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "cd",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "unique",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "sort",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "filter(up dir)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "filter(file)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "filter(dir not)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(trim)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(upper)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "filter(contains0 not)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "filter(ends0 not)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "filter(prefix0 not)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "filter(prefix1 not)",
+     "map(lower)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(trim)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(contains0 not)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(ends0 not)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/m.md",
+     "project/cwd/ov.other",
+     "project/cwd/w.md",
+     "project/dest/KVtQ/dEa",
+     "project/dest/M.md",
+     "project/dest/c/qdd.md",
+     "project/start.cfg"
+    ],
+    "args": [
+     "start.cfg",
+     ".md"
+    ],
+    "answer": [
+     "SS",
+     [
+      "dea",
+      "m.md",
+      "qdd.md"
+     ]
+    ],
+    "first": [
+     "SS",
+     [
+      "dea",
+      "m.md",
+      "qdd.md"
+     ]
+    ]
+   },
+   "seed": 44061331,
+   "flip": false,
+   "name": "fold_names",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 159,
+   "vm": {
+    "steps": 3260,
+    "inner": 42815,
+    "requests": 25386,
+    "uncached": 645
+   },
+   "ms": 35.53670799010433,
+   "candidates": [
+    [
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "cd",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "unique",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "sort",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "filter(up dir)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "filter(file)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "filter(dir not)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(trim)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(upper)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(contains0 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(ends0 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(prefix0 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(prefix1 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(trim)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(contains0 not)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(ends0 not)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": false,
+   "name": "fold_names",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 1,
+   "split": [
+    0,
+    32,
+    32,
+    0,
+    32,
+    32,
+    32,
+    32,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 83,
+   "vm": {
+    "steps": 6584,
+    "inner": 32290,
+    "requests": 20176,
+    "uncached": 1000
+   },
+   "ms": 38.18533301819116,
+   "candidates": [
+    [
+     "f14",
+     "f8",
+     "last"
+    ],
+    [
+     "f14",
+     "f14",
+     "f8",
+     "last"
+    ],
+    [
+     "f10",
+     "f14",
+     "f8",
+     "last"
+    ],
+    [
+     "up",
+     "f14",
+     "f8",
+     "last"
+    ],
+    [
+     "join0",
+     "f14",
+     "f8",
+     "last"
+    ],
+    [
+     "join1",
+     "f14",
+     "f8",
+     "last"
+    ],
+    [
+     "cd",
+     "f14",
+     "f8",
+     "last"
+    ],
+    [
+     "f14",
+     "f7",
+     "last"
+    ],
+    [
+     "f14",
+     "up",
+     "f8",
+     "last"
+    ],
+    [
+     "f14",
+     "cd",
+     "f8",
+     "last"
+    ],
+    [
+     "f14",
+     "f8",
+     "unique",
+     "last"
+    ],
+    [
+     "f14",
+     "f8",
+     "sort",
+     "last"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(up dir)",
+     "last"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(file)",
+     "last"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(dir not)",
+     "last"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base contains1)",
+     "last"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base ends1)",
+     "last"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/DZxX/Yk",
+     "project/cwd/EX.md",
+     "project/cwd/IUKA/QTHD.md",
+     "project/cwd/QSZ",
+     "project/cwd/Woz.md",
+     "project/cwd/gJoZ.md",
+     "project/dest/MSN.md",
+     "project/dest/dq",
+     "project/start.cfg"
+    ],
+    "args": [
+     "start.cfg",
+     ".md"
+    ],
+    "answer": [
+     "P",
+     [
+      "project",
+      "dest",
+      "dq"
+     ]
+    ],
+    "first": [
+     "P",
+     [
+      "project",
+      "dest",
+      "MSN.md"
+     ]
+    ]
+   },
+   "seed": 44061331,
+   "flip": false,
+   "name": "last_file",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 7,
+    "random": 0
+   },
+   "matches": {
+    "original": 68,
+    "active": 72,
+    "random": 68
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 58,
+   "vm": {
+    "steps": 1113,
+    "inner": 12219,
+    "requests": 10508,
+    "uncached": 698
+   },
+   "ms": 27.513083012308925,
+   "candidates": [
+    [
+     "f7",
+     "last"
+    ],
+    [
+     "cd",
+     "f7",
+     "last"
+    ],
+    [
+     "f7",
+     "unique",
+     "last"
+    ],
+    [
+     "f7",
+     "sort",
+     "last"
+    ],
+    [
+     "f7",
+     "filter(up dir)",
+     "last"
+    ],
+    [
+     "f7",
+     "filter(file)",
+     "last"
+    ],
+    [
+     "f7",
+     "filter(dir not)",
+     "last"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": false,
+   "name": "last_file",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 0,
+   "split": [
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38
+   ],
+   "proposals": 72,
+   "vm": {
+    "steps": 7297,
+    "inner": 34686,
+    "requests": 21154,
+    "uncached": 996
+   },
+   "ms": 59.316584025509655,
+   "candidates": [
+    [
+     "f14",
+     "f8",
+     "count"
+    ],
+    [
+     "f14",
+     "f14",
+     "f8",
+     "count"
+    ],
+    [
+     "f10",
+     "f14",
+     "f8",
+     "count"
+    ],
+    [
+     "up",
+     "f14",
+     "f8",
+     "count"
+    ],
+    [
+     "join0",
+     "f14",
+     "f8",
+     "count"
+    ],
+    [
+     "join1",
+     "f14",
+     "f8",
+     "count"
+    ],
+    [
+     "cd",
+     "f14",
+     "f8",
+     "count"
+    ],
+    [
+     "f14",
+     "up",
+     "f8",
+     "count"
+    ],
+    [
+     "f14",
+     "cd",
+     "f8",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "unique",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "reverse",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "sort",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base contains1)",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "filter(base ends1)",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f14",
+     "f8",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/m.md",
+     "project/cwd/ov.other",
+     "project/cwd/w.md",
+     "project/dest/KVtQ/dEa",
+     "project/dest/M.md",
+     "project/dest/c/qdd.md",
+     "project/start.cfg"
+    ],
+    "args": [
+     "start.cfg",
+     ".md"
+    ],
+    "answer": [
+     "I",
+     2
+    ],
+    "first": [
+     "I",
+     2
+    ]
+   },
+   "seed": 44061331,
+   "flip": false,
+   "name": "count_suffix",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 49,
+   "vm": {
+    "steps": 1808,
+    "inner": 18992,
+    "requests": 11781,
+    "uncached": 621
+   },
+   "ms": 34.946540981763974,
+   "candidates": [
+    [
+     "f8",
+     "count"
+    ],
+    [
+     "cd",
+     "f8",
+     "count"
+    ],
+    [
+     "f8",
+     "unique",
+     "count"
+    ],
+    [
+     "f8",
+     "reverse",
+     "count"
+    ],
+    [
+     "f8",
+     "sort",
+     "count"
+    ],
+    [
+     "f8",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f8",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f8",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f8",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f8",
+     "filter(base contains1)",
+     "count"
+    ],
+    [
+     "f8",
+     "filter(base ends1)",
+     "count"
+    ],
+    [
+     "f8",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f8",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": false,
+   "name": "count_suffix",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 0,
+   "split": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+   ],
+   "proposals": 87,
+   "vm": {
+    "steps": 7085,
+    "inner": 34553,
+    "requests": 21241,
+    "uncached": 1056
+   },
+   "ms": 40.230915998108685,
+   "candidates": [
+    [
+     "f15",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f15",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "f11",
+     "f15",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "up",
+     "f15",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "join0",
+     "f15",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "join1",
+     "f15",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "cd",
+     "f15",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "up",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "cd",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "unique",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "sort",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(up dir)",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(file)",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(dir not)",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base contains0)",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base ends0)",
+     "first",
+     "base"
+    ],
+    [
+     "f15",
+     "f9",
+     "first",
+     "base",
+     "trim"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/m.md",
+     "project/cwd/ov.other",
+     "project/cwd/w.md",
+     "project/dest/KVtQ/dEa",
+     "project/dest/M.md",
+     "project/dest/c/qdd.md",
+     "project/start.cfg"
+    ],
+    "args": [
+     ".md",
+     "start.cfg"
+    ],
+    "answer": [
+     "S",
+     "M.md"
+    ],
+    "first": [
+     "S",
+     "M.md"
+    ]
+   },
+   "seed": 44061331,
+   "flip": true,
+   "name": "first_name",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 64,
+   "vm": {
+    "steps": 1812,
+    "inner": 18418,
+    "requests": 11640,
+    "uncached": 625
+   },
+   "ms": 39.37404201133177,
+   "candidates": [
+    [
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "cd",
+     "f9",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "unique",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "sort",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "filter(up dir)",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "filter(file)",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "filter(dir not)",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "filter(base contains0)",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "filter(base ends0)",
+     "first",
+     "base"
+    ],
+    [
+     "f9",
+     "first",
+     "base",
+     "trim"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": true,
+   "name": "first_name",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 0,
+   "split": [
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110,
+    110
+   ],
+   "proposals": 259,
+   "vm": {
+    "steps": 23963,
+    "inner": 127329,
+    "requests": 68175,
+    "uncached": 1007
+   },
+   "ms": 70.55904198205099,
+   "candidates": [
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f11",
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "up",
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "join0",
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "join1",
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "cd",
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "up",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "cd",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "unique",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "reverse",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "sort",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(up dir)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(file)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(dir not)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base contains0)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base ends0)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "reverse",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "sort",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "map(trim)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(trim contains0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(trim ends0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(lower contains0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(lower ends0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(contains0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(ends0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(prefix0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(contains1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(ends1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "filter(prefix1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "reverse",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "map(trim)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(trim contains0)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(trim ends0)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(lower contains0)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(lower ends0)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(contains0)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(ends0)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(prefix0 not)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(contains1 not)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(ends1 not)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(prefix1 not)",
+     "sort"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "unique"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "map(trim)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim contains0)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim ends0)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower contains0)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower ends0)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains0)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends0)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains1 not)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends1 not)"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/m.md",
+     "project/cwd/ov.other",
+     "project/cwd/w.md",
+     "project/dest/KVtQ/dEa",
+     "project/dest/M.md",
+     "project/dest/c/qdd.md",
+     "project/start.cfg"
+    ],
+    "args": [
+     ".md",
+     "start.cfg"
+    ],
+    "answer": [
+     "SS",
+     [
+      "M.md",
+      "qdd.md"
+     ]
+    ],
+    "first": [
+     "SS",
+     [
+      "M.md",
+      "qdd.md"
+     ]
+    ]
+   },
+   "seed": 44061331,
+   "flip": true,
+   "name": "sorted_distinct",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 236,
+   "vm": {
+    "steps": 9438,
+    "inner": 95143,
+    "requests": 50816,
+    "uncached": 626
+   },
+   "ms": 54.055708984378725,
+   "candidates": [
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "cd",
+     "f9",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "unique",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "reverse",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "sort",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "filter(up dir)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "filter(file)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "filter(dir not)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "filter(base contains0)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "filter(base ends0)",
+     "map(base)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "reverse",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "sort",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "map(trim)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(trim contains0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(trim ends0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(lower contains0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(lower ends0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(contains0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(ends0)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(prefix0 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(contains1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(ends1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "filter(prefix1 not)",
+     "unique",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "reverse",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "map(trim)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(trim contains0)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(trim ends0)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(lower contains0)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(lower ends0)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(contains0)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(ends0)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(prefix0 not)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(contains1 not)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(ends1 not)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "filter(prefix1 not)",
+     "sort"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "unique"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "map(trim)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim contains0)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(trim ends0)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower contains0)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(lower ends0)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains0)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends0)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(contains1 not)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(ends1 not)"
+    ],
+    [
+     "f9",
+     "map(base)",
+     "unique",
+     "sort",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": true,
+   "name": "sorted_distinct",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 127,
+   "vm": {
+    "steps": 7661,
+    "inner": 19586,
+    "requests": 9922,
+    "uncached": 518
+   },
+   "ms": 30.96029200241901,
+   "candidates": [
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "f15",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f11",
+     "f15",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "up",
+     "f15",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "join0",
+     "f15",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "join1",
+     "f15",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "cd",
+     "f15",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "cd",
+     "entries",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(dir)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "unique",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "reverse",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "sort",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(up dir)",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(dir)",
+     "filter(file not)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "unique",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "reverse",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "sort",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "filter(dir)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f15",
+     "entries",
+     "filter(file not)",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": true,
+   "name": "directories",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 129,
+   "vm": {
+    "steps": 3036,
+    "inner": 17700,
+    "requests": 4327,
+    "uncached": 423
+   },
+   "ms": 27.077292004832998,
+   "candidates": [
+    [
+     "f2",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "cd",
+     "f2",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "unique",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "reverse",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "sort",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "map(trim)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "map(lower)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "map(upper)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(prefix0 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(contains1 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(ends1 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(prefix1 not)",
+     "filter(resolve dir)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "unique",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "reverse",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "sort",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "map(trim)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "map(lower)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "map(upper)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(prefix0 not)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(contains1 not)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(ends1 not)",
+     "count"
+    ],
+    [
+     "f2",
+     "filter(resolve dir)",
+     "filter(prefix1 not)",
+     "count"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": true,
+   "name": "directories",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 0,
+   "split": [
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34
+   ],
+   "proposals": 70,
+   "vm": {
+    "steps": 6291,
+    "inner": 25063,
+    "requests": 19617,
+    "uncached": 1008
+   },
+   "ms": 38.95695900428109,
+   "candidates": [
+    [
+     "f15",
+     "f7",
+     "count"
+    ],
+    [
+     "f15",
+     "f15",
+     "f7",
+     "count"
+    ],
+    [
+     "f11",
+     "f15",
+     "f7",
+     "count"
+    ],
+    [
+     "up",
+     "f15",
+     "f7",
+     "count"
+    ],
+    [
+     "join0",
+     "f15",
+     "f7",
+     "count"
+    ],
+    [
+     "join1",
+     "f15",
+     "f7",
+     "count"
+    ],
+    [
+     "cd",
+     "f15",
+     "f7",
+     "count"
+    ],
+    [
+     "f15",
+     "up",
+     "f7",
+     "count"
+    ],
+    [
+     "f15",
+     "cd",
+     "f7",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "unique",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "reverse",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "sort",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/m.md",
+     "project/cwd/ov.other",
+     "project/cwd/w.md",
+     "project/dest/KVtQ/dEa",
+     "project/dest/M.md",
+     "project/dest/c/qdd.md",
+     "project/start.cfg"
+    ],
+    "args": [
+     ".md",
+     "start.cfg"
+    ],
+    "answer": [
+     "I",
+     3
+    ],
+    "first": [
+     "I",
+     3
+    ]
+   },
+   "seed": 44061331,
+   "flip": true,
+   "name": "total_files",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 47,
+   "vm": {
+    "steps": 1341,
+    "inner": 12540,
+    "requests": 10549,
+    "uncached": 633
+   },
+   "ms": 28.944082994712517,
+   "candidates": [
+    [
+     "f7",
+     "count"
+    ],
+    [
+     "cd",
+     "f7",
+     "count"
+    ],
+    [
+     "f7",
+     "unique",
+     "count"
+    ],
+    [
+     "f7",
+     "reverse",
+     "count"
+    ],
+    [
+     "f7",
+     "sort",
+     "count"
+    ],
+    [
+     "f7",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f7",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f7",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f7",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f7",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f7",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": true,
+   "name": "total_files",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 1,
+   "split": [
+    0,
+    40,
+    40,
+    0,
+    40,
+    40,
+    40,
+    40,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 92,
+   "vm": {
+    "steps": 8767,
+    "inner": 39505,
+    "requests": 24161,
+    "uncached": 1000
+   },
+   "ms": 42.36374999163672,
+   "candidates": [
+    [
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f11",
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "up",
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "join0",
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "join1",
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "cd",
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f7",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "up",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "cd",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "unique",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "sort",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(up dir)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(file)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(dir not)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base contains0)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base ends0)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "trim",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "upper",
+     "lower"
+    ],
+    [
+     "f15",
+     "f9",
+     "last",
+     "base",
+     "lower",
+     "trim"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/DZxX/Yk",
+     "project/cwd/EX.md",
+     "project/cwd/IUKA/QTHD.md",
+     "project/cwd/QSZ",
+     "project/cwd/Woz.md",
+     "project/cwd/gJoZ.md",
+     "project/dest/MSN.md",
+     "project/dest/dq",
+     "project/start.cfg"
+    ],
+    "args": [
+     ".md",
+     "start.cfg"
+    ],
+    "answer": [
+     "S",
+     "msn.md"
+    ],
+    "first": [
+     "S",
+     "msn.md"
+    ]
+   },
+   "seed": 44061331,
+   "flip": true,
+   "name": "lower_last",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 1,
+   "split": [
+    0,
+    26,
+    0,
+    26,
+    26,
+    0,
+    26,
+    0,
+    26,
+    26,
+    0,
+    26
+   ],
+   "proposals": 69,
+   "vm": {
+    "steps": 2602,
+    "inner": 23109,
+    "requests": 14743,
+    "uncached": 686
+   },
+   "ms": 32.36520799691789,
+   "candidates": [
+    [
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "closure(entries)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "cd",
+     "f9",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "unique",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "sort",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "filter(up dir)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "filter(file)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "filter(dir not)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "filter(base contains0)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "filter(base ends0)",
+     "last",
+     "base",
+     "lower"
+    ],
+    [
+     "f9",
+     "last",
+     "base",
+     "trim",
+     "lower"
+    ],
+    [
+     "f9",
+     "last",
+     "base",
+     "lower",
+     "lower"
+    ],
+    [
+     "f9",
+     "last",
+     "base",
+     "upper",
+     "lower"
+    ],
+    [
+     "f9",
+     "last",
+     "base",
+     "lower",
+     "trim"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/DZxX/Yk",
+     "project/cwd/EX.md",
+     "project/cwd/IUKA/QTHD.md",
+     "project/cwd/QSZ",
+     "project/cwd/Woz.md",
+     "project/cwd/gJoZ.md",
+     "project/dest/MSN.md",
+     "project/dest/dq",
+     "project/start.cfg"
+    ],
+    "args": [
+     ".md",
+     "start.cfg"
+    ],
+    "answer": [
+     "S",
+     "gjoz.md"
+    ],
+    "first": [
+     "S",
+     "gjoz.md"
+    ]
+   },
+   "seed": 44061331,
+   "flip": true,
+   "name": "lower_last",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 0,
+   "split": [
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50
+   ],
+   "proposals": 182,
+   "vm": {
+    "steps": 11068,
+    "inner": 63283,
+    "requests": 37508,
+    "uncached": 1029
+   },
+   "ms": 49.847416987176985,
+   "candidates": [
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f11",
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "up",
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "join0",
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "join1",
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "cd",
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "up",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "cd",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "unique",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "sort",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "filter(up dir)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "filter(file)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "filter(dir not)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(trim)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(upper)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "filter(prefix0 not)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "filter(contains1 not)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "filter(ends1 not)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "filter(prefix1 not)",
+     "map(lower)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(trim)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(contains1 not)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(ends1 not)"
+    ],
+    [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/m.md",
+     "project/cwd/ov.other",
+     "project/cwd/w.md",
+     "project/dest/KVtQ/dEa",
+     "project/dest/M.md",
+     "project/dest/c/qdd.md",
+     "project/start.cfg"
+    ],
+    "args": [
+     ".md",
+     "start.cfg"
+    ],
+    "answer": [
+     "SS",
+     [
+      "dea",
+      "m.md",
+      "qdd.md"
+     ]
+    ],
+    "first": [
+     "SS",
+     [
+      "dea",
+      "m.md",
+      "qdd.md"
+     ]
+    ]
+   },
+   "seed": 44061331,
+   "flip": true,
+   "name": "fold_names",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 159,
+   "vm": {
+    "steps": 3260,
+    "inner": 42815,
+    "requests": 25386,
+    "uncached": 645
+   },
+   "ms": 36.13458399195224,
+   "candidates": [
+    [
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "cd",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "unique",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "sort",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "filter(up dir)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "filter(file)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "filter(dir not)",
+     "map(base)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(trim)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(upper)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(prefix0 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(contains1 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(ends1 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "filter(prefix1 not)",
+     "map(lower)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "map(trim)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix0 not)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(contains1 not)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(ends1 not)"
+    ],
+    [
+     "f7",
+     "map(base)",
+     "map(lower)",
+     "filter(prefix1 not)"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": true,
+   "name": "fold_names",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 1,
+   "split": [
+    0,
+    32,
+    32,
+    0,
+    32,
+    32,
+    32,
+    32,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 83,
+   "vm": {
+    "steps": 6584,
+    "inner": 32290,
+    "requests": 20176,
+    "uncached": 1000
+   },
+   "ms": 37.890000006882474,
+   "candidates": [
+    [
+     "f15",
+     "f9",
+     "last"
+    ],
+    [
+     "f15",
+     "f15",
+     "f9",
+     "last"
+    ],
+    [
+     "f11",
+     "f15",
+     "f9",
+     "last"
+    ],
+    [
+     "up",
+     "f15",
+     "f9",
+     "last"
+    ],
+    [
+     "join0",
+     "f15",
+     "f9",
+     "last"
+    ],
+    [
+     "join1",
+     "f15",
+     "f9",
+     "last"
+    ],
+    [
+     "cd",
+     "f15",
+     "f9",
+     "last"
+    ],
+    [
+     "f15",
+     "f7",
+     "last"
+    ],
+    [
+     "f15",
+     "up",
+     "f9",
+     "last"
+    ],
+    [
+     "f15",
+     "cd",
+     "f9",
+     "last"
+    ],
+    [
+     "f15",
+     "f9",
+     "unique",
+     "last"
+    ],
+    [
+     "f15",
+     "f9",
+     "sort",
+     "last"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(up dir)",
+     "last"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(file)",
+     "last"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(dir not)",
+     "last"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base contains0)",
+     "last"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base ends0)",
+     "last"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/DZxX/Yk",
+     "project/cwd/EX.md",
+     "project/cwd/IUKA/QTHD.md",
+     "project/cwd/QSZ",
+     "project/cwd/Woz.md",
+     "project/cwd/gJoZ.md",
+     "project/dest/MSN.md",
+     "project/dest/dq",
+     "project/start.cfg"
+    ],
+    "args": [
+     ".md",
+     "start.cfg"
+    ],
+    "answer": [
+     "P",
+     [
+      "project",
+      "dest",
+      "dq"
+     ]
+    ],
+    "first": [
+     "P",
+     [
+      "project",
+      "dest",
+      "MSN.md"
+     ]
+    ]
+   },
+   "seed": 44061331,
+   "flip": true,
+   "name": "last_file",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 7,
+    "random": 0
+   },
+   "matches": {
+    "original": 68,
+    "active": 72,
+    "random": 68
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 58,
+   "vm": {
+    "steps": 1113,
+    "inner": 12219,
+    "requests": 10508,
+    "uncached": 698
+   },
+   "ms": 27.908166026463732,
+   "candidates": [
+    [
+     "f7",
+     "last"
+    ],
+    [
+     "cd",
+     "f7",
+     "last"
+    ],
+    [
+     "f7",
+     "unique",
+     "last"
+    ],
+    [
+     "f7",
+     "sort",
+     "last"
+    ],
+    [
+     "f7",
+     "filter(up dir)",
+     "last"
+    ],
+    [
+     "f7",
+     "filter(file)",
+     "last"
+    ],
+    [
+     "f7",
+     "filter(dir not)",
+     "last"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": true,
+   "name": "last_file",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": 0,
+   "split": [
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38,
+    38
+   ],
+   "proposals": 72,
+   "vm": {
+    "steps": 7297,
+    "inner": 34686,
+    "requests": 21154,
+    "uncached": 996
+   },
+   "ms": 59.55008399905637,
+   "candidates": [
+    [
+     "f15",
+     "f9",
+     "count"
+    ],
+    [
+     "f15",
+     "f15",
+     "f9",
+     "count"
+    ],
+    [
+     "f11",
+     "f15",
+     "f9",
+     "count"
+    ],
+    [
+     "up",
+     "f15",
+     "f9",
+     "count"
+    ],
+    [
+     "join0",
+     "f15",
+     "f9",
+     "count"
+    ],
+    [
+     "join1",
+     "f15",
+     "f9",
+     "count"
+    ],
+    [
+     "cd",
+     "f15",
+     "f9",
+     "count"
+    ],
+    [
+     "f15",
+     "up",
+     "f9",
+     "count"
+    ],
+    [
+     "f15",
+     "cd",
+     "f9",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "unique",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "reverse",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "sort",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base contains0)",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "filter(base ends0)",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f15",
+     "f9",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "question": {
+    "files": [
+     "project/cwd/m.md",
+     "project/cwd/ov.other",
+     "project/cwd/w.md",
+     "project/dest/KVtQ/dEa",
+     "project/dest/M.md",
+     "project/dest/c/qdd.md",
+     "project/start.cfg"
+    ],
+    "args": [
+     ".md",
+     "start.cfg"
+    ],
+    "answer": [
+     "I",
+     2
+    ],
+    "first": [
+     "I",
+     2
+    ]
+   },
+   "seed": 44061331,
+   "flip": true,
+   "name": "count_suffix",
+   "scope": "config",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  },
+  {
+   "choice": null,
+   "split": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "proposals": 49,
+   "vm": {
+    "steps": 1808,
+    "inner": 18992,
+    "requests": 11781,
+    "uncached": 621
+   },
+   "ms": 34.94412498548627,
+   "candidates": [
+    [
+     "f9",
+     "count"
+    ],
+    [
+     "cd",
+     "f9",
+     "count"
+    ],
+    [
+     "f9",
+     "unique",
+     "count"
+    ],
+    [
+     "f9",
+     "reverse",
+     "count"
+    ],
+    [
+     "f9",
+     "sort",
+     "count"
+    ],
+    [
+     "f9",
+     "map(up)",
+     "count"
+    ],
+    [
+     "f9",
+     "filter(up dir)",
+     "count"
+    ],
+    [
+     "f9",
+     "filter(file)",
+     "count"
+    ],
+    [
+     "f9",
+     "filter(dir not)",
+     "count"
+    ],
+    [
+     "f9",
+     "filter(base contains0)",
+     "count"
+    ],
+    [
+     "f9",
+     "filter(base ends0)",
+     "count"
+    ],
+    [
+     "f9",
+     "map(join0)",
+     "count"
+    ],
+    [
+     "f9",
+     "map(join1)",
+     "count"
+    ]
+   ],
+   "seed": 44061331,
+   "flip": true,
+   "name": "count_suffix",
+   "scope": "current",
+   "selected": {
+    "original": 0,
+    "active": 0,
+    "random": 0
+   },
+   "matches": {
+    "original": 72,
+    "active": 72,
+    "random": 72
+   }
+  }
+ ]
+}

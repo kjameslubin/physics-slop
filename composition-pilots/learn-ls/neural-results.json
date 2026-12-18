@@ -1,0 +1,128 @@
+{
+  "visibility_examples": 69,
+  "ordered_pairs": 456,
+  "parameters": 10742,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "train": [
+    {
+      "visibility": 69,
+      "order": 456
+    },
+    {
+      "visibility": 69,
+      "order": 456
+    },
+    {
+      "visibility": 69,
+      "order": 456
+    },
+    {
+      "visibility": 69,
+      "order": 456
+    },
+    {
+      "visibility": 69,
+      "order": 456
+    }
+  ],
+  "columns": [
+    "both_learned",
+    "true_sort",
+    "true_filter"
+  ],
+  "tests": {
+    "fixture": {
+      "directories": 128,
+      "counts": [
+        [
+          14,
+          20,
+          28
+        ],
+        [
+          15,
+          21,
+          28
+        ],
+        [
+          13,
+          16,
+          29
+        ],
+        [
+          15,
+          21,
+          28
+        ],
+        [
+          13,
+          18,
+          28
+        ]
+      ]
+    },
+    "installed": {
+      "directories": 40,
+      "counts": [
+        [
+          2,
+          34,
+          2
+        ],
+        [
+          2,
+          34,
+          2
+        ],
+        [
+          2,
+          34,
+          2
+        ],
+        [
+          2,
+          33,
+          2
+        ],
+        [
+          2,
+          34,
+          2
+        ]
+      ]
+    }
+  },
+  "combined": [
+    [
+      16,
+      54,
+      30
+    ],
+    [
+      17,
+      55,
+      30
+    ],
+    [
+      15,
+      50,
+      31
+    ],
+    [
+      17,
+      54,
+      30
+    ],
+    [
+      15,
+      52,
+      30
+    ]
+  ]
+}

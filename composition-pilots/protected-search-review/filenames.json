@@ -1,0 +1,823 @@
+{
+ "original": {
+  "extra": [],
+  "checked": 384,
+  "losses": {
+   "old": {},
+   "primitive": {},
+   "wide_primitive": {},
+   "wide_mixed": {},
+   "actions": {}
+  },
+  "remaining": {
+   "old": 19,
+   "primitive": 22,
+   "wide_primitive": 22,
+   "wide_mixed": 22,
+   "actions": 22
+  }
+ },
+ "previous": {
+  "extra": [
+   "one copy",
+   "two copy",
+   "three copy"
+  ],
+  "checked": 384,
+  "losses": {
+   "old": {
+    "13": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "copy\nnext\nv1\n",
+     "got": "copy\nnext\ncopy\nv1\ncopy\ncopy\n"
+    }
+   },
+   "primitive": {
+    "13": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "copy\nnext\nv1\n",
+     "got": "copy\nnext\ncopy\nv1\ncopy\ncopy\n"
+    },
+    "18": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-0",
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "copy\n0\n5\n6\n",
+     "got": "copy\ncopy\n0\n5\n6\n"
+    }
+   },
+   "wide_primitive": {
+    "13": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "copy\nnext\nv1\n",
+     "got": "copy\nnext\ncopy\nv1\ncopy\ncopy\n"
+    },
+    "18": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-0",
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "copy\n0\n5\n6\n",
+     "got": "copy\ncopy\n0\n5\n6\n"
+    }
+   },
+   "wide_mixed": {
+    "13": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "copy\nnext\nv1\n",
+     "got": "copy\nnext\ncopy\nv1\ncopy\ncopy\n"
+    },
+    "18": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-0",
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "copy\n0\n5\n6\n",
+     "got": "copy\ncopy\n0\n5\n6\n"
+    }
+   },
+   "actions": {
+    "13": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "copy\nnext\nv1\n",
+     "got": "copy\nnext\ncopy\nv1\ncopy\ncopy\n"
+    }
+   }
+  },
+  "remaining": {
+   "old": 18,
+   "primitive": 20,
+   "wide_primitive": 20,
+   "wide_mixed": 20,
+   "actions": 21
+  }
+ },
+ "case": {
+  "extra": [
+   "Mixed Report"
+  ],
+  "checked": 384,
+  "losses": {
+   "old": {
+    "21": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "+0",
+      "low",
+      "uniq",
+      "sort"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "_id list 3\ndef items 2\nfile import 11\nimport return 8\nmixed report\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\n",
+     "got": "Mixed Report\n_id list 3\ndef items 2\nfile import 11\nimport return 8\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\n"
+    }
+   },
+   "primitive": {
+    "21": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "+0",
+      "low",
+      "uniq",
+      "sort"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "_id list 3\ndef items 2\nfile import 11\nimport return 8\nmixed report\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\n",
+     "got": "Mixed Report\n_id list 3\ndef items 2\nfile import 11\nimport return 8\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\n"
+    }
+   },
+   "wide_primitive": {
+    "21": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "+0",
+      "low",
+      "uniq",
+      "sort"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "_id list 3\ndef items 2\nfile import 11\nimport return 8\nmixed report\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\n",
+     "got": "Mixed Report\n_id list 3\ndef items 2\nfile import 11\nimport return 8\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\n"
+    }
+   },
+   "wide_mixed": {
+    "21": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "+0",
+      "low",
+      "uniq",
+      "sort"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "_id list 3\ndef items 2\nfile import 11\nimport return 8\nmixed report\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\n",
+     "got": "Mixed Report\n_id list 3\ndef items 2\nfile import 11\nimport return 8\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\n"
+    }
+   },
+   "actions": {
+    "21": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "+0",
+      "low",
+      "uniq",
+      "sort"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "_id list 3\ndef items 2\nfile import 11\nimport return 8\nmixed report\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\n",
+     "got": "Mixed Report\n_id list 3\ndef items 2\nfile import 11\nimport return 8\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\n"
+    }
+   }
+  },
+  "remaining": {
+   "old": 18,
+   "primitive": 21,
+   "wide_primitive": 21,
+   "wide_mixed": 21,
+   "actions": 21
+  }
+ },
+ "varied": {
+  "extra": [
+   "one copy",
+   "two copy",
+   "three copy",
+   "Mixed Report",
+   "mixed case",
+   " Alpha def",
+   "Zulu import",
+   "  zulu example",
+   "beta example",
+   "Zebra file",
+   "zebras object"
+  ],
+  "checked": 384,
+  "losses": {
+   "old": {
+    "13": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "example\ndef\ncopy\nnext\nv1\nobject\n",
+     "got": "example\ndef\nexample\ncopy\nnext\ncopy\nv1\ncopy\ncopy\nobject\n"
+    },
+    "19": {
+     "tree": 1,
+     "request": 1,
+     "query": [
+      "+1",
+      "first",
+      "sort",
+      "head"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "first"
+     ],
+     "arguments": [
+      "_",
+      "a",
+      "r"
+     ],
+     "expected": "Alpha\n",
+     "got": "zulu\n"
+    },
+    "21": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "+0",
+      "low",
+      "uniq",
+      "sort"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "_id list 3\nbeta example\ndef items 2\nfile import 11\nimport return 8\nmixed report\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\nthree copy\ntwo copy\nzebras object\nzulu import\n",
+     "got": "Mixed Report\nZulu import\n_id list 3\nbeta example\ndef items 2\nfile import 11\nimport return 8\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\nthree copy\ntwo copy\nzebras object\n"
+    }
+   },
+   "primitive": {
+    "13": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "example\ndef\ncopy\nnext\nv1\nobject\n",
+     "got": "example\ndef\nexample\ncopy\nnext\ncopy\nv1\ncopy\ncopy\nobject\n"
+    },
+    "18": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-0",
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "example\ndef\ncopy\n0\n5\n6\n",
+     "got": "example\ndef\ncopy\ncopy\n0\n5\n6\n"
+    },
+    "19": {
+     "tree": 1,
+     "request": 1,
+     "query": [
+      "+1",
+      "first",
+      "sort",
+      "head"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "first"
+     ],
+     "arguments": [
+      "_",
+      "a",
+      "r"
+     ],
+     "expected": "Alpha\n",
+     "got": "zulu\n"
+    },
+    "21": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "+0",
+      "low",
+      "uniq",
+      "sort"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "_id list 3\nbeta example\ndef items 2\nfile import 11\nimport return 8\nmixed report\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\nthree copy\ntwo copy\nzebras object\nzulu import\n",
+     "got": "Mixed Report\nZulu import\n_id list 3\nbeta example\ndef items 2\nfile import 11\nimport return 8\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\nthree copy\ntwo copy\nzebras object\n"
+    }
+   },
+   "wide_primitive": {
+    "13": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "example\ndef\ncopy\nnext\nv1\nobject\n",
+     "got": "example\ndef\nexample\ncopy\nnext\ncopy\nv1\ncopy\ncopy\nobject\n"
+    },
+    "18": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-0",
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "example\ndef\ncopy\n0\n5\n6\n",
+     "got": "example\ndef\ncopy\ncopy\n0\n5\n6\n"
+    },
+    "19": {
+     "tree": 1,
+     "request": 1,
+     "query": [
+      "+1",
+      "first",
+      "sort",
+      "head"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "first"
+     ],
+     "arguments": [
+      "_",
+      "a",
+      "r"
+     ],
+     "expected": "Alpha\n",
+     "got": "zulu\n"
+    },
+    "21": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "+0",
+      "low",
+      "uniq",
+      "sort"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "_id list 3\nbeta example\ndef items 2\nfile import 11\nimport return 8\nmixed report\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\nthree copy\ntwo copy\nzebras object\nzulu import\n",
+     "got": "Mixed Report\nZulu import\n_id list 3\nbeta example\ndef items 2\nfile import 11\nimport return 8\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\nthree copy\ntwo copy\nzebras object\n"
+    }
+   },
+   "wide_mixed": {
+    "13": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "example\ndef\ncopy\nnext\nv1\nobject\n",
+     "got": "example\ndef\nexample\ncopy\nnext\ncopy\nv1\ncopy\ncopy\nobject\n"
+    },
+    "18": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-0",
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "example\ndef\ncopy\n0\n5\n6\n",
+     "got": "example\ndef\ncopy\ncopy\n0\n5\n6\n"
+    },
+    "19": {
+     "tree": 1,
+     "request": 1,
+     "query": [
+      "+1",
+      "first",
+      "sort",
+      "head"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "first"
+     ],
+     "arguments": [
+      "_",
+      "a",
+      "r"
+     ],
+     "expected": "Alpha\n",
+     "got": "zulu\n"
+    },
+    "21": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "+0",
+      "low",
+      "uniq",
+      "sort"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "_id list 3\nbeta example\ndef items 2\nfile import 11\nimport return 8\nmixed report\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\nthree copy\ntwo copy\nzebras object\nzulu import\n",
+     "got": "Mixed Report\nZulu import\n_id list 3\nbeta example\ndef items 2\nfile import 11\nimport return 8\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\nthree copy\ntwo copy\nzebras object\n"
+    }
+   },
+   "actions": {
+    "13": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "-1",
+      "last",
+      "uniq"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "example\ndef\ncopy\nnext\nv1\nobject\n",
+     "got": "example\ndef\nexample\ncopy\nnext\ncopy\nv1\ncopy\ncopy\nobject\n"
+    },
+    "19": {
+     "tree": 1,
+     "request": 1,
+     "query": [
+      "+1",
+      "first",
+      "sort",
+      "head"
+     ],
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "first"
+     ],
+     "arguments": [
+      "_",
+      "a",
+      "r"
+     ],
+     "expected": "Alpha\n",
+     "got": "zulu\n"
+    },
+    "21": {
+     "tree": 1,
+     "request": 0,
+     "query": [
+      "+0",
+      "low",
+      "uniq",
+      "sort"
+     ],
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "arguments": [
+      "t",
+      "i",
+      "e"
+     ],
+     "expected": "_id list 3\nbeta example\ndef items 2\nfile import 11\nimport return 8\nmixed report\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\nthree copy\ntwo copy\nzebras object\nzulu import\n",
+     "got": "Mixed Report\nZulu import\n_id list 3\nbeta example\ndef items 2\nfile import 11\nimport return 8\nnext\nread items 4\nreport v1\nreturn _id 9\nreturn def 1\nreturn def 7\nreturn import 10\nthree copy\ntwo copy\nzebras object\n"
+    }
+   }
+  },
+  "remaining": {
+   "old": 16,
+   "primitive": 18,
+   "wide_primitive": 18,
+   "wide_mixed": 18,
+   "actions": 19
+  }
+ }
+}

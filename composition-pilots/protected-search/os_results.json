@@ -1,0 +1,7646 @@
+{
+ "rows": [
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 7.627790987491608,
+    "ops": {
+     "bytes": 27283,
+     "list": 22,
+     "move": 133,
+     "read": 46
+    }
+   },
+   "demos": 7,
+   "failures": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "id": 0,
+   "inferred": [
+    [
+     "slot0",
+     "slot1"
+    ],
+    "file1"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 5785,
+     "move": 22,
+     "read": 8
+    },
+    {
+     "bytes": 9837,
+     "move": 22,
+     "read": 8
+    },
+    {
+     "bytes": 11058,
+     "move": 22,
+     "read": 8
+    },
+    {
+     "bytes": 11447,
+     "move": 22,
+     "read": 8
+    }
+   ],
+   "prefix": [
+    [
+     "slot0",
+     "slot1"
+    ],
+    "file1"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 2.196707993745804,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1379
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 2.196707993745804,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1379
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 2.196707993745804,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1379
+    },
+    "old": {
+     "calls": 0,
+     "ms": 2.196707993745804,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1379
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 2.196707993745804,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1379
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 2.196707993745804,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1379
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 2.196707993745804,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1379
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 2.196707993745804,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1379
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 2.196707993745804,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1379
+    }
+   },
+   "shape": "+a sort",
+   "stages": {
+    "old": {
+     "expanded": 2,
+     "macro_proposals": 0,
+     "ms": 2.196707993745804,
+     "proposals": 93,
+     "solutions": [
+      {
+       "program": [
+        "arg0",
+        "has",
+        "keep",
+        "sort"
+       ],
+       "trace": [
+        [
+         [
+          "arg0",
+          "has",
+          "keep"
+         ],
+         false
+        ],
+        [
+         [
+          "sort"
+         ],
+         false
+        ]
+       ],
+       "work": 1379
+      }
+     ],
+     "work": 1379
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 7.87712499499321,
+    "ops": {
+     "bytes": 25706,
+     "list": 25,
+     "move": 130,
+     "read": 43
+    }
+   },
+   "demos": 8,
+   "failures": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "id": 1,
+   "inferred": [
+    [
+     "slot1",
+     "slot0"
+    ],
+    "list"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 1608,
+     "list": 8,
+     "move": 22
+    },
+    {
+     "bytes": 1881,
+     "list": 8,
+     "move": 22
+    },
+    {
+     "bytes": 2230,
+     "list": 8,
+     "move": 22
+    },
+    {
+     "bytes": 2536,
+     "list": 8,
+     "move": 22
+    }
+   ],
+   "prefix": [
+    [
+     "slot1",
+     "slot0"
+    ],
+    "list"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 2.085417002439499,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1432
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 2.085417002439499,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1432
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 2.085417002439499,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1432
+    },
+    "old": {
+     "calls": 0,
+     "ms": 2.085417002439499,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1432
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 2.085417002439499,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1432
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 2.085417002439499,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1432
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 2.085417002439499,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1432
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 2.085417002439499,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1432
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 2.085417002439499,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1432
+    }
+   },
+   "shape": "-a count",
+   "stages": {
+    "old": {
+     "expanded": 2,
+     "macro_proposals": 0,
+     "ms": 2.085417002439499,
+     "proposals": 85,
+     "solutions": [
+      {
+       "program": [
+        "arg1",
+        "has",
+        "reject",
+        "length"
+       ],
+       "trace": [
+        [
+         [
+          "arg1",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "length"
+         ],
+         false
+        ]
+       ],
+       "work": 1432
+      }
+     ],
+     "work": 1432
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 10.65404099225998,
+    "ops": {
+     "bytes": 41659,
+     "list": 40,
+     "move": 178,
+     "read": 71
+    }
+   },
+   "demos": 10,
+   "failures": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "id": 2,
+   "inferred": [
+    [
+     "slot0",
+     "back"
+    ],
+    "list"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 2040,
+     "list": 10,
+     "move": 22
+    },
+    {
+     "bytes": 2350,
+     "list": 10,
+     "move": 22
+    },
+    {
+     "bytes": 2880,
+     "list": 10,
+     "move": 22
+    },
+    {
+     "bytes": 3110,
+     "list": 10,
+     "move": 22
+    }
+   ],
+   "prefix": [
+    [
+     "slot0",
+     "back"
+    ],
+    "list"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 2.4447919726371765,
+     "program": [
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1530
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 2.4447919726371765,
+     "program": [
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1530
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 2.4447919726371765,
+     "program": [
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1530
+    },
+    "old": {
+     "calls": 0,
+     "ms": 2.4447919726371765,
+     "program": [
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1530
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 2.4447919726371765,
+     "program": [
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1530
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 2.4447919726371765,
+     "program": [
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1530
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 2.4447919726371765,
+     "program": [
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1530
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 2.4447919726371765,
+     "program": [
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1530
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 2.4447919726371765,
+     "program": [
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1530
+    }
+   },
+   "shape": "first uniq",
+   "stages": {
+    "old": {
+     "expanded": 2,
+     "macro_proposals": 0,
+     "ms": 2.4447919726371765,
+     "proposals": 74,
+     "solutions": [
+      {
+       "program": [
+        "left",
+        "unique"
+       ],
+       "trace": [
+        [
+         [
+          "left"
+         ],
+         false
+        ],
+        [
+         [
+          "unique"
+         ],
+         false
+        ]
+       ],
+       "work": 1530
+      }
+     ],
+     "work": 1530
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 9.834167003631592,
+    "ops": {
+     "bytes": 37403,
+     "list": 32,
+     "move": 163,
+     "read": 67
+    }
+   },
+   "demos": 9,
+   "failures": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "id": 3,
+   "inferred": [
+    [
+     "slot0",
+     "slot0"
+    ],
+    "file1"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 8669,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 13031,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 12447,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 14775,
+     "move": 22,
+     "read": 10
+    }
+   ],
+   "prefix": [
+    [
+     "slot0",
+     "slot0"
+    ],
+    "file1"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 1.6423749923706055,
+     "program": [
+      "right",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 900
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 1.6423749923706055,
+     "program": [
+      "right",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 900
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 1.6423749923706055,
+     "program": [
+      "right",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 900
+    },
+    "old": {
+     "calls": 0,
+     "ms": 1.6423749923706055,
+     "program": [
+      "right",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 900
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 1.6423749923706055,
+     "program": [
+      "right",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 900
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 1.6423749923706055,
+     "program": [
+      "right",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 900
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 1.6423749923706055,
+     "program": [
+      "right",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 900
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 1.6423749923706055,
+     "program": [
+      "right",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 900
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 1.6423749923706055,
+     "program": [
+      "right",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 900
+    }
+   },
+   "shape": "last sort",
+   "stages": {
+    "old": {
+     "expanded": 2,
+     "macro_proposals": 0,
+     "ms": 1.6423749923706055,
+     "proposals": 48,
+     "solutions": [
+      {
+       "program": [
+        "right",
+        "sort"
+       ],
+       "trace": [
+        [
+         [
+          "right"
+         ],
+         false
+        ],
+        [
+         [
+          "sort"
+         ],
+         false
+        ]
+       ],
+       "work": 900
+      }
+     ],
+     "work": 900
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 9.867209017276764,
+    "ops": {
+     "bytes": 38915,
+     "list": 31,
+     "move": 156,
+     "read": 67
+    }
+   },
+   "demos": 9,
+   "failures": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "id": 4,
+   "inferred": [
+    [
+     "slot0"
+    ],
+    "file0"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 8609,
+     "move": 12,
+     "read": 10
+    },
+    {
+     "bytes": 11499,
+     "move": 12,
+     "read": 10
+    },
+    {
+     "bytes": 14084,
+     "move": 12,
+     "read": 10
+    },
+    {
+     "bytes": 14437,
+     "move": 12,
+     "read": 10
+    }
+   ],
+   "prefix": [
+    [
+     "slot0"
+    ],
+    "file0"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 6.785208016633987,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3564
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 6.785208016633987,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3564
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 6.785208016633987,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3564
+    },
+    "old": {
+     "calls": 0,
+     "ms": 6.785208016633987,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3564
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 6.785208016633987,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3564
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 6.785208016633987,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3564
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 6.785208016633987,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3564
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 6.785208016633987,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3564
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 6.785208016633987,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3564
+    }
+   },
+   "shape": "+a first",
+   "stages": {
+    "old": {
+     "expanded": 4,
+     "macro_proposals": 0,
+     "ms": 6.785208016633987,
+     "proposals": 188,
+     "solutions": [
+      {
+       "program": [
+        "arg1",
+        "has",
+        "keep",
+        "left"
+       ],
+       "trace": [
+        [
+         [
+          "arg1",
+          "has",
+          "keep"
+         ],
+         false
+        ],
+        [
+         [
+          "left"
+         ],
+         false
+        ]
+       ],
+       "work": 3564
+      }
+     ],
+     "work": 3564
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 10.816708028316498,
+    "ops": {
+     "bytes": 43475,
+     "list": 35,
+     "move": 176,
+     "read": 75
+    }
+   },
+   "demos": 9,
+   "failures": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "id": 5,
+   "inferred": [
+    [
+     "slot0",
+     "back"
+    ],
+    "file0"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 4971,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 10665,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 13441,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 15420,
+     "move": 22,
+     "read": 10
+    }
+   ],
+   "prefix": [
+    [
+     "slot0",
+     "back"
+    ],
+    "file0"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 3.516666978597641,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 2079
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 3.516666978597641,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 2079
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 3.516666978597641,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 2079
+    },
+    "old": {
+     "calls": 0,
+     "ms": 3.516666978597641,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 2079
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 3.516666978597641,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 2079
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 3.516666978597641,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 2079
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 3.516666978597641,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 2079
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 3.516666978597641,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 2079
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 3.516666978597641,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 2079
+    }
+   },
+   "shape": "-a last",
+   "stages": {
+    "old": {
+     "expanded": 3,
+     "macro_proposals": 0,
+     "ms": 3.516666978597641,
+     "proposals": 111,
+     "solutions": [
+      {
+       "program": [
+        "arg2",
+        "has",
+        "reject",
+        "right"
+       ],
+       "trace": [
+        [
+         [
+          "arg2",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "right"
+         ],
+         false
+        ]
+       ],
+       "work": 2079
+      }
+     ],
+     "work": 2079
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 3,
+    "ms": 12.033249974250793,
+    "ops": {
+     "bytes": 53588,
+     "list": 39,
+     "move": 192,
+     "read": 96
+    }
+   },
+   "demos": 11,
+   "failures": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "id": 6,
+   "inferred": [
+    [],
+    "file0"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 6088,
+     "read": 12
+    },
+    {
+     "bytes": 13009,
+     "read": 12
+    },
+    {
+     "bytes": 16451,
+     "read": 12
+    },
+    {
+     "bytes": 18836,
+     "read": 12
+    }
+   ],
+   "prefix": [
+    [],
+    "file0"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 3.165915995836258,
+     "program": [
+      "words",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1551
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 3.165915995836258,
+     "program": [
+      "words",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1551
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 3.165915995836258,
+     "program": [
+      "words",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1551
+    },
+    "old": {
+     "calls": 0,
+     "ms": 3.165915995836258,
+     "program": [
+      "words",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1551
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 3.165915995836258,
+     "program": [
+      "words",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1551
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 3.165915995836258,
+     "program": [
+      "words",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1551
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 3.165915995836258,
+     "program": [
+      "words",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1551
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 3.165915995836258,
+     "program": [
+      "words",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1551
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 3.165915995836258,
+     "program": [
+      "words",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1551
+    }
+   },
+   "shape": "words uniq",
+   "stages": {
+    "old": {
+     "expanded": 2,
+     "macro_proposals": 0,
+     "ms": 3.165915995836258,
+     "proposals": 66,
+     "solutions": [
+      {
+       "program": [
+        "words",
+        "unique"
+       ],
+       "trace": [
+        [
+         [
+          "words"
+         ],
+         false
+        ],
+        [
+         [
+          "unique"
+         ],
+         false
+        ]
+       ],
+       "work": 1551
+      }
+     ],
+     "work": 1551
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 11.284666985273361,
+    "ops": {
+     "bytes": 45764,
+     "list": 38,
+     "move": 184,
+     "read": 79
+    }
+   },
+   "demos": 9,
+   "failures": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "id": 7,
+   "inferred": [
+    [
+     "slot1",
+     "back"
+    ],
+    "file1"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 5008,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 10860,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 13857,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 15324,
+     "move": 22,
+     "read": 10
+    }
+   ],
+   "prefix": [
+    [
+     "slot1",
+     "back"
+    ],
+    "file1"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 2.3462910056114197,
+     "program": [
+      "lower",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1476
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 2.3462910056114197,
+     "program": [
+      "lower",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1476
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 2.3462910056114197,
+     "program": [
+      "lower",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1476
+    },
+    "old": {
+     "calls": 0,
+     "ms": 2.3462910056114197,
+     "program": [
+      "lower",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1476
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 2.3462910056114197,
+     "program": [
+      "lower",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1476
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 2.3462910056114197,
+     "program": [
+      "lower",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1476
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 2.3462910056114197,
+     "program": [
+      "lower",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1476
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 2.3462910056114197,
+     "program": [
+      "lower",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1476
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 2.3462910056114197,
+     "program": [
+      "lower",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1476
+    }
+   },
+   "shape": "low sort",
+   "stages": {
+    "old": {
+     "expanded": 2,
+     "macro_proposals": 0,
+     "ms": 2.3462910056114197,
+     "proposals": 78,
+     "solutions": [
+      {
+       "program": [
+        "lower",
+        "sort"
+       ],
+       "trace": [
+        [
+         [
+          "lower"
+         ],
+         false
+        ],
+        [
+         [
+          "sort"
+         ],
+         false
+        ]
+       ],
+       "work": 1476
+      }
+     ],
+     "work": 1476
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 12.471249997615814,
+    "ops": {
+     "bytes": 44083,
+     "list": 42,
+     "move": 184,
+     "read": 75
+    }
+   },
+   "demos": 10,
+   "failures": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "id": 8,
+   "inferred": [
+    [
+     "slot1",
+     "back"
+    ],
+    "list"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 2040,
+     "list": 10,
+     "move": 22
+    },
+    {
+     "bytes": 2350,
+     "list": 10,
+     "move": 22
+    },
+    {
+     "bytes": 2880,
+     "list": 10,
+     "move": 22
+    },
+    {
+     "bytes": 3110,
+     "list": 10,
+     "move": 22
+    }
+   ],
+   "prefix": [
+    [
+     "slot1",
+     "back"
+    ],
+    "list"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 1.8703339993953705,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1140
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 1.8703339993953705,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1140
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 1.8703339993953705,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1140
+    },
+    "old": {
+     "calls": 0,
+     "ms": 1.8703339993953705,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1140
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 1.8703339993953705,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1140
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 1.8703339993953705,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1140
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 1.8703339993953705,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1140
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 1.8703339993953705,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1140
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 1.8703339993953705,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 1140
+    }
+   },
+   "shape": "+a -b",
+   "stages": {
+    "old": {
+     "expanded": 2,
+     "macro_proposals": 0,
+     "ms": 1.8703339993953705,
+     "proposals": 54,
+     "solutions": [
+      {
+       "program": [
+        "arg2",
+        "has",
+        "keep",
+        "arg0",
+        "has",
+        "reject"
+       ],
+       "trace": [
+        [
+         [
+          "arg2",
+          "has",
+          "keep"
+         ],
+         false
+        ],
+        [
+         [
+          "arg0",
+          "has",
+          "reject"
+         ],
+         false
+        ]
+       ],
+       "work": 1140
+      }
+     ],
+     "work": 1140
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 9.700458019971848,
+    "ops": {
+     "bytes": 37886,
+     "list": 32,
+     "move": 157,
+     "read": 67
+    }
+   },
+   "demos": 9,
+   "failures": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "id": 9,
+   "inferred": [
+    [
+     "slot0"
+    ],
+    "file1"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 8319,
+     "move": 12,
+     "read": 10
+    },
+    {
+     "bytes": 11989,
+     "move": 12,
+     "read": 10
+    },
+    {
+     "bytes": 14580,
+     "move": 12,
+     "read": 10
+    },
+    {
+     "bytes": 14020,
+     "move": 12,
+     "read": 10
+    }
+   ],
+   "prefix": [
+    [
+     "slot0"
+    ],
+    "file1"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 11.69504201412201,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "unique",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8271
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 11.69504201412201,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "unique",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8271
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 11.69504201412201,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "unique",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8271
+    },
+    "old": {
+     "calls": 0,
+     "ms": 11.69504201412201,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "unique",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8271
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 11.69504201412201,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "unique",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8271
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 11.69504201412201,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "unique",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8271
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 11.69504201412201,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "unique",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8271
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 11.69504201412201,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "unique",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8271
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 11.69504201412201,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "unique",
+      "length"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8271
+    }
+   },
+   "shape": "-a uniq count",
+   "stages": {
+    "old": {
+     "expanded": 10,
+     "macro_proposals": 0,
+     "ms": 11.69504201412201,
+     "proposals": 437,
+     "solutions": [
+      {
+       "program": [
+        "arg0",
+        "has",
+        "reject",
+        "unique",
+        "length"
+       ],
+       "trace": [
+        [
+         [
+          "arg0",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "unique"
+         ],
+         false
+        ],
+        [
+         [
+          "length"
+         ],
+         false
+        ]
+       ],
+       "work": 8271
+      }
+     ],
+     "work": 8271
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 10.77329197525978,
+    "ops": {
+     "bytes": 43177,
+     "list": 36,
+     "move": 178,
+     "read": 75
+    }
+   },
+   "demos": 9,
+   "failures": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "id": 10,
+   "inferred": [
+    [
+     "slot0",
+     "back"
+    ],
+    "file1"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 5045,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 10821,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 13857,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 15420,
+     "move": 22,
+     "read": 10
+    }
+   ],
+   "prefix": [
+    [
+     "slot0",
+     "back"
+    ],
+    "file1"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 0.201541006565094,
+     "program": [
+      "arg2",
+      "equal",
+      "keep"
+     ],
+     "sessions": [
+      [
+       0,
+       1,
+       4,
+       5,
+       9
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       7,
+       10,
+       11
+      ],
+      [
+       1,
+       2,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       5,
+       9,
+       10
+      ]
+     ],
+     "stage": "old",
+     "work": 90
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 0.201541006565094,
+     "program": [
+      "arg2",
+      "equal",
+      "keep"
+     ],
+     "sessions": [
+      [
+       0,
+       1,
+       4,
+       5,
+       9
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       7,
+       10,
+       11
+      ],
+      [
+       1,
+       2,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       5,
+       9,
+       10
+      ]
+     ],
+     "stage": "old",
+     "work": 90
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 0.201541006565094,
+     "program": [
+      "arg2",
+      "equal",
+      "keep"
+     ],
+     "sessions": [
+      [
+       0,
+       1,
+       4,
+       5,
+       9
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       7,
+       10,
+       11
+      ],
+      [
+       1,
+       2,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       5,
+       9,
+       10
+      ]
+     ],
+     "stage": "old",
+     "work": 90
+    },
+    "old": {
+     "calls": 0,
+     "ms": 0.201541006565094,
+     "program": [
+      "arg2",
+      "equal",
+      "keep"
+     ],
+     "sessions": [
+      [
+       0,
+       1,
+       4,
+       5,
+       9
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       7,
+       10,
+       11
+      ],
+      [
+       1,
+       2,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       5,
+       9,
+       10
+      ]
+     ],
+     "stage": "old",
+     "work": 90
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 0.201541006565094,
+     "program": [
+      "arg2",
+      "equal",
+      "keep"
+     ],
+     "sessions": [
+      [
+       0,
+       1,
+       4,
+       5,
+       9
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       7,
+       10,
+       11
+      ],
+      [
+       1,
+       2,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       5,
+       9,
+       10
+      ]
+     ],
+     "stage": "old",
+     "work": 90
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 0.201541006565094,
+     "program": [
+      "arg2",
+      "equal",
+      "keep"
+     ],
+     "sessions": [
+      [
+       0,
+       1,
+       4,
+       5,
+       9
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       7,
+       10,
+       11
+      ],
+      [
+       1,
+       2,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       5,
+       9,
+       10
+      ]
+     ],
+     "stage": "old",
+     "work": 90
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 0.201541006565094,
+     "program": [
+      "arg2",
+      "equal",
+      "keep"
+     ],
+     "sessions": [
+      [
+       0,
+       1,
+       4,
+       5,
+       9
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       7,
+       10,
+       11
+      ],
+      [
+       1,
+       2,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       5,
+       9,
+       10
+      ]
+     ],
+     "stage": "old",
+     "work": 90
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 0.201541006565094,
+     "program": [
+      "arg2",
+      "equal",
+      "keep"
+     ],
+     "sessions": [
+      [
+       0,
+       1,
+       4,
+       5,
+       9
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       7,
+       10,
+       11
+      ],
+      [
+       1,
+       2,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       5,
+       9,
+       10
+      ]
+     ],
+     "stage": "old",
+     "work": 90
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 0.201541006565094,
+     "program": [
+      "arg2",
+      "equal",
+      "keep"
+     ],
+     "sessions": [
+      [
+       0,
+       1,
+       4,
+       5,
+       9
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       7,
+       10,
+       11
+      ],
+      [
+       1,
+       2,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       4,
+       5,
+       9,
+       10
+      ]
+     ],
+     "stage": "old",
+     "work": 90
+    }
+   },
+   "shape": "+a sort head",
+   "stages": {
+    "old": {
+     "expanded": 1,
+     "macro_proposals": 0,
+     "ms": 0.201541006565094,
+     "proposals": 4,
+     "solutions": [
+      {
+       "program": [
+        "arg2",
+        "equal",
+        "keep"
+       ],
+       "trace": [
+        [
+         [
+          "arg2",
+          "equal",
+          "keep"
+         ],
+         false
+        ]
+       ],
+       "work": 90
+      }
+     ],
+     "work": 90
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 7.618458986282349,
+    "ops": {
+     "bytes": 28277,
+     "list": 23,
+     "move": 115,
+     "read": 49
+    }
+   },
+   "demos": 9,
+   "failures": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "id": 11,
+   "inferred": [
+    [
+     "slot1"
+    ],
+    "file1"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 8399,
+     "move": 12,
+     "read": 10
+    },
+    {
+     "bytes": 12416,
+     "move": 12,
+     "read": 10
+    },
+    {
+     "bytes": 14107,
+     "move": 12,
+     "read": 10
+    },
+    {
+     "bytes": 14679,
+     "move": 12,
+     "read": 10
+    }
+   ],
+   "prefix": [
+    [
+     "slot1"
+    ],
+    "file1"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 13.043124973773956,
+     "program": [
+      "sort",
+      "arg2",
+      "has",
+      "reject",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 9099
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 13.043124973773956,
+     "program": [
+      "sort",
+      "arg2",
+      "has",
+      "reject",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 9099
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 13.043124973773956,
+     "program": [
+      "sort",
+      "arg2",
+      "has",
+      "reject",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 9099
+    },
+    "old": {
+     "calls": 0,
+     "ms": 13.043124973773956,
+     "program": [
+      "sort",
+      "arg2",
+      "has",
+      "reject",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 9099
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 13.043124973773956,
+     "program": [
+      "sort",
+      "arg2",
+      "has",
+      "reject",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 9099
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 13.043124973773956,
+     "program": [
+      "sort",
+      "arg2",
+      "has",
+      "reject",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 9099
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 13.043124973773956,
+     "program": [
+      "sort",
+      "arg2",
+      "has",
+      "reject",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 9099
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 13.043124973773956,
+     "program": [
+      "sort",
+      "arg2",
+      "has",
+      "reject",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 9099
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 13.043124973773956,
+     "program": [
+      "sort",
+      "arg2",
+      "has",
+      "reject",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 9099
+    }
+   },
+   "shape": "-a sort tail",
+   "stages": {
+    "old": {
+     "expanded": 11,
+     "macro_proposals": 0,
+     "ms": 13.043124973773956,
+     "proposals": 479,
+     "solutions": [
+      {
+       "program": [
+        "sort",
+        "arg2",
+        "has",
+        "reject",
+        "last"
+       ],
+       "trace": [
+        [
+         [
+          "sort"
+         ],
+         false
+        ],
+        [
+         [
+          "arg2",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "last"
+         ],
+         false
+        ]
+       ],
+       "work": 9099
+      }
+     ],
+     "work": 9099
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 7.841165989637375,
+    "ops": {
+     "bytes": 28863,
+     "list": 22,
+     "move": 114,
+     "read": 49
+    }
+   },
+   "demos": 9,
+   "failures": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "id": 12,
+   "inferred": [
+    [
+     "slot1"
+    ],
+    "file0"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 8461,
+     "move": 12,
+     "read": 10
+    },
+    {
+     "bytes": 10795,
+     "move": 12,
+     "read": 10
+    },
+    {
+     "bytes": 13912,
+     "move": 12,
+     "read": 10
+    },
+    {
+     "bytes": 13617,
+     "move": 12,
+     "read": 10
+    }
+   ],
+   "prefix": [
+    [
+     "slot1"
+    ],
+    "file0"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 12.216999977827072,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8451
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 12.216999977827072,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8451
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 12.216999977827072,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8451
+    },
+    "old": {
+     "calls": 0,
+     "ms": 12.216999977827072,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8451
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 12.216999977827072,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8451
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 12.216999977827072,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8451
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 12.216999977827072,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8451
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 12.216999977827072,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8451
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 12.216999977827072,
+     "program": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8451
+    }
+   },
+   "shape": "+a first uniq",
+   "stages": {
+    "old": {
+     "expanded": 10,
+     "macro_proposals": 0,
+     "ms": 12.216999977827072,
+     "proposals": 446,
+     "solutions": [
+      {
+       "program": [
+        "arg0",
+        "has",
+        "keep",
+        "left",
+        "unique"
+       ],
+       "trace": [
+        [
+         [
+          "arg0",
+          "has",
+          "keep"
+         ],
+         false
+        ],
+        [
+         [
+          "left"
+         ],
+         false
+        ],
+        [
+         [
+          "unique"
+         ],
+         false
+        ]
+       ],
+       "work": 8451
+      }
+     ],
+     "work": 8451
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 10.059082984924316,
+    "ops": {
+     "bytes": 36872,
+     "list": 36,
+     "move": 157,
+     "read": 63
+    }
+   },
+   "demos": 10,
+   "failures": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "id": 13,
+   "inferred": [
+    [
+     "slot0"
+    ],
+    "list"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 2013,
+     "list": 10,
+     "move": 12
+    },
+    {
+     "bytes": 2389,
+     "list": 10,
+     "move": 12
+    },
+    {
+     "bytes": 2785,
+     "list": 10,
+     "move": 12
+    },
+    {
+     "bytes": 3179,
+     "list": 10,
+     "move": 12
+    }
+   ],
+   "prefix": [
+    [
+     "slot0"
+    ],
+    "list"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 5.5483750104904175,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3430
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 5.5483750104904175,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3430
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 5.5483750104904175,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3430
+    },
+    "old": {
+     "calls": 0,
+     "ms": 5.5483750104904175,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3430
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 5.5483750104904175,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3430
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 5.5483750104904175,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3430
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 5.5483750104904175,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3430
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 5.5483750104904175,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3430
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 5.5483750104904175,
+     "program": [
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 3430
+    }
+   },
+   "shape": "-a last uniq",
+   "stages": {
+    "old": {
+     "expanded": 4,
+     "macro_proposals": 0,
+     "ms": 5.5483750104904175,
+     "proposals": 165,
+     "solutions": [
+      {
+       "program": [
+        "arg1",
+        "has",
+        "reject",
+        "right"
+       ],
+       "trace": [
+        [
+         [
+          "arg1",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "right"
+         ],
+         false
+        ]
+       ],
+       "work": 3430
+      }
+     ],
+     "work": 3430
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 3,
+    "ms": 12.196999996900558,
+    "ops": {
+     "bytes": 53183,
+     "list": 42,
+     "move": 195,
+     "read": 96
+    }
+   },
+   "demos": 11,
+   "failures": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "id": 14,
+   "inferred": [
+    [],
+    "file1"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 6162,
+     "read": 12
+    },
+    {
+     "bytes": 13243,
+     "read": 12
+    },
+    {
+     "bytes": 16867,
+     "read": 12
+    },
+    {
+     "bytes": 18836,
+     "read": 12
+    }
+   ],
+   "prefix": [
+    [],
+    "file1"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 11.7780000269413,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort"
+     ],
+     "sessions": [
+      [
+       1,
+       4,
+       5,
+       8,
+       9
+      ],
+      [
+       0,
+       3,
+       4,
+       7,
+       8,
+       11
+      ],
+      [
+       2,
+       3,
+       5,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       9,
+       10,
+       11
+      ]
+     ],
+     "stage": "old",
+     "work": 10670
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 11.7780000269413,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort"
+     ],
+     "sessions": [
+      [
+       1,
+       4,
+       5,
+       8,
+       9
+      ],
+      [
+       0,
+       3,
+       4,
+       7,
+       8,
+       11
+      ],
+      [
+       2,
+       3,
+       5,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       9,
+       10,
+       11
+      ]
+     ],
+     "stage": "old",
+     "work": 10670
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 11.7780000269413,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort"
+     ],
+     "sessions": [
+      [
+       1,
+       4,
+       5,
+       8,
+       9
+      ],
+      [
+       0,
+       3,
+       4,
+       7,
+       8,
+       11
+      ],
+      [
+       2,
+       3,
+       5,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       9,
+       10,
+       11
+      ]
+     ],
+     "stage": "old",
+     "work": 10670
+    },
+    "old": {
+     "calls": 0,
+     "ms": 11.7780000269413,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort"
+     ],
+     "sessions": [
+      [
+       1,
+       4,
+       5,
+       8,
+       9
+      ],
+      [
+       0,
+       3,
+       4,
+       7,
+       8,
+       11
+      ],
+      [
+       2,
+       3,
+       5,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       9,
+       10,
+       11
+      ]
+     ],
+     "stage": "old",
+     "work": 10670
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 11.7780000269413,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort"
+     ],
+     "sessions": [
+      [
+       1,
+       4,
+       5,
+       8,
+       9
+      ],
+      [
+       0,
+       3,
+       4,
+       7,
+       8,
+       11
+      ],
+      [
+       2,
+       3,
+       5,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       9,
+       10,
+       11
+      ]
+     ],
+     "stage": "old",
+     "work": 10670
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 11.7780000269413,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort"
+     ],
+     "sessions": [
+      [
+       1,
+       4,
+       5,
+       8,
+       9
+      ],
+      [
+       0,
+       3,
+       4,
+       7,
+       8,
+       11
+      ],
+      [
+       2,
+       3,
+       5,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       9,
+       10,
+       11
+      ]
+     ],
+     "stage": "old",
+     "work": 10670
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 11.7780000269413,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort"
+     ],
+     "sessions": [
+      [
+       1,
+       4,
+       5,
+       8,
+       9
+      ],
+      [
+       0,
+       3,
+       4,
+       7,
+       8,
+       11
+      ],
+      [
+       2,
+       3,
+       5,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       9,
+       10,
+       11
+      ]
+     ],
+     "stage": "old",
+     "work": 10670
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 11.7780000269413,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort"
+     ],
+     "sessions": [
+      [
+       1,
+       4,
+       5,
+       8,
+       9
+      ],
+      [
+       0,
+       3,
+       4,
+       7,
+       8,
+       11
+      ],
+      [
+       2,
+       3,
+       5,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       9,
+       10,
+       11
+      ]
+     ],
+     "stage": "old",
+     "work": 10670
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 11.7780000269413,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort"
+     ],
+     "sessions": [
+      [
+       1,
+       4,
+       5,
+       8,
+       9
+      ],
+      [
+       0,
+       3,
+       4,
+       7,
+       8,
+       11
+      ],
+      [
+       2,
+       3,
+       5,
+       7,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       5,
+       7,
+       8,
+       9,
+       10,
+       11
+      ]
+     ],
+     "stage": "old",
+     "work": 10670
+    }
+   },
+   "shape": "first +a sort",
+   "stages": {
+    "old": {
+     "expanded": 10,
+     "macro_proposals": 0,
+     "ms": 11.7780000269413,
+     "proposals": 459,
+     "solutions": [
+      {
+       "program": [
+        "arg2",
+        "has",
+        "keep",
+        "left",
+        "sort"
+       ],
+       "trace": [
+        [
+         [
+          "arg2",
+          "has",
+          "keep"
+         ],
+         false
+        ],
+        [
+         [
+          "left"
+         ],
+         false
+        ],
+        [
+         [
+          "sort"
+         ],
+         false
+        ]
+       ],
+       "work": 10670
+      }
+     ],
+     "work": 10670
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 8.556374967098236,
+    "ops": {
+     "bytes": 27434,
+     "list": 27,
+     "move": 115,
+     "read": 45
+    }
+   },
+   "demos": 10,
+   "failures": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "id": 15,
+   "inferred": [
+    [
+     "slot1"
+    ],
+    "list"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 2012,
+     "list": 10,
+     "move": 12
+    },
+    {
+     "bytes": 2354,
+     "list": 10,
+     "move": 12
+    },
+    {
+     "bytes": 2807,
+     "list": 10,
+     "move": 12
+    },
+    {
+     "bytes": 3200,
+     "list": 10,
+     "move": 12
+    }
+   ],
+   "prefix": [
+    [
+     "slot1"
+    ],
+    "list"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 11.542916983366013,
+     "program": [
+      "right",
+      "arg0",
+      "has",
+      "reject",
+      "countLF"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8920
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 11.542916983366013,
+     "program": [
+      "right",
+      "arg0",
+      "has",
+      "reject",
+      "countLF"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8920
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 11.542916983366013,
+     "program": [
+      "right",
+      "arg0",
+      "has",
+      "reject",
+      "countLF"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8920
+    },
+    "old": {
+     "calls": 0,
+     "ms": 11.542916983366013,
+     "program": [
+      "right",
+      "arg0",
+      "has",
+      "reject",
+      "countLF"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8920
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 11.542916983366013,
+     "program": [
+      "right",
+      "arg0",
+      "has",
+      "reject",
+      "countLF"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8920
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 11.542916983366013,
+     "program": [
+      "right",
+      "arg0",
+      "has",
+      "reject",
+      "countLF"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8920
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 11.542916983366013,
+     "program": [
+      "right",
+      "arg0",
+      "has",
+      "reject",
+      "countLF"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8920
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 11.542916983366013,
+     "program": [
+      "right",
+      "arg0",
+      "has",
+      "reject",
+      "countLF"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8920
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 11.542916983366013,
+     "program": [
+      "right",
+      "arg0",
+      "has",
+      "reject",
+      "countLF"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 8920
+    }
+   },
+   "shape": "last -a count",
+   "stages": {
+    "old": {
+     "expanded": 10,
+     "macro_proposals": 0,
+     "ms": 11.542916983366013,
+     "proposals": 424,
+     "solutions": [
+      {
+       "program": [
+        "right",
+        "arg0",
+        "has",
+        "reject",
+        "countLF"
+       ],
+       "trace": [
+        [
+         [
+          "right"
+         ],
+         false
+        ],
+        [
+         [
+          "arg0",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "countLF"
+         ],
+         false
+        ]
+       ],
+       "work": 8920
+      }
+     ],
+     "work": 8920
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 8.057541996240616,
+    "ops": {
+     "bytes": 26449,
+     "list": 22,
+     "move": 130,
+     "read": 46
+    }
+   },
+   "demos": 7,
+   "failures": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "id": 16,
+   "inferred": [
+    [
+     "slot1",
+     "slot0"
+    ],
+    "file1"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 6253,
+     "move": 22,
+     "read": 8
+    },
+    {
+     "bytes": 9460,
+     "move": 22,
+     "read": 8
+    },
+    {
+     "bytes": 10855,
+     "move": 22,
+     "read": 8
+    },
+    {
+     "bytes": 11267,
+     "move": 22,
+     "read": 8
+    }
+   ],
+   "prefix": [
+    [
+     "slot1",
+     "slot0"
+    ],
+    "file1"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 9.257999986410141,
+     "program": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 6818
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 9.257999986410141,
+     "program": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 6818
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 9.257999986410141,
+     "program": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 6818
+    },
+    "old": {
+     "calls": 0,
+     "ms": 9.257999986410141,
+     "program": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 6818
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 9.257999986410141,
+     "program": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 6818
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 9.257999986410141,
+     "program": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 6818
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 9.257999986410141,
+     "program": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 6818
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 9.257999986410141,
+     "program": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 6818
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 9.257999986410141,
+     "program": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 6818
+    }
+   },
+   "shape": "words +a uniq",
+   "stages": {
+    "old": {
+     "expanded": 10,
+     "macro_proposals": 0,
+     "ms": 9.257999986410141,
+     "proposals": 461,
+     "solutions": [
+      {
+       "program": [
+        "words",
+        "arg1",
+        "has",
+        "keep",
+        "unique"
+       ],
+       "trace": [
+        [
+         [
+          "words"
+         ],
+         false
+        ],
+        [
+         [
+          "arg1",
+          "has",
+          "keep"
+         ],
+         false
+        ],
+        [
+         [
+          "unique"
+         ],
+         false
+        ]
+       ],
+       "work": 6818
+      }
+     ],
+     "work": 6818
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 7.87058299779892,
+    "ops": {
+     "bytes": 27069,
+     "list": 21,
+     "move": 128,
+     "read": 46
+    }
+   },
+   "demos": 7,
+   "failures": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "id": 17,
+   "inferred": [
+    [
+     "slot1",
+     "slot0"
+    ],
+    "file0"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 6003,
+     "move": 22,
+     "read": 8
+    },
+    {
+     "bytes": 8695,
+     "move": 22,
+     "read": 8
+    },
+    {
+     "bytes": 10070,
+     "move": 22,
+     "read": 8
+    },
+    {
+     "bytes": 11351,
+     "move": 22,
+     "read": 8
+    }
+   ],
+   "prefix": [
+    [
+     "slot1",
+     "slot0"
+    ],
+    "file0"
+   ],
+   "results": {
+    "actions": {
+     "calls": 2,
+     "ms": 31.390624970197678,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject",
+      "left",
+      "right",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "actions",
+     "work": 26089
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 32.09562501311302,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "frequency",
+     "work": 26257
+    },
+    "mixed": {
+     "calls": 2,
+     "ms": 30.89479100704193,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject",
+      "left",
+      "right",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "mixed",
+     "work": 25466
+    },
+    "old": {
+     "calls": 0,
+     "ms": 26.682624995708466,
+     "program": null,
+     "sessions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ]
+     ],
+     "stage": "old",
+     "work": 23604
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 32.73583400249481,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 26740
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 32.73583400249481,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 26740
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 32.73583400249481,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 26740
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 32.73583400249481,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 26740
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 32.73583400249481,
+     "program": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject",
+      "left",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 26740
+    }
+   },
+   "shape": "+a -b first uniq",
+   "stages": {
+    "actions": {
+     "expanded": 12,
+     "macro_proposals": 50,
+     "ms": 4.707999974489212,
+     "proposals": 135,
+     "solutions": [
+      {
+       "program": [
+        "arg2",
+        "has",
+        "keep",
+        "arg0",
+        "has",
+        "reject",
+        "left",
+        "right",
+        "unique"
+       ],
+       "trace": [
+        [
+         [
+          "arg2",
+          "has",
+          "keep"
+         ],
+         false
+        ],
+        [
+         [
+          "arg0",
+          "has",
+          "reject",
+          "left"
+         ],
+         true
+        ],
+        [
+         [
+          "right",
+          "unique"
+         ],
+         true
+        ]
+       ],
+       "work": 2485
+      }
+     ],
+     "work": 2485
+    },
+    "frequency": {
+     "expanded": 18,
+     "macro_proposals": 42,
+     "ms": 5.413000017404556,
+     "proposals": 185,
+     "solutions": [
+      {
+       "program": [
+        "arg2",
+        "has",
+        "keep",
+        "arg0",
+        "has",
+        "reject",
+        "left",
+        "unique"
+       ],
+       "trace": [
+        [
+         [
+          "arg2",
+          "has",
+          "keep"
+         ],
+         false
+        ],
+        [
+         [
+          "arg0",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "left"
+         ],
+         false
+        ],
+        [
+         [
+          "unique"
+         ],
+         false
+        ]
+       ],
+       "work": 2653
+      }
+     ],
+     "work": 2653
+    },
+    "mixed": {
+     "expanded": 10,
+     "macro_proposals": 45,
+     "ms": 4.212166011333466,
+     "proposals": 104,
+     "solutions": [
+      {
+       "program": [
+        "arg2",
+        "has",
+        "keep",
+        "arg0",
+        "has",
+        "reject",
+        "left",
+        "right",
+        "unique"
+       ],
+       "trace": [
+        [
+         [
+          "arg2",
+          "has",
+          "keep"
+         ],
+         false
+        ],
+        [
+         [
+          "arg0",
+          "has",
+          "reject",
+          "left"
+         ],
+         true
+        ],
+        [
+         [
+          "right",
+          "unique"
+         ],
+         true
+        ]
+       ],
+       "work": 1862
+      }
+     ],
+     "work": 1862
+    },
+    "old": {
+     "expanded": 35,
+     "macro_proposals": 0,
+     "ms": 26.682624995708466,
+     "proposals": 1600,
+     "solutions": [],
+     "work": 23604
+    },
+    "primitive": {
+     "expanded": 18,
+     "macro_proposals": 0,
+     "ms": 6.053209006786346,
+     "proposals": 206,
+     "solutions": [
+      {
+       "program": [
+        "arg2",
+        "has",
+        "keep",
+        "arg0",
+        "has",
+        "reject",
+        "left",
+        "unique"
+       ],
+       "trace": [
+        [
+         [
+          "arg2",
+          "has",
+          "keep"
+         ],
+         false
+        ],
+        [
+         [
+          "arg0",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "left"
+         ],
+         false
+        ],
+        [
+         [
+          "unique"
+         ],
+         false
+        ]
+       ],
+       "work": 3136
+      }
+     ],
+     "work": 3136
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 3,
+    "ms": 12.247083991765976,
+    "ops": {
+     "bytes": 47246,
+     "list": 57,
+     "move": 195,
+     "read": 81
+    }
+   },
+   "demos": 12,
+   "failures": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "id": 18,
+   "inferred": [
+    [],
+    "list"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 2448,
+     "list": 12
+    },
+    {
+     "bytes": 2820,
+     "list": 12
+    },
+    {
+     "bytes": 3456,
+     "list": 12
+    },
+    {
+     "bytes": 3732,
+     "list": 12
+    }
+   ],
+   "prefix": [
+    [],
+    "list"
+   ],
+   "results": {
+    "actions": {
+     "calls": 1,
+     "ms": 53.92687502503395,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "arg1",
+      "has",
+      "reject",
+      "right",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "actions",
+     "work": 45252
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 53.02970799803734,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "frequency",
+     "work": 44808
+    },
+    "mixed": {
+     "calls": 1,
+     "ms": 53.274541050195694,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "arg1",
+      "has",
+      "reject",
+      "right",
+      "unique"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "mixed",
+     "work": 44808
+    },
+    "old": {
+     "calls": 0,
+     "ms": 43.721833020448685,
+     "program": null,
+     "sessions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ]
+     ],
+     "stage": "old",
+     "work": 40464
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 53.60012501478195,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 44688
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 53.60012501478195,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 44688
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 53.60012501478195,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 44688
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 53.60012501478195,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 44688
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 53.60012501478195,
+     "program": [
+      "arg0",
+      "has",
+      "reject",
+      "arg1",
+      "has",
+      "reject",
+      "right"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 44688
+    }
+   },
+   "shape": "-a -b last uniq",
+   "stages": {
+    "actions": {
+     "expanded": 14,
+     "macro_proposals": 28,
+     "ms": 10.205042004585266,
+     "proposals": 157,
+     "solutions": [
+      {
+       "program": [
+        "arg0",
+        "has",
+        "reject",
+        "arg1",
+        "has",
+        "reject",
+        "right",
+        "unique"
+       ],
+       "trace": [
+        [
+         [
+          "arg0",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "arg1",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "right",
+          "unique"
+         ],
+         true
+        ]
+       ],
+       "work": 4788
+      }
+     ],
+     "work": 4788
+    },
+    "frequency": {
+     "expanded": 15,
+     "macro_proposals": 39,
+     "ms": 9.307874977588654,
+     "proposals": 162,
+     "solutions": [
+      {
+       "program": [
+        "arg0",
+        "has",
+        "reject",
+        "arg1",
+        "has",
+        "reject",
+        "right"
+       ],
+       "trace": [
+        [
+         [
+          "arg0",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "arg1",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "right"
+         ],
+         false
+        ]
+       ],
+       "work": 4344
+      }
+     ],
+     "work": 4344
+    },
+    "mixed": {
+     "expanded": 14,
+     "macro_proposals": 43,
+     "ms": 9.55270802974701,
+     "proposals": 150,
+     "solutions": [
+      {
+       "program": [
+        "arg0",
+        "has",
+        "reject",
+        "arg1",
+        "has",
+        "reject",
+        "right",
+        "unique"
+       ],
+       "trace": [
+        [
+         [
+          "arg0",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "arg1",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "right",
+          "unique"
+         ],
+         true
+        ]
+       ],
+       "work": 4344
+      }
+     ],
+     "work": 4344
+    },
+    "old": {
+     "expanded": 35,
+     "macro_proposals": 0,
+     "ms": 43.721833020448685,
+     "proposals": 1600,
+     "solutions": [],
+     "work": 40464
+    },
+    "primitive": {
+     "expanded": 14,
+     "macro_proposals": 0,
+     "ms": 9.878291994333267,
+     "proposals": 157,
+     "solutions": [
+      {
+       "program": [
+        "arg0",
+        "has",
+        "reject",
+        "arg1",
+        "has",
+        "reject",
+        "right"
+       ],
+       "trace": [
+        [
+         [
+          "arg0",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "arg1",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "right"
+         ],
+         false
+        ]
+       ],
+       "work": 4224
+      }
+     ],
+     "work": 4224
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 8.086334019899368,
+    "ops": {
+     "bytes": 26165,
+     "list": 25,
+     "move": 133,
+     "read": 43
+    }
+   },
+   "demos": 8,
+   "failures": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "id": 19,
+   "inferred": [
+    [
+     "slot0",
+     "slot1"
+    ],
+    "list"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 1625,
+     "list": 8,
+     "move": 22
+    },
+    {
+     "bytes": 1889,
+     "list": 8,
+     "move": 22
+    },
+    {
+     "bytes": 2218,
+     "list": 8,
+     "move": 22
+    },
+    {
+     "bytes": 2526,
+     "list": 8,
+     "move": 22
+    }
+   ],
+   "prefix": [
+    [
+     "slot0",
+     "slot1"
+    ],
+    "list"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 10.054832994937897,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "first"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 7856
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 10.054832994937897,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "first"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 7856
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 10.054832994937897,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "first"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 7856
+    },
+    "old": {
+     "calls": 0,
+     "ms": 10.054832994937897,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "first"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 7856
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 10.054832994937897,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "first"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 7856
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 10.054832994937897,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "first"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 7856
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 10.054832994937897,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "first"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 7856
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 10.054832994937897,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "first"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 7856
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 10.054832994937897,
+     "program": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "first"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 7856
+    }
+   },
+   "shape": "+a first sort head",
+   "stages": {
+    "old": {
+     "expanded": 10,
+     "macro_proposals": 0,
+     "ms": 10.054832994937897,
+     "proposals": 466,
+     "solutions": [
+      {
+       "program": [
+        "arg1",
+        "has",
+        "keep",
+        "left",
+        "first"
+       ],
+       "trace": [
+        [
+         [
+          "arg1",
+          "has",
+          "keep"
+         ],
+         false
+        ],
+        [
+         [
+          "left"
+         ],
+         false
+        ],
+        [
+         [
+          "first"
+         ],
+         false
+        ]
+       ],
+       "work": 7856
+      }
+     ],
+     "work": 7856
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 11.16587495803833,
+    "ops": {
+     "bytes": 45736,
+     "list": 37,
+     "move": 182,
+     "read": 79
+    }
+   },
+   "demos": 9,
+   "failures": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "id": 20,
+   "inferred": [
+    [
+     "slot1",
+     "back"
+    ],
+    "file0"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 5008,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 10626,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 13441,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 15516,
+     "move": 22,
+     "read": 10
+    }
+   ],
+   "prefix": [
+    [
+     "slot1",
+     "back"
+    ],
+    "file0"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 18.20441597700119,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right",
+      "sort",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 15228
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 18.20441597700119,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right",
+      "sort",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 15228
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 18.20441597700119,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right",
+      "sort",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 15228
+    },
+    "old": {
+     "calls": 0,
+     "ms": 18.20441597700119,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right",
+      "sort",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 15228
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 18.20441597700119,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right",
+      "sort",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 15228
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 18.20441597700119,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right",
+      "sort",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 15228
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 18.20441597700119,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right",
+      "sort",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 15228
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 18.20441597700119,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right",
+      "sort",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 15228
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 18.20441597700119,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "right",
+      "sort",
+      "last"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 15228
+    }
+   },
+   "shape": "-a last sort tail",
+   "stages": {
+    "old": {
+     "expanded": 19,
+     "macro_proposals": 0,
+     "ms": 18.20441597700119,
+     "proposals": 808,
+     "solutions": [
+      {
+       "program": [
+        "arg2",
+        "has",
+        "reject",
+        "right",
+        "sort",
+        "last"
+       ],
+       "trace": [
+        [
+         [
+          "arg2",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "right"
+         ],
+         false
+        ],
+        [
+         [
+          "sort"
+         ],
+         false
+        ],
+        [
+         [
+          "last"
+         ],
+         false
+        ]
+       ],
+       "work": 15228
+      }
+     ],
+     "work": 15228
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 10.329957991838455,
+    "ops": {
+     "bytes": 36246,
+     "list": 36,
+     "move": 163,
+     "read": 63
+    }
+   },
+   "demos": 10,
+   "failures": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "id": 21,
+   "inferred": [
+    [
+     "slot0",
+     "slot0"
+    ],
+    "list"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 2022,
+     "list": 10,
+     "move": 22
+    },
+    {
+     "bytes": 2314,
+     "list": 10,
+     "move": 22
+    },
+    {
+     "bytes": 2835,
+     "list": 10,
+     "move": 22
+    },
+    {
+     "bytes": 3188,
+     "list": 10,
+     "move": 22
+    }
+   ],
+   "prefix": [
+    [
+     "slot0",
+     "slot0"
+    ],
+    "list"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 0.7915829718112946,
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 430
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 0.7915829718112946,
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 430
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 0.7915829718112946,
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 430
+    },
+    "old": {
+     "calls": 0,
+     "ms": 0.7915829718112946,
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 430
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 0.7915829718112946,
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 430
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 0.7915829718112946,
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 430
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 0.7915829718112946,
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 430
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 0.7915829718112946,
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 430
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 0.7915829718112946,
+     "program": [
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 430
+    }
+   },
+   "shape": "+a low uniq sort",
+   "stages": {
+    "old": {
+     "expanded": 1,
+     "macro_proposals": 0,
+     "ms": 0.7915829718112946,
+     "proposals": 20,
+     "solutions": [
+      {
+       "program": [
+        "arg0",
+        "has",
+        "keep"
+       ],
+       "trace": [
+        [
+         [
+          "arg0",
+          "has",
+          "keep"
+         ],
+         false
+        ]
+       ],
+       "work": 430
+      }
+     ],
+     "work": 430
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 8.06224998831749,
+    "ops": {
+     "bytes": 27804,
+     "list": 21,
+     "move": 131,
+     "read": 46
+    }
+   },
+   "demos": 7,
+   "failures": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "id": 22,
+   "inferred": [
+    [
+     "slot0",
+     "slot1"
+    ],
+    "file0"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 4469,
+     "move": 22,
+     "read": 8
+    },
+    {
+     "bytes": 8732,
+     "move": 22,
+     "read": 8
+    },
+    {
+     "bytes": 9589,
+     "move": 22,
+     "read": 8
+    },
+    {
+     "bytes": 11014,
+     "move": 22,
+     "read": 8
+    }
+   ],
+   "prefix": [
+    [
+     "slot0",
+     "slot1"
+    ],
+    "file0"
+   ],
+   "results": {
+    "actions": {
+     "calls": 0,
+     "ms": 25.651915967464447,
+     "program": [
+      "right",
+      "unique",
+      "sort",
+      "dropfirst"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 16058
+    },
+    "frequency": {
+     "calls": 0,
+     "ms": 25.651915967464447,
+     "program": [
+      "right",
+      "unique",
+      "sort",
+      "dropfirst"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 16058
+    },
+    "mixed": {
+     "calls": 0,
+     "ms": 25.651915967464447,
+     "program": [
+      "right",
+      "unique",
+      "sort",
+      "dropfirst"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 16058
+    },
+    "old": {
+     "calls": 0,
+     "ms": 25.651915967464447,
+     "program": [
+      "right",
+      "unique",
+      "sort",
+      "dropfirst"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 16058
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 25.651915967464447,
+     "program": [
+      "right",
+      "unique",
+      "sort",
+      "dropfirst"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 16058
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 25.651915967464447,
+     "program": [
+      "right",
+      "unique",
+      "sort",
+      "dropfirst"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 16058
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 25.651915967464447,
+     "program": [
+      "right",
+      "unique",
+      "sort",
+      "dropfirst"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 16058
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 25.651915967464447,
+     "program": [
+      "right",
+      "unique",
+      "sort",
+      "dropfirst"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 16058
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 25.651915967464447,
+     "program": [
+      "right",
+      "unique",
+      "sort",
+      "dropfirst"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "old",
+     "work": 16058
+    }
+   },
+   "shape": "last uniq sort skip",
+   "stages": {
+    "old": {
+     "expanded": 24,
+     "macro_proposals": 0,
+     "ms": 25.651915967464447,
+     "proposals": 1088,
+     "solutions": [
+      {
+       "program": [
+        "right",
+        "unique",
+        "sort",
+        "dropfirst"
+       ],
+       "trace": [
+        [
+         [
+          "right"
+         ],
+         false
+        ],
+        [
+         [
+          "unique"
+         ],
+         false
+        ],
+        [
+         [
+          "sort"
+         ],
+         false
+        ],
+        [
+         [
+          "dropfirst"
+         ],
+         false
+        ]
+       ],
+       "work": 16058
+      }
+     ],
+     "work": 16058
+    }
+   }
+  },
+  {
+   "adapter": {
+    "compatible": 1,
+    "ms": 10.079584002494812,
+    "ops": {
+     "bytes": 37830,
+     "list": 31,
+     "move": 161,
+     "read": 67
+    }
+   },
+   "demos": 9,
+   "failures": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "id": 23,
+   "inferred": [
+    [
+     "slot0",
+     "slot0"
+    ],
+    "file0"
+   ],
+   "mismatched_state": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "os_cost": [
+    {
+     "bytes": 7912,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 11414,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 11781,
+     "move": 22,
+     "read": 10
+    },
+    {
+     "bytes": 14622,
+     "move": 22,
+     "read": 10
+    }
+   ],
+   "prefix": [
+    [
+     "slot0",
+     "slot0"
+    ],
+    "file0"
+   ],
+   "results": {
+    "actions": {
+     "calls": 1,
+     "ms": 64.49929201602936,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "words",
+      "unique",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "actions",
+     "work": 32418
+    },
+    "frequency": {
+     "calls": 1,
+     "ms": 64.16937497258186,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "words",
+      "unique",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "frequency",
+     "work": 32049
+    },
+    "mixed": {
+     "calls": 1,
+     "ms": 65.46370795369148,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "words",
+      "unique",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "mixed",
+     "work": 32391
+    },
+    "old": {
+     "calls": 0,
+     "ms": 57.78974997997284,
+     "program": null,
+     "sessions": [
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ]
+     ],
+     "stage": "old",
+     "work": 30348
+    },
+    "primitive": {
+     "calls": 0,
+     "ms": 69.22254195809364,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "words",
+      "unique",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 33399
+    },
+    "wide_actions": {
+     "calls": 0,
+     "ms": 69.22254195809364,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "words",
+      "unique",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 33399
+    },
+    "wide_frequency": {
+     "calls": 0,
+     "ms": 69.22254195809364,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "words",
+      "unique",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 33399
+    },
+    "wide_mixed": {
+     "calls": 0,
+     "ms": 69.22254195809364,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "words",
+      "unique",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 33399
+    },
+    "wide_primitive": {
+     "calls": 0,
+     "ms": 69.22254195809364,
+     "program": [
+      "arg2",
+      "has",
+      "reject",
+      "words",
+      "unique",
+      "sort"
+     ],
+     "sessions": [
+      [],
+      [],
+      [],
+      []
+     ],
+     "stage": "primitive",
+     "work": 33399
+    }
+   },
+   "shape": "-a words sort uniq",
+   "stages": {
+    "actions": {
+     "expanded": 10,
+     "macro_proposals": 16,
+     "ms": 6.7095420360565186,
+     "proposals": 102,
+     "solutions": [
+      {
+       "program": [
+        "arg2",
+        "has",
+        "reject",
+        "words",
+        "unique",
+        "sort"
+       ],
+       "trace": [
+        [
+         [
+          "arg2",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "words"
+         ],
+         false
+        ],
+        [
+         [
+          "unique",
+          "sort"
+         ],
+         true
+        ]
+       ],
+       "work": 2070
+      }
+     ],
+     "work": 2070
+    },
+    "frequency": {
+     "expanded": 10,
+     "macro_proposals": 22,
+     "ms": 6.379624992609024,
+     "proposals": 96,
+     "solutions": [
+      {
+       "program": [
+        "arg2",
+        "has",
+        "reject",
+        "words",
+        "unique",
+        "sort"
+       ],
+       "trace": [
+        [
+         [
+          "arg2",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "words"
+         ],
+         false
+        ],
+        [
+         [
+          "unique",
+          "sort"
+         ],
+         true
+        ]
+       ],
+       "work": 1701
+      }
+     ],
+     "work": 1701
+    },
+    "mixed": {
+     "expanded": 10,
+     "macro_proposals": 30,
+     "ms": 7.673957973718643,
+     "proposals": 102,
+     "solutions": [
+      {
+       "program": [
+        "arg2",
+        "has",
+        "reject",
+        "words",
+        "unique",
+        "sort"
+       ],
+       "trace": [
+        [
+         [
+          "arg2",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "words"
+         ],
+         false
+        ],
+        [
+         [
+          "unique",
+          "sort"
+         ],
+         true
+        ]
+       ],
+       "work": 2043
+      }
+     ],
+     "work": 2043
+    },
+    "old": {
+     "expanded": 35,
+     "macro_proposals": 0,
+     "ms": 57.78974997997284,
+     "proposals": 1600,
+     "solutions": [],
+     "work": 30348
+    },
+    "primitive": {
+     "expanded": 18,
+     "macro_proposals": 0,
+     "ms": 11.432791978120804,
+     "proposals": 177,
+     "solutions": [
+      {
+       "program": [
+        "arg2",
+        "has",
+        "reject",
+        "words",
+        "unique",
+        "sort"
+       ],
+       "trace": [
+        [
+         [
+          "arg2",
+          "has",
+          "reject"
+         ],
+         false
+        ],
+        [
+         [
+          "words"
+         ],
+         false
+        ],
+        [
+         [
+          "unique"
+         ],
+         false
+        ],
+        [
+         [
+          "sort"
+         ],
+         false
+        ]
+       ],
+       "work": 3051
+      }
+     ],
+     "work": 3051
+    }
+   }
+  }
+ ],
+ "stats": {
+  "actions": {
+   "called": 3,
+   "ms": 305.8572478592396,
+   "no_fit": 0,
+   "solved": 22,
+   "work": 214131
+  },
+  "frequency": {
+   "called": 1,
+   "ms": 305.3351638317108,
+   "no_fit": 0,
+   "solved": 22,
+   "work": 213486
+  },
+  "mixed": {
+   "called": 3,
+   "ms": 305.6734958589077,
+   "no_fit": 0,
+   "solved": 22,
+   "work": 213037
+  },
+  "old": {
+   "called": 0,
+   "ms": 284.2346638441086,
+   "no_fit": 3,
+   "solved": 19,
+   "work": 204788
+  },
+  "primitive": {
+   "called": 0,
+   "ms": 311.598956823349,
+   "no_fit": 0,
+   "solved": 22,
+   "work": 215199
+  },
+  "wide_actions": {
+   "called": 0,
+   "ms": 311.598956823349,
+   "no_fit": 0,
+   "solved": 22,
+   "work": 215199
+  },
+  "wide_frequency": {
+   "called": 0,
+   "ms": 311.598956823349,
+   "no_fit": 0,
+   "solved": 22,
+   "work": 215199
+  },
+  "wide_mixed": {
+   "called": 0,
+   "ms": 311.598956823349,
+   "no_fit": 0,
+   "solved": 22,
+   "work": 215199
+  },
+  "wide_primitive": {
+   "called": 0,
+   "ms": 311.598956823349,
+   "no_fit": 0,
+   "solved": 22,
+   "work": 215199
+  }
+ }
+}

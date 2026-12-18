@@ -1,0 +1,599 @@
+{
+  "decisions": 44067,
+  "digest": "ae1560427e1e2ac1b27d9ad1f78831addc0e5e86afbf554832233274862dbfa9",
+  "meta": [
+    {
+      "lines": 64,
+      "module": "keyword",
+      "sha256": "18c2be738c04ad20ad375f6a71db34b3823c7f40b0340f5294d0e89f3c9b093b"
+    },
+    {
+      "lines": 144,
+      "module": "token",
+      "sha256": "61d4270311099c8a0c0b2e45fb363fd1c4e347a720bcc25f682b63dc28c34234"
+    },
+    {
+      "lines": 188,
+      "module": "abc",
+      "sha256": "e558702a95cdce3febd289da021715d2b92bc43995b8a1bc58dfa1c3d8010287"
+    },
+    {
+      "lines": 212,
+      "module": "stat",
+      "sha256": "07217986d9b2172b509dab3578d18ac05ba768b418e1f1e8c90e38a8f7c2b3c6"
+    },
+    {
+      "lines": 286,
+      "module": "copy",
+      "sha256": "15154fde290d6e65b5007905689a47a9a5a724822c5e06eec35d9ffbb2a3aa69"
+    },
+    {
+      "lines": 230,
+      "module": "reprlib",
+      "sha256": "b04872e10d76252e44eae50cc785eb0fe478491afc4d7f0825a93f82b2eaba5f"
+    },
+    {
+      "lines": 209,
+      "module": "fnmatch",
+      "sha256": "ce582bc266922e4c682e2a85d72095124430a6bf58716c6f2537103480eae742"
+    },
+    {
+      "lines": 232,
+      "module": "getopt",
+      "sha256": "f42eecb0e854a89b0c08d4c8c10930b49fbde0baea2bfcce9b23e797b7d10a38"
+    },
+    {
+      "lines": 167,
+      "module": "sched",
+      "sha256": "56588f00a68ef953014f41baf36e0dbb7ed7793f8aa883ebcb1a8bd3787c06a6"
+    },
+    {
+      "lines": 254,
+      "module": "graphlib",
+      "sha256": "1cfcffd2270ce6b96f300671a88932a3873438d7eb74004431852439fcdd976a"
+    },
+    {
+      "lines": 345,
+      "module": "types",
+      "sha256": "8c54d3d5ffc1d1204237e6c69b25c27c7b05b483128f185eeed9ba7ef2229ac2"
+    },
+    {
+      "lines": 351,
+      "module": "shlex",
+      "sha256": "aeda1c54188363d907654a19d338e5961416ebec2e2f506afab19be61ada8120"
+    }
+  ],
+  "mining_ms": 10.648499999660999,
+  "parameters": 2475,
+  "slots": 8,
+  "stats": {
+    "14": {
+      "common": {
+        "hits": 59,
+        "samples": 59,
+        "steps": 100,
+        "training_macs": 35966400
+      },
+      "expanded": {
+        "hits": 59,
+        "max_split_error": 2.384185791015625e-07,
+        "samples": 59,
+        "steps": 140,
+        "training_macs": 50352960
+      },
+      "primitive": {
+        "hits": 59,
+        "max_split_error": 0.0,
+        "samples": 59,
+        "steps": 140,
+        "training_macs": 50352960
+      }
+    },
+    "52": {
+      "common": {
+        "hits": 59,
+        "samples": 59,
+        "steps": 100,
+        "training_macs": 35966400
+      },
+      "expanded": {
+        "hits": 59,
+        "max_split_error": 2.384185791015625e-07,
+        "samples": 59,
+        "steps": 140,
+        "training_macs": 50352960
+      },
+      "primitive": {
+        "hits": 59,
+        "max_split_error": 0.0,
+        "samples": 59,
+        "steps": 140,
+        "training_macs": 50352960
+      }
+    },
+    "90": {
+      "common": {
+        "hits": 59,
+        "samples": 59,
+        "steps": 100,
+        "training_macs": 35966400
+      },
+      "expanded": {
+        "hits": 59,
+        "max_split_error": 2.384185791015625e-07,
+        "samples": 59,
+        "steps": 140,
+        "training_macs": 50352960
+      },
+      "primitive": {
+        "hits": 59,
+        "max_split_error": 0.0,
+        "samples": 59,
+        "steps": 140,
+        "training_macs": 50352960
+      }
+    }
+  },
+  "table": [
+    [
+      "ls",
+      "start",
+      "dir"
+    ],
+    [
+      "ls",
+      "ready",
+      "next"
+    ],
+    [
+      "ls",
+      "entry",
+      "hidden"
+    ],
+    [
+      "ls",
+      "no",
+      "emit"
+    ],
+    [
+      "ls",
+      "sent",
+      "skip"
+    ],
+    [
+      "ls",
+      "eof",
+      "close"
+    ],
+    [
+      "ls",
+      "closed",
+      "sort"
+    ],
+    [
+      "ls",
+      "done",
+      "ok"
+    ],
+    [
+      "find",
+      "start",
+      "dir"
+    ],
+    [
+      "find",
+      "ready",
+      "next"
+    ],
+    [
+      "find",
+      "entry",
+      "inspect"
+    ],
+    [
+      "find",
+      "other",
+      "skip"
+    ],
+    [
+      "find",
+      "regular",
+      "emit"
+    ],
+    [
+      "find",
+      "sent",
+      "skip"
+    ],
+    [
+      "find",
+      "folder",
+      "descend"
+    ],
+    [
+      "find",
+      "eof",
+      "close"
+    ],
+    [
+      "find",
+      "closed",
+      "ok"
+    ],
+    [
+      "cd",
+      "start",
+      "move"
+    ],
+    [
+      "cd",
+      "done",
+      "ok"
+    ],
+    [
+      "ls",
+      "yes",
+      "skip"
+    ],
+    [
+      "cat",
+      "start",
+      "file"
+    ],
+    [
+      "cat",
+      "ready",
+      "read"
+    ],
+    [
+      "cat",
+      "line",
+      "emit"
+    ],
+    [
+      "cat",
+      "sent",
+      "skip"
+    ],
+    [
+      "cat",
+      "eof",
+      "close"
+    ],
+    [
+      "cat",
+      "closed",
+      "ok"
+    ],
+    [
+      "wc",
+      "start",
+      "file"
+    ],
+    [
+      "wc",
+      "ready",
+      "read"
+    ],
+    [
+      "wc",
+      "line",
+      "countLF"
+    ],
+    [
+      "wc",
+      "eof",
+      "close"
+    ],
+    [
+      "wc",
+      "empty",
+      "number"
+    ],
+    [
+      "wc",
+      "done",
+      "ok"
+    ],
+    [
+      "grep",
+      "start",
+      "file"
+    ],
+    [
+      "grep",
+      "ready",
+      "read"
+    ],
+    [
+      "grep",
+      "line",
+      "match"
+    ],
+    [
+      "grep",
+      "no",
+      "skip"
+    ],
+    [
+      "grep",
+      "eof",
+      "close"
+    ],
+    [
+      "grep",
+      "empty",
+      "no"
+    ],
+    [
+      "first",
+      "start",
+      "file"
+    ],
+    [
+      "first",
+      "ready",
+      "read"
+    ],
+    [
+      "first",
+      "line",
+      "match"
+    ],
+    [
+      "first",
+      "no",
+      "skip"
+    ],
+    [
+      "first",
+      "eof",
+      "close"
+    ],
+    [
+      "first",
+      "empty",
+      "no"
+    ],
+    [
+      "cd",
+      "err",
+      "no"
+    ],
+    [
+      "cd",
+      "dash",
+      "back"
+    ],
+    [
+      "cat",
+      "empty",
+      "ok"
+    ],
+    [
+      "grep",
+      "yes",
+      "emit"
+    ],
+    [
+      "grep",
+      "sent",
+      "skip"
+    ],
+    [
+      "grep",
+      "closed",
+      "ok"
+    ],
+    [
+      "first",
+      "yes",
+      "emit"
+    ],
+    [
+      "first",
+      "sent",
+      "close"
+    ],
+    [
+      "first",
+      "closed",
+      "ok"
+    ],
+    [
+      "cat",
+      "err",
+      "no"
+    ],
+    [
+      "wc",
+      "err",
+      "no"
+    ],
+    [
+      "grep",
+      "err",
+      "error"
+    ],
+    [
+      "first",
+      "err",
+      "error"
+    ],
+    [
+      "ls",
+      "err",
+      "no"
+    ],
+    [
+      "find",
+      "err",
+      "no"
+    ]
+  ],
+  "tasks": 480,
+  "teacher_seconds": 1.1979610830021556,
+  "tokens": [
+    {
+      "body": {
+        "line": "match",
+        "no": "skip",
+        "ready": "read",
+        "sent": "skip",
+        "yes": "emit"
+      },
+      "goal": "grep",
+      "linear": [
+        [
+          "no",
+          "skip"
+        ],
+        [
+          "ready",
+          "read"
+        ],
+        [
+          "line",
+          "match"
+        ]
+      ],
+      "occurrences": 5212,
+      "saving": 11022,
+      "trigger": "no"
+    },
+    {
+      "body": {
+        "line": "match",
+        "no": "skip",
+        "ready": "read"
+      },
+      "goal": "first",
+      "linear": [
+        [
+          "ready",
+          "read"
+        ],
+        [
+          "line",
+          "match"
+        ],
+        [
+          "no",
+          "skip"
+        ]
+      ],
+      "occurrences": 3141,
+      "saving": 6276,
+      "trigger": "ready"
+    },
+    {
+      "body": {
+        "line": "emit",
+        "ready": "read",
+        "sent": "skip"
+      },
+      "goal": "cat",
+      "linear": [
+        [
+          "ready",
+          "read"
+        ],
+        [
+          "line",
+          "emit"
+        ],
+        [
+          "sent",
+          "skip"
+        ]
+      ],
+      "occurrences": 2730,
+      "saving": 5454,
+      "trigger": "ready"
+    },
+    {
+      "body": {
+        "line": "countLF",
+        "ready": "read"
+      },
+      "goal": "wc",
+      "linear": [
+        [
+          "ready",
+          "read"
+        ],
+        [
+          "line",
+          "countLF"
+        ]
+      ],
+      "occurrences": 2754,
+      "saving": 2750,
+      "trigger": "ready"
+    },
+    {
+      "body": {
+        "entry": "inspect",
+        "eof": "close",
+        "folder": "descend",
+        "other": "skip",
+        "ready": "next",
+        "regular": "emit",
+        "sent": "skip"
+      },
+      "goal": "find",
+      "linear": [
+        [
+          "ready",
+          "next"
+        ],
+        [
+          "entry",
+          "inspect"
+        ],
+        [
+          "regular",
+          "emit"
+        ],
+        [
+          "sent",
+          "skip"
+        ]
+      ],
+      "occurrences": 654,
+      "saving": 1504,
+      "trigger": "ready"
+    },
+    {
+      "body": {
+        "entry": "hidden",
+        "no": "emit",
+        "ready": "next",
+        "sent": "skip",
+        "yes": "skip"
+      },
+      "goal": "ls",
+      "linear": [
+        [
+          "ready",
+          "next"
+        ],
+        [
+          "entry",
+          "hidden"
+        ],
+        [
+          "no",
+          "emit"
+        ],
+        [
+          "sent",
+          "skip"
+        ]
+      ],
+      "occurrences": 189,
+      "saving": 545,
+      "trigger": "ready"
+    }
+  ]
+}

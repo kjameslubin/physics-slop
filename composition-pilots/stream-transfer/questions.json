@@ -1,0 +1,7942 @@
+{
+  "original": [
+    {
+      "answer": [
+        "1\n",
+        0
+      ],
+      "data": ".xx.",
+      "left": 2,
+      "pattern": "x",
+      "votes": [
+        {
+          "n": 3,
+          "status": 1,
+          "stdout": "0\n"
+        },
+        {
+          "n": 2,
+          "status": 0,
+          "stdout": "1\n"
+        },
+        {
+          "n": 2,
+          "status": 0,
+          "stdout": "2\n"
+        }
+      ]
+    }
+  ],
+  "original_selection_steps": 3599000,
+  "informed": {
+    "key": [
+      3,
+      15,
+      15
+    ],
+    "cost": 103,
+    "votes": [
+      [
+        "3",
+        0,
+        2
+      ],
+      [
+        "5",
+        0,
+        3
+      ],
+      [
+        "7",
+        0,
+        1
+      ],
+      [
+        "8",
+        0,
+        1
+      ]
+    ],
+    "data": "xxa\naxxx\naxxxxb",
+    "pattern": "x",
+    "answer": "3",
+    "status": 0,
+    "survivors": 2
+  },
+  "1": {
+    "trials": [
+      {
+        "key": [
+          7,
+          49,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "..",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          4
+        ],
+        "cost": 84,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "\n^x\n",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 84
+      },
+      {
+        "key": [
+          7,
+          49,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^a",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".xa",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          2
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "z\n",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "zz.",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "ax",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "z",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          4
+        ],
+        "cost": 84,
+        "votes": [
+          [
+            "1",
+            0,
+            7
+          ]
+        ],
+        "data": "\n.z\n",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 7,
+        "selection_steps": 84
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": ".ax.a",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "\n",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "zxz",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          2
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "x\n",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": ".z.a",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "x.\n",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": ".",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "z^^a",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "xazx",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z.z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "z",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "x.zza",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          4
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^z.\n",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 84,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": ".\n\n",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 84
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^..",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": ".a",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^^x",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "aaaa",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^z.",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          2
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^\n",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          7,
+          49,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "1",
+            0,
+            7
+          ]
+        ],
+        "data": "z\n^aa",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 7,
+        "selection_steps": 82
+      },
+      {
+        "key": [
+          7,
+          49,
+          5
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "1",
+            0,
+            7
+          ]
+        ],
+        "data": "xz^.\n",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "x^",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": ".",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "x.\n",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          7,
+          49,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^z.^",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "\n",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "a",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "\n",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z^.^",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": ".xa",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z^\nax",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 82
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "x",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "zax",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          5
+        ],
+        "cost": 84,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "a\nxx\n",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 84
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "\n",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "z",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "\n",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "a^.",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 103,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z\n\n.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 103
+      },
+      {
+        "key": [
+          7,
+          49,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "zaza",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          4
+        ],
+        "cost": 84,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^\n^\n",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 84
+      },
+      {
+        "key": [
+          7,
+          49,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "zxxa",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".x",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "ax",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "aa",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "..z.",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "xz",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "zx^z",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "\nz.",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 82
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^xx",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "\nz^zx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 82
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "zxz",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "z^\n",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "x.z",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "aax.",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          4
+        ],
+        "cost": 84,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "a^\n\n",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 84
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^..",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^a^",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^^x",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "z",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": ".",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "x.",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          2
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^\n",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          7,
+          49,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "x.",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^aaaa",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "aa.^a",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "^.^x",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "...z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "\n.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 82
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": ".^x.x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "a",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".^",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^az^",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "1",
+            0,
+            4
+          ],
+          [
+            "3",
+            0,
+            3
+          ]
+        ],
+        "data": "zzz\n",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^aa",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": ".^\n",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          7,
+          49,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^xzaz",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^^a",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "1",
+            0,
+            7
+          ]
+        ],
+        "data": "zx\n",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 7,
+        "selection_steps": 63
+      },
+      {
+        "key": [
+          7,
+          49,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": ".z.^^",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "xax",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "a",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 61
+      },
+      {
+        "key": [
+          7,
+          49,
+          3
+        ],
+        "cost": 84,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "x\n\n",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 84
+      },
+      {
+        "key": [
+          7,
+          49,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "\nza.z",
+        "pattern": "^a",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 82
+      }
+    ],
+    "median_steps": 61.0,
+    "same_survivors": 0,
+    "median_survivors": 7.0
+  },
+  "8": {
+    "trials": [
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": ".",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 553
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 557
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "ax",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 496
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".^z",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 509
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "^xz",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 555
+      },
+      {
+        "key": [
+          3,
+          19,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "xxz",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 511
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 574
+      },
+      {
+        "key": [
+          3,
+          19,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "axx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 593
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".x",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 555
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 532
+      },
+      {
+        "key": [
+          4,
+          25,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "az^ax",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 492
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".x.a",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 513
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 103,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "\n.\nx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 635
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 597
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "ax.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 509
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 635
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "\nxz",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 616
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "xx.az",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 593
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "z",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 513
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".x",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 614
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z.\nx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 555
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "zxa",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 511
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "^a",
+        "pattern": "^a",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 576
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "^z^.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 553
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "3",
+            0,
+            1
+          ]
+        ],
+        "data": "zzz^^",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 532
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "^a^x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 513
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 553
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 511
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "\nxz",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 639
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "x",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 534
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z^z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 509
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 578
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 555
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 555
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": ".z.^z",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 509
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "a",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 536
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "x^zza",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 536
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "\nzza.",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 593
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 574
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 534
+      },
+      {
+        "key": [
+          3,
+          19,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "^..",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 509
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "zxz.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 532
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "\n",
+        "pattern": ".",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 599
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "a",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 511
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z^",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 637
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "x.xa",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 553
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 555
+      },
+      {
+        "key": [
+          3,
+          17,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": ".zzx",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 534
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 511
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "az^.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 534
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 511
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "\n.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 593
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": ".x^x^",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 572
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z^^^",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 513
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "xxaz",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 511
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "zxa",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 513
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 679
+      },
+      {
+        "key": [
+          4,
+          25,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            4
+          ]
+        ],
+        "data": "x\nxzx",
+        "pattern": "x",
+        "answer": "2",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 513
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".^z",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 553
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 492
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".z.",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 618
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "zxz",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 551
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 576
+      },
+      {
+        "key": [
+          4,
+          25,
+          5
+        ],
+        "cost": 103,
+        "votes": [
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            4
+          ]
+        ],
+        "data": "\n.z\n.",
+        "pattern": ".",
+        "answer": "2",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 534
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "zx.",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 538
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "a.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 553
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "^x.",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 536
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "za",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 509
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 551
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 513
+      },
+      {
+        "key": [
+          3,
+          19,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "..x",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 597
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "\nax.",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 641
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            4
+          ]
+        ],
+        "data": "z\n^z",
+        "pattern": "z",
+        "answer": "2",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 555
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 530
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 551
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".z",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 574
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "^^x.",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 536
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "x.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 490
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "^",
+        "pattern": "z",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 574
+      },
+      {
+        "key": [
+          7,
+          49,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            7
+          ]
+        ],
+        "data": "z",
+        "pattern": "x",
+        "answer": "0",
+        "status": 1,
+        "survivors": 7,
+        "selection_steps": 513
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "zaz..",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 534
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 63,
+        "votes": [
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            4
+          ]
+        ],
+        "data": "..^\n",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 513
+      },
+      {
+        "key": [
+          4,
+          25,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "aaazx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 492
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 103,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "\n\n.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 597
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".a.x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 555
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "za",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 509
+      },
+      {
+        "key": [
+          3,
+          19,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "xxa",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 492
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "z..a^",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 513
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": ".ax.x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 534
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "..z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 557
+      },
+      {
+        "key": [
+          3,
+          17,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": ".xx^",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 532
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z..x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 509
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".z",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 538
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 513
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "3",
+            0,
+            1
+          ]
+        ],
+        "data": "\naxxx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 595
+      },
+      {
+        "key": [
+          4,
+          25,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "..za",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 513
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "x.za.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 576
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "^xzzx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 595
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "..xz^",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 572
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "a\nx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 576
+      }
+    ],
+    "median_steps": 538.0,
+    "same_survivors": 5,
+    "median_survivors": 4.0
+  },
+  "32": {
+    "trials": [
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "\nx..^",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2170
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "ax..",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2176
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "zx",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2199
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "zx..x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2153
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2212
+      },
+      {
+        "key": [
+          3,
+          17,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "^zzx",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2191
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "..xx^",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2113
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2170
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "z\nzxx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2321
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "z..^z",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2208
+      },
+      {
+        "key": [
+          3,
+          17,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "z..^",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2166
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "xx..^",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2113
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2191
+      },
+      {
+        "key": [
+          3,
+          17,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": ".zz^",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2132
+      },
+      {
+        "key": [
+          3,
+          17,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "azzx",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2149
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "az",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2155
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "a\n^xx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2302
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "^xzz.",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2172
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "xxzza",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2212
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "3",
+            0,
+            1
+          ]
+        ],
+        "data": "\nzzz.",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2151
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2195
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 103,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "\n\n^..",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2348
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "^^xx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2130
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "\naxx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2287
+      },
+      {
+        "key": [
+          3,
+          17,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "xzzx",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2174
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2292
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "zxxza",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2130
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "3",
+            0,
+            1
+          ]
+        ],
+        "data": ".zzz",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2172
+      },
+      {
+        "key": [
+          3,
+          17,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "axxz",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2172
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "3",
+            0,
+            1
+          ]
+        ],
+        "data": "azz.z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2092
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "3",
+            0,
+            1
+          ]
+        ],
+        "data": "aazzz",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2212
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z^.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2113
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "\nxx^",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2088
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "xaxaa",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2115
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2336
+      },
+      {
+        "key": [
+          3,
+          19,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "xx.",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2262
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "3",
+            0,
+            1
+          ]
+        ],
+        "data": "^xxax",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2157
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "xz^z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2214
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2212
+      },
+      {
+        "key": [
+          3,
+          19,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "^..",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2071
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2298
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "^.za.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2155
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2218
+      },
+      {
+        "key": [
+          3,
+          17,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": ".zz^",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2254
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "x^..",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2172
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "xxa^z",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2101
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "\n^x.x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2174
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "aaazz",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2172
+      },
+      {
+        "key": [
+          3,
+          17,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "z..a",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2157
+      },
+      {
+        "key": [
+          3,
+          19,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "x..",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2218
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "a.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2233
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "xx.z",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2105
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "xxa.^",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2048
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "^.x^.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2130
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "x^x.",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2172
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": ".x.za",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2126
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2172
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2273
+      },
+      {
+        "key": [
+          3,
+          17,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "zxx^",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2260
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "\nxz..",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2126
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "3",
+            0,
+            2
+          ]
+        ],
+        "data": "axxx.",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2124
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "aaxx.",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2172
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "xx.^^",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2214
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "\nx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2222
+      },
+      {
+        "key": [
+          3,
+          19,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "..z",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2084
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2157
+      },
+      {
+        "key": [
+          3,
+          19,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "zza",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2134
+      },
+      {
+        "key": [
+          3,
+          17,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "^..^",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2126
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "\n..xx",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2216
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "\n.xxa",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2235
+      },
+      {
+        "key": [
+          3,
+          19,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "..a",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2206
+      },
+      {
+        "key": [
+          3,
+          17,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": ".zzx",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2197
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "axxaa",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2235
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "zz..",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2229
+      },
+      {
+        "key": [
+          3,
+          19,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": ".xx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2088
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2214
+      },
+      {
+        "key": [
+          4,
+          25,
+          3
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "xz.",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2170
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "xzaz^",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2168
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2094
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "z^z.",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2300
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "zza^",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2193
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": ".za^z",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2254
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2197
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "3",
+            0,
+            2
+          ]
+        ],
+        "data": "^...z",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2239
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "^.x.",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2197
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "\n^xax",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2149
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "z..a^",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2191
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "x^^x.",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2142
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "ax",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2174
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": ".zxz.",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2149
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2172
+      },
+      {
+        "key": [
+          4,
+          25,
+          2
+        ],
+        "cost": 82,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "\nx",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2151
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": ".",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2157
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "3",
+            0,
+            1
+          ]
+        ],
+        "data": ".zzz",
+        "pattern": "z",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2092
+      },
+      {
+        "key": [
+          3,
+          17,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "x..z",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2380
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2172
+      },
+      {
+        "key": [
+          3,
+          19,
+          4
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "xax.",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2212
+      },
+      {
+        "key": [
+          4,
+          25,
+          1
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            4
+          ]
+        ],
+        "data": "x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 4,
+        "selection_steps": 2365
+      },
+      {
+        "key": [
+          3,
+          17,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            2
+          ],
+          [
+            "2",
+            0,
+            2
+          ]
+        ],
+        "data": "zz..z",
+        "pattern": ".",
+        "answer": "1",
+        "status": 0,
+        "survivors": 2,
+        "selection_steps": 2151
+      },
+      {
+        "key": [
+          3,
+          19,
+          5
+        ],
+        "cost": 61,
+        "votes": [
+          [
+            "0",
+            1,
+            3
+          ],
+          [
+            "1",
+            0,
+            3
+          ],
+          [
+            "2",
+            0,
+            1
+          ]
+        ],
+        "data": "axa.x",
+        "pattern": "x",
+        "answer": "1",
+        "status": 0,
+        "survivors": 3,
+        "selection_steps": 2134
+      }
+    ],
+    "median_steps": 2172.0,
+    "same_survivors": 27,
+    "median_survivors": 3.0
+  }
+}

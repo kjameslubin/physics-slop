@@ -1,0 +1,186 @@
+{
+  "alternative": [
+    "left",
+    "arg1",
+    "has",
+    "keep",
+    "unique",
+    "sort",
+    "reverse"
+  ],
+  "id": "892631.01",
+  "learned_result": [
+    "left",
+    "arg1",
+    "has",
+    "keep",
+    "unique",
+    "reverse"
+  ],
+  "original": [
+    "arg1",
+    "prefix",
+    "keep",
+    "words",
+    "first"
+  ],
+  "questions": {
+    "designed": {
+      "correct": [
+        "kbyk",
+        "kby",
+        "byk",
+        "by"
+      ],
+      "distinguishes": false,
+      "matching_fields": [
+        "by",
+        "byk",
+        "kby",
+        "kbyk"
+      ],
+      "probe": [
+        [
+          "ax cz by",
+          "by ax cz",
+          "cz by ax",
+          "axk lime byk",
+          "byk lime czk",
+          "cz by ax",
+          "czk lime axk",
+          "kax CZ kby",
+          "lake green salt",
+          "kby AX kcz",
+          "kcz BY kax",
+          "kaxk blue kbyk",
+          "kbyk blue kczk",
+          "kczk blue kaxk"
+        ],
+        [
+          "ax",
+          "by",
+          "cz"
+        ]
+      ],
+      "success": false,
+      "wrong": [
+        "kbyk",
+        "kby",
+        "byk",
+        "by"
+      ]
+    },
+    "learned_active": {
+      "correct": [
+        "nupi",
+        "dnu",
+        "nu",
+        "nukv"
+      ],
+      "distinguishes": true,
+      "matching_fields": [
+        "nukv",
+        "nu",
+        "dnu",
+        "nupi",
+        "nu"
+      ],
+      "probe": [
+        [
+          "D PI Vnu mu",
+          "nukv  numu pi",
+          "d mnu mu pi",
+          "K",
+          "d kvnu",
+          "PI  PK V ",
+          "",
+          "nu d k nu",
+          "dnu",
+          " pi",
+          "k v p ",
+          "vd numu pi",
+          "nupi dkI  PK V ",
+          " nu mu"
+        ],
+        [
+          "mu",
+          "nu",
+          "pi"
+        ]
+      ],
+      "success": true,
+      "wrong": [
+        "nupi",
+        "nukv",
+        "nu",
+        "dnu"
+      ]
+    },
+    "random": {
+      "correct": [
+        "red"
+      ],
+      "distinguishes": false,
+      "matching_fields": [
+        "red"
+      ],
+      "probe": [
+        [
+          "brick bluejay teal",
+          "SALT red ink",
+          "dock NAVY mint bluejay",
+          "pine corn bluejay",
+          "red sand brick",
+          "teal red brick",
+          "pine corn bluejay",
+          "coal gold red ink teal",
+          "TEAL LAKE RED",
+          "mint plum vine",
+          "coal gold red ink teal",
+          "brick bluejay teal",
+          "peach vine",
+          "teal red brick"
+        ],
+        [
+          "teal",
+          "red",
+          "brick"
+        ]
+      ],
+      "success": false,
+      "wrong": [
+        "red"
+      ]
+    }
+  },
+  "selector": {
+    "choice": 12,
+    "default": 9,
+    "ms": 0.6932909786701202,
+    "primitive_steps": 1120,
+    "spread": [
+      0.0,
+      0.0,
+      0.0,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.0,
+      0.0,
+      0.30303030303030304,
+      0.30303030303030304,
+      0.0,
+      0.16666666666666666,
+      0.0,
+      0.3181818181818182,
+      0.16666666666666666,
+      0.30303030303030304,
+      0.0
+    ]
+  },
+  "target": [
+    "first",
+    "+1",
+    "uniq",
+    "reverse"
+  ]
+}

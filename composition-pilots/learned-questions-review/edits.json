@@ -1,0 +1,4233 @@
+{
+  "summary": {
+    "wrong": 74,
+    "examined": 23975,
+    "retained": 28,
+    "unlimited": 38,
+    "retained_strict": 27,
+    "unlimited_strict": 38,
+    "newly_available": [
+      "892631.08",
+      "892631.52",
+      "892631.53",
+      "892632.08",
+      "892632.52",
+      "892632.53",
+      "892633.08",
+      "892633.49",
+      "892633.52",
+      "892633.53"
+    ],
+    "no_true_single_edit": [
+      "892631.00",
+      "892631.01",
+      "892631.02",
+      "892631.24",
+      "892631.25",
+      "892631.26",
+      "892631.33",
+      "892631.34",
+      "892631.35",
+      "892631.38",
+      "892631.50",
+      "892632.00",
+      "892632.01",
+      "892632.02",
+      "892632.21",
+      "892632.24",
+      "892632.25",
+      "892632.26",
+      "892632.33",
+      "892632.34",
+      "892632.35",
+      "892632.36",
+      "892632.39",
+      "892632.40",
+      "892633.00",
+      "892633.01",
+      "892633.02",
+      "892633.24",
+      "892633.25",
+      "892633.26",
+      "892633.33",
+      "892633.34",
+      "892633.35",
+      "892633.37",
+      "892633.40",
+      "892633.41"
+    ]
+  },
+  "details": {
+    "892631.00": {
+      "original": [
+        "left",
+        "arg0",
+        "equal",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "+0",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 139,
+      "retained": 12,
+      "tested": 48,
+      "good": []
+    },
+    "892631.01": {
+      "original": [
+        "arg1",
+        "prefix",
+        "keep",
+        "words",
+        "first"
+      ],
+      "target": [
+        "first",
+        "+1",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 303,
+      "consistent": 97,
+      "retained": 12,
+      "tested": 98,
+      "good": []
+    },
+    "892631.02": {
+      "original": [
+        "left",
+        "arg2",
+        "prefix",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "+2",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 151,
+      "retained": 12,
+      "tested": 43,
+      "good": []
+    },
+    "892631.03": {
+      "original": [
+        "right",
+        "unique",
+        "arg0",
+        "prefix",
+        "reject",
+        "reverse"
+      ],
+      "target": [
+        "last",
+        "-0",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 56,
+      "retained": 12,
+      "tested": 111,
+      "good": [
+        {
+          "edit": 32,
+          "consistent": 2,
+          "p": [
+            "right",
+            "unique",
+            "arg0",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 260,
+          "consistent": 31,
+          "p": [
+            "right",
+            "arg0",
+            "has",
+            "reject",
+            "unique",
+            "arg0",
+            "prefix",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 284,
+          "consistent": 35,
+          "p": [
+            "right",
+            "unique",
+            "arg0",
+            "prefix",
+            "reject",
+            "arg0",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 319,
+          "consistent": 43,
+          "p": [
+            "right",
+            "unique",
+            "arg0",
+            "has",
+            "reject",
+            "arg0",
+            "prefix",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 331,
+          "consistent": 47,
+          "p": [
+            "right",
+            "unique",
+            "arg0",
+            "prefix",
+            "reject",
+            "reverse",
+            "arg0",
+            "has",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892631.04": {
+      "original": [
+        "right",
+        "unique",
+        "arg1",
+        "suffix",
+        "reject",
+        "reverse"
+      ],
+      "target": [
+        "last",
+        "-1",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 56,
+      "retained": 12,
+      "tested": 105,
+      "good": [
+        {
+          "edit": 1,
+          "consistent": 2,
+          "p": [
+            "right",
+            "unique",
+            "arg1",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 265,
+          "consistent": 30,
+          "p": [
+            "right",
+            "unique",
+            "arg1",
+            "has",
+            "reject",
+            "arg1",
+            "suffix",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 269,
+          "consistent": 31,
+          "p": [
+            "right",
+            "unique",
+            "arg1",
+            "suffix",
+            "reject",
+            "arg1",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 287,
+          "consistent": 36,
+          "p": [
+            "right",
+            "arg1",
+            "has",
+            "reject",
+            "unique",
+            "arg1",
+            "suffix",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 328,
+          "consistent": 45,
+          "p": [
+            "right",
+            "unique",
+            "arg1",
+            "suffix",
+            "reject",
+            "reverse",
+            "arg1",
+            "has",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892631.05": {
+      "original": [
+        "right",
+        "unique",
+        "arg2",
+        "equal",
+        "reject",
+        "reverse"
+      ],
+      "target": [
+        "last",
+        "-2",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 58,
+      "retained": 12,
+      "tested": 119,
+      "good": [
+        {
+          "edit": 15,
+          "consistent": 3,
+          "p": [
+            "right",
+            "unique",
+            "arg2",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 287,
+          "consistent": 35,
+          "p": [
+            "right",
+            "arg2",
+            "has",
+            "reject",
+            "unique",
+            "arg2",
+            "equal",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 313,
+          "consistent": 45,
+          "p": [
+            "right",
+            "unique",
+            "arg2",
+            "has",
+            "reject",
+            "arg2",
+            "equal",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 337,
+          "consistent": 49,
+          "p": [
+            "right",
+            "unique",
+            "arg2",
+            "equal",
+            "reject",
+            "reverse",
+            "arg2",
+            "has",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 352,
+          "consistent": 55,
+          "p": [
+            "right",
+            "unique",
+            "arg2",
+            "equal",
+            "reject",
+            "arg2",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892631.06": {
+      "original": [
+        "arg0",
+        "has",
+        "keep",
+        "length"
+      ],
+      "target": [
+        "words",
+        "+0",
+        "count"
+      ],
+      "all_edits": 177,
+      "consistent": 25,
+      "retained": 12,
+      "tested": 116,
+      "good": [
+        {
+          "edit": 83,
+          "consistent": 7,
+          "p": [
+            "words",
+            "arg0",
+            "has",
+            "keep",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        }
+      ]
+    },
+    "892631.07": {
+      "original": [
+        "arg1",
+        "has",
+        "keep",
+        "length"
+      ],
+      "target": [
+        "words",
+        "+1",
+        "count"
+      ],
+      "all_edits": 177,
+      "consistent": 25,
+      "retained": 12,
+      "tested": 96,
+      "good": [
+        {
+          "edit": 84,
+          "consistent": 9,
+          "p": [
+            "words",
+            "arg1",
+            "has",
+            "keep",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        }
+      ]
+    },
+    "892631.08": {
+      "original": [
+        "arg2",
+        "has",
+        "keep",
+        "length"
+      ],
+      "target": [
+        "words",
+        "+2",
+        "count"
+      ],
+      "all_edits": 177,
+      "consistent": 25,
+      "retained": 12,
+      "tested": 105,
+      "good": [
+        {
+          "edit": 115,
+          "consistent": 15,
+          "p": [
+            "words",
+            "arg2",
+            "has",
+            "keep",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892631.09": {
+      "original": [
+        "words",
+        "arg0",
+        "suffix",
+        "reject",
+        "length"
+      ],
+      "target": [
+        "words",
+        "-0",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 39,
+      "retained": 12,
+      "tested": 109,
+      "good": [
+        {
+          "edit": 32,
+          "consistent": 4,
+          "p": [
+            "words",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 201,
+          "consistent": 29,
+          "p": [
+            "words",
+            "arg0",
+            "suffix",
+            "reject",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 241,
+          "consistent": 33,
+          "p": [
+            "words",
+            "arg0",
+            "has",
+            "reject",
+            "arg0",
+            "suffix",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892631.11": {
+      "original": [
+        "words",
+        "arg2",
+        "equal",
+        "reject",
+        "length"
+      ],
+      "target": [
+        "words",
+        "-2",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 39,
+      "retained": 12,
+      "tested": 112,
+      "good": [
+        {
+          "edit": 49,
+          "consistent": 3,
+          "p": [
+            "words",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 196,
+          "consistent": 30,
+          "p": [
+            "words",
+            "arg2",
+            "equal",
+            "reject",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 261,
+          "consistent": 40,
+          "p": [
+            "words",
+            "arg2",
+            "has",
+            "reject",
+            "arg2",
+            "equal",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892631.24": {
+      "original": [
+        "right",
+        "arg0",
+        "equal",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "low",
+        "+0",
+        "uniq"
+      ],
+      "all_edits": 387,
+      "consistent": 146,
+      "retained": 12,
+      "tested": 44,
+      "good": []
+    },
+    "892631.25": {
+      "original": [
+        "left",
+        "arg1",
+        "equal",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "low",
+        "+1",
+        "uniq"
+      ],
+      "all_edits": 387,
+      "consistent": 146,
+      "retained": 12,
+      "tested": 46,
+      "good": []
+    },
+    "892631.26": {
+      "original": [
+        "left",
+        "arg2",
+        "suffix",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "low",
+        "+2",
+        "uniq"
+      ],
+      "all_edits": 387,
+      "consistent": 148,
+      "retained": 12,
+      "tested": 49,
+      "good": []
+    },
+    "892631.33": {
+      "original": [
+        "arg1",
+        "prefix",
+        "keep",
+        "arg0",
+        "has",
+        "reject",
+        "unique",
+        "length"
+      ],
+      "target": [
+        "-0",
+        "first",
+        "+1",
+        "count"
+      ],
+      "all_edits": 345,
+      "consistent": 100,
+      "retained": 12,
+      "tested": 76,
+      "good": []
+    },
+    "892631.34": {
+      "original": [
+        "arg2",
+        "prefix",
+        "keep",
+        "arg1",
+        "has",
+        "reject",
+        "countLF"
+      ],
+      "target": [
+        "-1",
+        "first",
+        "+2",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 49,
+      "retained": 12,
+      "tested": 142,
+      "good": []
+    },
+    "892631.35": {
+      "original": [
+        "arg1",
+        "suffix",
+        "keep",
+        "arg2",
+        "has",
+        "reject",
+        "length"
+      ],
+      "target": [
+        "-2",
+        "first",
+        "+0",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 61,
+      "retained": 12,
+      "tested": 100,
+      "good": []
+    },
+    "892631.38": {
+      "original": [
+        "arg1",
+        "equal",
+        "keep"
+      ],
+      "target": [
+        "head",
+        "+2",
+        "first"
+      ],
+      "all_edits": 134,
+      "consistent": 84,
+      "retained": 12,
+      "tested": 37,
+      "good": []
+    },
+    "892631.48": {
+      "original": [
+        "arg0",
+        "has",
+        "keep",
+        "arg2",
+        "suffix",
+        "reject",
+        "arg1",
+        "prefix",
+        "reject",
+        "lower",
+        "arg1",
+        "has",
+        "reject",
+        "length"
+      ],
+      "target": [
+        "+0",
+        "low",
+        "-1",
+        "count"
+      ],
+      "all_edits": 513,
+      "consistent": 115,
+      "retained": 12,
+      "tested": 68,
+      "good": [
+        {
+          "edit": 5,
+          "consistent": 2,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "arg1",
+            "equal",
+            "reject",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": true
+        },
+        {
+          "edit": 8,
+          "consistent": 3,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": true
+        },
+        {
+          "edit": 24,
+          "consistent": 6,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "arg0",
+            "has",
+            "keep",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": true
+        },
+        {
+          "edit": 32,
+          "consistent": 7,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "arg1",
+            "prefix",
+            "reject",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": true
+        },
+        {
+          "edit": 94,
+          "consistent": 14,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "arg0",
+            "equal",
+            "reject",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": false
+        },
+        {
+          "edit": 106,
+          "consistent": 16,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "arg2",
+            "equal",
+            "reject",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": false
+        },
+        {
+          "edit": 152,
+          "consistent": 20,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "upper",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": false
+        },
+        {
+          "edit": 182,
+          "consistent": 28,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "newline",
+            "arg2",
+            "suffix",
+            "reject",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": false
+        },
+        {
+          "edit": 197,
+          "consistent": 32,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "blank",
+            "reject",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": false
+        },
+        {
+          "edit": 229,
+          "consistent": 44,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "trim",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": false
+        },
+        {
+          "edit": 266,
+          "consistent": 51,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "newline",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": false
+        },
+        {
+          "edit": 290,
+          "consistent": 58,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "sort",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": false
+        },
+        {
+          "edit": 291,
+          "consistent": 59,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "reverse",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": false
+        },
+        {
+          "edit": 307,
+          "consistent": 63,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "lower",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 322,
+          "consistent": 65,
+          "p": [
+            "newline",
+            "arg0",
+            "has",
+            "keep",
+            "arg2",
+            "suffix",
+            "reject",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": false
+        },
+        {
+          "edit": 335,
+          "consistent": 68,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "terminated",
+            "keep",
+            "arg1",
+            "prefix",
+            "reject",
+            "lower",
+            "arg1",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": false
+        }
+      ]
+    },
+    "892631.50": {
+      "original": [
+        "arg2",
+        "has",
+        "keep",
+        "arg0",
+        "has",
+        "reject",
+        "unique",
+        "length"
+      ],
+      "target": [
+        "+2",
+        "low",
+        "-0",
+        "count"
+      ],
+      "all_edits": 345,
+      "consistent": 63,
+      "retained": 12,
+      "tested": 131,
+      "good": []
+    },
+    "892631.52": {
+      "original": [
+        "upper",
+        "arg2",
+        "has",
+        "keep",
+        "sort"
+      ],
+      "target": [
+        "-1",
+        "up",
+        "+2",
+        "sort"
+      ],
+      "all_edits": 303,
+      "consistent": 48,
+      "retained": 12,
+      "tested": 151,
+      "good": [
+        {
+          "edit": 268,
+          "consistent": 42,
+          "p": [
+            "arg1",
+            "has",
+            "reject",
+            "upper",
+            "arg2",
+            "has",
+            "keep",
+            "sort"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892631.53": {
+      "original": [
+        "upper",
+        "arg0",
+        "has",
+        "keep",
+        "sort"
+      ],
+      "target": [
+        "-2",
+        "up",
+        "+0",
+        "sort"
+      ],
+      "all_edits": 303,
+      "consistent": 42,
+      "retained": 12,
+      "tested": 108,
+      "good": [
+        {
+          "edit": 199,
+          "consistent": 19,
+          "p": [
+            "arg2",
+            "has",
+            "reject",
+            "upper",
+            "arg0",
+            "has",
+            "keep",
+            "sort"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892632.00": {
+      "original": [
+        "left",
+        "arg0",
+        "equal",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "+0",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 137,
+      "retained": 12,
+      "tested": 44,
+      "good": []
+    },
+    "892632.01": {
+      "original": [
+        "left",
+        "arg1",
+        "prefix",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "+1",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 145,
+      "retained": 12,
+      "tested": 39,
+      "good": []
+    },
+    "892632.02": {
+      "original": [
+        "left",
+        "arg2",
+        "prefix",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "+2",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 139,
+      "retained": 12,
+      "tested": 39,
+      "good": []
+    },
+    "892632.03": {
+      "original": [
+        "right",
+        "unique",
+        "arg0",
+        "prefix",
+        "reject",
+        "reverse"
+      ],
+      "target": [
+        "last",
+        "-0",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 56,
+      "retained": 12,
+      "tested": 123,
+      "good": [
+        {
+          "edit": 50,
+          "consistent": 6,
+          "p": [
+            "right",
+            "unique",
+            "arg0",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 260,
+          "consistent": 32,
+          "p": [
+            "right",
+            "unique",
+            "arg0",
+            "prefix",
+            "reject",
+            "arg0",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 264,
+          "consistent": 33,
+          "p": [
+            "right",
+            "arg0",
+            "has",
+            "reject",
+            "unique",
+            "arg0",
+            "prefix",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 352,
+          "consistent": 50,
+          "p": [
+            "right",
+            "unique",
+            "arg0",
+            "prefix",
+            "reject",
+            "reverse",
+            "arg0",
+            "has",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 358,
+          "consistent": 51,
+          "p": [
+            "right",
+            "unique",
+            "arg0",
+            "has",
+            "reject",
+            "arg0",
+            "prefix",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892632.04": {
+      "original": [
+        "right",
+        "unique",
+        "arg1",
+        "suffix",
+        "reject",
+        "reverse"
+      ],
+      "target": [
+        "last",
+        "-1",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 56,
+      "retained": 12,
+      "tested": 115,
+      "good": [
+        {
+          "edit": 50,
+          "consistent": 4,
+          "p": [
+            "right",
+            "unique",
+            "arg1",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 284,
+          "consistent": 36,
+          "p": [
+            "right",
+            "arg1",
+            "has",
+            "reject",
+            "unique",
+            "arg1",
+            "suffix",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 308,
+          "consistent": 40,
+          "p": [
+            "right",
+            "unique",
+            "arg1",
+            "suffix",
+            "reject",
+            "arg1",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 361,
+          "consistent": 53,
+          "p": [
+            "right",
+            "unique",
+            "arg1",
+            "suffix",
+            "reject",
+            "reverse",
+            "arg1",
+            "has",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 382,
+          "consistent": 56,
+          "p": [
+            "right",
+            "unique",
+            "arg1",
+            "has",
+            "reject",
+            "arg1",
+            "suffix",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892632.05": {
+      "original": [
+        "right",
+        "unique",
+        "arg2",
+        "equal",
+        "reject",
+        "reverse"
+      ],
+      "target": [
+        "last",
+        "-2",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 58,
+      "retained": 12,
+      "tested": 115,
+      "good": [
+        {
+          "edit": 66,
+          "consistent": 6,
+          "p": [
+            "right",
+            "unique",
+            "arg2",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 333,
+          "consistent": 45,
+          "p": [
+            "right",
+            "arg2",
+            "has",
+            "reject",
+            "unique",
+            "arg2",
+            "equal",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 367,
+          "consistent": 52,
+          "p": [
+            "right",
+            "unique",
+            "arg2",
+            "equal",
+            "reject",
+            "reverse",
+            "arg2",
+            "has",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 373,
+          "consistent": 55,
+          "p": [
+            "right",
+            "unique",
+            "arg2",
+            "equal",
+            "reject",
+            "arg2",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 383,
+          "consistent": 59,
+          "p": [
+            "right",
+            "unique",
+            "arg2",
+            "has",
+            "reject",
+            "arg2",
+            "equal",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892632.06": {
+      "original": [
+        "arg0",
+        "has",
+        "keep",
+        "length"
+      ],
+      "target": [
+        "words",
+        "+0",
+        "count"
+      ],
+      "all_edits": 177,
+      "consistent": 28,
+      "retained": 12,
+      "tested": 88,
+      "good": [
+        {
+          "edit": 66,
+          "consistent": 9,
+          "p": [
+            "words",
+            "arg0",
+            "has",
+            "keep",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        }
+      ]
+    },
+    "892632.07": {
+      "original": [
+        "arg1",
+        "has",
+        "keep",
+        "length"
+      ],
+      "target": [
+        "words",
+        "+1",
+        "count"
+      ],
+      "all_edits": 177,
+      "consistent": 25,
+      "retained": 12,
+      "tested": 111,
+      "good": [
+        {
+          "edit": 78,
+          "consistent": 9,
+          "p": [
+            "words",
+            "arg1",
+            "has",
+            "keep",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        }
+      ]
+    },
+    "892632.08": {
+      "original": [
+        "arg2",
+        "has",
+        "keep",
+        "length"
+      ],
+      "target": [
+        "words",
+        "+2",
+        "count"
+      ],
+      "all_edits": 177,
+      "consistent": 25,
+      "retained": 12,
+      "tested": 104,
+      "good": [
+        {
+          "edit": 119,
+          "consistent": 14,
+          "p": [
+            "words",
+            "arg2",
+            "has",
+            "keep",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892632.09": {
+      "original": [
+        "words",
+        "arg0",
+        "suffix",
+        "reject",
+        "length"
+      ],
+      "target": [
+        "words",
+        "-0",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 39,
+      "retained": 12,
+      "tested": 116,
+      "good": [
+        {
+          "edit": 28,
+          "consistent": 3,
+          "p": [
+            "words",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 248,
+          "consistent": 37,
+          "p": [
+            "words",
+            "arg0",
+            "has",
+            "reject",
+            "arg0",
+            "suffix",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 258,
+          "consistent": 39,
+          "p": [
+            "words",
+            "arg0",
+            "suffix",
+            "reject",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892632.11": {
+      "original": [
+        "words",
+        "arg2",
+        "equal",
+        "reject",
+        "length"
+      ],
+      "target": [
+        "words",
+        "-2",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 39,
+      "retained": 12,
+      "tested": 83,
+      "good": [
+        {
+          "edit": 41,
+          "consistent": 3,
+          "p": [
+            "words",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 185,
+          "consistent": 25,
+          "p": [
+            "words",
+            "arg2",
+            "has",
+            "reject",
+            "arg2",
+            "equal",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 229,
+          "consistent": 36,
+          "p": [
+            "words",
+            "arg2",
+            "equal",
+            "reject",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892632.21": {
+      "original": [
+        "left",
+        "unique",
+        "sort",
+        "arg0",
+        "prefix",
+        "reject",
+        "arg2",
+        "suffix",
+        "reject",
+        "last"
+      ],
+      "target": [
+        "-0",
+        "sort",
+        "tail",
+        "first"
+      ],
+      "all_edits": 555,
+      "consistent": 156,
+      "retained": 12,
+      "tested": 50,
+      "good": []
+    },
+    "892632.24": {
+      "original": [
+        "right",
+        "arg0",
+        "equal",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "low",
+        "+0",
+        "uniq"
+      ],
+      "all_edits": 387,
+      "consistent": 146,
+      "retained": 12,
+      "tested": 58,
+      "good": []
+    },
+    "892632.25": {
+      "original": [
+        "left",
+        "arg1",
+        "equal",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "low",
+        "+1",
+        "uniq"
+      ],
+      "all_edits": 387,
+      "consistent": 146,
+      "retained": 12,
+      "tested": 35,
+      "good": []
+    },
+    "892632.26": {
+      "original": [
+        "left",
+        "arg2",
+        "suffix",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "low",
+        "+2",
+        "uniq"
+      ],
+      "all_edits": 387,
+      "consistent": 150,
+      "retained": 12,
+      "tested": 50,
+      "good": []
+    },
+    "892632.30": {
+      "original": [
+        "arg0",
+        "has",
+        "keep",
+        "right",
+        "unique",
+        "arg1",
+        "equal",
+        "reject"
+      ],
+      "target": [
+        "+0",
+        "last",
+        "-1",
+        "uniq"
+      ],
+      "all_edits": 387,
+      "consistent": 55,
+      "retained": 12,
+      "tested": 166,
+      "good": [
+        {
+          "edit": 45,
+          "consistent": 3,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "arg1",
+            "has",
+            "reject"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 255,
+          "consistent": 27,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "right",
+            "arg1",
+            "has",
+            "reject",
+            "unique",
+            "arg1",
+            "equal",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 266,
+          "consistent": 28,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "arg1",
+            "has",
+            "reject",
+            "arg1",
+            "equal",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 368,
+          "consistent": 51,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "arg1",
+            "equal",
+            "reject",
+            "arg1",
+            "has",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892632.33": {
+      "original": [
+        "arg1",
+        "prefix",
+        "keep",
+        "countLF"
+      ],
+      "target": [
+        "-0",
+        "first",
+        "+1",
+        "count"
+      ],
+      "all_edits": 177,
+      "consistent": 36,
+      "retained": 12,
+      "tested": 93,
+      "good": []
+    },
+    "892632.34": {
+      "original": [
+        "arg2",
+        "prefix",
+        "keep",
+        "arg1",
+        "has",
+        "reject",
+        "countLF"
+      ],
+      "target": [
+        "-1",
+        "first",
+        "+2",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 51,
+      "retained": 12,
+      "tested": 144,
+      "good": []
+    },
+    "892632.35": {
+      "original": [
+        "arg1",
+        "suffix",
+        "keep",
+        "arg2",
+        "has",
+        "reject",
+        "length"
+      ],
+      "target": [
+        "-2",
+        "first",
+        "+0",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 62,
+      "retained": 12,
+      "tested": 106,
+      "good": []
+    },
+    "892632.36": {
+      "original": [
+        "arg2",
+        "suffix",
+        "keep",
+        "left",
+        "arg0",
+        "equal",
+        "reject",
+        "unique",
+        "sort",
+        "dropfirst"
+      ],
+      "target": [
+        "head",
+        "+0",
+        "first"
+      ],
+      "all_edits": 555,
+      "consistent": 126,
+      "retained": 12,
+      "tested": 152,
+      "good": []
+    },
+    "892632.39": {
+      "original": [
+        "right",
+        "last",
+        "arg2",
+        "equal",
+        "reject"
+      ],
+      "target": [
+        "tail",
+        "-0",
+        "last"
+      ],
+      "all_edits": 303,
+      "consistent": 80,
+      "retained": 12,
+      "tested": 92,
+      "good": []
+    },
+    "892632.40": {
+      "original": [
+        "right",
+        "last",
+        "arg1",
+        "suffix",
+        "reject"
+      ],
+      "target": [
+        "tail",
+        "-1",
+        "last"
+      ],
+      "all_edits": 303,
+      "consistent": 70,
+      "retained": 12,
+      "tested": 77,
+      "good": []
+    },
+    "892632.49": {
+      "original": [
+        "arg1",
+        "has",
+        "keep",
+        "arg2",
+        "has",
+        "reject",
+        "lower",
+        "arg2",
+        "has",
+        "reject",
+        "length"
+      ],
+      "target": [
+        "+1",
+        "low",
+        "-2",
+        "count"
+      ],
+      "all_edits": 429,
+      "consistent": 92,
+      "retained": 12,
+      "tested": 106,
+      "good": [
+        {
+          "edit": 35,
+          "consistent": 4,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 43,
+          "consistent": 6,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 53,
+          "consistent": 7,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "arg1",
+            "has",
+            "keep",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 59,
+          "consistent": 8,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "arg2",
+            "equal",
+            "reject",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 88,
+          "consistent": 10,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "arg2",
+            "suffix",
+            "reject",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": true
+        },
+        {
+          "edit": 106,
+          "consistent": 12,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "arg0",
+            "equal",
+            "reject",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 120,
+          "consistent": 15,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "newline",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 161,
+          "consistent": 24,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "lower",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 175,
+          "consistent": 26,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "sort",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 195,
+          "consistent": 30,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "trim",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 209,
+          "consistent": 32,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "blank",
+            "reject",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 252,
+          "consistent": 42,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 255,
+          "consistent": 43,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "reverse",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 259,
+          "consistent": 44,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "upper",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 264,
+          "consistent": 45,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "terminated",
+            "keep",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892632.50": {
+      "original": [
+        "arg2",
+        "has",
+        "keep",
+        "arg0",
+        "has",
+        "reject",
+        "lower",
+        "arg0",
+        "has",
+        "reject",
+        "length"
+      ],
+      "target": [
+        "+2",
+        "low",
+        "-0",
+        "count"
+      ],
+      "all_edits": 429,
+      "consistent": 95,
+      "retained": 12,
+      "tested": 87,
+      "good": [
+        {
+          "edit": 41,
+          "consistent": 3,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 43,
+          "consistent": 4,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "arg2",
+            "equal",
+            "reject",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 57,
+          "consistent": 5,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "arg0",
+            "equal",
+            "reject",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 60,
+          "consistent": 6,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "arg1",
+            "equal",
+            "reject",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 75,
+          "consistent": 8,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "arg0",
+            "suffix",
+            "reject",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": true
+        },
+        {
+          "edit": 87,
+          "consistent": 12,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "arg2",
+            "has",
+            "keep",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 100,
+          "consistent": 13,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 112,
+          "consistent": 17,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "blank",
+            "reject",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 120,
+          "consistent": 19,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "trim",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 138,
+          "consistent": 25,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 187,
+          "consistent": 33,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "upper",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 224,
+          "consistent": 36,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "sort",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 260,
+          "consistent": 43,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "lower",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 274,
+          "consistent": 49,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "reverse",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 283,
+          "consistent": 50,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "newline",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 284,
+          "consistent": 51,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "terminated",
+            "keep",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892632.52": {
+      "original": [
+        "upper",
+        "arg2",
+        "has",
+        "keep",
+        "sort"
+      ],
+      "target": [
+        "-1",
+        "up",
+        "+2",
+        "sort"
+      ],
+      "all_edits": 303,
+      "consistent": 44,
+      "retained": 12,
+      "tested": 151,
+      "good": [
+        {
+          "edit": 224,
+          "consistent": 25,
+          "p": [
+            "arg1",
+            "has",
+            "reject",
+            "upper",
+            "arg2",
+            "has",
+            "keep",
+            "sort"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892632.53": {
+      "original": [
+        "upper",
+        "arg0",
+        "has",
+        "keep",
+        "sort"
+      ],
+      "target": [
+        "-2",
+        "up",
+        "+0",
+        "sort"
+      ],
+      "all_edits": 303,
+      "consistent": 46,
+      "retained": 12,
+      "tested": 101,
+      "good": [
+        {
+          "edit": 284,
+          "consistent": 43,
+          "p": [
+            "arg2",
+            "has",
+            "reject",
+            "upper",
+            "arg0",
+            "has",
+            "keep",
+            "sort"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892633.00": {
+      "original": [
+        "left",
+        "arg0",
+        "equal",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "+0",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 137,
+      "retained": 12,
+      "tested": 47,
+      "good": []
+    },
+    "892633.01": {
+      "original": [
+        "left",
+        "arg1",
+        "prefix",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "+1",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 141,
+      "retained": 12,
+      "tested": 47,
+      "good": []
+    },
+    "892633.02": {
+      "original": [
+        "left",
+        "arg2",
+        "prefix",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "+2",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 149,
+      "retained": 12,
+      "tested": 43,
+      "good": []
+    },
+    "892633.03": {
+      "original": [
+        "right",
+        "unique",
+        "arg0",
+        "prefix",
+        "reject",
+        "reverse"
+      ],
+      "target": [
+        "last",
+        "-0",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 56,
+      "retained": 12,
+      "tested": 100,
+      "good": [
+        {
+          "edit": 29,
+          "consistent": 3,
+          "p": [
+            "right",
+            "unique",
+            "arg0",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 280,
+          "consistent": 34,
+          "p": [
+            "right",
+            "unique",
+            "arg0",
+            "prefix",
+            "reject",
+            "reverse",
+            "arg0",
+            "has",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 305,
+          "consistent": 39,
+          "p": [
+            "right",
+            "arg0",
+            "has",
+            "reject",
+            "unique",
+            "arg0",
+            "prefix",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 322,
+          "consistent": 42,
+          "p": [
+            "right",
+            "unique",
+            "arg0",
+            "prefix",
+            "reject",
+            "arg0",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 356,
+          "consistent": 50,
+          "p": [
+            "right",
+            "unique",
+            "arg0",
+            "has",
+            "reject",
+            "arg0",
+            "prefix",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892633.04": {
+      "original": [
+        "right",
+        "unique",
+        "reverse",
+        "arg1",
+        "suffix",
+        "reject"
+      ],
+      "target": [
+        "last",
+        "-1",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 55,
+      "retained": 12,
+      "tested": 110,
+      "good": [
+        {
+          "edit": 45,
+          "consistent": 4,
+          "p": [
+            "right",
+            "unique",
+            "reverse",
+            "arg1",
+            "has",
+            "reject"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 257,
+          "consistent": 30,
+          "p": [
+            "right",
+            "unique",
+            "reverse",
+            "arg1",
+            "suffix",
+            "reject",
+            "arg1",
+            "has",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 259,
+          "consistent": 31,
+          "p": [
+            "right",
+            "unique",
+            "reverse",
+            "arg1",
+            "has",
+            "reject",
+            "arg1",
+            "suffix",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 286,
+          "consistent": 39,
+          "p": [
+            "right",
+            "arg1",
+            "has",
+            "reject",
+            "unique",
+            "reverse",
+            "arg1",
+            "suffix",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 301,
+          "consistent": 41,
+          "p": [
+            "right",
+            "unique",
+            "arg1",
+            "has",
+            "reject",
+            "reverse",
+            "arg1",
+            "suffix",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892633.05": {
+      "original": [
+        "right",
+        "unique",
+        "arg2",
+        "equal",
+        "reject",
+        "reverse"
+      ],
+      "target": [
+        "last",
+        "-2",
+        "uniq",
+        "reverse"
+      ],
+      "all_edits": 387,
+      "consistent": 56,
+      "retained": 12,
+      "tested": 128,
+      "good": [
+        {
+          "edit": 60,
+          "consistent": 5,
+          "p": [
+            "right",
+            "unique",
+            "arg2",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 286,
+          "consistent": 36,
+          "p": [
+            "right",
+            "unique",
+            "arg2",
+            "equal",
+            "reject",
+            "arg2",
+            "has",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 322,
+          "consistent": 48,
+          "p": [
+            "right",
+            "unique",
+            "arg2",
+            "equal",
+            "reject",
+            "reverse",
+            "arg2",
+            "has",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 348,
+          "consistent": 50,
+          "p": [
+            "right",
+            "unique",
+            "arg2",
+            "has",
+            "reject",
+            "arg2",
+            "equal",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 386,
+          "consistent": 57,
+          "p": [
+            "right",
+            "arg2",
+            "has",
+            "reject",
+            "unique",
+            "arg2",
+            "equal",
+            "reject",
+            "reverse"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892633.06": {
+      "original": [
+        "arg0",
+        "has",
+        "keep",
+        "length"
+      ],
+      "target": [
+        "words",
+        "+0",
+        "count"
+      ],
+      "all_edits": 177,
+      "consistent": 25,
+      "retained": 12,
+      "tested": 108,
+      "good": [
+        {
+          "edit": 108,
+          "consistent": 12,
+          "p": [
+            "words",
+            "arg0",
+            "has",
+            "keep",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        }
+      ]
+    },
+    "892633.07": {
+      "original": [
+        "arg1",
+        "has",
+        "keep",
+        "length"
+      ],
+      "target": [
+        "words",
+        "+1",
+        "count"
+      ],
+      "all_edits": 177,
+      "consistent": 25,
+      "retained": 12,
+      "tested": 101,
+      "good": [
+        {
+          "edit": 77,
+          "consistent": 7,
+          "p": [
+            "words",
+            "arg1",
+            "has",
+            "keep",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        }
+      ]
+    },
+    "892633.08": {
+      "original": [
+        "arg2",
+        "has",
+        "keep",
+        "length"
+      ],
+      "target": [
+        "words",
+        "+2",
+        "count"
+      ],
+      "all_edits": 177,
+      "consistent": 27,
+      "retained": 12,
+      "tested": 108,
+      "good": [
+        {
+          "edit": 121,
+          "consistent": 15,
+          "p": [
+            "words",
+            "arg2",
+            "has",
+            "keep",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892633.09": {
+      "original": [
+        "words",
+        "arg0",
+        "suffix",
+        "reject",
+        "length"
+      ],
+      "target": [
+        "words",
+        "-0",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 39,
+      "retained": 12,
+      "tested": 87,
+      "good": [
+        {
+          "edit": 58,
+          "consistent": 5,
+          "p": [
+            "words",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 234,
+          "consistent": 35,
+          "p": [
+            "words",
+            "arg0",
+            "suffix",
+            "reject",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 239,
+          "consistent": 36,
+          "p": [
+            "words",
+            "arg0",
+            "has",
+            "reject",
+            "arg0",
+            "suffix",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892633.11": {
+      "original": [
+        "words",
+        "arg2",
+        "prefix",
+        "reject",
+        "length"
+      ],
+      "target": [
+        "words",
+        "-2",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 38,
+      "retained": 12,
+      "tested": 125,
+      "good": [
+        {
+          "edit": 34,
+          "consistent": 2,
+          "p": [
+            "words",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 181,
+          "consistent": 24,
+          "p": [
+            "words",
+            "arg2",
+            "has",
+            "reject",
+            "arg2",
+            "prefix",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 185,
+          "consistent": 26,
+          "p": [
+            "words",
+            "arg2",
+            "prefix",
+            "reject",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892633.17": {
+      "original": [
+        "droplast",
+        "arg2",
+        "has",
+        "reject",
+        "countLF"
+      ],
+      "target": [
+        "-2",
+        "init",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 36,
+      "retained": 12,
+      "tested": 149,
+      "good": [
+        {
+          "edit": 11,
+          "consistent": 2,
+          "p": [
+            "arg2",
+            "has",
+            "reject",
+            "droplast",
+            "countLF"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 204,
+          "consistent": 20,
+          "p": [
+            "arg2",
+            "has",
+            "reject",
+            "droplast",
+            "arg2",
+            "has",
+            "reject",
+            "countLF"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892633.24": {
+      "original": [
+        "right",
+        "arg0",
+        "equal",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "low",
+        "+0",
+        "uniq"
+      ],
+      "all_edits": 387,
+      "consistent": 148,
+      "retained": 12,
+      "tested": 40,
+      "good": []
+    },
+    "892633.25": {
+      "original": [
+        "left",
+        "arg1",
+        "equal",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "low",
+        "+1",
+        "uniq"
+      ],
+      "all_edits": 387,
+      "consistent": 146,
+      "retained": 12,
+      "tested": 39,
+      "good": []
+    },
+    "892633.26": {
+      "original": [
+        "right",
+        "arg2",
+        "suffix",
+        "keep",
+        "unique",
+        "sort"
+      ],
+      "target": [
+        "first",
+        "low",
+        "+2",
+        "uniq"
+      ],
+      "all_edits": 387,
+      "consistent": 152,
+      "retained": 12,
+      "tested": 47,
+      "good": []
+    },
+    "892633.30": {
+      "original": [
+        "arg0",
+        "has",
+        "keep",
+        "right",
+        "arg1",
+        "equal",
+        "reject",
+        "unique"
+      ],
+      "target": [
+        "+0",
+        "last",
+        "-1",
+        "uniq"
+      ],
+      "all_edits": 387,
+      "consistent": 55,
+      "retained": 12,
+      "tested": 144,
+      "good": [
+        {
+          "edit": 46,
+          "consistent": 4,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "right",
+            "arg1",
+            "has",
+            "reject",
+            "unique"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 311,
+          "consistent": 39,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "right",
+            "arg1",
+            "equal",
+            "reject",
+            "arg1",
+            "has",
+            "reject",
+            "unique"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 349,
+          "consistent": 48,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "right",
+            "arg1",
+            "equal",
+            "reject",
+            "unique",
+            "arg1",
+            "has",
+            "reject"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 380,
+          "consistent": 55,
+          "p": [
+            "arg0",
+            "has",
+            "keep",
+            "right",
+            "arg1",
+            "has",
+            "reject",
+            "arg1",
+            "equal",
+            "reject",
+            "unique"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892633.33": {
+      "original": [
+        "arg1",
+        "prefix",
+        "keep",
+        "arg0",
+        "has",
+        "reject",
+        "countLF"
+      ],
+      "target": [
+        "-0",
+        "first",
+        "+1",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 51,
+      "retained": 12,
+      "tested": 142,
+      "good": []
+    },
+    "892633.34": {
+      "original": [
+        "arg2",
+        "prefix",
+        "keep",
+        "arg1",
+        "has",
+        "reject",
+        "countLF"
+      ],
+      "target": [
+        "-1",
+        "first",
+        "+2",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 49,
+      "retained": 12,
+      "tested": 124,
+      "good": []
+    },
+    "892633.35": {
+      "original": [
+        "arg0",
+        "prefix",
+        "keep",
+        "arg2",
+        "has",
+        "reject",
+        "length"
+      ],
+      "target": [
+        "-2",
+        "first",
+        "+0",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 54,
+      "retained": 12,
+      "tested": 123,
+      "good": []
+    },
+    "892633.37": {
+      "original": [
+        "first",
+        "left",
+        "arg0",
+        "suffix",
+        "keep"
+      ],
+      "target": [
+        "head",
+        "+1",
+        "first"
+      ],
+      "all_edits": 303,
+      "consistent": 93,
+      "retained": 12,
+      "tested": 77,
+      "good": []
+    },
+    "892633.40": {
+      "original": [
+        "right",
+        "last",
+        "arg2",
+        "suffix",
+        "reject"
+      ],
+      "target": [
+        "tail",
+        "-1",
+        "last"
+      ],
+      "all_edits": 303,
+      "consistent": 69,
+      "retained": 12,
+      "tested": 92,
+      "good": []
+    },
+    "892633.41": {
+      "original": [
+        "right",
+        "last",
+        "arg0",
+        "equal",
+        "reject",
+        "arg2",
+        "has",
+        "reject"
+      ],
+      "target": [
+        "tail",
+        "-2",
+        "last"
+      ],
+      "all_edits": 387,
+      "consistent": 83,
+      "retained": 12,
+      "tested": 87,
+      "good": []
+    },
+    "892633.49": {
+      "original": [
+        "arg1",
+        "has",
+        "keep",
+        "arg2",
+        "has",
+        "reject",
+        "length"
+      ],
+      "target": [
+        "+1",
+        "low",
+        "-2",
+        "count"
+      ],
+      "all_edits": 261,
+      "consistent": 44,
+      "retained": 12,
+      "tested": 125,
+      "good": [
+        {
+          "edit": 147,
+          "consistent": 16,
+          "p": [
+            "arg1",
+            "has",
+            "keep",
+            "lower",
+            "arg2",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892633.50": {
+      "original": [
+        "arg2",
+        "has",
+        "keep",
+        "arg0",
+        "has",
+        "reject",
+        "lower",
+        "arg0",
+        "has",
+        "reject",
+        "length"
+      ],
+      "target": [
+        "+2",
+        "low",
+        "-0",
+        "count"
+      ],
+      "all_edits": 429,
+      "consistent": 90,
+      "retained": 12,
+      "tested": 107,
+      "good": [
+        {
+          "edit": 1,
+          "consistent": 2,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "arg2",
+            "equal",
+            "reject",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 27,
+          "consistent": 4,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "arg1",
+            "equal",
+            "reject",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 30,
+          "consistent": 5,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "arg0",
+            "prefix",
+            "reject",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": false,
+          "retained": true
+        },
+        {
+          "edit": 36,
+          "consistent": 6,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 52,
+          "consistent": 8,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "arg0",
+            "equal",
+            "reject",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 73,
+          "consistent": 10,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "arg2",
+            "has",
+            "keep",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 100,
+          "consistent": 11,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": true
+        },
+        {
+          "edit": 124,
+          "consistent": 15,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "newline",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 162,
+          "consistent": 23,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "terminated",
+            "keep",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 163,
+          "consistent": 24,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "blank",
+            "reject",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 191,
+          "consistent": 29,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "reverse",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 240,
+          "consistent": 36,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "sort",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 241,
+          "consistent": 37,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "trim",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 275,
+          "consistent": 44,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "upper",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 278,
+          "consistent": 45,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "lower",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        },
+        {
+          "edit": 285,
+          "consistent": 47,
+          "p": [
+            "arg2",
+            "has",
+            "keep",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "lower",
+            "arg0",
+            "has",
+            "reject",
+            "length"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892633.52": {
+      "original": [
+        "upper",
+        "arg2",
+        "has",
+        "keep",
+        "sort"
+      ],
+      "target": [
+        "-1",
+        "up",
+        "+2",
+        "sort"
+      ],
+      "all_edits": 303,
+      "consistent": 44,
+      "retained": 12,
+      "tested": 144,
+      "good": [
+        {
+          "edit": 290,
+          "consistent": 44,
+          "p": [
+            "arg1",
+            "has",
+            "reject",
+            "upper",
+            "arg2",
+            "has",
+            "keep",
+            "sort"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    },
+    "892633.53": {
+      "original": [
+        "upper",
+        "arg0",
+        "has",
+        "keep",
+        "sort"
+      ],
+      "target": [
+        "-2",
+        "up",
+        "+0",
+        "sort"
+      ],
+      "all_edits": 303,
+      "consistent": 43,
+      "retained": 12,
+      "tested": 137,
+      "good": [
+        {
+          "edit": 197,
+          "consistent": 20,
+          "p": [
+            "arg2",
+            "has",
+            "reject",
+            "upper",
+            "arg0",
+            "has",
+            "keep",
+            "sort"
+          ],
+          "extra": true,
+          "retained": false
+        }
+      ]
+    }
+  }
+}

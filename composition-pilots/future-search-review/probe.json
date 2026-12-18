@@ -1,0 +1,7340 @@
+{
+  "1009": {
+    "blend_base": {
+      "base": {
+        "solves": 17,
+        "false": 17,
+        "exhausted": 14,
+        "attempts": 49303,
+        "primitive_steps": 621636,
+        "caught": [],
+        "gained": [],
+        "lost": [],
+        "fits": [
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 1171,
+            "raw_steps": 14778
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 711,
+            "raw_steps": 8886
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 1146,
+            "raw_steps": 14454
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20208
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20220
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20220
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "suffix",
+              "keep",
+              "first"
+            ],
+            "proposals": 425,
+            "raw_steps": 5370
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg1",
+              "has",
+              "keep",
+              "last"
+            ],
+            "proposals": 444,
+            "raw_steps": 5634
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg2",
+              "suffix",
+              "keep",
+              "unique"
+            ],
+            "proposals": 434,
+            "raw_steps": 5484
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "prefix",
+              "keep",
+              "arg0",
+              "suffix",
+              "keep",
+              "length"
+            ],
+            "proposals": 437,
+            "raw_steps": 5514
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "suffix",
+              "keep",
+              "first",
+              "countLF"
+            ],
+            "proposals": 418,
+            "raw_steps": 5274
+          },
+          {
+            "valid": false,
+            "program": [
+              "first",
+              "arg1",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 428,
+            "raw_steps": 5424
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "suffix",
+              "keep",
+              "first"
+            ],
+            "proposals": 440,
+            "raw_steps": 5586
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg1",
+              "suffix",
+              "keep",
+              "unique"
+            ],
+            "proposals": 427,
+            "raw_steps": 5394
+          },
+          {
+            "valid": false,
+            "program": [
+              "right",
+              "arg2",
+              "prefix",
+              "keep",
+              "first"
+            ],
+            "proposals": 426,
+            "raw_steps": 5388
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "unique",
+              "arg1",
+              "has",
+              "reject",
+              "countLF"
+            ],
+            "proposals": 590,
+            "raw_steps": 7284
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "unique",
+              "arg0",
+              "prefix",
+              "reject",
+              "countLF"
+            ],
+            "proposals": 630,
+            "raw_steps": 7818
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "unique",
+              "arg0",
+              "has",
+              "reject",
+              "countLF"
+            ],
+            "proposals": 550,
+            "raw_steps": 6756
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 829,
+            "raw_steps": 10500
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20226
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 810,
+            "raw_steps": 10206
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 771,
+            "raw_steps": 9732
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 793,
+            "raw_steps": 9996
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "arg1",
+              "has",
+              "reject",
+              "length"
+            ],
+            "proposals": 1150,
+            "raw_steps": 14496
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg0",
+              "has",
+              "keep",
+              "sort",
+              "unique"
+            ],
+            "proposals": 819,
+            "raw_steps": 10332
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 826,
+            "raw_steps": 10422
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 833,
+            "raw_steps": 10518
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20034
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20178
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20154
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20220
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20208
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20208
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20220
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20220
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20232
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 718,
+            "raw_steps": 9012
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 772,
+            "raw_steps": 9696
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 767,
+            "raw_steps": 9648
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 877,
+            "raw_steps": 11070
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 823,
+            "raw_steps": 10410
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 808,
+            "raw_steps": 10152
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1209,
+            "raw_steps": 15264
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1162,
+            "raw_steps": 14694
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1178,
+            "raw_steps": 14856
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20160
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 1511,
+            "raw_steps": 19056
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "upper",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 1570,
+            "raw_steps": 19824
+          }
+        ]
+      },
+      "random": {
+        "solves": 17,
+        "false": 18,
+        "exhausted": 13,
+        "attempts": 49183,
+        "primitive_steps": 723520,
+        "caught": [
+          9
+        ],
+        "gained": [
+          45
+        ],
+        "lost": [
+          22
+        ],
+        "fits": [
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 1171,
+            "raw_steps": 17241
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 753,
+            "raw_steps": 11025
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 1146,
+            "raw_steps": 16863
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23576
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "suffix",
+              "keep",
+              "first"
+            ],
+            "proposals": 425,
+            "raw_steps": 6265
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg1",
+              "has",
+              "keep",
+              "last"
+            ],
+            "proposals": 444,
+            "raw_steps": 6573
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg2",
+              "suffix",
+              "keep",
+              "unique"
+            ],
+            "proposals": 434,
+            "raw_steps": 6398
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "prefix",
+              "keep",
+              "first",
+              "length"
+            ],
+            "proposals": 437,
+            "raw_steps": 6433
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "suffix",
+              "keep",
+              "first",
+              "countLF"
+            ],
+            "proposals": 418,
+            "raw_steps": 6153
+          },
+          {
+            "valid": false,
+            "program": [
+              "first",
+              "arg1",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 428,
+            "raw_steps": 6328
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "suffix",
+              "keep",
+              "first"
+            ],
+            "proposals": 440,
+            "raw_steps": 6517
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg1",
+              "suffix",
+              "keep",
+              "unique"
+            ],
+            "proposals": 427,
+            "raw_steps": 6293
+          },
+          {
+            "valid": false,
+            "program": [
+              "right",
+              "arg2",
+              "prefix",
+              "keep",
+              "first"
+            ],
+            "proposals": 426,
+            "raw_steps": 6286
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "unique",
+              "arg1",
+              "has",
+              "reject",
+              "countLF"
+            ],
+            "proposals": 590,
+            "raw_steps": 8498
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "unique",
+              "arg0",
+              "prefix",
+              "reject",
+              "countLF"
+            ],
+            "proposals": 630,
+            "raw_steps": 9121
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "unique",
+              "arg0",
+              "has",
+              "reject",
+              "countLF"
+            ],
+            "proposals": 592,
+            "raw_steps": 8540
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 829,
+            "raw_steps": 12250
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23597
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 810,
+            "raw_steps": 11907
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 771,
+            "raw_steps": 11354
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "arg0",
+              "suffix",
+              "reject",
+              "length"
+            ],
+            "proposals": 1169,
+            "raw_steps": 17206
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "arg1",
+              "has",
+              "reject",
+              "length"
+            ],
+            "proposals": 1150,
+            "raw_steps": 16912
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 839,
+            "raw_steps": 12362
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 826,
+            "raw_steps": 12159
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg2",
+              "has",
+              "keep",
+              "sort",
+              "unique"
+            ],
+            "proposals": 816,
+            "raw_steps": 12019
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23373
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23541
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23513
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23576
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23576
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23604
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 676,
+            "raw_steps": 9856
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 772,
+            "raw_steps": 11312
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 767,
+            "raw_steps": 11256
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 877,
+            "raw_steps": 12915
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 823,
+            "raw_steps": 12145
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg1",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 808,
+            "raw_steps": 11844
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1162,
+            "raw_steps": 17115
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1162,
+            "raw_steps": 17143
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1178,
+            "raw_steps": 17332
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 1482,
+            "raw_steps": 21777
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 1135,
+            "raw_steps": 16688
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 1570,
+            "raw_steps": 23128
+          }
+        ]
+      },
+      "contrast": {
+        "solves": 18,
+        "false": 14,
+        "exhausted": 16,
+        "attempts": 54341,
+        "primitive_steps": 799281,
+        "caught": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          18,
+          20,
+          21
+        ],
+        "gained": [
+          45
+        ],
+        "lost": [],
+        "fits": [
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 1171,
+            "raw_steps": 17241
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 795,
+            "raw_steps": 11683
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 1146,
+            "raw_steps": 16863
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23576
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "has",
+              "keep",
+              "unique"
+            ],
+            "proposals": 442,
+            "raw_steps": 6531
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg1",
+              "has",
+              "keep",
+              "unique"
+            ],
+            "proposals": 450,
+            "raw_steps": 6664
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg2",
+              "has",
+              "keep",
+              "unique"
+            ],
+            "proposals": 481,
+            "raw_steps": 7091
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23548
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23331
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23450
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "has",
+              "keep",
+              "unique"
+            ],
+            "proposals": 446,
+            "raw_steps": 6573
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg1",
+              "has",
+              "keep",
+              "unique"
+            ],
+            "proposals": 427,
+            "raw_steps": 6293
+          },
+          {
+            "valid": false,
+            "program": [
+              "right",
+              "arg2",
+              "has",
+              "keep",
+              "unique"
+            ],
+            "proposals": 451,
+            "raw_steps": 6706
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "unique",
+              "arg1",
+              "has",
+              "reject",
+              "countLF"
+            ],
+            "proposals": 716,
+            "raw_steps": 10472
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 714,
+            "raw_steps": 10437
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "unique",
+              "arg0",
+              "has",
+              "reject",
+              "countLF"
+            ],
+            "proposals": 718,
+            "raw_steps": 10514
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "left",
+              "dropfirst",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1252,
+            "raw_steps": 18487
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23548
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23576
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "lower",
+              "arg1",
+              "equal",
+              "reject",
+              "length"
+            ],
+            "proposals": 1523,
+            "raw_steps": 22442
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 793,
+            "raw_steps": 11662
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "arg1",
+              "has",
+              "reject",
+              "length"
+            ],
+            "proposals": 1150,
+            "raw_steps": 16912
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 839,
+            "raw_steps": 12362
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 826,
+            "raw_steps": 12159
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 833,
+            "raw_steps": 12271
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23198
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23541
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23513
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23576
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "prefix",
+              "reject",
+              "lower",
+              "sort",
+              "arg0",
+              "suffix",
+              "reject",
+              "first"
+            ],
+            "proposals": 1579,
+            "raw_steps": 23233
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23604
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 718,
+            "raw_steps": 10514
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 772,
+            "raw_steps": 11312
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 767,
+            "raw_steps": 11256
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 830,
+            "raw_steps": 12222
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 823,
+            "raw_steps": 12145
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 808,
+            "raw_steps": 11844
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1162,
+            "raw_steps": 17115
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1162,
+            "raw_steps": 17143
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1178,
+            "raw_steps": 17332
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 1106,
+            "raw_steps": 16233
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 1469,
+            "raw_steps": 21574
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 1194,
+            "raw_steps": 17584
+          }
+        ]
+      }
+    },
+    "blend_mined": {
+      "base": {
+        "solves": 20,
+        "false": 19,
+        "exhausted": 9,
+        "attempts": 38696,
+        "primitive_steps": 492246,
+        "caught": [],
+        "gained": [],
+        "lost": [],
+        "fits": [
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 363,
+            "raw_steps": 4602
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 361,
+            "raw_steps": 4566
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 363,
+            "raw_steps": 4602
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20544
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20544
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20544
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "suffix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": true,
+            "program": [
+              "left",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg2",
+              "suffix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "prefix",
+              "keep",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 53,
+            "raw_steps": 690
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "suffix",
+              "keep",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 53,
+            "raw_steps": 690
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "prefix",
+              "keep",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 203,
+            "raw_steps": 2616
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "suffix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg1",
+              "suffix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": [
+              "right",
+              "arg2",
+              "prefix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg0",
+              "equal",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 5850
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg0",
+              "prefix",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 5850
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 5850
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20544
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 466,
+            "raw_steps": 5880
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 411,
+            "raw_steps": 5208
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "sort",
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 1116,
+            "raw_steps": 14226
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 19986
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1410,
+            "raw_steps": 17010
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1275,
+            "raw_steps": 15174
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20544
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg1",
+              "suffix",
+              "reject",
+              "unique",
+              "sort",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 1270,
+            "raw_steps": 16272
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 881,
+            "raw_steps": 11274
+          },
+          {
+            "valid": false,
+            "program": [
+              "unique",
+              "sort",
+              "droplast",
+              "arg0",
+              "has",
+              "reject",
+              "last"
+            ],
+            "proposals": 875,
+            "raw_steps": 11250
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "droplast",
+              "last"
+            ],
+            "proposals": 862,
+            "raw_steps": 11064
+          },
+          {
+            "valid": true,
+            "program": [
+              "unique",
+              "sort",
+              "arg2",
+              "has",
+              "reject",
+              "droplast",
+              "last"
+            ],
+            "proposals": 872,
+            "raw_steps": 11232
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 631,
+            "raw_steps": 7944
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 823,
+            "raw_steps": 10512
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 728,
+            "raw_steps": 9240
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 984,
+            "raw_steps": 12624
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 877,
+            "raw_steps": 11274
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 862,
+            "raw_steps": 11016
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20496
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 912,
+            "raw_steps": 11640
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 862,
+            "raw_steps": 10998
+          },
+          {
+            "valid": false,
+            "program": [
+              "unique",
+              "sort",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "prefix",
+              "reject",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 1531,
+            "raw_steps": 19452
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 1071,
+            "raw_steps": 13614
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "upper",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 1026,
+            "raw_steps": 13002
+          }
+        ]
+      },
+      "random": {
+        "solves": 22,
+        "false": 18,
+        "exhausted": 8,
+        "attempts": 37203,
+        "primitive_steps": 552013,
+        "caught": [],
+        "gained": [
+          30,
+          31,
+          45
+        ],
+        "lost": [
+          22
+        ],
+        "fits": [
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 408,
+            "raw_steps": 6083
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 361,
+            "raw_steps": 5327
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 363,
+            "raw_steps": 5369
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "suffix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "left",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg2",
+              "suffix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "prefix",
+              "keep",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 153,
+            "raw_steps": 2303
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "suffix",
+              "keep",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 53,
+            "raw_steps": 805
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "prefix",
+              "keep",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 153,
+            "raw_steps": 2303
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "suffix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg1",
+              "suffix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": [
+              "right",
+              "arg2",
+              "prefix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg0",
+              "equal",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 6825
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg1",
+              "prefix",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 6825
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 6825
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 466,
+            "raw_steps": 6860
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "sort",
+              "arg0",
+              "suffix",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 1071,
+            "raw_steps": 15883
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "sort",
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 1116,
+            "raw_steps": 16597
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23660
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1410,
+            "raw_steps": 19845
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 915,
+            "raw_steps": 11991
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 872,
+            "raw_steps": 13062
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 870,
+            "raw_steps": 12992
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 881,
+            "raw_steps": 13153
+          },
+          {
+            "valid": false,
+            "program": [
+              "unique",
+              "sort",
+              "droplast",
+              "arg0",
+              "has",
+              "reject",
+              "last"
+            ],
+            "proposals": 875,
+            "raw_steps": 13125
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "droplast",
+              "last"
+            ],
+            "proposals": 862,
+            "raw_steps": 12908
+          },
+          {
+            "valid": true,
+            "program": [
+              "unique",
+              "sort",
+              "arg2",
+              "has",
+              "reject",
+              "droplast",
+              "last"
+            ],
+            "proposals": 872,
+            "raw_steps": 13104
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 631,
+            "raw_steps": 9268
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 823,
+            "raw_steps": 12264
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 728,
+            "raw_steps": 10780
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 934,
+            "raw_steps": 13979
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 877,
+            "raw_steps": 13153
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg1",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 862,
+            "raw_steps": 12852
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23940
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 912,
+            "raw_steps": 13580
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 862,
+            "raw_steps": 12831
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 1026,
+            "raw_steps": 15169
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 776,
+            "raw_steps": 11424
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 1116,
+            "raw_steps": 16597
+          }
+        ]
+      },
+      "contrast": {
+        "solves": 28,
+        "false": 8,
+        "exhausted": 12,
+        "attempts": 44369,
+        "primitive_steps": 659603,
+        "caught": [
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          20,
+          21,
+          31
+        ],
+        "gained": [
+          6,
+          8,
+          13,
+          15,
+          30,
+          31,
+          42,
+          45
+        ],
+        "lost": [],
+        "fits": [
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 363,
+            "raw_steps": 5369
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 406,
+            "raw_steps": 6041
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 363,
+            "raw_steps": 5369
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": true,
+            "program": [
+              "left",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "left",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "left",
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 502,
+            "raw_steps": 7518
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23884
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23450
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23772
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "words",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": [
+              "right",
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "words",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 6825
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 361,
+            "raw_steps": 5327
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 6825
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "left",
+              "dropfirst",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1002,
+            "raw_steps": 15008
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23940
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "sort",
+              "lower",
+              "arg1",
+              "equal",
+              "reject",
+              "length"
+            ],
+            "proposals": 1487,
+            "raw_steps": 22148
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 416,
+            "raw_steps": 6111
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23856
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23569
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23149
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 22918
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 872,
+            "raw_steps": 13062
+          },
+          {
+            "valid": true,
+            "program": [
+              "unique",
+              "sort",
+              "arg1",
+              "has",
+              "keep",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 870,
+            "raw_steps": 12992
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 881,
+            "raw_steps": 13153
+          },
+          {
+            "valid": false,
+            "program": [
+              "unique",
+              "sort",
+              "droplast",
+              "arg0",
+              "has",
+              "reject",
+              "last"
+            ],
+            "proposals": 875,
+            "raw_steps": 13125
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "droplast",
+              "last"
+            ],
+            "proposals": 862,
+            "raw_steps": 12908
+          },
+          {
+            "valid": true,
+            "program": [
+              "unique",
+              "sort",
+              "arg2",
+              "has",
+              "reject",
+              "droplast",
+              "last"
+            ],
+            "proposals": 872,
+            "raw_steps": 13104
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 721,
+            "raw_steps": 10696
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 868,
+            "raw_steps": 12978
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 728,
+            "raw_steps": 10780
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 884,
+            "raw_steps": 13230
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 877,
+            "raw_steps": 13153
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 862,
+            "raw_steps": 12852
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 912,
+            "raw_steps": 13580
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 912,
+            "raw_steps": 13580
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 862,
+            "raw_steps": 12831
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 981,
+            "raw_steps": 14455
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 1071,
+            "raw_steps": 15883
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 821,
+            "raw_steps": 12138
+          }
+        ]
+      }
+    }
+  },
+  "2017": {
+    "blend_base": {
+      "base": {
+        "solves": 18,
+        "false": 16,
+        "exhausted": 14,
+        "attempts": 49318,
+        "primitive_steps": 621816,
+        "caught": [],
+        "gained": [],
+        "lost": [],
+        "fits": [
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 1169,
+            "raw_steps": 14730
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 696,
+            "raw_steps": 8700
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 1151,
+            "raw_steps": 14502
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20226
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20214
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20232
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "suffix",
+              "keep",
+              "last"
+            ],
+            "proposals": 429,
+            "raw_steps": 5400
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg1",
+              "equal",
+              "keep",
+              "unique"
+            ],
+            "proposals": 430,
+            "raw_steps": 5436
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg2",
+              "suffix",
+              "keep",
+              "last"
+            ],
+            "proposals": 433,
+            "raw_steps": 5484
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "prefix",
+              "keep",
+              "first",
+              "countLF"
+            ],
+            "proposals": 434,
+            "raw_steps": 5490
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "suffix",
+              "keep",
+              "last",
+              "countLF"
+            ],
+            "proposals": 403,
+            "raw_steps": 5046
+          },
+          {
+            "valid": false,
+            "program": [
+              "first",
+              "arg1",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 434,
+            "raw_steps": 5478
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "prefix",
+              "keep",
+              "unique"
+            ],
+            "proposals": 427,
+            "raw_steps": 5394
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg1",
+              "equal",
+              "keep",
+              "last"
+            ],
+            "proposals": 445,
+            "raw_steps": 5628
+          },
+          {
+            "valid": false,
+            "program": [
+              "right",
+              "arg2",
+              "prefix",
+              "keep",
+              "unique"
+            ],
+            "proposals": 435,
+            "raw_steps": 5502
+          },
+          {
+            "valid": true,
+            "program": [
+              "words",
+              "unique",
+              "arg0",
+              "has",
+              "reject",
+              "length"
+            ],
+            "proposals": 614,
+            "raw_steps": 7572
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "unique",
+              "droplast",
+              "countLF"
+            ],
+            "proposals": 601,
+            "raw_steps": 7446
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "unique",
+              "arg1",
+              "equal",
+              "reject",
+              "length"
+            ],
+            "proposals": 556,
+            "raw_steps": 6828
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 844,
+            "raw_steps": 10668
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20214
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 844,
+            "raw_steps": 10668
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 759,
+            "raw_steps": 9558
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 771,
+            "raw_steps": 9708
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "arg1",
+              "prefix",
+              "reject",
+              "length"
+            ],
+            "proposals": 1154,
+            "raw_steps": 14538
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg0",
+              "has",
+              "keep",
+              "sort",
+              "unique"
+            ],
+            "proposals": 828,
+            "raw_steps": 10458
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 836,
+            "raw_steps": 10542
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 808,
+            "raw_steps": 10176
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20028
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20166
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20166
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20220
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20232
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20220
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20232
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20232
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20220
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 739,
+            "raw_steps": 9282
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 785,
+            "raw_steps": 9888
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 799,
+            "raw_steps": 10062
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 866,
+            "raw_steps": 10968
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 823,
+            "raw_steps": 10410
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 811,
+            "raw_steps": 10242
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1205,
+            "raw_steps": 15216
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1165,
+            "raw_steps": 14712
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1135,
+            "raw_steps": 14310
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20160
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "right",
+              "upper",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 1537,
+            "raw_steps": 19404
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "lower",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 1552,
+            "raw_steps": 19608
+          }
+        ]
+      },
+      "random": {
+        "solves": 18,
+        "false": 17,
+        "exhausted": 13,
+        "attempts": 49188,
+        "primitive_steps": 723583,
+        "caught": [],
+        "gained": [
+          45
+        ],
+        "lost": [
+          22
+        ],
+        "fits": [
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 1169,
+            "raw_steps": 17185
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 738,
+            "raw_steps": 10808
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 1151,
+            "raw_steps": 16919
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23597
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23583
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23604
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "suffix",
+              "keep",
+              "last"
+            ],
+            "proposals": 429,
+            "raw_steps": 6300
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg1",
+              "equal",
+              "keep",
+              "unique"
+            ],
+            "proposals": 430,
+            "raw_steps": 6342
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg2",
+              "suffix",
+              "keep",
+              "last"
+            ],
+            "proposals": 433,
+            "raw_steps": 6398
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "prefix",
+              "keep",
+              "first",
+              "countLF"
+            ],
+            "proposals": 434,
+            "raw_steps": 6405
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "suffix",
+              "keep",
+              "last",
+              "countLF"
+            ],
+            "proposals": 403,
+            "raw_steps": 5887
+          },
+          {
+            "valid": false,
+            "program": [
+              "first",
+              "arg1",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 434,
+            "raw_steps": 6391
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "prefix",
+              "keep",
+              "unique"
+            ],
+            "proposals": 427,
+            "raw_steps": 6293
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg1",
+              "equal",
+              "keep",
+              "last"
+            ],
+            "proposals": 445,
+            "raw_steps": 6566
+          },
+          {
+            "valid": false,
+            "program": [
+              "right",
+              "arg2",
+              "prefix",
+              "keep",
+              "unique"
+            ],
+            "proposals": 435,
+            "raw_steps": 6419
+          },
+          {
+            "valid": true,
+            "program": [
+              "words",
+              "unique",
+              "arg0",
+              "has",
+              "reject",
+              "length"
+            ],
+            "proposals": 614,
+            "raw_steps": 8834
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "unique",
+              "droplast",
+              "countLF"
+            ],
+            "proposals": 601,
+            "raw_steps": 8687
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "unique",
+              "arg1",
+              "equal",
+              "reject",
+              "length"
+            ],
+            "proposals": 598,
+            "raw_steps": 8624
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 844,
+            "raw_steps": 12446
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23583
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 844,
+            "raw_steps": 12446
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 759,
+            "raw_steps": 11151
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "arg0",
+              "equal",
+              "reject",
+              "countLF"
+            ],
+            "proposals": 1147,
+            "raw_steps": 16870
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "arg1",
+              "prefix",
+              "reject",
+              "length"
+            ],
+            "proposals": 1154,
+            "raw_steps": 16961
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 831,
+            "raw_steps": 12222
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 836,
+            "raw_steps": 12299
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg2",
+              "has",
+              "keep",
+              "sort",
+              "unique"
+            ],
+            "proposals": 800,
+            "raw_steps": 11788
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23366
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23527
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23527
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23604
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23604
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23604
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 697,
+            "raw_steps": 10171
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 785,
+            "raw_steps": 11536
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 799,
+            "raw_steps": 11739
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 866,
+            "raw_steps": 12796
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 823,
+            "raw_steps": 12145
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg1",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 811,
+            "raw_steps": 11949
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1158,
+            "raw_steps": 17059
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1165,
+            "raw_steps": 17164
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1135,
+            "raw_steps": 16695
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "right",
+              "lower",
+              "unique",
+              "length"
+            ],
+            "proposals": 1480,
+            "raw_steps": 21749
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "right",
+              "upper",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 1161,
+            "raw_steps": 17094
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "right",
+              "lower",
+              "unique",
+              "length"
+            ],
+            "proposals": 1552,
+            "raw_steps": 22876
+          }
+        ]
+      },
+      "contrast": {
+        "solves": 20,
+        "false": 12,
+        "exhausted": 16,
+        "attempts": 54325,
+        "primitive_steps": 799001,
+        "caught": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          20,
+          21
+        ],
+        "gained": [
+          17,
+          45
+        ],
+        "lost": [],
+        "fits": [
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 1169,
+            "raw_steps": 17185
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 780,
+            "raw_steps": 11466
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 1151,
+            "raw_steps": 16919
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23597
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23583
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23604
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "has",
+              "keep",
+              "unique"
+            ],
+            "proposals": 463,
+            "raw_steps": 6797
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg1",
+              "has",
+              "keep",
+              "unique"
+            ],
+            "proposals": 430,
+            "raw_steps": 6342
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg2",
+              "has",
+              "keep",
+              "unique"
+            ],
+            "proposals": 496,
+            "raw_steps": 7315
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23541
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23324
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23457
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "has",
+              "keep",
+              "unique"
+            ],
+            "proposals": 427,
+            "raw_steps": 6293
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg1",
+              "has",
+              "keep",
+              "unique"
+            ],
+            "proposals": 459,
+            "raw_steps": 6748
+          },
+          {
+            "valid": false,
+            "program": [
+              "right",
+              "arg2",
+              "has",
+              "keep",
+              "unique"
+            ],
+            "proposals": 435,
+            "raw_steps": 6419
+          },
+          {
+            "valid": true,
+            "program": [
+              "words",
+              "unique",
+              "arg0",
+              "has",
+              "reject",
+              "length"
+            ],
+            "proposals": 740,
+            "raw_steps": 10808
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 685,
+            "raw_steps": 10003
+          },
+          {
+            "valid": true,
+            "program": [
+              "words",
+              "unique",
+              "arg2",
+              "has",
+              "reject",
+              "length"
+            ],
+            "proposals": 724,
+            "raw_steps": 10598
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "left",
+              "dropfirst",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1267,
+            "raw_steps": 18683
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23548
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23576
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "lower",
+              "arg1",
+              "equal",
+              "reject",
+              "countLF"
+            ],
+            "proposals": 1511,
+            "raw_steps": 22239
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 771,
+            "raw_steps": 11326
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "arg1",
+              "prefix",
+              "reject",
+              "length"
+            ],
+            "proposals": 1154,
+            "raw_steps": 16961
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 831,
+            "raw_steps": 12222
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 836,
+            "raw_steps": 12299
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 808,
+            "raw_steps": 11872
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23212
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23527
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23527
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23604
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "prefix",
+              "reject",
+              "lower",
+              "sort",
+              "arg0",
+              "suffix",
+              "reject",
+              "first"
+            ],
+            "proposals": 1579,
+            "raw_steps": 23282
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23604
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23604
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23590
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 739,
+            "raw_steps": 10829
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 785,
+            "raw_steps": 11536
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 799,
+            "raw_steps": 11739
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 819,
+            "raw_steps": 12103
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 823,
+            "raw_steps": 12145
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 811,
+            "raw_steps": 11949
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1158,
+            "raw_steps": 17059
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1165,
+            "raw_steps": 17164
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1135,
+            "raw_steps": 16695
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "right",
+              "lower",
+              "unique",
+              "length"
+            ],
+            "proposals": 1104,
+            "raw_steps": 16205
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "right",
+              "upper",
+              "unique",
+              "countLF"
+            ],
+            "proposals": 1495,
+            "raw_steps": 21980
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "right",
+              "lower",
+              "unique",
+              "length"
+            ],
+            "proposals": 1176,
+            "raw_steps": 17332
+          }
+        ]
+      }
+    },
+    "blend_mined": {
+      "base": {
+        "solves": 20,
+        "false": 19,
+        "exhausted": 9,
+        "attempts": 38391,
+        "primitive_steps": 488142,
+        "caught": [],
+        "gained": [],
+        "lost": [],
+        "fits": [
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 363,
+            "raw_steps": 4602
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 361,
+            "raw_steps": 4566
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 363,
+            "raw_steps": 4602
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20544
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20544
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20544
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "suffix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg1",
+              "equal",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg2",
+              "suffix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "prefix",
+              "keep",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 53,
+            "raw_steps": 690
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "suffix",
+              "keep",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 53,
+            "raw_steps": 690
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "prefix",
+              "keep",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 203,
+            "raw_steps": 2616
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "prefix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg1",
+              "equal",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": [
+              "right",
+              "arg2",
+              "prefix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": true,
+            "program": [
+              "words",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 5850
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg0",
+              "equal",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 5850
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg0",
+              "prefix",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 5850
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20544
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 466,
+            "raw_steps": 5880
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 411,
+            "raw_steps": 5208
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "sort",
+              "arg1",
+              "prefix",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 1116,
+            "raw_steps": 14226
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 5802
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 19974
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1410,
+            "raw_steps": 17010
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 870,
+            "raw_steps": 9666
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20544
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg1",
+              "suffix",
+              "reject",
+              "unique",
+              "sort",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 1287,
+            "raw_steps": 16488
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 881,
+            "raw_steps": 11316
+          },
+          {
+            "valid": false,
+            "program": [
+              "unique",
+              "sort",
+              "droplast",
+              "arg0",
+              "has",
+              "reject",
+              "last"
+            ],
+            "proposals": 866,
+            "raw_steps": 11130
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "droplast",
+              "last"
+            ],
+            "proposals": 881,
+            "raw_steps": 11304
+          },
+          {
+            "valid": true,
+            "program": [
+              "unique",
+              "sort",
+              "arg2",
+              "has",
+              "reject",
+              "droplast",
+              "last"
+            ],
+            "proposals": 887,
+            "raw_steps": 11388
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 652,
+            "raw_steps": 8214
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 836,
+            "raw_steps": 10704
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 760,
+            "raw_steps": 9654
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 973,
+            "raw_steps": 12522
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 877,
+            "raw_steps": 11274
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 865,
+            "raw_steps": 11106
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 20514
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 912,
+            "raw_steps": 11640
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 862,
+            "raw_steps": 10998
+          },
+          {
+            "valid": false,
+            "program": [
+              "unique",
+              "sort",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "prefix",
+              "reject",
+              "right",
+              "lower",
+              "unique",
+              "length"
+            ],
+            "proposals": 1531,
+            "raw_steps": 19452
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 1071,
+            "raw_steps": 13614
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "lower",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 1026,
+            "raw_steps": 13002
+          }
+        ]
+      },
+      "random": {
+        "solves": 23,
+        "false": 17,
+        "exhausted": 8,
+        "attempts": 37325,
+        "primitive_steps": 553973,
+        "caught": [],
+        "gained": [
+          16,
+          30,
+          31,
+          45
+        ],
+        "lost": [
+          22
+        ],
+        "fits": [
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 408,
+            "raw_steps": 6083
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 361,
+            "raw_steps": 5327
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 363,
+            "raw_steps": 5369
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "suffix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg1",
+              "equal",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg2",
+              "suffix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "prefix",
+              "keep",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 153,
+            "raw_steps": 2303
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "suffix",
+              "keep",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 53,
+            "raw_steps": 805
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "prefix",
+              "keep",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 153,
+            "raw_steps": 2303
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "prefix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg1",
+              "equal",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": [
+              "right",
+              "arg2",
+              "prefix",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "words",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 6825
+          },
+          {
+            "valid": true,
+            "program": [
+              "words",
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 6825
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg0",
+              "prefix",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 6825
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "left",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 466,
+            "raw_steps": 6860
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "sort",
+              "arg0",
+              "equal",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 1071,
+            "raw_steps": 15883
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "sort",
+              "arg1",
+              "prefix",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 1116,
+            "raw_steps": 16597
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23646
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1455,
+            "raw_steps": 20559
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 870,
+            "raw_steps": 11277
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 894,
+            "raw_steps": 13391
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 887,
+            "raw_steps": 13244
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 881,
+            "raw_steps": 13202
+          },
+          {
+            "valid": false,
+            "program": [
+              "unique",
+              "sort",
+              "droplast",
+              "arg0",
+              "has",
+              "reject",
+              "last"
+            ],
+            "proposals": 866,
+            "raw_steps": 12985
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "droplast",
+              "last"
+            ],
+            "proposals": 881,
+            "raw_steps": 13188
+          },
+          {
+            "valid": true,
+            "program": [
+              "unique",
+              "sort",
+              "arg2",
+              "has",
+              "reject",
+              "droplast",
+              "last"
+            ],
+            "proposals": 887,
+            "raw_steps": 13286
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 652,
+            "raw_steps": 9583
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 836,
+            "raw_steps": 12488
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 760,
+            "raw_steps": 11263
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 923,
+            "raw_steps": 13860
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 877,
+            "raw_steps": 13153
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg1",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 865,
+            "raw_steps": 12957
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23954
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 912,
+            "raw_steps": 13580
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 862,
+            "raw_steps": 12831
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "right",
+              "lower",
+              "unique",
+              "length"
+            ],
+            "proposals": 1026,
+            "raw_steps": 15169
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 776,
+            "raw_steps": 11424
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "right",
+              "lower",
+              "unique",
+              "length"
+            ],
+            "proposals": 1116,
+            "raw_steps": 16597
+          }
+        ]
+      },
+      "contrast": {
+        "solves": 28,
+        "false": 8,
+        "exhausted": 12,
+        "attempts": 44479,
+        "primitive_steps": 661241,
+        "caught": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          20,
+          21,
+          31
+        ],
+        "gained": [
+          6,
+          7,
+          8,
+          13,
+          30,
+          31,
+          42,
+          45
+        ],
+        "lost": [],
+        "fits": [
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 363,
+            "raw_steps": 5369
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 406,
+            "raw_steps": 6041
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "left",
+              "unique",
+              "length"
+            ],
+            "proposals": 363,
+            "raw_steps": 5369
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": true,
+            "program": [
+              "left",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "left",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "left",
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 502,
+            "raw_steps": 7518
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23898
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23415
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23751
+          },
+          {
+            "valid": false,
+            "program": [
+              "left",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "words",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": [
+              "right",
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "words",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 6825
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 361,
+            "raw_steps": 5327
+          },
+          {
+            "valid": false,
+            "program": [
+              "words",
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "length"
+            ],
+            "proposals": 461,
+            "raw_steps": 6825
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "left",
+              "dropfirst",
+              "unique",
+              "sort"
+            ],
+            "proposals": 1002,
+            "raw_steps": 15008
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23912
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23968
+          },
+          {
+            "valid": false,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "sort",
+              "lower",
+              "arg1",
+              "equal",
+              "reject",
+              "countLF"
+            ],
+            "proposals": 1475,
+            "raw_steps": 21945
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "right",
+              "unique",
+              "length"
+            ],
+            "proposals": 416,
+            "raw_steps": 6111
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23849
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg1",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": true,
+            "program": [
+              "lower",
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "proposals": 452,
+            "raw_steps": 6769
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23569
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 23135
+          },
+          {
+            "valid": false,
+            "program": null,
+            "proposals": 1600,
+            "raw_steps": 22890
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 894,
+            "raw_steps": 13391
+          },
+          {
+            "valid": true,
+            "program": [
+              "unique",
+              "sort",
+              "arg1",
+              "has",
+              "keep",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 887,
+            "raw_steps": 13244
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "unique",
+              "sort",
+              "dropfirst",
+              "first"
+            ],
+            "proposals": 881,
+            "raw_steps": 13202
+          },
+          {
+            "valid": false,
+            "program": [
+              "unique",
+              "sort",
+              "droplast",
+              "arg0",
+              "has",
+              "reject",
+              "last"
+            ],
+            "proposals": 866,
+            "raw_steps": 12985
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "droplast",
+              "last"
+            ],
+            "proposals": 881,
+            "raw_steps": 13188
+          },
+          {
+            "valid": true,
+            "program": [
+              "unique",
+              "sort",
+              "arg2",
+              "has",
+              "reject",
+              "droplast",
+              "last"
+            ],
+            "proposals": 887,
+            "raw_steps": 13286
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 742,
+            "raw_steps": 11011
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "arg1",
+              "has",
+              "keep",
+              "arg2",
+              "has",
+              "keep",
+              "countLF"
+            ],
+            "proposals": 881,
+            "raw_steps": 13202
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "keep",
+              "length"
+            ],
+            "proposals": 760,
+            "raw_steps": 11263
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 873,
+            "raw_steps": 13111
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "keep",
+              "arg0",
+              "has",
+              "reject",
+              "arg2",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 877,
+            "raw_steps": 13153
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "keep",
+              "arg1",
+              "has",
+              "reject",
+              "arg0",
+              "has",
+              "reject",
+              "sort"
+            ],
+            "proposals": 865,
+            "raw_steps": 12957
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 912,
+            "raw_steps": 13580
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 912,
+            "raw_steps": 13580
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "left",
+              "lower",
+              "unique",
+              "sort"
+            ],
+            "proposals": 862,
+            "raw_steps": 12831
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "right",
+              "lower",
+              "unique",
+              "length"
+            ],
+            "proposals": 981,
+            "raw_steps": 14455
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg1",
+              "has",
+              "reject",
+              "unique",
+              "sort",
+              "right",
+              "upper",
+              "unique",
+              "length"
+            ],
+            "proposals": 1071,
+            "raw_steps": 15883
+          },
+          {
+            "valid": true,
+            "program": [
+              "arg2",
+              "has",
+              "reject",
+              "right",
+              "lower",
+              "unique",
+              "length"
+            ],
+            "proposals": 821,
+            "raw_steps": 12138
+          }
+        ]
+      }
+    }
+  }
+}

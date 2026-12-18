@@ -1,0 +1,149 @@
+{
+  "presence": false,
+  "depth": 14,
+  "ops": [
+    "step0",
+    "step1",
+    "step2",
+    "step3",
+    "negate",
+    "pop"
+  ],
+  "program": null,
+  "rounds": [
+    {
+      "status": "match",
+      "program": [
+        "step2",
+        "step1",
+        "step1",
+        "step2",
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "pop"
+      ],
+      "proposals": 2058,
+      "states": 672,
+      "map_groups": 674,
+      "examples": [
+        312
+      ],
+      "failure": {
+        "q": 564,
+        "got": [
+          1,
+          10,
+          22,
+          34,
+          35
+        ],
+        "expected": [
+          69,
+          92,
+          112,
+          156,
+          513
+        ]
+      }
+    },
+    {
+      "status": "match",
+      "program": [
+        "step2",
+        "step1",
+        "step1",
+        "step2",
+        "negate",
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "pop"
+      ],
+      "proposals": 4782,
+      "states": 1094,
+      "map_groups": 1620,
+      "examples": [
+        312,
+        564
+      ],
+      "failure": {
+        "q": 541,
+        "got": [
+          314,
+          541,
+          451,
+          522,
+          16
+        ],
+        "expected": [
+          314,
+          451,
+          522,
+          16,
+          42
+        ]
+      }
+    },
+    {
+      "status": "match",
+      "program": [
+        "step2",
+        "step0",
+        "step0",
+        "step1",
+        "step1",
+        "step2",
+        "negate",
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "pop"
+      ],
+      "proposals": 7026,
+      "states": 1182,
+      "map_groups": 2484,
+      "examples": [
+        312,
+        564,
+        541
+      ],
+      "failure": {
+        "q": 327,
+        "got": [
+          35,
+          171,
+          355,
+          624,
+          265
+        ],
+        "expected": [
+          35,
+          171,
+          321,
+          355,
+          624
+        ]
+      }
+    },
+    {
+      "status": "depth exhausted",
+      "program": null,
+      "proposals": 6996,
+      "states": 1166,
+      "map_groups": 2465,
+      "examples": [
+        312,
+        564,
+        541,
+        327
+      ]
+    }
+  ],
+  "proposals": 20862,
+  "verifier_queries": 4,
+  "fit_ms": 1074.6641669829842
+}

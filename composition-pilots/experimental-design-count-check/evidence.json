@@ -1,0 +1,175 @@
+{
+  "seed": 9532742,
+  "scope": "current",
+  "flip": false,
+  "demo": 0,
+  "order": [
+    "immediate entries",
+    "immediate files",
+    "recursive files",
+    "matching recursive files"
+  ],
+  "script": [
+    [
+      "nest",
+      1,
+      1,
+      0
+    ],
+    [
+      "append",
+      1,
+      0,
+      1
+    ],
+    [
+      "case",
+      -2,
+      1,
+      0
+    ],
+    [
+      "copy",
+      -1,
+      0,
+      0
+    ],
+    [
+      "pad",
+      -2,
+      1,
+      1
+    ],
+    [
+      "write",
+      1,
+      1,
+      0
+    ],
+    [
+      "write",
+      -2,
+      1,
+      1
+    ],
+    [
+      "mkdir",
+      0,
+      0,
+      1
+    ]
+  ],
+  "candidates": 107,
+  "source": {
+    "lock.json": "4efccdc8ea112d985727431dcfb325d0f32fdc0615956bda996b6b4b03f2d3db",
+    "final-lock.json": "eca6740e918bd46c098e15c6066a7950aa8c31c5333147a7039af7d6ca61e349",
+    "fresh-counts.json": "5a092c01374f21c40efea847353a8e40358382b93d4b4941823fa0e5a2425d43"
+  },
+  "cases": {
+    "edited": {
+      "observed": [
+        11,
+        8,
+        10,
+        5
+      ],
+      "names": [
+        "0extra3/",
+        "0extra3/b5633.txt",
+        "0extra7/",
+        "G2747.TXT",
+        "a2998.txt",
+        "c1360.txt!",
+        "d4874.txt",
+        "e9540.txt",
+        "f8487.txt ",
+        "zextra0/",
+        "zextra0/b5633.txt",
+        "znew5",
+        "znew6"
+      ],
+      "answer": 10,
+      "meanings": [
+        "recursive files"
+      ],
+      "matches": 30,
+      "first_index": 1,
+      "first": [
+        "f7",
+        "count"
+      ],
+      "last_index": 104,
+      "last": [
+        "f7",
+        "count",
+        "minus1",
+        "plus1"
+      ]
+    },
+    "original": {
+      "observed": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "names": [
+        "a2998.txt",
+        "b5633.txt",
+        "c1360.txt",
+        "d4874.txt",
+        "e9540.txt",
+        "f8487.txt",
+        "g2747.txt"
+      ],
+      "answer": 7,
+      "meanings": [
+        "immediate entries",
+        "immediate files",
+        "recursive files",
+        "matching recursive files"
+      ],
+      "matches": 107,
+      "first_index": 0,
+      "first": [
+        "f8",
+        "count"
+      ],
+      "last_index": 106,
+      "last": [
+        "f2",
+        "count",
+        "minus1",
+        "plus1"
+      ]
+    }
+  },
+  "suffix": ".txt",
+  "mismatches": [],
+  "expected": {
+    "edited": [
+      11,
+      8,
+      10,
+      5
+    ],
+    "original": [
+      7,
+      7,
+      7,
+      7
+    ]
+  },
+  "negative_control": {
+    "exit_code": 3,
+    "mismatch": [
+      [
+        "edited",
+        "recursive files",
+        11,
+        10
+      ]
+    ]
+  },
+  "status": "PASS"
+}

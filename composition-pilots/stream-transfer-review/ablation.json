@@ -1,0 +1,43 @@
+{
+  "body_entries_matching_policy": {
+    "grep": 5,
+    "first": 3,
+    "wc": 2,
+    "cat": 3
+  },
+  "same_program_or_miss": {
+    "blind": 30,
+    "beam-heuristic": 30,
+    "beam-neural": 30,
+    "complete-heuristic": 30,
+    "complete-neural": 30,
+    "control-cache_only": 30,
+    "control-finish_only": 30
+  },
+  "attempts_identical": {
+    "blind": 420000,
+    "beam-heuristic": 38109,
+    "beam-neural": 66156,
+    "complete-heuristic": 46669,
+    "complete-neural": 62236,
+    "control-cache_only": 19208,
+    "control-finish_only": 225076
+  },
+  "verified_solves_without_loops": {
+    "blind": 26,
+    "beam-heuristic": 28,
+    "beam-neural": 24,
+    "complete-heuristic": 27,
+    "complete-neural": 22,
+    "control-cache_only": 28,
+    "control-finish_only": 15
+  },
+  "unique_task_programs": 41,
+  "cases_rerun": 1968,
+  "loop_calls": 0,
+  "policy_steps": 2236341,
+  "ranker_train": {
+    "match": 6480,
+    "total": 6480
+  }
+}

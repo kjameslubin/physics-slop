@@ -1,0 +1,41 @@
+{
+  "basic": {
+    "adapters": {
+      "checked": 516,
+      "matched": []
+    },
+    "bytes": {
+      "checked": 132,
+      "matched": []
+    }
+  },
+  "fixed": {
+    "adapters": {
+      "checked": 516,
+      "matched": [
+        [
+          [
+            "grep",
+            "lines",
+            "wc"
+          ],
+          "first",
+          true
+        ],
+        [
+          [
+            "grep",
+            "lines",
+            "wc"
+          ],
+          "max",
+          true
+        ]
+      ]
+    },
+    "bytes": {
+      "checked": 132,
+      "matched": []
+    }
+  }
+}

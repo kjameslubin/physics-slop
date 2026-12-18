@@ -1,0 +1,11080 @@
+[
+ {
+  "flip": false,
+  "runs": {
+   "defined": {
+    "active": 0,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1226866,
+     "requests": 273241,
+     "steps": 189829,
+     "uncached": 9743
+    },
+    "elapsed_ms": 526.9111250042915,
+    "first": true,
+    "fits": [
+     {
+      "at": 4253,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "count"
+      ]
+     },
+     {
+      "at": 9200,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 13421,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "map(base)",
+       "reverse",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(base)",
+       "reverse",
+       "count"
+      ]
+     },
+     {
+      "at": 17443,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "map(base)",
+       "sort",
+       "reverse",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(base)",
+       "sort",
+       "reverse",
+       "count"
+      ]
+     },
+     {
+      "at": 21699,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "map(up)",
+       "map(base)",
+       "sort",
+       "reverse",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(up)",
+       "map(base)",
+       "sort",
+       "reverse",
+       "count"
+      ]
+     }
+    ],
+    "grading_ms": 28.05987498164177,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8886,
+      192,
+      1
+     ],
+     [
+      12874,
+      192,
+      2
+     ],
+     [
+      16816,
+      192,
+      3
+     ],
+     [
+      20910,
+      192,
+      4
+     ]
+    ],
+    "oracle": [
+     30,
+     35,
+     14,
+     9,
+     11,
+     9,
+     11,
+     6,
+     34,
+     5,
+     31,
+     13,
+     5,
+     14,
+     7,
+     14
+    ],
+    "predictions": [
+     [
+      30,
+      30,
+      30,
+      30,
+      30
+     ],
+     [
+      35,
+      35,
+      35,
+      35,
+      35
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     [
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     [
+      34,
+      34,
+      34,
+      34,
+      34
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      31,
+      31,
+      31,
+      31,
+      31
+     ],
+     [
+      13,
+      13,
+      13,
+      13,
+      13
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14
+     ]
+    ],
+    "probe_cost": {
+     "inner": 8090,
+     "requests": 5845,
+     "steps": 1360,
+     "uncached": 831
+    },
+    "probe_ms": 11.8539579808712,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": true,
+    "truth": [
+     5,
+     14,
+     15,
+     9,
+     13,
+     13,
+     17,
+     11,
+     18,
+     18,
+     19,
+     22,
+     25,
+     32,
+     18,
+     29,
+     32,
+     35,
+     49,
+     46,
+     51,
+     21,
+     41,
+     47
+    ],
+    "valid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "winner": 0
+   },
+   "defined_uniform": {
+    "active": 3,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1703554,
+     "requests": 401032,
+     "steps": 188806,
+     "uncached": 8816
+    },
+    "elapsed_ms": 647.5369579792023,
+    "first": true,
+    "fits": [
+     {
+      "at": 4074,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "count"
+      ]
+     },
+     {
+      "at": 8922,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "reverse",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "count"
+      ]
+     },
+     {
+      "at": 13466,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "reverse",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 17786,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 21941,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "map(up)",
+       "first",
+       "f7",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(up)",
+       "first",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "count"
+      ]
+     },
+     {
+      "at": 22106,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 23792,
+      "code": [
+       "f10",
+       "f12",
+       "f7",
+       "map(up)",
+       "first",
+       "f7",
+       "map(read)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(up)",
+       "first",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(read)",
+       "count"
+      ]
+     }
+    ],
+    "grading_ms": 28.79966700077057,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      1
+     ],
+     [
+      13460,
+      192,
+      2
+     ],
+     [
+      17780,
+      192,
+      3
+     ],
+     [
+      22100,
+      192,
+      5
+     ]
+    ],
+    "oracle": [
+     30,
+     35,
+     14,
+     9,
+     11,
+     9,
+     11,
+     6,
+     34,
+     5,
+     31,
+     13,
+     5,
+     14,
+     7,
+     14
+    ],
+    "predictions": [
+     [
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+     ],
+     [
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      4,
+      9,
+      4
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      3,
+      11,
+      3
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     [
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31
+     ],
+     [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      3,
+      14,
+      3
+     ]
+    ],
+    "probe_cost": {
+     "inner": 13656,
+     "requests": 10217,
+     "steps": 2048,
+     "uncached": 1055
+    },
+    "probe_ms": 20.167541980743408,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     20,
+     20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20
+    ],
+    "success": true,
+    "truth": [
+     5,
+     14,
+     15,
+     9,
+     13,
+     13,
+     17,
+     11,
+     18,
+     18,
+     19,
+     22,
+     25,
+     32,
+     18,
+     29,
+     32,
+     35,
+     49,
+     46,
+     51,
+     21,
+     41,
+     47
+    ],
+    "valid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "winner": 0
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 756496,
+     "requests": 152019,
+     "steps": 174107,
+     "uncached": 5240
+    },
+    "elapsed_ms": 355.99470803141594,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0029589831829071045,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      6994,
+      192,
+      0
+     ],
+     [
+      10928,
+      192,
+      0
+     ],
+     [
+      14368,
+      192,
+      0
+     ],
+     [
+      17720,
+      192,
+      0
+     ],
+     [
+      21110,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     30,
+     35,
+     14,
+     9,
+     11,
+     9,
+     11,
+     6,
+     34,
+     5,
+     31,
+     13,
+     5,
+     14,
+     7,
+     14
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.03783297538757324,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     5,
+     14,
+     15,
+     9,
+     13,
+     13,
+     17,
+     11,
+     18,
+     18,
+     19,
+     22,
+     25,
+     32,
+     18,
+     29,
+     32,
+     35,
+     49,
+     46,
+     51,
+     21,
+     41,
+     47
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "all"
+ },
+ {
+  "flip": false,
+  "runs": {
+   "defined": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 596894,
+     "requests": 136327,
+     "steps": 186374,
+     "uncached": 5281
+    },
+    "elapsed_ms": 328.03850001096725,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0012080073356628418,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      12876,
+      192,
+      0
+     ],
+     [
+      16674,
+      192,
+      0
+     ],
+     [
+      20466,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     2,
+     5,
+     3,
+     3,
+     3,
+     3,
+     4,
+     2,
+     4,
+     3,
+     2,
+     2,
+     3,
+     5,
+     1,
+     4
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.02191600203514099,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     0,
+     5,
+     4,
+     2,
+     4,
+     2,
+     2,
+     1,
+     2,
+     4,
+     2,
+     5,
+     1,
+     5,
+     0,
+     4,
+     3,
+     4,
+     4,
+     5,
+     4,
+     1,
+     1,
+     5
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "defined_uniform": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1165142,
+     "requests": 351731,
+     "steps": 189820,
+     "uncached": 4004
+    },
+    "elapsed_ms": 489.6523750126362,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0005840063095092773,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22100,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     2,
+     5,
+     3,
+     3,
+     3,
+     3,
+     4,
+     2,
+     4,
+     3,
+     2,
+     2,
+     3,
+     5,
+     1,
+     4
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.018290996551513672,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     0,
+     5,
+     4,
+     2,
+     4,
+     2,
+     2,
+     1,
+     2,
+     4,
+     2,
+     5,
+     1,
+     5,
+     0,
+     4,
+     3,
+     4,
+     4,
+     5,
+     4,
+     1,
+     1,
+     5
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 694110,
+     "requests": 123423,
+     "steps": 172377,
+     "uncached": 7468
+    },
+    "elapsed_ms": 369.96595799922943,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0019170045852661133,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7199,
+      192,
+      0
+     ],
+     [
+      11527,
+      192,
+      0
+     ],
+     [
+      15053,
+      192,
+      0
+     ],
+     [
+      18341,
+      192,
+      0
+     ],
+     [
+      21607,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     2,
+     5,
+     3,
+     3,
+     3,
+     3,
+     4,
+     2,
+     4,
+     3,
+     2,
+     2,
+     3,
+     5,
+     1,
+     4
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.05808398127555847,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     0,
+     5,
+     4,
+     2,
+     4,
+     2,
+     2,
+     1,
+     2,
+     4,
+     2,
+     5,
+     1,
+     5,
+     0,
+     4,
+     3,
+     4,
+     4,
+     5,
+     4,
+     1,
+     1,
+     5
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "direct"
+ },
+ {
+  "flip": false,
+  "runs": {
+   "defined": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 562160,
+     "requests": 147869,
+     "steps": 188122,
+     "uncached": 5066
+    },
+    "elapsed_ms": 324.31416699290276,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0007079839706420898,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      12904,
+      192,
+      0
+     ],
+     [
+      16706,
+      192,
+      0
+     ],
+     [
+      20580,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     9,
+     10,
+     5,
+     2,
+     4,
+     3,
+     3,
+     2,
+     11,
+     1,
+     10,
+     5,
+     1,
+     4,
+     3,
+     4
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.025249987840652466,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     3,
+     4,
+     5,
+     3,
+     4,
+     5,
+     5,
+     6,
+     7,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     13,
+     14,
+     15
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "defined_uniform": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1165142,
+     "requests": 351731,
+     "steps": 189820,
+     "uncached": 4004
+    },
+    "elapsed_ms": 499.77229100465775,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0005840063095092773,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22100,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     9,
+     10,
+     5,
+     2,
+     4,
+     3,
+     3,
+     2,
+     11,
+     1,
+     10,
+     5,
+     1,
+     4,
+     3,
+     4
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.019791990518569946,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     3,
+     4,
+     5,
+     3,
+     4,
+     5,
+     5,
+     6,
+     7,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     13,
+     14,
+     15
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 731020,
+     "requests": 125062,
+     "steps": 173426,
+     "uncached": 6796
+    },
+    "elapsed_ms": 382.7060000002384,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0018749833106994629,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7059,
+      192,
+      0
+     ],
+     [
+      11073,
+      192,
+      0
+     ],
+     [
+      14459,
+      192,
+      0
+     ],
+     [
+      17719,
+      192,
+      0
+     ],
+     [
+      20989,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     9,
+     10,
+     5,
+     2,
+     4,
+     3,
+     3,
+     2,
+     11,
+     1,
+     10,
+     5,
+     1,
+     4,
+     3,
+     4
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.023291975259780884,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     3,
+     4,
+     5,
+     3,
+     4,
+     5,
+     5,
+     6,
+     7,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     13,
+     14,
+     15
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "dirs"
+ },
+ {
+  "flip": false,
+  "runs": {
+   "defined": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 550626,
+     "requests": 119160,
+     "steps": 187375,
+     "uncached": 5008
+    },
+    "elapsed_ms": 319.58250001072884,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006250143051147461,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      9195,
+      192,
+      0
+     ],
+     [
+      14074,
+      192,
+      0
+     ],
+     [
+      19043,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     [
+      "extra.js",
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "extra.c",
+      "item 0.c",
+      "item 1.c",
+      "item 2.c",
+      "item 3.c",
+      "same.c"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "same.py"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "item 0.md",
+      "item 1.md",
+      "item 2.md",
+      "same.md"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "same.js"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.c",
+      "same.c"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "same.js"
+     ],
+     [
+      "extra.js",
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "extra.md",
+      "item 0.md",
+      "same.md"
+     ],
+     [
+      "item 0.md",
+      "item 1.md",
+      "item 2.md",
+      "same.md"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.md",
+      "same.md"
+     ],
+     [
+      "item 0.c",
+      "item 1.c",
+      "item 2.c",
+      "item 3.c",
+      "same.c"
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.02437502145767212,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     [
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "item 3.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "item 3.rs",
+      "same.rs"
+     ],
+     [
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ]
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "defined_uniform": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1165142,
+     "requests": 351731,
+     "steps": 189820,
+     "uncached": 4004
+    },
+    "elapsed_ms": 474.30300000309944,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0009580254554748535,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22100,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     [
+      "extra.js",
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "extra.c",
+      "item 0.c",
+      "item 1.c",
+      "item 2.c",
+      "item 3.c",
+      "same.c"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "same.py"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "item 0.md",
+      "item 1.md",
+      "item 2.md",
+      "same.md"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "same.js"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.c",
+      "same.c"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "same.js"
+     ],
+     [
+      "extra.js",
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "extra.md",
+      "item 0.md",
+      "same.md"
+     ],
+     [
+      "item 0.md",
+      "item 1.md",
+      "item 2.md",
+      "same.md"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.md",
+      "same.md"
+     ],
+     [
+      "item 0.c",
+      "item 1.c",
+      "item 2.c",
+      "item 3.c",
+      "same.c"
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.018749982118606567,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     [
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "item 3.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "item 3.rs",
+      "same.rs"
+     ],
+     [
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ]
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 708117,
+     "requests": 96291,
+     "steps": 178488,
+     "uncached": 4970
+    },
+    "elapsed_ms": 366.04520800709724,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.002124994993209839,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7397,
+      192,
+      0
+     ],
+     [
+      12249,
+      192,
+      0
+     ],
+     [
+      16878,
+      192,
+      0
+     ],
+     [
+      21873,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     [
+      "extra.js",
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "extra.c",
+      "item 0.c",
+      "item 1.c",
+      "item 2.c",
+      "item 3.c",
+      "same.c"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "same.py"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "item 0.md",
+      "item 1.md",
+      "item 2.md",
+      "same.md"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "same.js"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.c",
+      "same.c"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "same.js"
+     ],
+     [
+      "extra.js",
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "extra.md",
+      "item 0.md",
+      "same.md"
+     ],
+     [
+      "item 0.md",
+      "item 1.md",
+      "item 2.md",
+      "same.md"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.md",
+      "same.md"
+     ],
+     [
+      "item 0.c",
+      "item 1.c",
+      "item 2.c",
+      "item 3.c",
+      "same.c"
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.0193750262260437,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     [
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "item 3.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "item 3.rs",
+      "same.rs"
+     ],
+     [
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ]
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "labels"
+ },
+ {
+  "flip": false,
+  "runs": {
+   "defined": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 553605,
+     "requests": 141035,
+     "steps": 187056,
+     "uncached": 5166
+    },
+    "elapsed_ms": 313.0433340072632,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006670057773590088,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      12876,
+      192,
+      0
+     ],
+     [
+      16624,
+      192,
+      0
+     ],
+     [
+      20412,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     6,
+     6,
+     5,
+     5,
+     4,
+     3,
+     6,
+     2,
+     6,
+     3,
+     6,
+     3,
+     4,
+     6,
+     2,
+     5
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.021791011095046997,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     1,
+     6,
+     6,
+     3,
+     6,
+     3,
+     6,
+     1,
+     4,
+     5,
+     6,
+     6,
+     4,
+     6,
+     1,
+     5,
+     5,
+     6,
+     6,
+     6,
+     6,
+     1,
+     5,
+     6
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "defined_uniform": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1165142,
+     "requests": 351731,
+     "steps": 189820,
+     "uncached": 4004
+    },
+    "elapsed_ms": 486.6022079885006,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006250143051147461,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22100,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     6,
+     6,
+     5,
+     5,
+     4,
+     3,
+     6,
+     2,
+     6,
+     3,
+     6,
+     3,
+     4,
+     6,
+     2,
+     5
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.018375009298324585,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     1,
+     6,
+     6,
+     3,
+     6,
+     3,
+     6,
+     1,
+     4,
+     5,
+     6,
+     6,
+     4,
+     6,
+     1,
+     5,
+     5,
+     6,
+     6,
+     6,
+     6,
+     1,
+     5,
+     6
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 707125,
+     "requests": 121650,
+     "steps": 173102,
+     "uncached": 7357
+    },
+    "elapsed_ms": 372.2427079975605,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0025829970836639404,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7079,
+      192,
+      0
+     ],
+     [
+      11077,
+      192,
+      0
+     ],
+     [
+      14463,
+      192,
+      0
+     ],
+     [
+      17775,
+      192,
+      0
+     ],
+     [
+      21017,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     6,
+     6,
+     5,
+     5,
+     4,
+     3,
+     6,
+     2,
+     6,
+     3,
+     6,
+     3,
+     4,
+     6,
+     2,
+     5
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.022292017936706543,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     1,
+     6,
+     6,
+     3,
+     6,
+     3,
+     6,
+     1,
+     4,
+     5,
+     6,
+     6,
+     4,
+     6,
+     1,
+     5,
+     5,
+     6,
+     6,
+     6,
+     6,
+     1,
+     5,
+     6
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "distinct"
+ },
+ {
+  "flip": false,
+  "runs": {
+   "defined": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 589394,
+     "requests": 167910,
+     "steps": 189691,
+     "uncached": 4394
+    },
+    "elapsed_ms": 318.5584169924259,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006250143051147461,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8886,
+      192,
+      0
+     ],
+     [
+      12874,
+      192,
+      0
+     ],
+     [
+      16776,
+      192,
+      0
+     ],
+     [
+      20592,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     22,
+     27,
+     12,
+     9,
+     11,
+     9,
+     9,
+     6,
+     26,
+     5,
+     23,
+     11,
+     5,
+     12,
+     7,
+     14
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.019291013479232788,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     2,
+     11,
+     12,
+     6,
+     10,
+     10,
+     11,
+     5,
+     12,
+     12,
+     13,
+     16,
+     13,
+     20,
+     6,
+     17,
+     20,
+     23,
+     31,
+     28,
+     33,
+     3,
+     23,
+     29
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "defined_uniform": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1165142,
+     "requests": 351731,
+     "steps": 189820,
+     "uncached": 4004
+    },
+    "elapsed_ms": 487.26433300971985,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0005830228328704834,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22100,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     22,
+     27,
+     12,
+     9,
+     11,
+     9,
+     9,
+     6,
+     26,
+     5,
+     23,
+     11,
+     5,
+     12,
+     7,
+     14
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.020875006914138794,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     2,
+     11,
+     12,
+     6,
+     10,
+     10,
+     11,
+     5,
+     12,
+     12,
+     13,
+     16,
+     13,
+     20,
+     6,
+     17,
+     20,
+     23,
+     31,
+     28,
+     33,
+     3,
+     23,
+     29
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 768985,
+     "requests": 152244,
+     "steps": 174066,
+     "uncached": 5796
+    },
+    "elapsed_ms": 379.5115410089493,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0020000040531158447,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7003,
+      192,
+      0
+     ],
+     [
+      10937,
+      192,
+      0
+     ],
+     [
+      14363,
+      192,
+      0
+     ],
+     [
+      17703,
+      192,
+      0
+     ],
+     [
+      21079,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     22,
+     27,
+     12,
+     9,
+     11,
+     9,
+     9,
+     6,
+     26,
+     5,
+     23,
+     11,
+     5,
+     12,
+     7,
+     14
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.0187089741230011,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     2,
+     11,
+     12,
+     6,
+     10,
+     10,
+     11,
+     5,
+     12,
+     12,
+     13,
+     16,
+     13,
+     20,
+     6,
+     17,
+     20,
+     23,
+     31,
+     28,
+     33,
+     3,
+     23,
+     29
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "casefold"
+ },
+ {
+  "flip": false,
+  "runs": {
+   "defined": {
+    "active": 0,
+    "attempts": 24000,
+    "costs": {
+     "inner": 604799,
+     "requests": 129581,
+     "steps": 190440,
+     "uncached": 4419
+    },
+    "elapsed_ms": 333.8434589803219,
+    "first": true,
+    "fits": [
+     {
+      "at": 697,
+      "code": [
+       "f10",
+       "f12",
+       "base"
+      ],
+      "matches": 24,
+      "outputs": [
+       "lib",
+       "lib",
+       "code",
+       "lib",
+       "code",
+       "area",
+       "src dir",
+       "code",
+       "lib",
+       "assets",
+       "assets",
+       "code",
+       "src dir",
+       "area",
+       "area",
+       "code",
+       "area",
+       "lib",
+       "code",
+       "assets",
+       "lib",
+       "code",
+       "area",
+       "code"
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "base"
+      ]
+     }
+    ],
+    "grading_ms": 0.44270798563957214,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      1
+     ],
+     [
+      9220,
+      192,
+      1
+     ],
+     [
+      14099,
+      192,
+      1
+     ],
+     [
+      19376,
+      192,
+      1
+     ]
+    ],
+    "oracle": [
+     "src dir",
+     "assets",
+     "code",
+     "code",
+     "code",
+     "lib",
+     "assets",
+     "code",
+     "code",
+     "area",
+     "assets",
+     "code",
+     "src dir",
+     "assets",
+     "code",
+     "code"
+    ],
+    "predictions": [
+     [
+      "src dir"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "lib"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "area"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "src dir"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ]
+    ],
+    "probe_cost": {
+     "inner": 315,
+     "requests": 162,
+     "steps": 176,
+     "uncached": 149
+    },
+    "probe_ms": 2.159709006547928,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": true,
+    "truth": [
+     "lib",
+     "lib",
+     "code",
+     "lib",
+     "code",
+     "area",
+     "src dir",
+     "code",
+     "lib",
+     "assets",
+     "assets",
+     "code",
+     "src dir",
+     "area",
+     "area",
+     "code",
+     "area",
+     "lib",
+     "code",
+     "assets",
+     "lib",
+     "code",
+     "area",
+     "code"
+    ],
+    "valid": [
+     0
+    ],
+    "winner": 0
+   },
+   "defined_uniform": {
+    "active": 0,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1162831,
+     "requests": 351898,
+     "steps": 189771,
+     "uncached": 4004
+    },
+    "elapsed_ms": 488.1895000040531,
+    "first": true,
+    "fits": [
+     {
+      "at": 3189,
+      "code": [
+       "f10",
+       "f12",
+       "base"
+      ],
+      "matches": 24,
+      "outputs": [
+       "lib",
+       "lib",
+       "code",
+       "lib",
+       "code",
+       "area",
+       "src dir",
+       "code",
+       "lib",
+       "assets",
+       "assets",
+       "code",
+       "src dir",
+       "area",
+       "area",
+       "code",
+       "area",
+       "lib",
+       "code",
+       "assets",
+       "lib",
+       "code",
+       "area",
+       "code"
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join0 file)",
+       "first",
+       "cd",
+       "join0",
+       "read",
+       "trim",
+       "resolve",
+       "base"
+      ]
+     }
+    ],
+    "grading_ms": 0.33591699600219727,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      1
+     ],
+     [
+      8932,
+      192,
+      1
+     ],
+     [
+      13476,
+      192,
+      1
+     ],
+     [
+      17796,
+      192,
+      1
+     ],
+     [
+      22116,
+      192,
+      1
+     ]
+    ],
+    "oracle": [
+     "src dir",
+     "assets",
+     "code",
+     "code",
+     "code",
+     "lib",
+     "assets",
+     "code",
+     "code",
+     "area",
+     "assets",
+     "code",
+     "src dir",
+     "assets",
+     "code",
+     "code"
+    ],
+    "predictions": [
+     [
+      "src dir"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "lib"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "area"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "src dir"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ]
+    ],
+    "probe_cost": {
+     "inner": 315,
+     "requests": 162,
+     "steps": 176,
+     "uncached": 149
+    },
+    "probe_ms": 1.8426250219345093,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": true,
+    "truth": [
+     "lib",
+     "lib",
+     "code",
+     "lib",
+     "code",
+     "area",
+     "src dir",
+     "code",
+     "lib",
+     "assets",
+     "assets",
+     "code",
+     "src dir",
+     "area",
+     "area",
+     "code",
+     "area",
+     "lib",
+     "code",
+     "assets",
+     "lib",
+     "code",
+     "area",
+     "code"
+    ],
+    "valid": [
+     0
+    ],
+    "winner": 0
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 683714,
+     "requests": 115196,
+     "steps": 172778,
+     "uncached": 9079
+    },
+    "elapsed_ms": 384.4699170291424,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0032920241355895996,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7219,
+      192,
+      0
+     ],
+     [
+      11015,
+      192,
+      0
+     ],
+     [
+      14831,
+      192,
+      0
+     ],
+     [
+      18565,
+      192,
+      0
+     ],
+     [
+      22241,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     "src dir",
+     "assets",
+     "code",
+     "code",
+     "code",
+     "lib",
+     "assets",
+     "code",
+     "code",
+     "area",
+     "assets",
+     "code",
+     "src dir",
+     "assets",
+     "code",
+     "code"
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.02724999189376831,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     "lib",
+     "lib",
+     "code",
+     "lib",
+     "code",
+     "area",
+     "src dir",
+     "code",
+     "lib",
+     "assets",
+     "assets",
+     "code",
+     "src dir",
+     "area",
+     "area",
+     "code",
+     "area",
+     "lib",
+     "code",
+     "assets",
+     "lib",
+     "code",
+     "area",
+     "code"
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "basename"
+ },
+ {
+  "flip": false,
+  "runs": {
+   "defined": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 525643,
+     "requests": 126939,
+     "steps": 186893,
+     "uncached": 4940
+    },
+    "elapsed_ms": 301.52116698026657,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006250143051147461,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      123,
+      0
+     ],
+     [
+      4101,
+      192,
+      0
+     ],
+     [
+      8933,
+      192,
+      0
+     ],
+     [
+      12921,
+      192,
+      0
+     ],
+     [
+      16669,
+      192,
+      0
+     ],
+     [
+      20351,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.017291009426116943,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "defined_uniform": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1028330,
+     "requests": 295395,
+     "steps": 190026,
+     "uncached": 3510
+    },
+    "elapsed_ms": 423.52587500214577,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006660223007202148,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      123,
+      0
+     ],
+     [
+      4101,
+      192,
+      0
+     ],
+     [
+      8933,
+      192,
+      0
+     ],
+     [
+      13413,
+      192,
+      0
+     ],
+     [
+      17669,
+      192,
+      0
+     ],
+     [
+      21925,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.023040980100631714,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 644228,
+     "requests": 110861,
+     "steps": 173162,
+     "uncached": 6731
+    },
+    "elapsed_ms": 352.29187497496605,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0019170045852661133,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7090,
+      192,
+      0
+     ],
+     [
+      11104,
+      192,
+      0
+     ],
+     [
+      14476,
+      192,
+      0
+     ],
+     [
+      17740,
+      192,
+      0
+     ],
+     [
+      20994,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.01783299446105957,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "lines"
+ },
+ {
+  "flip": true,
+  "runs": {
+   "defined": {
+    "active": 0,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1232395,
+     "requests": 267246,
+     "steps": 189248,
+     "uncached": 10212
+    },
+    "elapsed_ms": 569.9809589982033,
+    "first": true,
+    "fits": [
+     {
+      "at": 8110,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "count"
+      ]
+     },
+     {
+      "at": 12153,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 15357,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "map(base)",
+       "reverse",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(base)",
+       "reverse",
+       "count"
+      ]
+     },
+     {
+      "at": 18432,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "map(base)",
+       "sort",
+       "reverse",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(base)",
+       "sort",
+       "reverse",
+       "count"
+      ]
+     },
+     {
+      "at": 22353,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "map(up)",
+       "map(base)",
+       "sort",
+       "reverse",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(up)",
+       "map(base)",
+       "sort",
+       "reverse",
+       "count"
+      ]
+     }
+    ],
+    "grading_ms": 28.456916987895966,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      1
+     ],
+     [
+      12904,
+      192,
+      2
+     ],
+     [
+      16784,
+      192,
+      3
+     ],
+     [
+      20804,
+      192,
+      4
+     ]
+    ],
+    "oracle": [
+     30,
+     35,
+     14,
+     9,
+     11,
+     9,
+     11,
+     6,
+     34,
+     5,
+     31,
+     13,
+     5,
+     14,
+     7,
+     14
+    ],
+    "predictions": [
+     [
+      30,
+      30,
+      30,
+      30,
+      30
+     ],
+     [
+      35,
+      35,
+      35,
+      35,
+      35
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     [
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     [
+      34,
+      34,
+      34,
+      34,
+      34
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      31,
+      31,
+      31,
+      31,
+      31
+     ],
+     [
+      13,
+      13,
+      13,
+      13,
+      13
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14
+     ]
+    ],
+    "probe_cost": {
+     "inner": 8090,
+     "requests": 5845,
+     "steps": 1360,
+     "uncached": 831
+    },
+    "probe_ms": 12.619041979312897,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": true,
+    "truth": [
+     5,
+     14,
+     15,
+     9,
+     13,
+     13,
+     17,
+     11,
+     18,
+     18,
+     19,
+     22,
+     25,
+     32,
+     18,
+     29,
+     32,
+     35,
+     49,
+     46,
+     51,
+     21,
+     41,
+     47
+    ],
+    "valid": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "winner": 0
+   },
+   "defined_uniform": {
+    "active": 3,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1709317,
+     "requests": 400911,
+     "steps": 188833,
+     "uncached": 8816
+    },
+    "elapsed_ms": 665.635165989399,
+    "first": true,
+    "fits": [
+     {
+      "at": 4074,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "count"
+      ]
+     },
+     {
+      "at": 8922,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "reverse",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "count"
+      ]
+     },
+     {
+      "at": 13466,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "reverse",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 17786,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 21942,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "map(up)",
+       "first",
+       "f7",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(up)",
+       "first",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "count"
+      ]
+     },
+     {
+      "at": 22074,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "reverse",
+       "map(up)",
+       "map(up)",
+       "map(up)",
+       "count"
+      ]
+     },
+     {
+      "at": 23760,
+      "code": [
+       "f11",
+       "f13",
+       "f7",
+       "map(up)",
+       "first",
+       "f7",
+       "map(read)",
+       "count"
+      ],
+      "matches": 24,
+      "outputs": [
+       5,
+       14,
+       15,
+       9,
+       13,
+       13,
+       17,
+       11,
+       18,
+       18,
+       19,
+       22,
+       25,
+       32,
+       18,
+       29,
+       32,
+       35,
+       49,
+       46,
+       51,
+       21,
+       41,
+       47
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(up)",
+       "first",
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "map(read)",
+       "count"
+      ]
+     }
+    ],
+    "grading_ms": 28.410542011260986,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      1
+     ],
+     [
+      13460,
+      192,
+      2
+     ],
+     [
+      17780,
+      192,
+      3
+     ],
+     [
+      22068,
+      192,
+      5
+     ]
+    ],
+    "oracle": [
+     30,
+     35,
+     14,
+     9,
+     11,
+     9,
+     11,
+     6,
+     34,
+     5,
+     31,
+     13,
+     5,
+     14,
+     7,
+     14
+    ],
+    "predictions": [
+     [
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+     ],
+     [
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      4,
+      9,
+      4
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      3,
+      11,
+      3
+     ],
+     [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+     ],
+     [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+     ],
+     [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ],
+     [
+      34,
+      34,
+      34,
+      34,
+      34,
+      34,
+      34
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      31,
+      31,
+      31,
+      31,
+      31,
+      31,
+      31
+     ],
+     [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+     ],
+     [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+     ],
+     [
+      14,
+      14,
+      14,
+      14,
+      3,
+      14,
+      3
+     ]
+    ],
+    "probe_cost": {
+     "inner": 13656,
+     "requests": 10217,
+     "steps": 2048,
+     "uncached": 1055
+    },
+    "probe_ms": 19.82241600751877,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     20,
+     20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     20
+    ],
+    "success": true,
+    "truth": [
+     5,
+     14,
+     15,
+     9,
+     13,
+     13,
+     17,
+     11,
+     18,
+     18,
+     19,
+     22,
+     25,
+     32,
+     18,
+     29,
+     32,
+     35,
+     49,
+     46,
+     51,
+     21,
+     41,
+     47
+    ],
+    "valid": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "winner": 0
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 808412,
+     "requests": 161005,
+     "steps": 174315,
+     "uncached": 5325
+    },
+    "elapsed_ms": 391.27312499284744,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.009957998991012573,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7012,
+      192,
+      0
+     ],
+     [
+      10976,
+      192,
+      0
+     ],
+     [
+      14418,
+      192,
+      0
+     ],
+     [
+      17776,
+      192,
+      0
+     ],
+     [
+      21184,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     30,
+     35,
+     14,
+     9,
+     11,
+     9,
+     11,
+     6,
+     34,
+     5,
+     31,
+     13,
+     5,
+     14,
+     7,
+     14
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.01683303713798523,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     5,
+     14,
+     15,
+     9,
+     13,
+     13,
+     17,
+     11,
+     18,
+     18,
+     19,
+     22,
+     25,
+     32,
+     18,
+     29,
+     32,
+     35,
+     49,
+     46,
+     51,
+     21,
+     41,
+     47
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "all"
+ },
+ {
+  "flip": true,
+  "runs": {
+   "defined": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 598242,
+     "requests": 136461,
+     "steps": 187031,
+     "uncached": 5336
+    },
+    "elapsed_ms": 326.09124997258186,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006669759750366211,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13084,
+      192,
+      0
+     ],
+     [
+      16872,
+      192,
+      0
+     ],
+     [
+      20672,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     2,
+     5,
+     3,
+     3,
+     3,
+     3,
+     4,
+     2,
+     4,
+     3,
+     2,
+     2,
+     3,
+     5,
+     1,
+     4
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.018083006143569946,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     0,
+     5,
+     4,
+     2,
+     4,
+     2,
+     2,
+     1,
+     2,
+     4,
+     2,
+     5,
+     1,
+     5,
+     0,
+     4,
+     3,
+     4,
+     4,
+     5,
+     4,
+     1,
+     1,
+     5
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "defined_uniform": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1172973,
+     "requests": 351586,
+     "steps": 189847,
+     "uncached": 4004
+    },
+    "elapsed_ms": 477.2874580025673,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006249845027923584,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22068,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     2,
+     5,
+     3,
+     3,
+     3,
+     3,
+     4,
+     2,
+     4,
+     3,
+     2,
+     2,
+     3,
+     5,
+     1,
+     4
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.030042022466659546,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     0,
+     5,
+     4,
+     2,
+     4,
+     2,
+     2,
+     1,
+     2,
+     4,
+     2,
+     5,
+     1,
+     5,
+     0,
+     4,
+     3,
+     4,
+     4,
+     5,
+     4,
+     1,
+     1,
+     5
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 680924,
+     "requests": 118495,
+     "steps": 172783,
+     "uncached": 7386
+    },
+    "elapsed_ms": 369.5901250243187,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0019170045852661133,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7208,
+      192,
+      0
+     ],
+     [
+      11410,
+      192,
+      0
+     ],
+     [
+      14814,
+      192,
+      0
+     ],
+     [
+      18102,
+      192,
+      0
+     ],
+     [
+      21358,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     2,
+     5,
+     3,
+     3,
+     3,
+     3,
+     4,
+     2,
+     4,
+     3,
+     2,
+     2,
+     3,
+     5,
+     1,
+     4
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.06658399105072021,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     0,
+     5,
+     4,
+     2,
+     4,
+     2,
+     2,
+     1,
+     2,
+     4,
+     2,
+     5,
+     1,
+     5,
+     0,
+     4,
+     3,
+     4,
+     4,
+     5,
+     4,
+     1,
+     1,
+     5
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "direct"
+ },
+ {
+  "flip": true,
+  "runs": {
+   "defined": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 568621,
+     "requests": 147837,
+     "steps": 187582,
+     "uncached": 5161
+    },
+    "elapsed_ms": 322.5965000092983,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0008330047130584717,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      12950,
+      192,
+      0
+     ],
+     [
+      16750,
+      192,
+      0
+     ],
+     [
+      20594,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     9,
+     10,
+     5,
+     2,
+     4,
+     3,
+     3,
+     2,
+     11,
+     1,
+     10,
+     5,
+     1,
+     4,
+     3,
+     4
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.017667025327682495,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     3,
+     4,
+     5,
+     3,
+     4,
+     5,
+     5,
+     6,
+     7,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     13,
+     14,
+     15
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "defined_uniform": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1172973,
+     "requests": 351586,
+     "steps": 189847,
+     "uncached": 4004
+    },
+    "elapsed_ms": 475.1514579951763,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0005840063095092773,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22068,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     9,
+     10,
+     5,
+     2,
+     4,
+     3,
+     3,
+     2,
+     11,
+     1,
+     10,
+     5,
+     1,
+     4,
+     3,
+     4
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.01895800232887268,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     3,
+     4,
+     5,
+     3,
+     4,
+     5,
+     5,
+     6,
+     7,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     13,
+     14,
+     15
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 799300,
+     "requests": 134370,
+     "steps": 173584,
+     "uncached": 6554
+    },
+    "elapsed_ms": 394.4301660358906,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0021660029888153076,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7068,
+      192,
+      0
+     ],
+     [
+      11066,
+      192,
+      0
+     ],
+     [
+      14466,
+      192,
+      0
+     ],
+     [
+      17738,
+      192,
+      0
+     ],
+     [
+      21040,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     9,
+     10,
+     5,
+     2,
+     4,
+     3,
+     3,
+     2,
+     11,
+     1,
+     10,
+     5,
+     1,
+     4,
+     3,
+     4
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.018332988023757935,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     3,
+     4,
+     5,
+     3,
+     4,
+     5,
+     5,
+     6,
+     7,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     13,
+     14,
+     15
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "dirs"
+ },
+ {
+  "flip": true,
+  "runs": {
+   "defined": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 553347,
+     "requests": 117149,
+     "steps": 186821,
+     "uncached": 4906
+    },
+    "elapsed_ms": 298.35979104042053,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0005839765071868896,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      9195,
+      192,
+      0
+     ],
+     [
+      14033,
+      192,
+      0
+     ],
+     [
+      18993,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     [
+      "extra.js",
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "extra.c",
+      "item 0.c",
+      "item 1.c",
+      "item 2.c",
+      "item 3.c",
+      "same.c"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "same.py"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "item 0.md",
+      "item 1.md",
+      "item 2.md",
+      "same.md"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "same.js"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.c",
+      "same.c"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "same.js"
+     ],
+     [
+      "extra.js",
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "extra.md",
+      "item 0.md",
+      "same.md"
+     ],
+     [
+      "item 0.md",
+      "item 1.md",
+      "item 2.md",
+      "same.md"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.md",
+      "same.md"
+     ],
+     [
+      "item 0.c",
+      "item 1.c",
+      "item 2.c",
+      "item 3.c",
+      "same.c"
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.016583025455474854,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     [
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "item 3.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "item 3.rs",
+      "same.rs"
+     ],
+     [
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ]
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "defined_uniform": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1172973,
+     "requests": 351586,
+     "steps": 189847,
+     "uncached": 4004
+    },
+    "elapsed_ms": 473.97033298015594,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0005420148372650146,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22068,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     [
+      "extra.js",
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "extra.c",
+      "item 0.c",
+      "item 1.c",
+      "item 2.c",
+      "item 3.c",
+      "same.c"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "same.py"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "item 0.md",
+      "item 1.md",
+      "item 2.md",
+      "same.md"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "same.js"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.c",
+      "same.c"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "same.js"
+     ],
+     [
+      "extra.js",
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "extra.md",
+      "item 0.md",
+      "same.md"
+     ],
+     [
+      "item 0.md",
+      "item 1.md",
+      "item 2.md",
+      "same.md"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.md",
+      "same.md"
+     ],
+     [
+      "item 0.c",
+      "item 1.c",
+      "item 2.c",
+      "item 3.c",
+      "same.c"
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.017625004053115845,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     [
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "item 3.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "item 3.rs",
+      "same.rs"
+     ],
+     [
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ]
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 646939,
+     "requests": 92766,
+     "steps": 177624,
+     "uncached": 5406
+    },
+    "elapsed_ms": 332.074166983366,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0017500221729278564,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7379,
+      192,
+      0
+     ],
+     [
+      12215,
+      192,
+      0
+     ],
+     [
+      16985,
+      192,
+      0
+     ],
+     [
+      22036,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     [
+      "extra.js",
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "extra.c",
+      "item 0.c",
+      "item 1.c",
+      "item 2.c",
+      "item 3.c",
+      "same.c"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "same.py"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "item 0.md",
+      "item 1.md",
+      "item 2.md",
+      "same.md"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "same.js"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.c",
+      "same.c"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.js",
+      "item 1.js",
+      "same.js"
+     ],
+     [
+      "extra.js",
+      "item 0.js",
+      "item 1.js",
+      "item 2.js",
+      "item 3.js",
+      "same.js"
+     ],
+     [
+      "extra.md",
+      "item 0.md",
+      "same.md"
+     ],
+     [
+      "item 0.md",
+      "item 1.md",
+      "item 2.md",
+      "same.md"
+     ],
+     [
+      "extra.py",
+      "item 0.py",
+      "item 1.py",
+      "item 2.py",
+      "item 3.py",
+      "same.py"
+     ],
+     [
+      "item 0.md",
+      "same.md"
+     ],
+     [
+      "item 0.c",
+      "item 1.c",
+      "item 2.c",
+      "item 3.c",
+      "same.c"
+     ]
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.01783299446105957,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     [
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "item 3.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "same.rs"
+     ],
+     [
+      "extra.go",
+      "item 0.go",
+      "item 1.go",
+      "item 2.go",
+      "item 3.go",
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "item 3.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ],
+     [
+      "extra.rs",
+      "item 0.rs",
+      "item 1.rs",
+      "item 2.rs",
+      "item 3.rs",
+      "same.rs"
+     ],
+     [
+      "same.go"
+     ],
+     [
+      "extra.cc",
+      "item 0.cc",
+      "item 1.cc",
+      "item 2.cc",
+      "same.cc"
+     ],
+     [
+      "extra.lua",
+      "item 0.lua",
+      "item 1.lua",
+      "item 2.lua",
+      "item 3.lua",
+      "same.lua"
+     ]
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "labels"
+ },
+ {
+  "flip": true,
+  "runs": {
+   "defined": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 562745,
+     "requests": 142742,
+     "steps": 187235,
+     "uncached": 5284
+    },
+    "elapsed_ms": 315.8235830068588,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0007089972496032715,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13026,
+      192,
+      0
+     ],
+     [
+      16826,
+      192,
+      0
+     ],
+     [
+      20578,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     6,
+     6,
+     5,
+     5,
+     4,
+     3,
+     6,
+     2,
+     6,
+     3,
+     6,
+     3,
+     4,
+     6,
+     2,
+     5
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.019042015075683594,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     1,
+     6,
+     6,
+     3,
+     6,
+     3,
+     6,
+     1,
+     4,
+     5,
+     6,
+     6,
+     4,
+     6,
+     1,
+     5,
+     5,
+     6,
+     6,
+     6,
+     6,
+     1,
+     5,
+     6
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "defined_uniform": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1172973,
+     "requests": 351586,
+     "steps": 189847,
+     "uncached": 4004
+    },
+    "elapsed_ms": 482.44841599464417,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0005830228328704834,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22068,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     6,
+     6,
+     5,
+     5,
+     4,
+     3,
+     6,
+     2,
+     6,
+     3,
+     6,
+     3,
+     4,
+     6,
+     2,
+     5
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.018459022045135498,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     1,
+     6,
+     6,
+     3,
+     6,
+     3,
+     6,
+     1,
+     4,
+     5,
+     6,
+     6,
+     4,
+     6,
+     1,
+     5,
+     5,
+     6,
+     6,
+     6,
+     6,
+     1,
+     5,
+     6
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 746168,
+     "requests": 122989,
+     "steps": 173270,
+     "uncached": 7363
+    },
+    "elapsed_ms": 375.12066599726677,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.002750009298324585,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7128,
+      192,
+      0
+     ],
+     [
+      11112,
+      192,
+      0
+     ],
+     [
+      14470,
+      192,
+      0
+     ],
+     [
+      17720,
+      192,
+      0
+     ],
+     [
+      21004,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     6,
+     6,
+     5,
+     5,
+     4,
+     3,
+     6,
+     2,
+     6,
+     3,
+     6,
+     3,
+     4,
+     6,
+     2,
+     5
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.017833024263381958,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     1,
+     6,
+     6,
+     3,
+     6,
+     3,
+     6,
+     1,
+     4,
+     5,
+     6,
+     6,
+     4,
+     6,
+     1,
+     5,
+     5,
+     6,
+     6,
+     6,
+     6,
+     1,
+     5,
+     6
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "distinct"
+ },
+ {
+  "flip": true,
+  "runs": {
+   "defined": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 611133,
+     "requests": 175870,
+     "steps": 189028,
+     "uncached": 4606
+    },
+    "elapsed_ms": 324.4692499935627,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0006250143051147461,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      12904,
+      192,
+      0
+     ],
+     [
+      16744,
+      192,
+      0
+     ],
+     [
+      20546,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     22,
+     27,
+     12,
+     9,
+     11,
+     9,
+     9,
+     6,
+     26,
+     5,
+     23,
+     11,
+     5,
+     12,
+     7,
+     14
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.01895800232887268,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     2,
+     11,
+     12,
+     6,
+     10,
+     10,
+     11,
+     5,
+     12,
+     12,
+     13,
+     16,
+     13,
+     20,
+     6,
+     17,
+     20,
+     23,
+     31,
+     28,
+     33,
+     3,
+     23,
+     29
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "defined_uniform": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1172973,
+     "requests": 351586,
+     "steps": 189847,
+     "uncached": 4004
+    },
+    "elapsed_ms": 467.36320799589157,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0005829930305480957,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      0
+     ],
+     [
+      8916,
+      192,
+      0
+     ],
+     [
+      13460,
+      192,
+      0
+     ],
+     [
+      17780,
+      192,
+      0
+     ],
+     [
+      22068,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     22,
+     27,
+     12,
+     9,
+     11,
+     9,
+     9,
+     6,
+     26,
+     5,
+     23,
+     11,
+     5,
+     12,
+     7,
+     14
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.019749999046325684,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     2,
+     11,
+     12,
+     6,
+     10,
+     10,
+     11,
+     5,
+     12,
+     12,
+     13,
+     16,
+     13,
+     20,
+     6,
+     17,
+     20,
+     23,
+     31,
+     28,
+     33,
+     3,
+     23,
+     29
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 852035,
+     "requests": 157838,
+     "steps": 174007,
+     "uncached": 5857
+    },
+    "elapsed_ms": 404.38933300971985,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.001667022705078125,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7021,
+      192,
+      0
+     ],
+     [
+      10955,
+      192,
+      0
+     ],
+     [
+      14383,
+      192,
+      0
+     ],
+     [
+      17713,
+      192,
+      0
+     ],
+     [
+      21079,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     22,
+     27,
+     12,
+     9,
+     11,
+     9,
+     9,
+     6,
+     26,
+     5,
+     23,
+     11,
+     5,
+     12,
+     7,
+     14
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.01816698908805847,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     2,
+     11,
+     12,
+     6,
+     10,
+     10,
+     11,
+     5,
+     12,
+     12,
+     13,
+     16,
+     13,
+     20,
+     6,
+     17,
+     20,
+     23,
+     31,
+     28,
+     33,
+     3,
+     23,
+     29
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "casefold"
+ },
+ {
+  "flip": true,
+  "runs": {
+   "defined": {
+    "active": 0,
+    "attempts": 24000,
+    "costs": {
+     "inner": 575833,
+     "requests": 124153,
+     "steps": 189969,
+     "uncached": 4414
+    },
+    "elapsed_ms": 300.0943750143051,
+    "first": true,
+    "fits": [
+     {
+      "at": 3879,
+      "code": [
+       "f11",
+       "f13",
+       "base"
+      ],
+      "matches": 24,
+      "outputs": [
+       "lib",
+       "lib",
+       "code",
+       "lib",
+       "code",
+       "area",
+       "src dir",
+       "code",
+       "lib",
+       "assets",
+       "assets",
+       "code",
+       "src dir",
+       "area",
+       "area",
+       "code",
+       "area",
+       "lib",
+       "code",
+       "assets",
+       "lib",
+       "code",
+       "area",
+       "code"
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "base"
+      ]
+     }
+    ],
+    "grading_ms": 0.3819579780101776,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      1
+     ],
+     [
+      9175,
+      192,
+      1
+     ],
+     [
+      14054,
+      192,
+      1
+     ],
+     [
+      19172,
+      192,
+      1
+     ]
+    ],
+    "oracle": [
+     "src dir",
+     "assets",
+     "code",
+     "code",
+     "code",
+     "lib",
+     "assets",
+     "code",
+     "code",
+     "area",
+     "assets",
+     "code",
+     "src dir",
+     "assets",
+     "code",
+     "code"
+    ],
+    "predictions": [
+     [
+      "src dir"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "lib"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "area"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "src dir"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ]
+    ],
+    "probe_cost": {
+     "inner": 315,
+     "requests": 162,
+     "steps": 176,
+     "uncached": 149
+    },
+    "probe_ms": 1.6942499876022339,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": true,
+    "truth": [
+     "lib",
+     "lib",
+     "code",
+     "lib",
+     "code",
+     "area",
+     "src dir",
+     "code",
+     "lib",
+     "assets",
+     "assets",
+     "code",
+     "src dir",
+     "area",
+     "area",
+     "code",
+     "area",
+     "lib",
+     "code",
+     "assets",
+     "lib",
+     "code",
+     "area",
+     "code"
+    ],
+    "valid": [
+     0
+    ],
+    "winner": 0
+   },
+   "defined_uniform": {
+    "active": 0,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1169650,
+     "requests": 351673,
+     "steps": 189798,
+     "uncached": 4004
+    },
+    "elapsed_ms": 466.57395800948143,
+    "first": true,
+    "fits": [
+     {
+      "at": 3189,
+      "code": [
+       "f11",
+       "f13",
+       "base"
+      ],
+      "matches": 24,
+      "outputs": [
+       "lib",
+       "lib",
+       "code",
+       "lib",
+       "code",
+       "area",
+       "src dir",
+       "code",
+       "lib",
+       "assets",
+       "assets",
+       "code",
+       "src dir",
+       "area",
+       "area",
+       "code",
+       "area",
+       "lib",
+       "code",
+       "assets",
+       "lib",
+       "code",
+       "area",
+       "code"
+      ],
+      "raw": [
+       "closure(up)",
+       "filter(join1 file)",
+       "first",
+       "cd",
+       "join1",
+       "read",
+       "trim",
+       "resolve",
+       "base"
+      ]
+     }
+    ],
+    "grading_ms": 0.3483339846134186,
+    "keep": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      122,
+      0
+     ],
+     [
+      4068,
+      192,
+      1
+     ],
+     [
+      8932,
+      192,
+      1
+     ],
+     [
+      13476,
+      192,
+      1
+     ],
+     [
+      17796,
+      192,
+      1
+     ],
+     [
+      22084,
+      192,
+      1
+     ]
+    ],
+    "oracle": [
+     "src dir",
+     "assets",
+     "code",
+     "code",
+     "code",
+     "lib",
+     "assets",
+     "code",
+     "code",
+     "area",
+     "assets",
+     "code",
+     "src dir",
+     "assets",
+     "code",
+     "code"
+    ],
+    "predictions": [
+     [
+      "src dir"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "lib"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ],
+     [
+      "area"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "src dir"
+     ],
+     [
+      "assets"
+     ],
+     [
+      "code"
+     ],
+     [
+      "code"
+     ]
+    ],
+    "probe_cost": {
+     "inner": 315,
+     "requests": 162,
+     "steps": 176,
+     "uncached": 149
+    },
+    "probe_ms": 1.791042000055313,
+    "random": 1.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": true,
+    "truth": [
+     "lib",
+     "lib",
+     "code",
+     "lib",
+     "code",
+     "area",
+     "src dir",
+     "code",
+     "lib",
+     "assets",
+     "assets",
+     "code",
+     "src dir",
+     "area",
+     "area",
+     "code",
+     "area",
+     "lib",
+     "code",
+     "assets",
+     "lib",
+     "code",
+     "area",
+     "code"
+    ],
+    "valid": [
+     0
+    ],
+    "winner": 0
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 657513,
+     "requests": 111990,
+     "steps": 173087,
+     "uncached": 9082
+    },
+    "elapsed_ms": 370.09862500429153,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0018749833106994629,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7199,
+      192,
+      0
+     ],
+     [
+      10979,
+      192,
+      0
+     ],
+     [
+      14803,
+      192,
+      0
+     ],
+     [
+      18555,
+      192,
+      0
+     ],
+     [
+      22257,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     "src dir",
+     "assets",
+     "code",
+     "code",
+     "code",
+     "lib",
+     "assets",
+     "code",
+     "code",
+     "area",
+     "assets",
+     "code",
+     "src dir",
+     "assets",
+     "code",
+     "code"
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.017833024263381958,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     "lib",
+     "lib",
+     "code",
+     "lib",
+     "code",
+     "area",
+     "src dir",
+     "code",
+     "lib",
+     "assets",
+     "assets",
+     "code",
+     "src dir",
+     "area",
+     "area",
+     "code",
+     "area",
+     "lib",
+     "code",
+     "assets",
+     "lib",
+     "code",
+     "area",
+     "code"
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "basename"
+ },
+ {
+  "flip": true,
+  "runs": {
+   "defined": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 525601,
+     "requests": 128088,
+     "steps": 187457,
+     "uncached": 5032
+    },
+    "elapsed_ms": 303.48004201054573,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0005829930305480957,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      123,
+      0
+     ],
+     [
+      4101,
+      192,
+      0
+     ],
+     [
+      8933,
+      192,
+      0
+     ],
+     [
+      13131,
+      192,
+      0
+     ],
+     [
+      16933,
+      192,
+      0
+     ],
+     [
+      20669,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.021915972232818604,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "defined_uniform": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 1012471,
+     "requests": 292845,
+     "steps": 190135,
+     "uncached": 3510
+    },
+    "elapsed_ms": 417.880667001009,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.000541001558303833,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      27,
+      16,
+      0
+     ],
+     [
+      460,
+      123,
+      0
+     ],
+     [
+      4101,
+      192,
+      0
+     ],
+     [
+      8933,
+      192,
+      0
+     ],
+     [
+      13413,
+      192,
+      0
+     ],
+     [
+      17669,
+      192,
+      0
+     ],
+     [
+      21893,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.017416030168533325,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4
+    ],
+    "valid": [],
+    "winner": null
+   },
+   "raw": {
+    "active": null,
+    "attempts": 24000,
+    "costs": {
+     "inner": 699315,
+     "requests": 115907,
+     "steps": 173108,
+     "uncached": 7056
+    },
+    "elapsed_ms": 357.07291600108147,
+    "first": false,
+    "fits": [],
+    "grading_ms": 0.0016669929027557373,
+    "keep": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      192,
+      0
+     ],
+     [
+      7159,
+      192,
+      0
+     ],
+     [
+      11173,
+      192,
+      0
+     ],
+     [
+      14531,
+      192,
+      0
+     ],
+     [
+      17781,
+      192,
+      0
+     ],
+     [
+      21051,
+      192,
+      0
+     ]
+    ],
+    "oracle": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3
+    ],
+    "predictions": [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    "probe_cost": {},
+    "probe_ms": 0.020542025566101074,
+    "random": 0.0,
+    "split": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "success": false,
+    "truth": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     2,
+     3,
+     4
+    ],
+    "valid": [],
+    "winner": null
+   }
+  },
+  "task": "lines"
+ }
+]

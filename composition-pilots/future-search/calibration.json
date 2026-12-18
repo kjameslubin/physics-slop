@@ -1,0 +1,2478 @@
+{
+  "chosen": "blend",
+  "elapsed_ms": 1948.4744580090046,
+  "runs": {
+    "blend": [
+      {
+        "check_ms": 0.09129098057746887,
+        "elapsed": 14.373457998037338,
+        "execution_ms": 9.03465262055397,
+        "expanded": 18,
+        "family": "suffixes",
+        "fit_times": [
+          14.642665982246399,
+          14.373457998037338,
+          14.050750017166138
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "unique",
+          "sort",
+          "reverse"
+        ],
+        "proposals": 825,
+        "raw_steps": 10404,
+        "scored": 413,
+        "scoring_ms": 4.542712062597275,
+        "tid": "calibrate.00",
+        "trace": [
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "unique"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.08145800232887268,
+        "elapsed": 15.884999990463257,
+        "execution_ms": 10.289462327957153,
+        "expanded": 21,
+        "family": "suffixes",
+        "fit_times": [
+          16.57429200410843,
+          15.736207991838455,
+          15.884999990463257
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg1",
+          "has",
+          "keep",
+          "unique",
+          "sort",
+          "reverse"
+        ],
+        "proposals": 960,
+        "raw_steps": 12126,
+        "scored": 424,
+        "scoring_ms": 4.875948190689087,
+        "tid": "calibrate.01",
+        "trace": [
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "unique"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.09537500143051147,
+        "elapsed": 13.57720798254013,
+        "execution_ms": 8.827253192663193,
+        "expanded": 20,
+        "family": "suffixes",
+        "fit_times": [
+          13.592708021402359,
+          13.476374983787537,
+          13.57720798254013
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "unique",
+          "sort",
+          "reverse"
+        ],
+        "proposals": 899,
+        "raw_steps": 11376,
+        "scored": 396,
+        "scoring_ms": 4.0601212084293365,
+        "tid": "calibrate.02",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "unique"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.0004999935626983643,
+        "elapsed": 22.33212500810623,
+        "execution_ms": 16.946917921304703,
+        "expanded": 35,
+        "family": "suffixes",
+        "fit_times": [
+          22.430584013462067,
+          22.248833000659943,
+          22.33212500810623
+        ],
+        "macro_attempts": 0,
+        "program": null,
+        "proposals": 1600,
+        "raw_steps": 20208,
+        "scored": 451,
+        "scoring_ms": 4.411505967378616,
+        "tid": "calibrate.03",
+        "trace": null,
+        "valid": false
+      },
+      {
+        "check_ms": 0.0004999935626983643,
+        "elapsed": 20.509207993745804,
+        "execution_ms": 15.755184382200241,
+        "expanded": 35,
+        "family": "suffixes",
+        "fit_times": [
+          20.44504201412201,
+          20.54670798778534,
+          20.509207993745804
+        ],
+        "macro_attempts": 0,
+        "program": null,
+        "proposals": 1600,
+        "raw_steps": 20232,
+        "scored": 381,
+        "scoring_ms": 3.7895012497901917,
+        "tid": "calibrate.04",
+        "trace": null,
+        "valid": false
+      },
+      {
+        "check_ms": 0.08162501454353333,
+        "elapsed": 12.166458010673523,
+        "execution_ms": 8.791006296873093,
+        "expanded": 18,
+        "family": "suffixes",
+        "fit_times": [
+          11.623457998037338,
+          12.166458010673523,
+          12.279832988977432
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "right",
+          "sort",
+          "last"
+        ],
+        "proposals": 825,
+        "raw_steps": 10458,
+        "scored": 295,
+        "scoring_ms": 2.808008074760437,
+        "tid": "calibrate.05",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "right"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "last"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.00045800209045410156,
+        "elapsed": 24.10529199242592,
+        "execution_ms": 18.589106678962708,
+        "expanded": 35,
+        "family": "suffixes",
+        "fit_times": [
+          24.118667006492615,
+          23.975250005722046,
+          24.10529199242592
+        ],
+        "macro_attempts": 0,
+        "program": null,
+        "proposals": 1600,
+        "raw_steps": 20232,
+        "scored": 434,
+        "scoring_ms": 4.4713414311409,
+        "tid": "calibrate.06",
+        "trace": null,
+        "valid": false
+      },
+      {
+        "check_ms": 0.10287502408027649,
+        "elapsed": 14.300707995891571,
+        "execution_ms": 10.879315257072449,
+        "expanded": 20,
+        "family": "suffixes",
+        "fit_times": [
+          14.508667021989822,
+          14.237125009298325,
+          14.300707995891571
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "left",
+          "sort",
+          "arg0",
+          "prefix",
+          "reject",
+          "first"
+        ],
+        "proposals": 929,
+        "raw_steps": 11748,
+        "scored": 273,
+        "scoring_ms": 2.8066196143627167,
+        "tid": "calibrate.07",
+        "trace": [
+          [
+            [
+              "left"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "arg0",
+              "prefix",
+              "reject"
+            ],
+            false
+          ],
+          [
+            [
+              "first"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.07216599583625793,
+        "elapsed": 7.479750007390976,
+        "execution_ms": 5.1848770678043365,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          7.561708003282547,
+          7.479750007390976,
+          7.337791979312897
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "left",
+          "sort",
+          "first"
+        ],
+        "proposals": 463,
+        "raw_steps": 5850,
+        "scored": 200,
+        "scoring_ms": 1.9646308422088623,
+        "tid": "calibrate.08",
+        "trace": [
+          [
+            [
+              "left"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "first"
+            ],
+            false
+          ]
+        ],
+        "valid": false
+      },
+      {
+        "check_ms": 0.10100001096725464,
+        "elapsed": 8.341874986886978,
+        "execution_ms": 5.659743905067444,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          8.341874986886978,
+          8.391458004713058,
+          8.147208034992218
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "left",
+          "reverse"
+        ],
+        "proposals": 445,
+        "raw_steps": 5652,
+        "scored": 228,
+        "scoring_ms": 2.3030020594596863,
+        "tid": "calibrate.09",
+        "trace": [
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "left"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.08649998903274536,
+        "elapsed": 7.601958006620407,
+        "execution_ms": 5.203527092933655,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          7.606541007757187,
+          7.601958006620407,
+          7.534375011920929
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg1",
+          "has",
+          "keep",
+          "left",
+          "reverse"
+        ],
+        "proposals": 395,
+        "raw_steps": 4968,
+        "scored": 209,
+        "scoring_ms": 2.0460826754570007,
+        "tid": "calibrate.10",
+        "trace": [
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "left"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.08391597867012024,
+        "elapsed": 7.450417011976242,
+        "execution_ms": 5.190127849578857,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          7.450417011976242,
+          8.356458991765976,
+          7.336625009775162
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "left",
+          "reverse"
+        ],
+        "proposals": 451,
+        "raw_steps": 5676,
+        "scored": 182,
+        "scoring_ms": 1.9180917143821716,
+        "tid": "calibrate.11",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "left"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.0993330180644989,
+        "elapsed": 10.83287501335144,
+        "execution_ms": 7.412816286087036,
+        "expanded": 13,
+        "family": "suffixes",
+        "fit_times": [
+          10.948583036661148,
+          10.83287501335144,
+          10.673875004053116
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "lower",
+          "right"
+        ],
+        "proposals": 588,
+        "raw_steps": 7404,
+        "scored": 229,
+        "scoring_ms": 2.921165943145752,
+        "tid": "calibrate.12",
+        "trace": [
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "lower"
+            ],
+            false
+          ],
+          [
+            [
+              "right"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.09141698479652405,
+        "elapsed": 8.244208008050919,
+        "execution_ms": 5.642620772123337,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          8.576416999101639,
+          8.188583016395569,
+          8.244208008050919
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg1",
+          "has",
+          "keep",
+          "right",
+          "lower"
+        ],
+        "proposals": 466,
+        "raw_steps": 5886,
+        "scored": 223,
+        "scoring_ms": 2.231032073497772,
+        "tid": "calibrate.13",
+        "trace": [
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "right"
+            ],
+            false
+          ],
+          [
+            [
+              "lower"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.09679096937179565,
+        "elapsed": 7.37816596031189,
+        "execution_ms": 5.284157991409302,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          7.40879100561142,
+          7.267791986465454,
+          7.37816596031189
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "right",
+          "lower"
+        ],
+        "proposals": 452,
+        "raw_steps": 5688,
+        "scored": 174,
+        "scoring_ms": 1.7707052826881409,
+        "tid": "calibrate.14",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "right"
+            ],
+            false
+          ],
+          [
+            [
+              "lower"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.11608302593231201,
+        "elapsed": 7.53779199719429,
+        "execution_ms": 4.852038115262985,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          7.560667008161545,
+          7.53779199719429,
+          7.526541024446487
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "arg1",
+          "has",
+          "keep",
+          "reverse"
+        ],
+        "proposals": 450,
+        "raw_steps": 5712,
+        "scored": 237,
+        "scoring_ms": 2.339660406112671,
+        "tid": "calibrate.15",
+        "trace": [
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.11420801281929016,
+        "elapsed": 7.474875032901764,
+        "execution_ms": 4.841286242008209,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          7.474875032901764,
+          7.478165984153748,
+          7.443708002567291
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "arg1",
+          "has",
+          "keep",
+          "reverse"
+        ],
+        "proposals": 436,
+        "raw_steps": 5484,
+        "scored": 234,
+        "scoring_ms": 2.2722111642360687,
+        "tid": "calibrate.16",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.10391601920127869,
+        "elapsed": 7.92383399605751,
+        "execution_ms": 5.313112765550613,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          7.954250007867813,
+          7.92383399605751,
+          7.902166992425919
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "arg0",
+          "has",
+          "keep",
+          "reverse"
+        ],
+        "proposals": 444,
+        "raw_steps": 5646,
+        "scored": 233,
+        "scoring_ms": 2.2452051639556885,
+        "tid": "calibrate.17",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      }
+    ],
+    "future": [
+      {
+        "check_ms": 0.10120803117752075,
+        "elapsed": 15.61533299088478,
+        "execution_ms": 10.090453654527664,
+        "expanded": 18,
+        "family": "suffixes",
+        "fit_times": [
+          15.586665987968445,
+          15.65200001001358,
+          15.61533299088478
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "unique",
+          "sort",
+          "reverse"
+        ],
+        "proposals": 825,
+        "raw_steps": 10404,
+        "scored": 425,
+        "scoring_ms": 4.745493024587631,
+        "tid": "calibrate.00",
+        "trace": [
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "unique"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.08329197764396667,
+        "elapsed": 16.354083001613617,
+        "execution_ms": 10.527623295783997,
+        "expanded": 21,
+        "family": "suffixes",
+        "fit_times": [
+          16.93316701054573,
+          16.354083001613617,
+          16.026500016450882
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg1",
+          "has",
+          "keep",
+          "unique",
+          "sort",
+          "reverse"
+        ],
+        "proposals": 960,
+        "raw_steps": 12126,
+        "scored": 422,
+        "scoring_ms": 4.959114193916321,
+        "tid": "calibrate.01",
+        "trace": [
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "unique"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.09675002098083496,
+        "elapsed": 14.373582988977432,
+        "execution_ms": 9.503449440002441,
+        "expanded": 18,
+        "family": "suffixes",
+        "fit_times": [
+          14.066291958093643,
+          14.373582988977432,
+          14.697082966566086
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "sort",
+          "reverse",
+          "unique"
+        ],
+        "proposals": 825,
+        "raw_steps": 10434,
+        "scored": 419,
+        "scoring_ms": 4.1883693635463715,
+        "tid": "calibrate.02",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ],
+          [
+            [
+              "unique"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.0004169940948486328,
+        "elapsed": 13.935750007629395,
+        "execution_ms": 10.986755281686783,
+        "expanded": 39,
+        "family": "suffixes",
+        "fit_times": [
+          14.302707999944687,
+          13.935750007629395,
+          13.697625011205673
+        ],
+        "macro_attempts": 0,
+        "program": null,
+        "proposals": 1600,
+        "raw_steps": 20040,
+        "scored": 242,
+        "scoring_ms": 2.349209815263748,
+        "tid": "calibrate.03",
+        "trace": null,
+        "valid": false
+      },
+      {
+        "check_ms": 0.00045803189277648926,
+        "elapsed": 12.48862498998642,
+        "execution_ms": 9.641987651586533,
+        "expanded": 39,
+        "family": "suffixes",
+        "fit_times": [
+          12.48862498998642,
+          12.549624979496002,
+          12.400000005960464
+        ],
+        "macro_attempts": 0,
+        "program": null,
+        "proposals": 1600,
+        "raw_steps": 20034,
+        "scored": 239,
+        "scoring_ms": 2.2339673042297363,
+        "tid": "calibrate.04",
+        "trace": null,
+        "valid": false
+      },
+      {
+        "check_ms": 0.00041601061820983887,
+        "elapsed": 12.126291990280151,
+        "execution_ms": 9.44683250784874,
+        "expanded": 38,
+        "family": "suffixes",
+        "fit_times": [
+          12.126291990280151,
+          12.14487498998642,
+          11.907833009958267
+        ],
+        "macro_attempts": 0,
+        "program": null,
+        "proposals": 1600,
+        "raw_steps": 20112,
+        "scored": 237,
+        "scoring_ms": 2.1455731987953186,
+        "tid": "calibrate.05",
+        "trace": null,
+        "valid": false
+      },
+      {
+        "check_ms": 0.00045803189277648926,
+        "elapsed": 19.142207980155945,
+        "execution_ms": 14.48173439502716,
+        "expanded": 39,
+        "family": "suffixes",
+        "fit_times": [
+          19.142207980155945,
+          19.44383403658867,
+          18.617499977350235
+        ],
+        "macro_attempts": 0,
+        "program": null,
+        "proposals": 1600,
+        "raw_steps": 20058,
+        "scored": 344,
+        "scoring_ms": 3.81266650557518,
+        "tid": "calibrate.06",
+        "trace": null,
+        "valid": false
+      },
+      {
+        "check_ms": 0.09770798683166504,
+        "elapsed": 7.650833994150162,
+        "execution_ms": 5.3491920828819275,
+        "expanded": 19,
+        "family": "suffixes",
+        "fit_times": [
+          7.650833994150162,
+          7.748959004878998,
+          7.519875019788742
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "left",
+          "sort",
+          "arg0",
+          "prefix",
+          "reject",
+          "first"
+        ],
+        "proposals": 672,
+        "raw_steps": 8334,
+        "scored": 195,
+        "scoring_ms": 1.9538801908493042,
+        "tid": "calibrate.07",
+        "trace": [
+          [
+            [
+              "left"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "arg0",
+              "prefix",
+              "reject"
+            ],
+            false
+          ],
+          [
+            [
+              "first"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.07904097437858582,
+        "elapsed": 5.337582975625992,
+        "execution_ms": 3.816999614238739,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          5.457832992076874,
+          5.337582975625992,
+          5.31495800614357
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "left",
+          "sort",
+          "first"
+        ],
+        "proposals": 295,
+        "raw_steps": 3594,
+        "scored": 125,
+        "scoring_ms": 1.2889518439769745,
+        "tid": "calibrate.08",
+        "trace": [
+          [
+            [
+              "left"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "first"
+            ],
+            false
+          ]
+        ],
+        "valid": false
+      },
+      {
+        "check_ms": 0.09787502884864807,
+        "elapsed": 6.839416980743408,
+        "execution_ms": 4.597378134727478,
+        "expanded": 11,
+        "family": "suffixes",
+        "fit_times": [
+          6.842750012874603,
+          6.839416980743408,
+          6.768624991178513
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "reverse",
+          "left"
+        ],
+        "proposals": 344,
+        "raw_steps": 4230,
+        "scored": 156,
+        "scoring_ms": 1.9003719985485077,
+        "tid": "calibrate.09",
+        "trace": [
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ],
+          [
+            [
+              "left"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.08712497353553772,
+        "elapsed": 7.7048749923706055,
+        "execution_ms": 5.247429251670837,
+        "expanded": 11,
+        "family": "suffixes",
+        "fit_times": [
+          7.684125006198883,
+          7.7048749923706055,
+          7.9440420269966125
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg1",
+          "has",
+          "keep",
+          "reverse",
+          "left"
+        ],
+        "proposals": 411,
+        "raw_steps": 5118,
+        "scored": 194,
+        "scoring_ms": 2.1342490911483765,
+        "tid": "calibrate.10",
+        "trace": [
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ],
+          [
+            [
+              "left"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.08541601896286011,
+        "elapsed": 10.128416001796722,
+        "execution_ms": 7.118501782417297,
+        "expanded": 11,
+        "family": "suffixes",
+        "fit_times": [
+          10.382333993911743,
+          10.128416001796722,
+          9.777958005666733
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "left",
+          "reverse"
+        ],
+        "proposals": 498,
+        "raw_steps": 6270,
+        "scored": 222,
+        "scoring_ms": 2.5271209478378296,
+        "tid": "calibrate.11",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "left"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.09866699576377869,
+        "elapsed": 11.231374979019165,
+        "execution_ms": 7.768836170434952,
+        "expanded": 13,
+        "family": "suffixes",
+        "fit_times": [
+          11.188708037137985,
+          11.362082988023758,
+          11.231374979019165
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "lower",
+          "right"
+        ],
+        "proposals": 588,
+        "raw_steps": 7404,
+        "scored": 230,
+        "scoring_ms": 2.922460287809372,
+        "tid": "calibrate.12",
+        "trace": [
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "lower"
+            ],
+            false
+          ],
+          [
+            [
+              "right"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.08945897221565247,
+        "elapsed": 8.603624999523163,
+        "execution_ms": 5.95515850186348,
+        "expanded": 13,
+        "family": "suffixes",
+        "fit_times": [
+          8.68775001168251,
+          8.603124976158142,
+          8.603624999523163
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg1",
+          "has",
+          "keep",
+          "lower",
+          "right"
+        ],
+        "proposals": 502,
+        "raw_steps": 6264,
+        "scored": 164,
+        "scoring_ms": 2.2607072591781616,
+        "tid": "calibrate.13",
+        "trace": [
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "lower"
+            ],
+            false
+          ],
+          [
+            [
+              "right"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.09749999642372131,
+        "elapsed": 9.187915980815887,
+        "execution_ms": 6.560749173164368,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          9.23766702413559,
+          9.187915980815887,
+          9.10929200053215
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "right",
+          "lower"
+        ],
+        "proposals": 452,
+        "raw_steps": 5688,
+        "scored": 217,
+        "scoring_ms": 2.1862892508506775,
+        "tid": "calibrate.14",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "right"
+            ],
+            false
+          ],
+          [
+            [
+              "lower"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.11087501049041748,
+        "elapsed": 8.448499977588654,
+        "execution_ms": 5.602212309837341,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          8.416333019733429,
+          8.504707992076874,
+          8.448499977588654
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "arg1",
+          "has",
+          "keep",
+          "reverse"
+        ],
+        "proposals": 450,
+        "raw_steps": 5712,
+        "scored": 245,
+        "scoring_ms": 2.4721673130989075,
+        "tid": "calibrate.15",
+        "trace": [
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.11316600441932678,
+        "elapsed": 8.533749997615814,
+        "execution_ms": 5.663847595453262,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          8.533749997615814,
+          8.456292003393173,
+          8.58537495136261
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg1",
+          "has",
+          "keep",
+          "arg2",
+          "has",
+          "keep",
+          "reverse"
+        ],
+        "proposals": 436,
+        "raw_steps": 5484,
+        "scored": 245,
+        "scoring_ms": 2.4752037823200226,
+        "tid": "calibrate.16",
+        "trace": [
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.10420799255371094,
+        "elapsed": 8.304082989692688,
+        "execution_ms": 5.6650307178497314,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          8.439124971628189,
+          8.304082989692688,
+          8.285625010728836
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "arg0",
+          "has",
+          "keep",
+          "reverse"
+        ],
+        "proposals": 444,
+        "raw_steps": 5646,
+        "scored": 236,
+        "scoring_ms": 2.243957281112671,
+        "tid": "calibrate.17",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      }
+    ],
+    "review": [
+      {
+        "check_ms": 0.08995801210403442,
+        "elapsed": 13.669541984796524,
+        "execution_ms": 8.826126098632812,
+        "expanded": 18,
+        "family": "suffixes",
+        "fit_times": [
+          13.7012500166893,
+          13.669541984796524,
+          13.042084008455276
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "unique",
+          "sort",
+          "reverse"
+        ],
+        "proposals": 825,
+        "raw_steps": 10404,
+        "scored": 408,
+        "scoring_ms": 4.05883663892746,
+        "tid": "calibrate.00",
+        "trace": [
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "unique"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.09362497925758362,
+        "elapsed": 16.999040991067886,
+        "execution_ms": 11.10144379734993,
+        "expanded": 23,
+        "family": "suffixes",
+        "fit_times": [
+          17.16237500309944,
+          16.84654101729393,
+          16.999040991067886
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg1",
+          "has",
+          "keep",
+          "unique",
+          "sort",
+          "reverse"
+        ],
+        "proposals": 1054,
+        "raw_steps": 13314,
+        "scored": 421,
+        "scoring_ms": 5.036029398441315,
+        "tid": "calibrate.01",
+        "trace": [
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "unique"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.09283298254013062,
+        "elapsed": 12.676457971334457,
+        "execution_ms": 8.41219899058342,
+        "expanded": 20,
+        "family": "suffixes",
+        "fit_times": [
+          12.952416986227036,
+          12.606500029563904,
+          12.676457971334457
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "unique",
+          "sort",
+          "reverse"
+        ],
+        "proposals": 899,
+        "raw_steps": 11376,
+        "scored": 389,
+        "scoring_ms": 3.711414158344269,
+        "tid": "calibrate.02",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "unique"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.00045800209045410156,
+        "elapsed": 21.799916982650757,
+        "execution_ms": 16.74274978041649,
+        "expanded": 35,
+        "family": "suffixes",
+        "fit_times": [
+          23.22170799970627,
+          21.799916982650757,
+          21.599083989858627
+        ],
+        "macro_attempts": 0,
+        "program": null,
+        "proposals": 1600,
+        "raw_steps": 20208,
+        "scored": 451,
+        "scoring_ms": 4.122370958328247,
+        "tid": "calibrate.03",
+        "trace": null,
+        "valid": false
+      },
+      {
+        "check_ms": 0.000500023365020752,
+        "elapsed": 20.99745801091194,
+        "execution_ms": 16.28831034898758,
+        "expanded": 35,
+        "family": "suffixes",
+        "fit_times": [
+          25.07091599702835,
+          20.99745801091194,
+          20.897957980632782
+        ],
+        "macro_attempts": 0,
+        "program": null,
+        "proposals": 1600,
+        "raw_steps": 20232,
+        "scored": 405,
+        "scoring_ms": 3.747620165348053,
+        "tid": "calibrate.04",
+        "trace": null,
+        "valid": false
+      },
+      {
+        "check_ms": 0.0004170238971710205,
+        "elapsed": 18.246541023254395,
+        "execution_ms": 13.650549679994583,
+        "expanded": 35,
+        "family": "suffixes",
+        "fit_times": [
+          18.03387501835823,
+          18.246541023254395,
+          18.426250010728836
+        ],
+        "macro_attempts": 0,
+        "program": null,
+        "proposals": 1600,
+        "raw_steps": 20232,
+        "scored": 437,
+        "scoring_ms": 3.749679833650589,
+        "tid": "calibrate.05",
+        "trace": null,
+        "valid": false
+      },
+      {
+        "check_ms": 0.0006670057773590088,
+        "elapsed": 22.431499987840652,
+        "execution_ms": 17.19777289032936,
+        "expanded": 35,
+        "family": "suffixes",
+        "fit_times": [
+          23.76529198884964,
+          22.431499987840652,
+          21.807208001613617
+        ],
+        "macro_attempts": 0,
+        "program": null,
+        "proposals": 1600,
+        "raw_steps": 20232,
+        "scored": 450,
+        "scoring_ms": 4.183797061443329,
+        "tid": "calibrate.06",
+        "trace": null,
+        "valid": false
+      },
+      {
+        "check_ms": 0.00041601061820983887,
+        "elapsed": 21.511749982833862,
+        "execution_ms": 16.67473456263542,
+        "expanded": 35,
+        "family": "suffixes",
+        "fit_times": [
+          21.60895800590515,
+          20.987916976213455,
+          21.511749982833862
+        ],
+        "macro_attempts": 0,
+        "program": null,
+        "proposals": 1600,
+        "raw_steps": 20232,
+        "scored": 425,
+        "scoring_ms": 3.874910145998001,
+        "tid": "calibrate.07",
+        "trace": null,
+        "valid": false
+      },
+      {
+        "check_ms": 0.07608300447463989,
+        "elapsed": 10.417458981275558,
+        "execution_ms": 7.591795891523361,
+        "expanded": 15,
+        "family": "suffixes",
+        "fit_times": [
+          10.373916983604431,
+          10.588499993085861,
+          10.417458981275558
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "left",
+          "sort",
+          "first"
+        ],
+        "proposals": 698,
+        "raw_steps": 8820,
+        "scored": 200,
+        "scoring_ms": 2.3793768882751465,
+        "tid": "calibrate.08",
+        "trace": [
+          [
+            [
+              "left"
+            ],
+            false
+          ],
+          [
+            [
+              "sort"
+            ],
+            false
+          ],
+          [
+            [
+              "first"
+            ],
+            false
+          ]
+        ],
+        "valid": false
+      },
+      {
+        "check_ms": 0.09554201364517212,
+        "elapsed": 8.156791985034943,
+        "execution_ms": 5.661545842885971,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          8.346249997615814,
+          8.144083976745605,
+          8.156791985034943
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "left",
+          "reverse"
+        ],
+        "proposals": 445,
+        "raw_steps": 5652,
+        "scored": 228,
+        "scoring_ms": 2.1352827847003937,
+        "tid": "calibrate.09",
+        "trace": [
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "left"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.085875004529953,
+        "elapsed": 7.47095799446106,
+        "execution_ms": 5.199784189462662,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          7.47095799446106,
+          7.488624960184097,
+          7.425458014011383
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg1",
+          "has",
+          "keep",
+          "left",
+          "reverse"
+        ],
+        "proposals": 395,
+        "raw_steps": 4968,
+        "scored": 209,
+        "scoring_ms": 1.907336950302124,
+        "tid": "calibrate.10",
+        "trace": [
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "left"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.08683300018310547,
+        "elapsed": 7.359082996845245,
+        "execution_ms": 5.2697144746780396,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          7.723582983016968,
+          7.359082996845245,
+          7.179499983787537
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "left",
+          "reverse"
+        ],
+        "proposals": 451,
+        "raw_steps": 5676,
+        "scored": 182,
+        "scoring_ms": 1.7535403370857239,
+        "tid": "calibrate.11",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "left"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.09749999642372131,
+        "elapsed": 9.483916014432907,
+        "execution_ms": 6.692922979593277,
+        "expanded": 11,
+        "family": "suffixes",
+        "fit_times": [
+          9.621875017881393,
+          9.367374986410141,
+          9.483916014432907
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "right",
+          "lower"
+        ],
+        "proposals": 499,
+        "raw_steps": 6270,
+        "scored": 229,
+        "scoring_ms": 2.3579108715057373,
+        "tid": "calibrate.12",
+        "trace": [
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "right"
+            ],
+            false
+          ],
+          [
+            [
+              "lower"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.08837500214576721,
+        "elapsed": 8.155334025621414,
+        "execution_ms": 5.66069170832634,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          8.18791601061821,
+          8.155334025621414,
+          8.0886669754982
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg1",
+          "has",
+          "keep",
+          "right",
+          "lower"
+        ],
+        "proposals": 466,
+        "raw_steps": 5886,
+        "scored": 223,
+        "scoring_ms": 2.110510140657425,
+        "tid": "calibrate.13",
+        "trace": [
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "right"
+            ],
+            false
+          ],
+          [
+            [
+              "lower"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.09404200315475464,
+        "elapsed": 7.101249992847443,
+        "execution_ms": 5.186743795871735,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          7.247334003448486,
+          7.091167002916336,
+          7.101249992847443
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "right",
+          "lower"
+        ],
+        "proposals": 452,
+        "raw_steps": 5688,
+        "scored": 174,
+        "scoring_ms": 1.6317061185836792,
+        "tid": "calibrate.14",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "right"
+            ],
+            false
+          ],
+          [
+            [
+              "lower"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.11124998331069946,
+        "elapsed": 7.38400000333786,
+        "execution_ms": 4.848415970802307,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          7.499457985162735,
+          7.380792021751404,
+          7.38400000333786
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg1",
+          "has",
+          "keep",
+          "arg0",
+          "has",
+          "keep",
+          "reverse"
+        ],
+        "proposals": 450,
+        "raw_steps": 5712,
+        "scored": 237,
+        "scoring_ms": 2.2021670043468475,
+        "tid": "calibrate.15",
+        "trace": [
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.11466598510742188,
+        "elapsed": 7.429708003997803,
+        "execution_ms": 4.854667842388153,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          7.429708003997803,
+          7.358374983072281,
+          7.441958993673325
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "arg1",
+          "has",
+          "keep",
+          "reverse"
+        ],
+        "proposals": 436,
+        "raw_steps": 5484,
+        "scored": 238,
+        "scoring_ms": 2.1963653564453125,
+        "tid": "calibrate.16",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "arg1",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      },
+      {
+        "check_ms": 0.10916700959205627,
+        "elapsed": 7.818124979734421,
+        "execution_ms": 5.313008576631546,
+        "expanded": 10,
+        "family": "suffixes",
+        "fit_times": [
+          7.818124979734421,
+          7.912292003631592,
+          7.776833027601242
+        ],
+        "macro_attempts": 0,
+        "program": [
+          "arg2",
+          "has",
+          "keep",
+          "arg0",
+          "has",
+          "keep",
+          "reverse"
+        ],
+        "proposals": 444,
+        "raw_steps": 5646,
+        "scored": 233,
+        "scoring_ms": 2.1382475793361664,
+        "tid": "calibrate.17",
+        "trace": [
+          [
+            [
+              "arg2",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "arg0",
+              "has",
+              "keep"
+            ],
+            false
+          ],
+          [
+            [
+              "reverse"
+            ],
+            false
+          ]
+        ],
+        "valid": true
+      }
+    ]
+  },
+  "setup_ms": 377.89104199409485,
+  "summary": {
+    "blend": {
+      "charged_ms": 383.08883199095726,
+      "check_ms": 1.4194120168685913,
+      "curve": {
+        "1": 0,
+        "10": 8,
+        "120": 14,
+        "25": 14,
+        "3": 0,
+        "60": 14
+      },
+      "elapsed": 217.5152069926262,
+      "execution_ms": 153.69720676541328,
+      "false_fits": 1,
+      "macro_attempts": 0,
+      "n": 18,
+      "proposals": 13828,
+      "raw_steps": 174750,
+      "rep_solves": [
+        14,
+        14,
+        14
+      ],
+      "scoring_ms": 53.777545124292374,
+      "solves": 14,
+      "throughput": 36.545048643784185,
+      "utility": 0.6452881185268915,
+      "verified": 14
+    },
+    "future": {
+      "charged_ms": 432.9757898747921,
+      "check_ms": 1.3440390527248383,
+      "curve": {
+        "1": 0,
+        "10": 8,
+        "120": 13,
+        "25": 13,
+        "3": 0,
+        "60": 13
+      },
+      "elapsed": 196.00624781847,
+      "execution_ms": 138.02417156100273,
+      "false_fits": 1,
+      "macro_attempts": 0,
+      "n": 18,
+      "proposals": 14102,
+      "raw_steps": 176952,
+      "rep_solves": [
+        13,
+        13,
+        13
+      ],
+      "scoring_ms": 48.79975265264511,
+      "solves": 13,
+      "throughput": 30.02477344924837,
+      "utility": 0.599096490856674,
+      "verified": 13
+    },
+    "review": {
+      "charged_ms": 473.70420694351196,
+      "check_ms": 1.2382070422172546,
+      "curve": {
+        "1": 0,
+        "10": 9,
+        "120": 12,
+        "25": 12,
+        "3": 0,
+        "60": 12
+      },
+      "elapsed": 229.10883191227913,
+      "execution_ms": 165.173177421093,
+      "false_fits": 1,
+      "macro_attempts": 0,
+      "n": 18,
+      "proposals": 15514,
+      "raw_steps": 196032,
+      "rep_solves": [
+        12,
+        12,
+        12
+      ],
+      "scoring_ms": 53.29710239171982,
+      "solves": 12,
+      "throughput": 25.332263940461416,
+      "utility": 0.5613849935708223,
+      "verified": 12
+    }
+  }
+}

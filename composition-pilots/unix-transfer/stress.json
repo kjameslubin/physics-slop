@@ -1,0 +1,67 @@
+{
+  "probe": {
+    "4": {
+      "bodies": 32,
+      "kept": 2,
+      "distinct": 2,
+      "examples": [
+        "(s | out(s))",
+        "(s | in(s))"
+      ]
+    },
+    "5": {
+      "bodies": 114,
+      "kept": 7,
+      "distinct": 7,
+      "examples": [
+        "(s | out(s))",
+        "(s | in(s))",
+        "(s | out(out(s)))",
+        "(s | out(in(s)))",
+        "(s | in(out(s)))"
+      ]
+    },
+    "6": {
+      "bodies": 422,
+      "kept": 27,
+      "distinct": 15,
+      "examples": [
+        "(s | out(s))",
+        "(s | in(s))",
+        "(s | out(out(s)))",
+        "(s | out(in(s)))",
+        "(s | in(out(s)))"
+      ]
+    },
+    "7": {
+      "bodies": 1647,
+      "kept": 97,
+      "distinct": 35,
+      "examples": [
+        "(s | out(s))",
+        "(s | in(s))",
+        "(s | out(out(s)))",
+        "(s | out(in(s)))",
+        "(s | in(out(s)))"
+      ]
+    }
+  },
+  "extra_example": {
+    "before": "in(out(repeat((s | out(s)), X)))",
+    "after": "(Y & repeat((s | out(s)), X))",
+    "expected": [
+      "nested",
+      "nested/a",
+      "nested/a/b",
+      "nested/a/b/c",
+      "nested/another"
+    ],
+    "predicted": [
+      "nested",
+      "nested/a",
+      "nested/a/b",
+      "nested/a/b/c",
+      "nested/another"
+    ]
+  }
+}

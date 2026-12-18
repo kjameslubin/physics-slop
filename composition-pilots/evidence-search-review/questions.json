@@ -1,0 +1,1809 @@
+{
+ "totals": {
+  "initial": {
+   "total": 16,
+   "tasks": {
+    "names": 16
+   }
+  },
+  "active": {
+   "total": 48,
+   "tasks": {
+    "names": 16,
+    "sorted": 16,
+    "lowercase": 16
+   }
+  },
+  "fixed": {
+   "total": 32,
+   "tasks": {
+    "names": 16,
+    "lowercase": 16
+   }
+  },
+  "replace_one": {
+   "total": 80,
+   "tasks": {
+    "names": 16,
+    "distinct": 16,
+    "sorted": 16,
+    "lowercase": 16,
+    "trim": 16
+   }
+  },
+  "diagnostic": {
+   "total": 80,
+   "tasks": {
+    "names": 16,
+    "distinct": 16,
+    "sorted": 16,
+    "lowercase": 16,
+    "trim": 16
+   }
+  },
+  "uniform": 38.833333333333336,
+  "best_separation": 48
+ },
+ "records": [
+  {
+   "seed": 9701421,
+   "flip": false,
+   "scope": "current",
+   "initial": [
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 15,
+   "edit_trials": 84,
+   "winning_programs": {
+    "names": [
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 1,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    28,
+    54,
+    54,
+    28,
+    54,
+    54,
+    28,
+    28,
+    28,
+    28,
+    54,
+    54,
+    28,
+    100
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.5,
+   "answers_per_tree": [
+    2,
+    3,
+    3,
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 9701421,
+   "flip": false,
+   "scope": "config",
+   "initial": [
+    "f14",
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 21,
+   "edit_trials": 107,
+   "winning_programs": {
+    "names": [
+     "f14",
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f14",
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f14",
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 1,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    40,
+    78,
+    40,
+    78,
+    78,
+    78,
+    40,
+    0,
+    78,
+    78,
+    40,
+    40,
+    40,
+    148
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.4166666666666665,
+   "answers_per_tree": [
+    2,
+    3,
+    2,
+    3,
+    3,
+    3,
+    2,
+    1,
+    3,
+    3,
+    2,
+    2,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 9701421,
+   "flip": true,
+   "scope": "current",
+   "initial": [
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 15,
+   "edit_trials": 84,
+   "winning_programs": {
+    "names": [
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 1,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    28,
+    54,
+    54,
+    28,
+    54,
+    54,
+    28,
+    28,
+    28,
+    28,
+    54,
+    54,
+    28,
+    100
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.5,
+   "answers_per_tree": [
+    2,
+    3,
+    3,
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 9701421,
+   "flip": true,
+   "scope": "config",
+   "initial": [
+    "f15",
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 21,
+   "edit_trials": 107,
+   "winning_programs": {
+    "names": [
+     "f15",
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f15",
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f15",
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 1,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    40,
+    78,
+    40,
+    78,
+    78,
+    78,
+    40,
+    0,
+    78,
+    78,
+    40,
+    40,
+    40,
+    148
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.4166666666666665,
+   "answers_per_tree": [
+    2,
+    3,
+    2,
+    3,
+    3,
+    3,
+    2,
+    1,
+    3,
+    3,
+    2,
+    2,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 5706701,
+   "flip": false,
+   "scope": "current",
+   "initial": [
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 15,
+   "edit_trials": 84,
+   "winning_programs": {
+    "names": [
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 0,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    54,
+    54,
+    54,
+    28,
+    28,
+    54,
+    54,
+    28,
+    28,
+    28,
+    54,
+    28,
+    28,
+    100
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.5,
+   "answers_per_tree": [
+    3,
+    3,
+    3,
+    2,
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 5706701,
+   "flip": false,
+   "scope": "config",
+   "initial": [
+    "f14",
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 21,
+   "edit_trials": 107,
+   "winning_programs": {
+    "names": [
+     "f14",
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f14",
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f14",
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 0,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    78,
+    78,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    78,
+    40,
+    40,
+    148
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.25,
+   "answers_per_tree": [
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 5706701,
+   "flip": true,
+   "scope": "current",
+   "initial": [
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 15,
+   "edit_trials": 84,
+   "winning_programs": {
+    "names": [
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 0,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    54,
+    54,
+    54,
+    28,
+    28,
+    54,
+    54,
+    28,
+    28,
+    28,
+    54,
+    28,
+    28,
+    100
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.5,
+   "answers_per_tree": [
+    3,
+    3,
+    3,
+    2,
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 5706701,
+   "flip": true,
+   "scope": "config",
+   "initial": [
+    "f15",
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 21,
+   "edit_trials": 107,
+   "winning_programs": {
+    "names": [
+     "f15",
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f15",
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f15",
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 0,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    78,
+    78,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    78,
+    40,
+    40,
+    148
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.25,
+   "answers_per_tree": [
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 1489391,
+   "flip": false,
+   "scope": "current",
+   "initial": [
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 15,
+   "edit_trials": 84,
+   "winning_programs": {
+    "names": [
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 0,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    54,
+    28,
+    28,
+    28,
+    54,
+    28,
+    54,
+    28,
+    54,
+    28,
+    28,
+    28,
+    28,
+    100
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.3333333333333335,
+   "answers_per_tree": [
+    3,
+    2,
+    2,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 1489391,
+   "flip": false,
+   "scope": "config",
+   "initial": [
+    "f14",
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 21,
+   "edit_trials": 107,
+   "winning_programs": {
+    "names": [
+     "f14",
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f14",
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f14",
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 3,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    0,
+    40,
+    40,
+    78,
+    78,
+    78,
+    78,
+    78,
+    40,
+    78,
+    78,
+    78,
+    40,
+    148
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.5833333333333335,
+   "answers_per_tree": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 1489391,
+   "flip": true,
+   "scope": "current",
+   "initial": [
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 15,
+   "edit_trials": 84,
+   "winning_programs": {
+    "names": [
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 0,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    54,
+    28,
+    28,
+    28,
+    54,
+    28,
+    54,
+    28,
+    54,
+    28,
+    28,
+    28,
+    28,
+    100
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.3333333333333335,
+   "answers_per_tree": [
+    3,
+    2,
+    2,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 1489391,
+   "flip": true,
+   "scope": "config",
+   "initial": [
+    "f15",
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 21,
+   "edit_trials": 107,
+   "winning_programs": {
+    "names": [
+     "f15",
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f15",
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f15",
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 3,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    0,
+    40,
+    40,
+    78,
+    78,
+    78,
+    78,
+    78,
+    40,
+    78,
+    78,
+    78,
+    40,
+    148
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.5833333333333335,
+   "answers_per_tree": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 7917121,
+   "flip": false,
+   "scope": "current",
+   "initial": [
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 15,
+   "edit_trials": 84,
+   "winning_programs": {
+    "names": [
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 2,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    28,
+    28,
+    54,
+    28,
+    28,
+    54,
+    28,
+    54,
+    54,
+    28,
+    54,
+    54,
+    28,
+    100
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.5,
+   "answers_per_tree": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    3,
+    2,
+    3,
+    3,
+    2,
+    3,
+    3,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 7917121,
+   "flip": false,
+   "scope": "config",
+   "initial": [
+    "f14",
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 21,
+   "edit_trials": 107,
+   "winning_programs": {
+    "names": [
+     "f14",
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f14",
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f14",
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f14",
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 1,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    40,
+    78,
+    78,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    78,
+    78,
+    40,
+    148
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.3333333333333335,
+   "answers_per_tree": [
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 7917121,
+   "flip": true,
+   "scope": "current",
+   "initial": [
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 15,
+   "edit_trials": 84,
+   "winning_programs": {
+    "names": [
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 2,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    28,
+    28,
+    54,
+    28,
+    28,
+    54,
+    28,
+    54,
+    54,
+    28,
+    54,
+    54,
+    28,
+    100
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.5,
+   "answers_per_tree": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    3,
+    2,
+    3,
+    3,
+    2,
+    3,
+    3,
+    2,
+    5
+   ],
+   "max_possible": 3
+  },
+  {
+   "seed": 7917121,
+   "flip": true,
+   "scope": "config",
+   "initial": [
+    "f15",
+    "f7",
+    "map(base)"
+   ],
+   "proposals": 175,
+   "candidates": 21,
+   "edit_trials": 107,
+   "winning_programs": {
+    "names": [
+     "f15",
+     "f7",
+     "map(base)"
+    ],
+    "distinct": [
+     "f15",
+     "f7",
+     "map(base)",
+     "unique"
+    ],
+    "sorted": [
+     "f15",
+     "f7",
+     "map(base)",
+     "sort"
+    ],
+    "lowercase": [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(lower)"
+    ],
+    "trim": [
+     "f15",
+     "f7",
+     "map(base)",
+     "map(trim)"
+    ]
+   },
+   "choices": {
+    "initial": null,
+    "active": 1,
+    "fixed": 12,
+    "replace_one": 13,
+    "diagnostic": 13
+   },
+   "splits": [
+    40,
+    78,
+    78,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    78,
+    78,
+    40,
+    148
+   ],
+   "passed": {
+    "initial": [
+     "names"
+    ],
+    "active": [
+     "names",
+     "sorted",
+     "lowercase"
+    ],
+    "fixed": [
+     "names",
+     "lowercase"
+    ],
+    "replace_one": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ],
+    "diagnostic": [
+     "names",
+     "distinct",
+     "sorted",
+     "lowercase",
+     "trim"
+    ]
+   },
+   "uniform": 2.3333333333333335,
+   "answers_per_tree": [
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    2,
+    5
+   ],
+   "max_possible": 3
+  }
+ ]
+}

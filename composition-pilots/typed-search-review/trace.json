@@ -1,0 +1,338 @@
+{
+ "base": {
+  "log": [
+   {
+    "action": "queue",
+    "depth": 1,
+    "code": [
+     "f10"
+    ],
+    "rank": 1,
+    "total": 16,
+    "queue_size": 16
+   },
+   {
+    "action": "queue",
+    "depth": 2,
+    "code": [
+     "f10",
+     "f12"
+    ],
+    "rank": 1,
+    "total": 123,
+    "queue_size": 123
+   },
+   {
+    "action": "queue",
+    "depth": 3,
+    "code": [
+     "f10",
+     "f12",
+     "read"
+    ],
+    "rank": 4,
+    "total": 592,
+    "queue_size": 192
+   },
+   {
+    "action": "queue",
+    "depth": 4,
+    "code": [
+     "f10",
+     "f12",
+     "read",
+     "lines"
+    ],
+    "rank": 20,
+    "total": 734,
+    "queue_size": 192
+   }
+  ],
+  "attempts": 9373,
+  "fits": [
+   {
+    "code": [
+     "f10",
+     "f12",
+     "read",
+     "lines",
+     "last"
+    ],
+    "raw": [
+     "closure(up)",
+     "filter(join0 file)",
+     "first",
+     "cd",
+     "join0",
+     "read",
+     "trim",
+     "resolve",
+     "read",
+     "lines",
+     "last"
+    ],
+    "at": 9373
+   }
+  ]
+ },
+ "pair": {
+  "log": [
+   {
+    "action": "queue",
+    "depth": 1,
+    "code": [
+     "f14"
+    ],
+    "rank": 1,
+    "total": 17,
+    "queue_size": 17
+   },
+   {
+    "action": "queue",
+    "depth": 1,
+    "code": [
+     "f10"
+    ],
+    "rank": 2,
+    "total": 17,
+    "queue_size": 17
+   },
+   {
+    "action": "reject duplicate",
+    "code": [
+     "f10",
+     "f12"
+    ],
+    "seen": true,
+    "pending": false
+   },
+   {
+    "action": "queue",
+    "depth": 2,
+    "code": [
+     "f14",
+     "read"
+    ],
+    "rank": 6,
+    "total": 131,
+    "queue_size": 131
+   },
+   {
+    "action": "queue",
+    "depth": 3,
+    "code": [
+     "f14",
+     "read",
+     "lines"
+    ],
+    "rank": 21,
+    "total": 640,
+    "queue_size": 192
+   }
+  ],
+  "attempts": 4985,
+  "fits": [
+   {
+    "code": [
+     "f14",
+     "read",
+     "lines",
+     "last"
+    ],
+    "raw": [
+     "closure(up)",
+     "filter(join0 file)",
+     "first",
+     "cd",
+     "join0",
+     "read",
+     "trim",
+     "resolve",
+     "read",
+     "lines",
+     "last"
+    ],
+    "at": 4985
+   }
+  ]
+ },
+ "last": {
+  "log": [
+   {
+    "action": "queue",
+    "depth": 1,
+    "code": [
+     "f10"
+    ],
+    "rank": 1,
+    "total": 17,
+    "queue_size": 17
+   },
+   {
+    "action": "queue",
+    "depth": 1,
+    "code": [
+     "f14"
+    ],
+    "rank": 17,
+    "total": 17,
+    "queue_size": 17
+   },
+   {
+    "action": "reject duplicate",
+    "code": [
+     "f10",
+     "f12"
+    ],
+    "seen": true,
+    "pending": false
+   },
+   {
+    "action": "queue",
+    "depth": 2,
+    "code": [
+     "f14",
+     "read"
+    ],
+    "rank": 127,
+    "total": 131,
+    "queue_size": 131
+   },
+   {
+    "action": "prune",
+    "depth": 3,
+    "code": [
+     "f14",
+     "read",
+     "lines"
+    ],
+    "rank": 500,
+    "total": 640,
+    "queue_size": 192
+   },
+   {
+    "action": "reject duplicate",
+    "code": [
+     "f10",
+     "join0",
+     "read",
+     "trim",
+     "resolve"
+    ],
+    "seen": true,
+    "pending": false
+   }
+  ],
+  "attempts": 24000,
+  "fits": []
+ },
+ "revisit": {
+  "log": [
+   {
+    "action": "queue",
+    "depth": 1,
+    "code": [
+     "f10"
+    ],
+    "rank": 1,
+    "total": 17,
+    "queue_size": 17
+   },
+   {
+    "action": "queue",
+    "depth": 1,
+    "code": [
+     "f14"
+    ],
+    "rank": 17,
+    "total": 17,
+    "queue_size": 17
+   },
+   {
+    "action": "queue",
+    "depth": 2,
+    "code": [
+     "f10",
+     "f12"
+    ],
+    "rank": 1,
+    "total": 132,
+    "queue_size": 132
+   },
+   {
+    "action": "queue",
+    "depth": 2,
+    "code": [
+     "f14",
+     "read"
+    ],
+    "rank": 128,
+    "total": 132,
+    "queue_size": 132
+   },
+   {
+    "action": "queue",
+    "depth": 3,
+    "code": [
+     "f10",
+     "f12",
+     "read"
+    ],
+    "rank": 4,
+    "total": 649,
+    "queue_size": 192
+   },
+   {
+    "action": "prune",
+    "depth": 3,
+    "code": [
+     "f14",
+     "read",
+     "lines"
+    ],
+    "rank": 509,
+    "total": 649,
+    "queue_size": 192
+   },
+   {
+    "action": "queue",
+    "depth": 4,
+    "code": [
+     "f10",
+     "f12",
+     "read",
+     "lines"
+    ],
+    "rank": 20,
+    "total": 720,
+    "queue_size": 192
+   }
+  ],
+  "attempts": 9715,
+  "fits": [
+   {
+    "code": [
+     "f10",
+     "f12",
+     "read",
+     "lines",
+     "last"
+    ],
+    "raw": [
+     "closure(up)",
+     "filter(join0 file)",
+     "first",
+     "cd",
+     "join0",
+     "read",
+     "trim",
+     "resolve",
+     "read",
+     "lines",
+     "last"
+    ],
+    "at": 9715
+   }
+  ]
+ }
+}

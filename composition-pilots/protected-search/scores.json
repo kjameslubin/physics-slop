@@ -1,0 +1,867 @@
+{
+ "checks": 4160,
+ "hash": "ab3465dbcd50eeb3e167e6de26e99ce7185de83f13e584c4893af23aab0373c5",
+ "phases": 636,
+ "summaries": {
+  "both": {
+   "changes": {
+    "actions": [
+     {
+      "change": 1,
+      "domain": "source",
+      "id": 12,
+      "other": "[arg0 has keep left] arg0 has keep [arg1 has reject left] countLF",
+      "prim": null,
+      "shape": "first +a -b count"
+     },
+     {
+      "change": 1,
+      "domain": "source",
+      "id": 45,
+      "other": "[arg1 has reject unique] [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 45,
+      "other": "arg1 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 46,
+      "other": "arg0 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 47,
+      "other": "arg0 has reject arg1 has reject right unique",
+      "prim": null,
+      "shape": "-a -b last uniq"
+     }
+    ],
+    "frequency": [
+     {
+      "change": -1,
+      "domain": "generated",
+      "id": 24,
+      "other": null,
+      "prim": "arg0 has keep unique left upper unique length",
+      "shape": "+a first low uniq count"
+     }
+    ],
+    "mixed": [
+     {
+      "change": -1,
+      "domain": "generated",
+      "id": 24,
+      "other": null,
+      "prim": "arg0 has keep unique left upper unique length",
+      "shape": "+a first low uniq count"
+     },
+     {
+      "change": 1,
+      "domain": "source",
+      "id": 45,
+      "other": "arg1 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 45,
+      "other": "arg1 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 46,
+      "other": "arg0 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     }
+    ],
+    "wide_actions": [
+     {
+      "change": 1,
+      "domain": "source",
+      "id": 12,
+      "other": "[arg0 has keep left] arg0 has keep [arg1 has reject left] countLF",
+      "prim": null,
+      "shape": "first +a -b count"
+     },
+     {
+      "change": 1,
+      "domain": "source",
+      "id": 45,
+      "other": "[arg1 has reject unique] [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 45,
+      "other": "arg1 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 46,
+      "other": "arg0 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     }
+    ],
+    "wide_frequency": [],
+    "wide_mixed": [
+     {
+      "change": 1,
+      "domain": "source",
+      "id": 45,
+      "other": "arg1 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 45,
+      "other": "arg1 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 46,
+      "other": "arg0 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     }
+    ]
+   },
+   "rivals": {
+    "beam": {
+     "above": 0,
+     "all_solved": 34,
+     "costs": 500807,
+     "covered": 6,
+     "ms": 956.9556768536568,
+     "multi_change": 6,
+     "paths": 243,
+     "solved": 3
+    },
+    "edits": {
+     "above": 0,
+     "all_solved": 33,
+     "costs": 367171,
+     "covered": 14,
+     "ms": 576.5309619307518,
+     "multi_change": 5,
+     "paths": 477,
+     "solved": 2
+    },
+    "first_ok": 31,
+    "joint": 16,
+    "no_fit": 57,
+    "wrong": 40
+   },
+   "stats": {
+    "actions": {
+     "attempts": 68,
+     "by_cap": {
+      "12000": 9,
+      "24000": 38,
+      "36000": 52,
+      "48000": 52
+     },
+     "median": 34.23999947309494,
+     "ms": 4270.5893268585205,
+     "none": 51,
+     "proposed": 2133,
+     "solved": 52,
+     "uses": 12,
+     "work": 2747563,
+     "wrong": 25
+    },
+    "frequency": {
+     "attempts": 68,
+     "by_cap": {
+      "12000": 9,
+      "24000": 38,
+      "36000": 46,
+      "48000": 46
+     },
+     "median": 33.781729474663734,
+     "ms": 4093.8679938316345,
+     "none": 60,
+     "proposed": 4530,
+     "solved": 46,
+     "uses": 1,
+     "work": 2673174,
+     "wrong": 22
+    },
+    "mixed": {
+     "attempts": 68,
+     "by_cap": {
+      "12000": 9,
+      "24000": 38,
+      "36000": 49,
+      "48000": 49
+     },
+     "median": 33.44610348343849,
+     "ms": 4080.892367064953,
+     "none": 54,
+     "proposed": 4525,
+     "solved": 49,
+     "uses": 10,
+     "work": 2673419,
+     "wrong": 25
+    },
+    "old": {
+     "attempts": 128,
+     "by_cap": {
+      "12000": 9,
+      "24000": 38,
+      "36000": 38,
+      "48000": 38
+     },
+     "median": 26.520500004291534,
+     "ms": 3336.8507040143013,
+     "none": 68,
+     "proposed": 0,
+     "solved": 38,
+     "uses": 0,
+     "work": 2333779,
+     "wrong": 22
+    },
+    "primitive": {
+     "attempts": 68,
+     "by_cap": {
+      "12000": 9,
+      "24000": 38,
+      "36000": 47,
+      "48000": 47
+     },
+     "median": 35.410624489188194,
+     "ms": 4403.466875016689,
+     "none": 59,
+     "proposed": 0,
+     "solved": 47,
+     "uses": 0,
+     "work": 2782241,
+     "wrong": 22
+    },
+    "wide_actions": {
+     "attempts": 59,
+     "by_cap": {
+      "12000": 9,
+      "24000": 38,
+      "36000": 48,
+      "48000": 51
+     },
+     "median": 42.30289597809315,
+     "ms": 5583.839456886053,
+     "none": 52,
+     "proposed": 2137,
+     "solved": 51,
+     "uses": 4,
+     "work": 3396610,
+     "wrong": 25
+    },
+    "wide_frequency": {
+     "attempts": 59,
+     "by_cap": {
+      "12000": 9,
+      "24000": 38,
+      "36000": 47,
+      "48000": 47
+     },
+     "median": 41.73291701078415,
+     "ms": 5556.957121044397,
+     "none": 56,
+     "proposed": 5698,
+     "solved": 47,
+     "uses": 0,
+     "work": 3376919,
+     "wrong": 25
+    },
+    "wide_mixed": {
+     "attempts": 59,
+     "by_cap": {
+      "12000": 9,
+      "24000": 38,
+      "36000": 47,
+      "48000": 50
+     },
+     "median": 42.126917004585266,
+     "ms": 5528.733625024557,
+     "none": 52,
+     "proposed": 5324,
+     "solved": 50,
+     "uses": 3,
+     "work": 3362541,
+     "wrong": 26
+    },
+    "wide_primitive": {
+     "attempts": 59,
+     "by_cap": {
+      "12000": 9,
+      "24000": 38,
+      "36000": 47,
+      "48000": 47
+     },
+     "median": 42.57097999751568,
+     "ms": 5700.930536031723,
+     "none": 57,
+     "proposed": 0,
+     "solved": 47,
+     "uses": 0,
+     "work": 3443538,
+     "wrong": 24
+    }
+   }
+  },
+  "generated": {
+   "changes": {
+    "actions": [
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 45,
+      "other": "arg1 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 46,
+      "other": "arg0 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 47,
+      "other": "arg0 has reject arg1 has reject right unique",
+      "prim": null,
+      "shape": "-a -b last uniq"
+     }
+    ],
+    "frequency": [
+     {
+      "change": -1,
+      "domain": "generated",
+      "id": 24,
+      "other": null,
+      "prim": "arg0 has keep unique left upper unique length",
+      "shape": "+a first low uniq count"
+     }
+    ],
+    "mixed": [
+     {
+      "change": -1,
+      "domain": "generated",
+      "id": 24,
+      "other": null,
+      "prim": "arg0 has keep unique left upper unique length",
+      "shape": "+a first low uniq count"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 45,
+      "other": "arg1 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 46,
+      "other": "arg0 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     }
+    ],
+    "wide_actions": [
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 45,
+      "other": "arg1 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 46,
+      "other": "arg0 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     }
+    ],
+    "wide_frequency": [],
+    "wide_mixed": [
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 45,
+      "other": "arg1 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     },
+     {
+      "change": 1,
+      "domain": "generated",
+      "id": 46,
+      "other": "arg0 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     }
+    ]
+   },
+   "rivals": {
+    "beam": {
+     "above": 0,
+     "all_solved": 11,
+     "costs": 333691,
+     "covered": 5,
+     "ms": 648.3974198400974,
+     "multi_change": 5,
+     "paths": 185,
+     "solved": 2
+    },
+    "edits": {
+     "above": 0,
+     "all_solved": 10,
+     "costs": 231331,
+     "covered": 9,
+     "ms": 367.404788851738,
+     "multi_change": 4,
+     "paths": 321,
+     "solved": 1
+    },
+    "first_ok": 9,
+    "joint": 11,
+    "no_fit": 28,
+    "wrong": 27
+   },
+   "stats": {
+    "actions": {
+     "attempts": 33,
+     "by_cap": {
+      "12000": 4,
+      "24000": 14,
+      "36000": 22,
+      "48000": 22
+     },
+     "median": 31.681229010224342,
+     "ms": 1921.0339948236942,
+     "none": 22,
+     "proposed": 434,
+     "solved": 22,
+     "uses": 6,
+     "work": 1318485,
+     "wrong": 20
+    },
+    "frequency": {
+     "attempts": 33,
+     "by_cap": {
+      "12000": 4,
+      "24000": 14,
+      "36000": 18,
+      "48000": 18
+     },
+     "median": 31.448416993021965,
+     "ms": 1835.7271639704704,
+     "none": 29,
+     "proposed": 2272,
+     "solved": 18,
+     "uses": 1,
+     "work": 1297877,
+     "wrong": 17
+    },
+    "mixed": {
+     "attempts": 33,
+     "by_cap": {
+      "12000": 4,
+      "24000": 14,
+      "36000": 20,
+      "48000": 20
+     },
+     "median": 30.21204149723053,
+     "ms": 1814.653993934393,
+     "none": 24,
+     "proposed": 1680,
+     "solved": 20,
+     "uses": 5,
+     "work": 1284430,
+     "wrong": 20
+    },
+    "old": {
+     "attempts": 64,
+     "by_cap": {
+      "12000": 4,
+      "24000": 14,
+      "36000": 14,
+      "48000": 14
+     },
+     "median": 24.43927100300789,
+     "ms": 1477.345704972744,
+     "none": 33,
+     "proposed": 0,
+     "solved": 14,
+     "uses": 0,
+     "work": 1132712,
+     "wrong": 17
+    },
+    "primitive": {
+     "attempts": 33,
+     "by_cap": {
+      "12000": 4,
+      "24000": 14,
+      "36000": 19,
+      "48000": 19
+     },
+     "median": 33.455125004053116,
+     "ms": 1992.527417063713,
+     "none": 28,
+     "proposed": 0,
+     "solved": 19,
+     "uses": 0,
+     "work": 1351056,
+     "wrong": 17
+    },
+    "wide_actions": {
+     "attempts": 28,
+     "by_cap": {
+      "12000": 4,
+      "24000": 14,
+      "36000": 19,
+      "48000": 21
+     },
+     "median": 38.099041521549225,
+     "ms": 2542.772414982319,
+     "none": 23,
+     "proposed": 500,
+     "solved": 21,
+     "uses": 2,
+     "work": 1642802,
+     "wrong": 20
+    },
+    "wide_frequency": {
+     "attempts": 28,
+     "by_cap": {
+      "12000": 4,
+      "24000": 14,
+      "36000": 19,
+      "48000": 19
+     },
+     "median": 38.099041521549225,
+     "ms": 2532.9285420775414,
+     "none": 26,
+     "proposed": 2875,
+     "solved": 19,
+     "uses": 0,
+     "work": 1642326,
+     "wrong": 19
+    },
+    "wide_mixed": {
+     "attempts": 28,
+     "by_cap": {
+      "12000": 4,
+      "24000": 14,
+      "36000": 19,
+      "48000": 21
+     },
+     "median": 38.099041521549225,
+     "ms": 2520.0994170308113,
+     "none": 23,
+     "proposed": 2237,
+     "solved": 21,
+     "uses": 2,
+     "work": 1630195,
+     "wrong": 20
+    },
+    "wide_primitive": {
+     "attempts": 28,
+     "by_cap": {
+      "12000": 4,
+      "24000": 14,
+      "36000": 19,
+      "48000": 19
+     },
+     "median": 38.099041521549225,
+     "ms": 2616.6135799884796,
+     "none": 27,
+     "proposed": 0,
+     "solved": 19,
+     "uses": 0,
+     "work": 1688057,
+     "wrong": 18
+    }
+   }
+  },
+  "source": {
+   "changes": {
+    "actions": [
+     {
+      "change": 1,
+      "domain": "source",
+      "id": 12,
+      "other": "[arg0 has keep left] arg0 has keep [arg1 has reject left] countLF",
+      "prim": null,
+      "shape": "first +a -b count"
+     },
+     {
+      "change": 1,
+      "domain": "source",
+      "id": 45,
+      "other": "[arg1 has reject unique] [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     }
+    ],
+    "frequency": [],
+    "mixed": [
+     {
+      "change": 1,
+      "domain": "source",
+      "id": 45,
+      "other": "arg1 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     }
+    ],
+    "wide_actions": [
+     {
+      "change": 1,
+      "domain": "source",
+      "id": 12,
+      "other": "[arg0 has keep left] arg0 has keep [arg1 has reject left] countLF",
+      "prim": null,
+      "shape": "first +a -b count"
+     },
+     {
+      "change": 1,
+      "domain": "source",
+      "id": 45,
+      "other": "[arg1 has reject unique] [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     }
+    ],
+    "wide_frequency": [],
+    "wide_mixed": [
+     {
+      "change": 1,
+      "domain": "source",
+      "id": 45,
+      "other": "arg1 has reject [arg2 has reject left] unique",
+      "prim": null,
+      "shape": "-a -b first uniq"
+     }
+    ]
+   },
+   "rivals": {
+    "beam": {
+     "above": 0,
+     "all_solved": 23,
+     "costs": 167116,
+     "covered": 1,
+     "ms": 308.55825701355934,
+     "multi_change": 1,
+     "paths": 58,
+     "solved": 1
+    },
+    "edits": {
+     "above": 0,
+     "all_solved": 23,
+     "costs": 135840,
+     "covered": 5,
+     "ms": 209.12617307901382,
+     "multi_change": 1,
+     "paths": 156,
+     "solved": 1
+    },
+    "first_ok": 22,
+    "joint": 5,
+    "no_fit": 29,
+    "wrong": 13
+   },
+   "stats": {
+    "actions": {
+     "attempts": 35,
+     "by_cap": {
+      "12000": 5,
+      "24000": 24,
+      "36000": 30,
+      "48000": 30
+     },
+     "median": 38.10537500679493,
+     "ms": 2349.5553320348263,
+     "none": 29,
+     "proposed": 1699,
+     "solved": 30,
+     "uses": 6,
+     "work": 1429078,
+     "wrong": 5
+    },
+    "frequency": {
+     "attempts": 35,
+     "by_cap": {
+      "12000": 5,
+      "24000": 24,
+      "36000": 28,
+      "48000": 28
+     },
+     "median": 37.24899999797344,
+     "ms": 2258.140829861164,
+     "none": 31,
+     "proposed": 2258,
+     "solved": 28,
+     "uses": 0,
+     "work": 1375297,
+     "wrong": 5
+    },
+    "mixed": {
+     "attempts": 35,
+     "by_cap": {
+      "12000": 5,
+      "24000": 24,
+      "36000": 29,
+      "48000": 29
+     },
+     "median": 37.609936997294426,
+     "ms": 2266.23837313056,
+     "none": 30,
+     "proposed": 2845,
+     "solved": 29,
+     "uses": 5,
+     "work": 1388989,
+     "wrong": 5
+    },
+    "old": {
+     "attempts": 64,
+     "by_cap": {
+      "12000": 5,
+      "24000": 24,
+      "36000": 24,
+      "48000": 24
+     },
+     "median": 29.645417004823685,
+     "ms": 1859.5049990415573,
+     "none": 35,
+     "proposed": 0,
+     "solved": 24,
+     "uses": 0,
+     "work": 1201067,
+     "wrong": 5
+    },
+    "primitive": {
+     "attempts": 35,
+     "by_cap": {
+      "12000": 5,
+      "24000": 24,
+      "36000": 28,
+      "48000": 28
+     },
+     "median": 39.17189599573612,
+     "ms": 2410.939457952976,
+     "none": 31,
+     "proposed": 0,
+     "solved": 28,
+     "uses": 0,
+     "work": 1431185,
+     "wrong": 5
+    },
+    "wide_actions": {
+     "attempts": 31,
+     "by_cap": {
+      "12000": 5,
+      "24000": 24,
+      "36000": 29,
+      "48000": 30
+     },
+     "median": 48.479916036129,
+     "ms": 3041.067041903734,
+     "none": 29,
+     "proposed": 1637,
+     "solved": 30,
+     "uses": 2,
+     "work": 1753808,
+     "wrong": 5
+    },
+    "wide_frequency": {
+     "attempts": 31,
+     "by_cap": {
+      "12000": 5,
+      "24000": 24,
+      "36000": 28,
+      "48000": 28
+     },
+     "median": 46.386666014790535,
+     "ms": 3024.028578966856,
+     "none": 30,
+     "proposed": 2823,
+     "solved": 28,
+     "uses": 0,
+     "work": 1734593,
+     "wrong": 6
+    },
+    "wide_mixed": {
+     "attempts": 31,
+     "by_cap": {
+      "12000": 5,
+      "24000": 24,
+      "36000": 28,
+      "48000": 29
+     },
+     "median": 47.575249537825584,
+     "ms": 3008.634207993746,
+     "none": 29,
+     "proposed": 3087,
+     "solved": 29,
+     "uses": 1,
+     "work": 1732346,
+     "wrong": 6
+    },
+    "wide_primitive": {
+     "attempts": 31,
+     "by_cap": {
+      "12000": 5,
+      "24000": 24,
+      "36000": 28,
+      "48000": 28
+     },
+     "median": 48.31708298623562,
+     "ms": 3084.3169560432434,
+     "none": 30,
+     "proposed": 0,
+     "solved": 28,
+     "uses": 0,
+     "work": 1755481,
+     "wrong": 6
+    }
+   }
+  }
+ },
+ "unix_ms": 31625.778160989285
+}

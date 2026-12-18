@@ -1,0 +1,679 @@
+{
+  "examples": {
+    "basic": [
+      {
+        "input": "ax\nx!\nnn\nx\n",
+        "pattern": "x",
+        "status": 0,
+        "stdout": "3\n"
+      },
+      {
+        "input": "xx\nn\nx.x",
+        "pattern": "x",
+        "status": 0,
+        "stdout": "2\n"
+      },
+      {
+        "input": "rain\nfog\n",
+        "pattern": "z",
+        "status": 1,
+        "stdout": "0\n"
+      },
+      {
+        "input": "x\nx.\nz\n",
+        "pattern": ".",
+        "status": 0,
+        "stdout": "3\n"
+      },
+      {
+        "input": "txt\naxt\nax\n",
+        "pattern": "^a",
+        "status": 0,
+        "stdout": "2\n"
+      },
+      {
+        "input": null,
+        "pattern": "missing",
+        "status": 2,
+        "stdout": ""
+      },
+      {
+        "input": "^a",
+        "pattern": "^a",
+        "status": 1,
+        "stdout": "0\n"
+      }
+    ],
+    "fixed": [
+      {
+        "input": "ax\nx!\nnn\nx\n",
+        "pattern": "x",
+        "status": 0,
+        "stdout": "3\n"
+      },
+      {
+        "input": "xx\nn\nx.x",
+        "pattern": "x",
+        "status": 0,
+        "stdout": "2\n"
+      },
+      {
+        "input": "rain\nfog\n",
+        "pattern": "z",
+        "status": 1,
+        "stdout": "0\n"
+      },
+      {
+        "input": "x\nx.\nz\n",
+        "pattern": ".",
+        "status": 0,
+        "stdout": "1\n"
+      },
+      {
+        "input": "txt\naxt\nax\n",
+        "pattern": "^a",
+        "status": 1,
+        "stdout": "0\n"
+      },
+      {
+        "input": null,
+        "pattern": "missing",
+        "status": 2,
+        "stdout": ""
+      },
+      {
+        "input": ".xx.",
+        "pattern": "x",
+        "status": 0,
+        "stdout": "1\n"
+      }
+    ]
+  },
+  "orders": 100,
+  "policies": [
+    {
+      "done": "testZero",
+      "empty": "number",
+      "eof": "close",
+      "err": "error",
+      "line": "match",
+      "no": "skip",
+      "nonzero": "ok",
+      "ready": "read",
+      "start": "file",
+      "yes": "inc",
+      "zero": "no"
+    },
+    {
+      "done": "testZero",
+      "empty": "number",
+      "eof": "close",
+      "err": "error",
+      "line": "match",
+      "no": "occurrences",
+      "nonzero": "ok",
+      "ready": "read",
+      "start": "file",
+      "yes": "inc",
+      "zero": "no"
+    },
+    {
+      "done": "testZero",
+      "empty": "number",
+      "eof": "close",
+      "err": "error",
+      "line": "regex",
+      "no": "skip",
+      "nonzero": "ok",
+      "ready": "read",
+      "start": "file",
+      "yes": "inc",
+      "zero": "no"
+    }
+  ],
+  "source": {
+    "cat": {
+      "closed": "ok",
+      "empty": "ok",
+      "eof": "close",
+      "err": "no",
+      "line": "emit",
+      "ready": "read",
+      "sent": "skip",
+      "start": "file"
+    },
+    "cd": {
+      "dash": "back",
+      "done": "ok",
+      "err": "no",
+      "start": "move"
+    },
+    "find": {
+      "closed": "ok",
+      "entry": "inspect",
+      "eof": "close",
+      "err": "no",
+      "folder": "descend",
+      "other": "skip",
+      "ready": "next",
+      "regular": "emit",
+      "sent": "skip",
+      "start": "dir"
+    },
+    "first": {
+      "closed": "ok",
+      "empty": "no",
+      "eof": "close",
+      "err": "error",
+      "line": "match",
+      "no": "skip",
+      "ready": "read",
+      "sent": "close",
+      "start": "file",
+      "yes": "emit"
+    },
+    "grep": {
+      "closed": "ok",
+      "empty": "no",
+      "eof": "close",
+      "err": "error",
+      "line": "match",
+      "no": "skip",
+      "ready": "read",
+      "sent": "skip",
+      "start": "file",
+      "yes": "emit"
+    },
+    "ls": {
+      "closed": "sort",
+      "done": "ok",
+      "entry": "hidden",
+      "eof": "close",
+      "err": "no",
+      "no": "emit",
+      "ready": "next",
+      "sent": "skip",
+      "start": "dir",
+      "yes": "skip"
+    },
+    "wc": {
+      "done": "ok",
+      "empty": "number",
+      "eof": "close",
+      "err": "no",
+      "line": "countLF",
+      "ready": "read",
+      "start": "file"
+    }
+  },
+  "source_ms": 3.458792,
+  "summary": {
+    "basic": {
+      "test_first": {
+        "all": {
+          "attempts": 455.5,
+          "interactions": 3037.5,
+          "ms": 2.6782500000000002,
+          "paired_median": 0.9669503475470587,
+          "programs": [
+            2
+          ],
+          "ratio_of_sums": 0.8743153350651106,
+          "replays": 676.5,
+          "steps": 6362.0,
+          "ties": 0,
+          "total_attempts": 51708,
+          "total_steps": 769537,
+          "wins": 34
+        },
+        "both": {
+          "attempts": 449.5,
+          "interactions": 3023.5,
+          "ms": 2.6797705,
+          "paired_median": 0.9908775051007603,
+          "programs": [
+            2
+          ],
+          "ratio_of_sums": 0.8923931093391057,
+          "replays": 675.5,
+          "steps": 6336.5,
+          "ties": 0,
+          "total_attempts": 50544,
+          "total_steps": 753948,
+          "wins": 43
+        },
+        "cat": {
+          "attempts": 411.5,
+          "interactions": 2714.5,
+          "ms": 2.294875,
+          "paired_median": 0.9955040229223056,
+          "programs": [
+            2
+          ],
+          "ratio_of_sums": 0.9948337453719585,
+          "replays": 520.0,
+          "steps": 5880.5,
+          "ties": 0,
+          "total_attempts": 44850,
+          "total_steps": 676312,
+          "wins": 0
+        },
+        "first": {
+          "attempts": 435.5,
+          "interactions": 2938.0,
+          "ms": 2.5770835,
+          "paired_median": 1.004105309890721,
+          "programs": [
+            2
+          ],
+          "ratio_of_sums": 0.9113737155365556,
+          "replays": 664.0,
+          "steps": 6075.5,
+          "ties": 0,
+          "total_attempts": 49534,
+          "total_steps": 738246,
+          "wins": 53
+        },
+        "grep": {
+          "attempts": 435.5,
+          "interactions": 2938.0,
+          "ms": 2.622584,
+          "paired_median": 1.004105309890721,
+          "programs": [
+            2
+          ],
+          "ratio_of_sums": 0.9113737155365556,
+          "replays": 664.0,
+          "steps": 6075.5,
+          "ties": 0,
+          "total_attempts": 49534,
+          "total_steps": 738246,
+          "wins": 53
+        },
+        "scratch": {
+          "attempts": 410.0,
+          "interactions": 2699.5,
+          "ms": 2.295375,
+          "paired_median": 1.0,
+          "programs": [
+            2
+          ],
+          "ratio_of_sums": 1.0,
+          "replays": 515.5,
+          "steps": 5832.0,
+          "ties": 100,
+          "total_attempts": 44638,
+          "total_steps": 672818,
+          "wins": 0
+        },
+        "wc": {
+          "attempts": 417.5,
+          "interactions": 2832.0,
+          "ms": 2.3767285,
+          "paired_median": 0.9779262832682984,
+          "programs": [
+            2
+          ],
+          "ratio_of_sums": 0.9765123708093312,
+          "replays": 535.5,
+          "steps": 6120.5,
+          "ties": 0,
+          "total_attempts": 45658,
+          "total_steps": 689001,
+          "wins": 0
+        }
+      },
+      "uniform": {
+        "all": {
+          "attempts": 474.0,
+          "interactions": 3184.0,
+          "ms": 2.815896,
+          "paired_median": 0.9773433436027372,
+          "programs": [
+            2
+          ],
+          "ratio_of_sums": 0.8846163637937443,
+          "replays": 708.5,
+          "steps": 6542.5,
+          "ties": 0,
+          "total_attempts": 53369,
+          "total_steps": 785588,
+          "wins": 40
+        },
+        "both": {
+          "attempts": 471.5,
+          "interactions": 3180.5,
+          "ms": 2.734687,
+          "paired_median": 0.9959816395668748,
+          "programs": [
+            2
+          ],
+          "ratio_of_sums": 0.902325460612592,
+          "replays": 700.5,
+          "steps": 6507.5,
+          "ties": 0,
+          "total_attempts": 52258,
+          "total_steps": 770170,
+          "wins": 48
+        },
+        "cat": {
+          "attempts": 422.5,
+          "interactions": 2833.0,
+          "ms": 2.3495205,
+          "paired_median": 0.9959669261670975,
+          "programs": [
+            2
+          ],
+          "ratio_of_sums": 0.9952410754052533,
+          "replays": 550.0,
+          "steps": 6061.0,
+          "ties": 10,
+          "total_attempts": 46993,
+          "total_steps": 698267,
+          "wins": 0
+        },
+        "first": {
+          "attempts": 463.0,
+          "interactions": 3113.5,
+          "ms": 2.698646,
+          "paired_median": 1.0039956112324466,
+          "programs": [
+            2
+          ],
+          "ratio_of_sums": 0.9139526442320338,
+          "replays": 700.5,
+          "steps": 6434.0,
+          "ties": 0,
+          "total_attempts": 51730,
+          "total_steps": 760372,
+          "wins": 53
+        },
+        "grep": {
+          "attempts": 463.0,
+          "interactions": 3113.5,
+          "ms": 2.684771,
+          "paired_median": 1.0039956112324466,
+          "programs": [
+            2
+          ],
+          "ratio_of_sums": 0.9139526442320338,
+          "replays": 700.5,
+          "steps": 6434.0,
+          "ties": 0,
+          "total_attempts": 51730,
+          "total_steps": 760372,
+          "wins": 53
+        },
+        "scratch": {
+          "attempts": 421.0,
+          "interactions": 2808.5,
+          "ms": 2.3555,
+          "paired_median": 1.0,
+          "programs": [
+            2
+          ],
+          "ratio_of_sums": 1.0,
+          "replays": 545.0,
+          "steps": 6009.0,
+          "ties": 100,
+          "total_attempts": 46834,
+          "total_steps": 694944,
+          "wins": 0
+        },
+        "wc": {
+          "attempts": 427.5,
+          "interactions": 2907.0,
+          "ms": 2.4520415,
+          "paired_median": 0.9894244812481385,
+          "programs": [
+            2
+          ],
+          "ratio_of_sums": 0.9854244685723523,
+          "replays": 558.0,
+          "steps": 6234.5,
+          "ties": 3,
+          "total_attempts": 47372,
+          "total_steps": 705223,
+          "wins": 19
+        }
+      }
+    },
+    "fixed": {
+      "test_first": {
+        "all": {
+          "attempts": 44.0,
+          "interactions": 348.5,
+          "ms": 0.35081249999999997,
+          "paired_median": 5.453096921049479,
+          "programs": [
+            0
+          ],
+          "ratio_of_sums": 6.131366693645168,
+          "replays": 74.0,
+          "steps": 777.0,
+          "ties": 0,
+          "total_attempts": 6162,
+          "total_steps": 107493,
+          "wins": 94
+        },
+        "both": {
+          "attempts": 28.5,
+          "interactions": 284.5,
+          "ms": 0.28066650000000004,
+          "paired_median": 5.81274483944394,
+          "programs": [
+            0
+          ],
+          "ratio_of_sums": 7.126873418542789,
+          "replays": 61.5,
+          "steps": 636.0,
+          "ties": 1,
+          "total_attempts": 5094,
+          "total_steps": 92478,
+          "wins": 97
+        },
+        "cat": {
+          "attempts": 346.5,
+          "interactions": 2337.0,
+          "ms": 2.0640625,
+          "paired_median": 0.994822550996205,
+          "programs": [
+            0,
+            1
+          ],
+          "ratio_of_sums": 0.9947266188027584,
+          "replays": 549.5,
+          "steps": 5176.0,
+          "ties": 0,
+          "total_attempts": 42790,
+          "total_steps": 662573,
+          "wins": 0
+        },
+        "first": {
+          "attempts": 27.5,
+          "interactions": 277.5,
+          "ms": 0.27260399999999996,
+          "paired_median": 6.119546823038627,
+          "programs": [
+            0
+          ],
+          "ratio_of_sums": 7.3976518918433545,
+          "replays": 58.5,
+          "steps": 593.0,
+          "ties": 0,
+          "total_attempts": 5079,
+          "total_steps": 89093,
+          "wins": 99
+        },
+        "grep": {
+          "attempts": 27.5,
+          "interactions": 277.5,
+          "ms": 0.26341650000000005,
+          "paired_median": 6.119546823038627,
+          "programs": [
+            0
+          ],
+          "ratio_of_sums": 7.3976518918433545,
+          "replays": 58.5,
+          "steps": 593.0,
+          "ties": 0,
+          "total_attempts": 5079,
+          "total_steps": 89093,
+          "wins": 99
+        },
+        "scratch": {
+          "attempts": 344.5,
+          "interactions": 2304.0,
+          "ms": 1.992333,
+          "paired_median": 1.0,
+          "programs": [
+            0,
+            1
+          ],
+          "ratio_of_sums": 1.0,
+          "replays": 542.5,
+          "steps": 5139.0,
+          "ties": 100,
+          "total_attempts": 42578,
+          "total_steps": 659079,
+          "wins": 0
+        },
+        "wc": {
+          "attempts": 348.0,
+          "interactions": 2355.5,
+          "ms": 1.9809585,
+          "paired_median": 0.9840412335106887,
+          "programs": [
+            0,
+            1
+          ],
+          "ratio_of_sums": 0.9833506903517855,
+          "replays": 551.5,
+          "steps": 5209.0,
+          "ties": 0,
+          "total_attempts": 43280,
+          "total_steps": 670238,
+          "wins": 0
+        }
+      },
+      "uniform": {
+        "all": {
+          "attempts": 48.0,
+          "interactions": 369.5,
+          "ms": 0.36291700000000005,
+          "paired_median": 5.649177225082855,
+          "programs": [
+            0
+          ],
+          "ratio_of_sums": 6.124819514819963,
+          "replays": 76.0,
+          "steps": 811.0,
+          "ties": 0,
+          "total_attempts": 6566,
+          "total_steps": 111505,
+          "wins": 96
+        },
+        "both": {
+          "attempts": 30.5,
+          "interactions": 299.0,
+          "ms": 0.2929995,
+          "paired_median": 6.022331329397842,
+          "programs": [
+            0
+          ],
+          "ratio_of_sums": 7.089597325886786,
+          "replays": 63.0,
+          "steps": 652.0,
+          "ties": 1,
+          "total_attempts": 5449,
+          "total_steps": 96331,
+          "wins": 99
+        },
+        "cat": {
+          "attempts": 366.5,
+          "interactions": 2475.5,
+          "ms": 2.118271,
+          "paired_median": 0.9954959122862791,
+          "programs": [
+            0,
+            1
+          ],
+          "ratio_of_sums": 0.9951404886905256,
+          "replays": 582.0,
+          "steps": 5348.5,
+          "ties": 6,
+          "total_attempts": 44986,
+          "total_steps": 686283,
+          "wins": 0
+        },
+        "first": {
+          "attempts": 27.5,
+          "interactions": 277.5,
+          "ms": 0.27097899999999997,
+          "paired_median": 6.479365885727947,
+          "programs": [
+            0
+          ],
+          "ratio_of_sums": 7.665562951073597,
+          "replays": 58.5,
+          "steps": 593.0,
+          "ties": 0,
+          "total_attempts": 5079,
+          "total_steps": 89093,
+          "wins": 100
+        },
+        "grep": {
+          "attempts": 27.5,
+          "interactions": 277.5,
+          "ms": 0.26927100000000004,
+          "paired_median": 6.479365885727947,
+          "programs": [
+            0
+          ],
+          "ratio_of_sums": 7.665562951073597,
+          "replays": 58.5,
+          "steps": 593.0,
+          "ties": 0,
+          "total_attempts": 5079,
+          "total_steps": 89093,
+          "wins": 100
+        },
+        "scratch": {
+          "attempts": 364.5,
+          "interactions": 2454.5,
+          "ms": 2.1324164999999997,
+          "paired_median": 1.0,
+          "programs": [
+            0,
+            1
+          ],
+          "ratio_of_sums": 1.0,
+          "replays": 575.0,
+          "steps": 5307.5,
+          "ties": 100,
+          "total_attempts": 44823,
+          "total_steps": 682948,
+          "wins": 0
+        },
+        "wc": {
+          "attempts": 363.5,
+          "interactions": 2481.5,
+          "ms": 2.1883340000000002,
+          "paired_median": 0.9902809381237525,
+          "programs": [
+            0,
+            1
+          ],
+          "ratio_of_sums": 0.9894154905295731,
+          "replays": 583.0,
+          "steps": 5362.0,
+          "ties": 2,
+          "total_attempts": 45170,
+          "total_steps": 690254,
+          "wins": 18
+        }
+      }
+    }
+  },
+  "weights_sha256": "ae1560427e1e2ac1b27d9ad1f78831addc0e5e86afbf554832233274862dbfa9"
+}

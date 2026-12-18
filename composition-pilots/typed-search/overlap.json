@@ -1,0 +1,308 @@
+{
+ "walks": 7800,
+ "bodies": 3862,
+ "prefixes": 8202,
+ "known_exact": [],
+ "matches": [
+  {
+   "task": "log_sorted",
+   "flip": false,
+   "seq": [
+    "join0",
+    "read",
+    "lines",
+    "filter(trim contains1)",
+    "sort"
+   ],
+   "terminal": 1,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": false,
+   "seq": [
+    "closure(entries)",
+    "filter(base prefix0)",
+    "first",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 0,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": false,
+   "seq": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 4,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": false,
+   "seq": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "map(base)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 0,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": false,
+   "seq": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "map(read)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 1,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": false,
+   "seq": [
+    "entries",
+    "reverse",
+    "filter(base prefix0)",
+    "last",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 0,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": false,
+   "seq": [
+    "join0",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 1,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": false,
+   "seq": [
+    "up",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 0,
+   "suite": "new"
+  },
+  {
+   "task": "log_sorted",
+   "flip": true,
+   "seq": [
+    "join1",
+    "read",
+    "lines",
+    "filter(trim contains0)",
+    "sort"
+   ],
+   "terminal": 1,
+   "suite": "new"
+  },
+  {
+   "task": "log_different",
+   "flip": true,
+   "seq": [
+    "join1",
+    "read",
+    "lines",
+    "filter(trim contains0)",
+    "unique",
+    "count"
+   ],
+   "terminal": 0,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": true,
+   "seq": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 2,
+   "suite": "new"
+  },
+  {
+   "task": "local_last_name",
+   "flip": true,
+   "seq": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "last",
+    "base"
+   ],
+   "terminal": 0,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": true,
+   "seq": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "map(base)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 0,
+   "suite": "new"
+  },
+  {
+   "task": "local_last_name",
+   "flip": true,
+   "seq": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "map(base)",
+    "last"
+   ],
+   "terminal": 0,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": true,
+   "seq": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "map(read)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 0,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": true,
+   "seq": [
+    "join1",
+    "cd",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "map(read)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 1,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": true,
+   "seq": [
+    "join1",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 0,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": true,
+   "seq": [
+    "join1",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "map(base)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 0,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": true,
+   "seq": [
+    "up",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 0,
+   "suite": "new"
+  },
+  {
+   "task": "local_folded_count",
+   "flip": true,
+   "seq": [
+    "up",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "map(read)",
+    "count",
+    "plus1"
+   ],
+   "terminal": 1,
+   "suite": "new"
+  }
+ ]
+}

@@ -1,0 +1,772 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Parcel recall · Four worked examples</title>
+    <style>
+    *{box-sizing:border-box}body{margin:auto;padding:32px 18px 60px;max-width:870px;background:#f7f8f3;color:#172f32;font:16px/1.5 system-ui,sans-serif}
+    h1,h2{font-family:Georgia,serif;line-height:1.12;font-weight:500}h1{font-size:2.6em;margin:8px 0 18px}h2{font-size:1.9em;margin:36px 0 12px}
+    p{max-width:74ch}b,small,nav a,label{color:#15665f}small{font-size:.84em;font-weight:600}nav{display:flex;flex-wrap:wrap;gap:16px}a{color:inherit}mark{background:#ffe4ae;padding:1px 4px;border-radius:4px;color:#732b00;font-weight:bold}strong{color:#a23e15}
+    details{background:white;border:1px solid #d6e4de;border-radius:9px;margin:.4rem 0;overflow:hidden}summary{font-weight:600;padding:11px 15px;cursor:pointer}summary small{float:right}.inside{padding:2px 15px 14px}
+    .inside div{font:14px/1.8 ui-monospace,monospace;margin-bottom:6px}pre{padding:12px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+    th,td{padding:7px;text-align:left;border-bottom:1px solid #cedbd4}table{width:100%;border-collapse:collapse}
+    #pre:checked~.post,#post:checked~.pre{display:none}label{font-weight:bold;cursor:pointer;margin-right:14px}
+    @media(max-width:520px){summary small{float:none;display:block}table{font-size:14px}h1{font-size:2.1em}}
+    </style><body><small>RELATIONAL LEARNER &nbsp; / &nbsp; SAVED RUNS</small>
+    <h1>Which parcels should we recall?</h1>
+    <nav><a href="#train">Training</a><a href="#move">Move a crate</a><a href="#ask">Two questions</a><a href="#miss">One failure</a><a href="#all">All rows</a></nav>
+    <p>Follow the IDs from nearest to farthest. <mark>Highlighted IDs</mark> indicate quarantine on the location path or a flagged batch on the source path. Clearance overrides either condition. The labels and paths are a human-readable rendering of the numbered tables.</p>
+    <h2 id="train">1. Training examples</h2><p>These three records came from the same four-level warehouse. The learner saw the full tables and the expected recall list. It did not see the policy text.</p><details open><summary>Parcel 0 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>59 → <mark>71</mark> → 89 → <mark>100</mark></div><b>Source</b><div>51 → 73 → 88 → 108</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details open><summary>Parcel 1 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>49 → 70 → 94 → <mark>98</mark></div><b>Source</b><div>58 → 77 → 87 → <mark>104</mark></div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details open><summary>Parcel 4 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>55 → 76 → 83 → 105</div><b>Source</b><div>56 → 69 → 87 → <mark>104</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><h2 id="move">2. Move crate 103</h2><p>Switch between the two SQL results for the same four parcels. The move adds a single new history row for the crate. It changes the parent from 133 to 128. No parcel gets a new scan.</p>
+    <input type="radio" name="view" id="pre"><label for="pre">Before · 44 recalls</label>
+    <input type="radio" name="view" id="post" checked><label for="post">After · 47 recalls</label><div class="pre"><details open><summary>Parcel 25 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 133 → 173 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>108 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details open><summary>Parcel 17 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 133 → 173 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div><mark>105</mark> → 146 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details open><summary>Parcel 56 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 133 → 173 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>108 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details open><summary>Parcel 88 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 133 → 173 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>119 → 128 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details></div><div class="post"><details open><summary>Parcel 25 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 128 → <mark>185</mark> → 204 → 233 → 278 → 307 → 329 → 363</div><b>Source</b><div>108 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details open><summary>Parcel 17 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 128 → <mark>185</mark> → 204 → 233 → 278 → 307 → 329 → 363</div><b>Source</b><div><mark>105</mark> → 146 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details open><summary>Parcel 56 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 128 → <mark>185</mark> → 204 → 233 → 278 → 307 → 329 → 363</div><b>Source</b><div>108 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details open><summary>Parcel 88 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 128 → <mark>185</mark> → 204 → 233 → 278 → 307 → 329 → 363</div><b>Source</b><div>119 → 128 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details></div><details><summary>Learned SQL</summary><pre>WITH RECURSIVE
+edges1 AS (
+    SELECT child, parent FROM history x
+    WHERE kind = 0 AND stamp = (
+            SELECT MAX(h.stamp) FROM history h
+            WHERE h.kind = x.kind AND h.child = x.child
+        )
+),
+hit1(node) AS (
+    SELECT node FROM marks WHERE flag = 0
+    UNION
+    SELECT e.child FROM edges1 e JOIN hit1 h ON h.node = e.parent
+),
+edges2 AS (
+    SELECT child, parent FROM history x
+    WHERE kind = 1 AND stamp = (
+            SELECT MAX(h.stamp) FROM history h
+            WHERE h.kind = x.kind AND h.child = x.child
+        )
+),
+hit2(node) AS (
+    SELECT node FROM marks WHERE flag = 1
+    UNION
+    SELECT e.child FROM edges2 e JOIN hit2 h ON h.node = e.parent
+)
+SELECT id FROM parcels
+WHERE (NOT (has_2) AND (id IN (SELECT node FROM hit1)))
+   OR (NOT (has_2) AND (id IN (SELECT node FROM hit2)))
+ORDER BY id;
+</pre></details><h2 id="ask">3. Which question next?</h2><p>This separate test used two-level training worlds. Either rule could stop at two links or continue to the root. The learner selected IDs. These questions translate its requests for the correct recall decision.</p>
+    <table><tr><th>When asked</th><th>Parcel</th><th>Quarantine depth</th><th>Flagged batch depth</th></tr><tr><td>First</td><td>0</td><td>4, 5</td><td>None</td></tr><tr><td>If 0 is recalled</td><td>51</td><td>None</td><td>4</td></tr><tr><td>If 0 is excluded</td><td>24</td><td>3, 6</td><td>6</td></tr></table><p>If 0 is recalled, the location rule reaches beyond two levels. Then 24 is already a recall, whatever the batch rule is. Asking about 51 isolates that rule.</p>
+    <h2 id="miss">4. A failure in a different warehouse</h2><p>Follow-up task 63, test warehouse 0. The selected query stopped after two links on the source path. Parcel 6 had a flagged batch at link five. The query omitted nine parcels out of 35 that required recall.</p><details open><summary>Parcel 6 · Leave out <small><strong>Missed recall</strong></small></summary>
+        <div class="inside"><b>Location</b><div>102 → 133 → 190 → 222 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>119 → 143 → 164 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details open><summary>Parcel 1 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>118 → 135 → 188 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>103 → <mark>154</mark> → 161 → 218 → 224 → 260 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details><summary>SQL that missed nine parcels</summary><pre>WITH RECURSIVE
+edges1 AS (
+    SELECT child, parent FROM history x
+    WHERE kind = 1 AND stamp = (
+            SELECT MAX(h.stamp) FROM history h
+            WHERE h.kind = x.kind AND h.child = x.child
+        )
+),
+hit1(node) AS (SELECT e0.child FROM edges1 e0  JOIN marks m ON m.node = e0.parent WHERE m.flag = 1 UNION SELECT e0.child FROM edges1 e0 JOIN edges1 e1 ON e1.child = e0.parent JOIN marks m ON m.node = e1.parent WHERE m.flag = 1),
+edges2 AS (
+    SELECT child, parent FROM history x
+    WHERE kind = 0 AND stamp = (
+            SELECT MAX(h.stamp) FROM history h
+            WHERE h.kind = x.kind AND h.child = x.child
+        )
+),
+hit2(node) AS (
+    SELECT node FROM marks WHERE flag = 0
+    UNION
+    SELECT e.child FROM edges2 e JOIN hit2 h ON h.node = e.parent
+)
+SELECT id FROM parcels
+WHERE (NOT (has_2) AND (id IN (SELECT node FROM hit1)))
+   OR (NOT (has_2) AND (id IN (SELECT node FROM hit2)))
+ORDER BY id;
+</pre></details><h2 id="all">All 336 sample records</h2><p>Parcel IDs are local to a warehouse. Before and after use the same IDs. Open a group to inspect any record.</p><details><summary>Training warehouse · 48 records</summary><details ><summary>Parcel 0 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>59 → <mark>71</mark> → 89 → <mark>100</mark></div><b>Source</b><div>51 → 73 → 88 → 108</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 1 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>49 → 70 → 94 → <mark>98</mark></div><b>Source</b><div>58 → 77 → 87 → <mark>104</mark></div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 2 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>48 → 77 → 91 → 109</div><b>Source</b><div>55 → 69 → 87 → <mark>104</mark></div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 3 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>51 → <mark>71</mark> → 89 → <mark>100</mark></div><b>Source</b><div>52 → 73 → 88 → 108</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 4 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>55 → 76 → 83 → 105</div><b>Source</b><div>56 → 69 → 87 → <mark>104</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 5 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>63 → 79 → 86 → 103</div><b>Source</b><div>51 → 73 → 88 → 108</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 6 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>49 → 70 → 94 → <mark>98</mark></div><b>Source</b><div>59 → 71 → 89 → 97</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 7 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>62 → 70 → 94 → <mark>98</mark></div><b>Source</b><div>56 → 69 → 87 → <mark>104</mark></div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 8 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div><mark>60</mark> → 66 → 84 → 103</div><b>Source</b><div>61 → 66 → 90 → 102</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 9 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>51 → <mark>71</mark> → 89 → <mark>100</mark></div><b>Source</b><div>63 → 76 → 82 → 107</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 10 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>49 → 70 → 94 → <mark>98</mark></div><b>Source</b><div>52 → 73 → 88 → 108</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 11 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>57 → 75 → 86 → 103</div><b>Source</b><div>48 → 75 → 82 → 107</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 12 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>48 → 77 → 91 → 109</div><b>Source</b><div>62 → 75 → 82 → 107</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 13 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>51 → <mark>71</mark> → 89 → <mark>100</mark></div><b>Source</b><div>48 → 75 → 82 → 107</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 14 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>54 → <mark>72</mark> → 80 → <mark>111</mark></div><b>Source</b><div>49 → 66 → 90 → 102</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 15 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>49 → 70 → 94 → <mark>98</mark></div><b>Source</b><div>57 → 79 → 83 → 107</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 16 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>59 → <mark>71</mark> → 89 → <mark>100</mark></div><b>Source</b><div>52 → 73 → 88 → 108</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 17 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>48 → 77 → 91 → 109</div><b>Source</b><div><mark>53</mark> → 74 → <mark>80</mark> → 96</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 18 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>53 → 78 → 80 → <mark>111</mark></div><b>Source</b><div><mark>53</mark> → 74 → <mark>80</mark> → 96</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 19 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>53 → 78 → 80 → <mark>111</mark></div><b>Source</b><div>52 → 73 → 88 → 108</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 20 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>49 → 70 → 94 → <mark>98</mark></div><b>Source</b><div>62 → 75 → 82 → 107</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 21 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>63 → 79 → 86 → 103</div><b>Source</b><div>59 → 71 → 89 → 97</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 22 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>53 → 78 → 80 → <mark>111</mark></div><b>Source</b><div>55 → 69 → 87 → <mark>104</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 23 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>53 → 78 → 80 → <mark>111</mark></div><b>Source</b><div>62 → 75 → 82 → 107</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 24 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>53 → 78 → 80 → <mark>111</mark></div><b>Source</b><div>51 → 73 → 88 → 108</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 25 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>63 → 79 → 86 → 103</div><b>Source</b><div>58 → 77 → 87 → <mark>104</mark></div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 26 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>55 → 76 → 83 → 105</div><b>Source</b><div>51 → 73 → 88 → 108</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 27 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>62 → 70 → 94 → <mark>98</mark></div><b>Source</b><div>60 → 71 → 89 → 97</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 28 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>57 → 75 → 86 → 103</div><b>Source</b><div>51 → 73 → 88 → 108</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 29 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>57 → 75 → 86 → 103</div><b>Source</b><div>57 → 79 → 83 → 107</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 30 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>51 → <mark>71</mark> → 89 → <mark>100</mark></div><b>Source</b><div>62 → 75 → 82 → 107</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 31 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>48 → 77 → 91 → 109</div><b>Source</b><div>59 → 71 → 89 → 97</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 32 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>63 → 79 → 86 → 103</div><b>Source</b><div>57 → 79 → 83 → 107</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 33 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>61 → 75 → 86 → 103</div><b>Source</b><div>59 → 71 → 89 → 97</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 34 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>63 → 79 → 86 → 103</div><b>Source</b><div>49 → 66 → 90 → 102</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 35 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>57 → 75 → 86 → 103</div><b>Source</b><div>61 → 66 → 90 → 102</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 36 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>56 → 74 → 95 → 97</div><b>Source</b><div>59 → 71 → 89 → 97</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 37 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>48 → 77 → 91 → 109</div><b>Source</b><div>55 → 69 → 87 → <mark>104</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 38 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>62 → 70 → 94 → <mark>98</mark></div><b>Source</b><div>52 → 73 → 88 → 108</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 39 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>51 → <mark>71</mark> → 89 → <mark>100</mark></div><b>Source</b><div>59 → 71 → 89 → 97</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 40 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>63 → 79 → 86 → 103</div><b>Source</b><div>57 → 79 → 83 → 107</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 41 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>58 → <mark>71</mark> → 89 → <mark>100</mark></div><b>Source</b><div>51 → 73 → 88 → 108</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 42 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>56 → 74 → 95 → 97</div><b>Source</b><div>48 → 75 → 82 → 107</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 43 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>58 → <mark>71</mark> → 89 → <mark>100</mark></div><b>Source</b><div>63 → 76 → 82 → 107</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 44 · Recall <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div><mark>60</mark> → 66 → 84 → 103</div><b>Source</b><div>48 → 75 → 82 → 107</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 45 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>49 → 70 → 94 → <mark>98</mark></div><b>Source</b><div>54 → <mark>68</mark> → 85 → <mark>100</mark></div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 46 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>49 → 70 → 94 → <mark>98</mark></div><b>Source</b><div>58 → 77 → 87 → <mark>104</mark></div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 47 · Leave out <small>Training label</small></summary>
+        <div class="inside"><b>Location</b><div>61 → 75 → 86 → 103</div><b>Source</b><div>48 → 75 → 82 → 107</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details></details><details><summary>Before move · 96 records</summary><details ><summary>Parcel 0 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 175 → 210 → 242 → 265 → 304 → 349 → 362</div><b>Source</b><div>120 → 150 → 181 → 221 → 249 → 267 → 310 → 330 → 379</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 1 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>98 → 132 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>112 → 135 → 163 → 209 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 2 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>117 → 156 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>103 → 152 → 187 → 200 → 229 → 285 → 308 → 347 → 358</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 3 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>116 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>106 → 142 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 4 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>101 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>101 → 146 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 5 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>102 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>99 → 134 → 160 → 199 → 246 → <mark>275</mark> → 292 → 345 → <mark>378</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 6 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>107 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>111 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 7 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>107 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>115 → 148 → 182 → 216 → 236 → 266 → 311 → 338 → 370</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 8 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>104 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>117 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 9 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 175 → 210 → 242 → 265 → 304 → 349 → 362</div><b>Source</b><div>107 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 10 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>110 → 130 → 186 → 205 → 254 → 264 → 291 → 350 → 360</div><b>Source</b><div>109 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 11 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>102 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>110 → 149 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 12 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>104 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>122 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 13 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>123 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>109 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 14 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>117 → 156 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>112 → 135 → 163 → 209 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 15 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>98 → 154 → 186 → 201 → 229 → 285 → 308 → 347 → 358</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 16 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>123 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>96 → 136 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 17 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 133 → 173 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div><mark>105</mark> → 146 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 18 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>110 → 149 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 19 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>98 → 132 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div><mark>105</mark> → 146 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 20 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>120 → 135 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>110 → 149 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 21 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>111 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>117 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 22 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>101 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>113 → 153 → 179 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 23 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>118 → 135 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>99 → 134 → 160 → 199 → 246 → <mark>275</mark> → 292 → 345 → <mark>378</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 24 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>99 → 146 → 183 → 220 → <mark>225</mark> → 286 → 303 → 340 → 361</div><b>Source</b><div>127 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 25 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 133 → 173 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>108 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 26 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>108 → 149 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>104 → 132 → 190 → 219 → 234 → <mark>272</mark> → 307 → 337 → 374</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 27 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>121 → 139 → 190 → 216 → 248 → <mark>285</mark> → 306 → 346 → 379</div><b>Source</b><div>104 → 132 → 190 → 219 → 234 → <mark>272</mark> → 307 → 337 → 374</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 28 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 175 → 210 → 242 → 265 → 304 → 349 → 362</div><b>Source</b><div>122 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 29 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>99 → 146 → 183 → 220 → <mark>225</mark> → 286 → 303 → 340 → 361</div><b>Source</b><div><mark>123</mark> → 144 → 182 → 216 → 236 → 266 → 311 → 338 → 370</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 30 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>108 → 149 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>104 → 132 → 190 → 219 → 234 → <mark>272</mark> → 307 → 337 → 374</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 31 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>118 → 135 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>107 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 32 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>115 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>125 → 134 → 160 → 199 → 246 → <mark>275</mark> → 292 → 345 → <mark>378</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 33 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>126 → 150 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>127 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 34 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>121 → 139 → 190 → 216 → 248 → <mark>285</mark> → 306 → 346 → 379</div><b>Source</b><div>100 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 35 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>115 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>103 → 152 → 187 → 200 → 229 → 285 → 308 → 347 → 358</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 36 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>114 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>115 → 148 → 182 → 216 → 236 → 266 → 311 → 338 → 370</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 37 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>116 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>110 → 149 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 38 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>111 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 39 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>96 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div><mark>105</mark> → 146 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 40 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>127 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 41 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>111 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>112 → 135 → 163 → 209 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 42 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>126 → 150 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>124 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 43 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>107 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>100 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 44 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>101 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>97 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 45 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 175 → 210 → 242 → 265 → 304 → 349 → 362</div><b>Source</b><div>110 → 149 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 46 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>116 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>100 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 47 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>96 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>112 → 135 → 163 → 209 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 48 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>119 → 128 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 49 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>96 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>110 → 149 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 50 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>117 → 156 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>102 → 155 → <mark>174</mark> → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 51 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>122 → 157 → 187 → 211 → 229 → 284 → 311 → 326 → 366</div><b>Source</b><div>99 → 134 → 160 → 199 → 246 → <mark>275</mark> → 292 → 345 → <mark>378</mark></div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 52 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 175 → 210 → 242 → 265 → 304 → 349 → 362</div><b>Source</b><div>108 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 53 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>115 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>121 → 152 → 187 → 200 → 229 → 285 → 308 → 347 → 358</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 54 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div><mark>109</mark> → 145 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>107 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 55 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>98 → 132 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>126 → 128 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 56 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 133 → 173 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>108 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 57 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>115 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>120 → 150 → 181 → 221 → 249 → 267 → 310 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 58 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>126 → 150 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>113 → 153 → 179 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 59 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div><mark>114</mark> → 146 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 60 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>101 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>124 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 61 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>102 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>116 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 62 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>120 → 135 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>99 → 134 → 160 → 199 → 246 → <mark>275</mark> → 292 → 345 → <mark>378</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 63 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>111 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>107 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 64 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>98 → 132 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>117 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 65 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>126 → 150 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>100 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 66 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>113 → 129 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>115 → 148 → 182 → 216 → 236 → 266 → 311 → 338 → 370</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 67 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>105 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>97 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 68 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>122 → 157 → 187 → 211 → 229 → 284 → 311 → 326 → 366</div><b>Source</b><div>99 → 134 → 160 → 199 → 246 → <mark>275</mark> → 292 → 345 → <mark>378</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 69 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>97 → 145 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>107 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 70 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>114 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>120 → 150 → 181 → 221 → 249 → 267 → 310 → 330 → 379</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 71 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>96 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>119 → 128 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 72 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>97 → 145 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div><mark>123</mark> → 144 → 182 → 216 → 236 → 266 → 311 → 338 → 370</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 73 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>104 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>115 → 148 → 182 → 216 → 236 → 266 → 311 → 338 → 370</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 74 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>111 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>111 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 75 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>123 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>111 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 76 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>97 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 77 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>119 → 159 → 175 → 210 → 242 → 265 → 304 → 349 → 362</div><b>Source</b><div>103 → 152 → 187 → 200 → 229 → 285 → 308 → 347 → 358</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 78 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>105 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>126 → 128 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 79 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>99 → 146 → 183 → 220 → <mark>225</mark> → 286 → 303 → 340 → 361</div><b>Source</b><div>103 → 152 → 187 → 200 → 229 → 285 → 308 → 347 → 358</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 80 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>115 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>120 → 150 → 181 → 221 → 249 → 267 → 310 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 81 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>122 → 157 → 187 → 211 → 229 → 284 → 311 → 326 → 366</div><b>Source</b><div>116 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 82 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>96 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>119 → 128 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 83 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>102 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>118 → 136 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 84 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>124 → <mark>148</mark> → 168 → <mark>208</mark> → 235 → 280 → 308 → 324 → 354</div><b>Source</b><div>96 → 136 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 85 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>119 → 159 → 175 → 210 → 242 → 265 → 304 → 349 → 362</div><b>Source</b><div>125 → 134 → 160 → 199 → 246 → <mark>275</mark> → 292 → 345 → <mark>378</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 86 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>101 → 146 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 87 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>123 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>121 → 152 → 187 → 200 → 229 → 285 → 308 → 347 → 358</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 88 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 133 → 173 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>119 → 128 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 89 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>113 → 129 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>113 → 153 → 179 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 90 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>97 → 145 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>122 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 91 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>105 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div><mark>123</mark> → 144 → 182 → 216 → 236 → 266 → 311 → 338 → 370</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 92 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>126 → 150 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>124 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 93 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>96 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>122 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 94 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>112 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>104 → 132 → 190 → 219 → 234 → <mark>272</mark> → 307 → 337 → 374</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 95 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>111 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>109 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details></details><details><summary>After move · 96 records</summary><details ><summary>Parcel 0 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 175 → 210 → 242 → 265 → 304 → 349 → 362</div><b>Source</b><div>120 → 150 → 181 → 221 → 249 → 267 → 310 → 330 → 379</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 1 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>98 → 132 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>112 → 135 → 163 → 209 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 2 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>117 → 156 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>103 → 152 → 187 → 200 → 229 → 285 → 308 → 347 → 358</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 3 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>116 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>106 → 142 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 4 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>101 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>101 → 146 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 5 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>102 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>99 → 134 → 160 → 199 → 246 → <mark>275</mark> → 292 → 345 → <mark>378</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 6 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>107 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>111 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 7 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>107 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>115 → 148 → 182 → 216 → 236 → 266 → 311 → 338 → 370</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 8 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>104 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>117 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 9 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 175 → 210 → 242 → 265 → 304 → 349 → 362</div><b>Source</b><div>107 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 10 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>110 → 130 → 186 → 205 → 254 → 264 → 291 → 350 → 360</div><b>Source</b><div>109 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 11 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>102 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>110 → 149 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 12 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>104 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>122 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 13 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>123 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>109 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 14 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>117 → 156 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>112 → 135 → 163 → 209 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 15 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>98 → 154 → 186 → 201 → 229 → 285 → 308 → 347 → 358</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 16 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>123 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>96 → 136 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 17 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 128 → <mark>185</mark> → 204 → 233 → 278 → 307 → 329 → 363</div><b>Source</b><div><mark>105</mark> → 146 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 18 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>110 → 149 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 19 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>98 → 132 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div><mark>105</mark> → 146 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 20 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>120 → 135 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>110 → 149 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 21 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>111 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>117 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 22 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>101 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>113 → 153 → 179 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 23 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>118 → 135 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>99 → 134 → 160 → 199 → 246 → <mark>275</mark> → 292 → 345 → <mark>378</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 24 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>99 → 146 → 183 → 220 → <mark>225</mark> → 286 → 303 → 340 → 361</div><b>Source</b><div>127 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 25 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 128 → <mark>185</mark> → 204 → 233 → 278 → 307 → 329 → 363</div><b>Source</b><div>108 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 26 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>108 → 149 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>104 → 132 → 190 → 219 → 234 → <mark>272</mark> → 307 → 337 → 374</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 27 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>121 → 139 → 190 → 216 → 248 → <mark>285</mark> → 306 → 346 → 379</div><b>Source</b><div>104 → 132 → 190 → 219 → 234 → <mark>272</mark> → 307 → 337 → 374</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 28 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 175 → 210 → 242 → 265 → 304 → 349 → 362</div><b>Source</b><div>122 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 29 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>99 → 146 → 183 → 220 → <mark>225</mark> → 286 → 303 → 340 → 361</div><b>Source</b><div><mark>123</mark> → 144 → 182 → 216 → 236 → 266 → 311 → 338 → 370</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 30 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>108 → 149 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>104 → 132 → 190 → 219 → 234 → <mark>272</mark> → 307 → 337 → 374</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 31 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>118 → 135 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>107 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 32 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>115 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>125 → 134 → 160 → 199 → 246 → <mark>275</mark> → 292 → 345 → <mark>378</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 33 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>126 → 150 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>127 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 34 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>121 → 139 → 190 → 216 → 248 → <mark>285</mark> → 306 → 346 → 379</div><b>Source</b><div>100 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 35 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>115 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>103 → 152 → 187 → 200 → 229 → 285 → 308 → 347 → 358</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 36 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>114 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>115 → 148 → 182 → 216 → 236 → 266 → 311 → 338 → 370</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 37 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>116 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>110 → 149 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 38 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>111 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 39 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>96 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div><mark>105</mark> → 146 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 40 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>127 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 41 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>111 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>112 → 135 → 163 → 209 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 42 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>126 → 150 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>124 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 43 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>107 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>100 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 44 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>101 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>97 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 45 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 175 → 210 → 242 → 265 → 304 → 349 → 362</div><b>Source</b><div>110 → 149 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 46 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>116 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>100 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 47 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>96 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>112 → 135 → 163 → 209 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 48 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>119 → 128 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 49 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>96 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>110 → 149 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 50 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>117 → 156 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>102 → 155 → <mark>174</mark> → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 51 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>122 → 157 → 187 → 211 → 229 → 284 → 311 → 326 → 366</div><b>Source</b><div>99 → 134 → 160 → 199 → 246 → <mark>275</mark> → 292 → 345 → <mark>378</mark></div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 52 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 175 → 210 → 242 → 265 → 304 → 349 → 362</div><b>Source</b><div>108 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 53 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>115 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>121 → 152 → 187 → 200 → 229 → 285 → 308 → 347 → 358</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 54 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div><mark>109</mark> → 145 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>107 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 55 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>98 → 132 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>126 → 128 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 56 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 128 → <mark>185</mark> → 204 → 233 → 278 → 307 → 329 → 363</div><b>Source</b><div>108 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 57 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>115 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>120 → 150 → 181 → 221 → 249 → 267 → 310 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 58 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>126 → 150 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>113 → 153 → 179 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 59 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div><mark>114</mark> → 146 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 60 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>101 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>124 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 61 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>102 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>116 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 62 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>120 → 135 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>99 → 134 → 160 → 199 → 246 → <mark>275</mark> → 292 → 345 → <mark>378</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 63 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>111 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>107 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 64 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>98 → 132 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>117 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 65 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>126 → 150 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>100 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 66 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>113 → 129 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>115 → 148 → 182 → 216 → 236 → 266 → 311 → 338 → 370</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 67 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>105 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>97 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 68 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>122 → 157 → 187 → 211 → 229 → 284 → 311 → 326 → 366</div><b>Source</b><div>99 → 134 → 160 → 199 → 246 → <mark>275</mark> → 292 → 345 → <mark>378</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 69 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>97 → 145 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>107 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 70 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>114 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>120 → 150 → 181 → 221 → 249 → 267 → 310 → 330 → 379</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 71 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>96 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>119 → 128 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 72 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>97 → 145 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div><mark>123</mark> → 144 → 182 → 216 → 236 → 266 → 311 → 338 → 370</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 73 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>104 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>115 → 148 → 182 → 216 → 236 → 266 → 311 → 338 → 370</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 74 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>111 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>111 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 75 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>123 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>111 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 76 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>97 → 157 → 170 → 218 → 237 → 256 → 315 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 77 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>119 → 159 → 175 → 210 → 242 → 265 → 304 → 349 → 362</div><b>Source</b><div>103 → 152 → 187 → 200 → 229 → 285 → 308 → 347 → 358</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 78 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>105 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>126 → 128 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 79 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>99 → 146 → 183 → 220 → <mark>225</mark> → 286 → 303 → 340 → 361</div><b>Source</b><div>103 → 152 → 187 → 200 → 229 → 285 → 308 → 347 → 358</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 80 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>115 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>120 → 150 → 181 → 221 → 249 → 267 → 310 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 81 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>122 → 157 → 187 → 211 → 229 → 284 → 311 → 326 → 366</div><b>Source</b><div>116 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 82 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>96 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>119 → 128 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 83 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>102 → 142 → 174 → 194 → 238 → 275 → 298 → 321 → 382</div><b>Source</b><div>118 → 136 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 84 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>124 → <mark>148</mark> → 168 → <mark>208</mark> → 235 → 280 → 308 → 324 → 354</div><b>Source</b><div>96 → 136 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 85 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>119 → 159 → 175 → 210 → 242 → 265 → 304 → 349 → 362</div><b>Source</b><div>125 → 134 → 160 → 199 → 246 → <mark>275</mark> → 292 → 345 → <mark>378</mark></div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 86 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>101 → 146 → 165 → 223 → 242 → 287 → 294 → 324 → 366</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 87 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>123 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>121 → 152 → 187 → 200 → 229 → 285 → 308 → 347 → 358</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 88 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 128 → <mark>185</mark> → 204 → 233 → 278 → 307 → 329 → 363</div><b>Source</b><div>119 → 128 → 183 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 89 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>113 → 129 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>113 → 153 → 179 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 90 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>97 → 145 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>122 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 91 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>105 → 138 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div><mark>123</mark> → 144 → 182 → 216 → 236 → 266 → 311 → 338 → 370</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 92 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>126 → 150 → <mark>162</mark> → 192 → 246 → 266 → 300 → 345 → 377</div><b>Source</b><div>124 → 138 → 172 → 210 → 251 → 268 → 313 → 325 → 356</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 93 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>96 → <mark>143</mark> → 172 → 212 → 237 → 265 → 304 → 349 → 362</div><b>Source</b><div>122 → 156 → 191 → 206 → 240 → <mark>281</mark> → 297 → 329 → 353</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 94 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>112 → 137 → 166 → 202 → 232 → 274 → 315 → 332 → 374</div><b>Source</b><div>104 → 132 → 190 → 219 → 234 → <mark>272</mark> → 307 → 337 → 374</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 95 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>111 → 155 → 177 → 195 → 244 → 264 → 291 → 350 → 360</div><b>Source</b><div>109 → 129 → 164 → <mark>220</mark> → 253 → 269 → 309 → 330 → 379</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details></details><details><summary>Failed warehouse · 96 records</summary><details ><summary>Parcel 0 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>96 → 137 → 177 → 192 → 235 → 286 → 302 → 329 → 375 → 389 → 445</div><b>Source</b><div>117 → 145 → 184 → 211 → 243 → 279 → 317 → 328 → 372 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 1 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>118 → 135 → 188 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>103 → <mark>154</mark> → 161 → 218 → 224 → 260 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 2 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>125 → 143 → 169 → 205 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div>98 → 141 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 3 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>111 → 137 → 177 → 192 → 235 → 286 → 302 → 329 → 375 → 389 → 445</div><b>Source</b><div>110 → 155 → 185 → 223 → 236 → 264 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 4 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>127 → 147 → 181 → 193 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div>109 → 142 → 183 → 220 → 227 → 273 → 298 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 5 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>119 → 155 → 169 → 205 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div>124 → 145 → 184 → 211 → 243 → 279 → 317 → 328 → 372 → 411 → 427</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 6 · Leave out <small><strong>Missed recall</strong></small></summary>
+        <div class="inside"><b>Location</b><div>102 → 133 → 190 → 222 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>119 → 143 → 164 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 7 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>123 → 159 → 182 → 194 → 231 → 256 → 291 → 328 → 375 → 389 → 445</div><b>Source</b><div>111 → 157 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 8 · Leave out <small><strong>Missed recall</strong></small></summary>
+        <div class="inside"><b>Location</b><div>117 → 150 → 180 → 211 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>119 → 143 → 164 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 9 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div><mark>104</mark> → 151 → 171 → 223 → 243 → 281 → 290 → 323 → 359 → 393 → 428</div><b>Source</b><div>100 → 157 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 10 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>105 → 137 → 177 → 192 → 235 → 286 → 302 → 329 → 375 → 389 → 445</div><b>Source</b><div>127 → 158 → 188 → 217 → 225 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 11 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>96 → 137 → 177 → 192 → 235 → 286 → 302 → 329 → 375 → 389 → 445</div><b>Source</b><div>114 → 128 → 174 → 205 → 246 → 272 → 288 → 351 → 354 → 395 → 445</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 12 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>124 → 154 → 173 → 209 → 234 → <mark>257</mark> → 296 → 349 → 375 → 389 → 445</div><b>Source</b><div>124 → 145 → 184 → 211 → 243 → 279 → 317 → 328 → 372 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 13 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>109 → <mark>158</mark> → 169 → 205 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div>100 → 157 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 14 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>120 → 131 → 162 → 210 → 237 → 262 → 307 → 320 → 376 → 392 → 424</div><b>Source</b><div>109 → 142 → 183 → 220 → 227 → 273 → 298 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 15 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 149 → 186 → 217 → <mark>229</mark> → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>102 → 130 → 180 → 200 → 239 → 281 → 305 → 337 → 356 → 401 → 418</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 16 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>112 → 130 → 169 → 205 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div>109 → 142 → 183 → 220 → 227 → 273 → 298 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 17 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>112 → 130 → 169 → 205 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div>103 → <mark>154</mark> → 161 → 218 → 224 → 260 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 18 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>122 → 146 → 183 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>122 → 131 → 180 → 200 → 239 → 281 → 305 → 337 → 356 → 401 → 418</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 19 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>122 → 146 → 183 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>109 → 142 → 183 → 220 → 227 → 273 → 298 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 20 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>119 → 155 → 169 → 205 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div>105 → 142 → 183 → 220 → 227 → 273 → 298 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 21 · Leave out <small><strong>Missed recall</strong></small></summary>
+        <div class="inside"><b>Location</b><div>107 → 153 → 168 → 211 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>119 → 143 → 164 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 22 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>120 → 131 → 162 → 210 → 237 → 262 → 307 → 320 → 376 → 392 → 424</div><b>Source</b><div>103 → <mark>154</mark> → 161 → 218 → 224 → 260 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 23 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>113 → 148 → 176 → 212 → 254 → 261 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>97 → 156 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 24 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>113 → 148 → 176 → 212 → 254 → 261 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>100 → 157 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 25 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div><mark>101</mark> → 134 → 190 → 222 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>102 → 130 → 180 → 200 → 239 → 281 → 305 → 337 → 356 → 401 → 418</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 26 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>110 → 145 → 176 → 212 → 254 → 261 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>116 → 152 → 185 → 223 → 236 → 264 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 27 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>97 → 150 → 180 → 211 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>103 → <mark>154</mark> → 161 → 218 → 224 → 260 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 28 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>102 → 133 → 190 → 222 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>112 → 132 → 176 → 202 → 255 → 269 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 29 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>114 → 144 → 175 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>125 → 131 → 180 → 200 → 239 → 281 → 305 → 337 → 356 → 401 → 418</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 30 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>102 → 133 → 190 → 222 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>125 → 131 → 180 → 200 → 239 → 281 → 305 → 337 → 356 → 401 → 418</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 31 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>105 → 137 → 177 → 192 → 235 → 286 → 302 → 329 → 375 → 389 → 445</div><b>Source</b><div>126 → <mark>154</mark> → 161 → 218 → 224 → 260 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 32 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>114 → 144 → 175 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div><mark>113</mark> → 147 → 172 → 210 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 33 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>105 → 137 → 177 → 192 → 235 → 286 → 302 → 329 → 375 → 389 → 445</div><b>Source</b><div><mark>113</mark> → 147 → 172 → 210 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 34 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>102 → 133 → 190 → 222 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>97 → 156 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 35 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>110 → 145 → 176 → 212 → 254 → 261 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>100 → 157 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 36 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>116 → 138 → 162 → 210 → 237 → 262 → 307 → 320 → 376 → 392 → 424</div><b>Source</b><div>111 → 157 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 37 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>103 → 149 → 186 → 217 → <mark>229</mark> → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>115 → 133 → 191 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 38 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>123 → 159 → 182 → 194 → 231 → 256 → 291 → 328 → 375 → 389 → 445</div><b>Source</b><div>104 → 131 → 180 → 200 → 239 → 281 → 305 → 337 → 356 → 401 → 418</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 39 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div><mark>101</mark> → 134 → 190 → 222 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>104 → 131 → 180 → 200 → 239 → 281 → 305 → 337 → 356 → 401 → 418</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 40 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div><mark>101</mark> → 134 → 190 → 222 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>123 → 132 → 176 → 202 → 255 → 269 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 41 · Leave out <small><strong>Missed recall</strong></small></summary>
+        <div class="inside"><b>Location</b><div>110 → 145 → 176 → 212 → 254 → 261 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>107 → 133 → 191 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 42 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>120 → 131 → 162 → 210 → 237 → 262 → 307 → 320 → 376 → 392 → 424</div><b>Source</b><div>111 → 157 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 43 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>125 → 143 → 169 → 205 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div>110 → 155 → 185 → 223 → 236 → 264 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 44 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 182 → 194 → 231 → 256 → 291 → 328 → 375 → 389 → 445</div><b>Source</b><div>109 → 142 → 183 → 220 → 227 → 273 → 298 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 45 · Leave out <small><strong>Missed recall</strong></small></summary>
+        <div class="inside"><b>Location</b><div>116 → 138 → 162 → 210 → 237 → 262 → 307 → 320 → 376 → 392 → 424</div><b>Source</b><div>106 → 133 → 191 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 46 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>117 → 150 → 180 → 211 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div><mark>113</mark> → 147 → 172 → 210 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 47 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>107 → 153 → 168 → 211 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>125 → 131 → 180 → 200 → 239 → 281 → 305 → 337 → 356 → 401 → 418</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 48 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>115 → 157 → <mark>167</mark> → 212 → 254 → 261 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>99 → 129 → 190 → 218 → 224 → 260 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 49 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>111 → 137 → 177 → 192 → 235 → 286 → 302 → 329 → 375 → 389 → 445</div><b>Source</b><div>122 → 131 → 180 → 200 → 239 → 281 → 305 → 337 → 356 → 401 → 418</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 50 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>126 → 146 → 183 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>103 → <mark>154</mark> → 161 → 218 → 224 → 260 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 51 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>117 → 150 → 180 → 211 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>123 → 132 → 176 → 202 → 255 → 269 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 52 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>114 → 144 → 175 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>108 → 128 → 174 → 205 → 246 → 272 → 288 → 351 → 354 → 395 → 445</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 53 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div><mark>104</mark> → 151 → 171 → 223 → 243 → 281 → 290 → 323 → 359 → 393 → 428</div><b>Source</b><div>103 → <mark>154</mark> → 161 → 218 → 224 → 260 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 54 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>119 → 155 → 169 → 205 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div>123 → 132 → 176 → 202 → 255 → 269 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 55 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>112 → 130 → 169 → 205 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div>126 → <mark>154</mark> → 161 → 218 → 224 → 260 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 56 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 182 → 194 → 231 → 256 → 291 → 328 → 375 → 389 → 445</div><b>Source</b><div>112 → 132 → 176 → 202 → 255 → 269 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 57 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>98 → 152 → 188 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>114 → 128 → 174 → 205 → 246 → 272 → 288 → 351 → 354 → 395 → 445</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 58 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>113 → 148 → 176 → 212 → 254 → 261 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>112 → 132 → 176 → 202 → 255 → 269 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 59 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>118 → 135 → 188 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>103 → <mark>154</mark> → 161 → 218 → 224 → 260 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 60 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div><mark>101</mark> → 134 → 190 → 222 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>115 → 133 → 191 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 61 · Leave out <small><strong>Missed recall</strong></small></summary>
+        <div class="inside"><b>Location</b><div>122 → 146 → 183 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>119 → 143 → 164 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 62 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>112 → 130 → 169 → 205 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div>98 → 141 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 63 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 182 → 194 → 231 → 256 → 291 → 328 → 375 → 389 → 445</div><b>Source</b><div>120 → 151 → 182 → 204 → 248 → 276 → 292 → 324 → 372 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 64 · Leave out <small><strong>Missed recall</strong></small></summary>
+        <div class="inside"><b>Location</b><div>121 → 141 → 176 → 212 → 254 → 261 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>106 → 133 → 191 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 65 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>127 → 147 → 181 → 193 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div>101 → 157 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 66 · Leave out <small><strong>Missed recall</strong></small></summary>
+        <div class="inside"><b>Location</b><div>114 → 144 → 175 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>115 → 133 → 191 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 67 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>98 → 152 → 188 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>122 → 131 → 180 → 200 → 239 → 281 → 305 → 337 → 356 → 401 → 418</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 68 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>122 → 146 → 183 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>125 → 131 → 180 → 200 → 239 → 281 → 305 → 337 → 356 → 401 → 418</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 69 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>100 → 155 → 169 → 205 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div>109 → 142 → 183 → 220 → 227 → 273 → 298 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 70 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>114 → 144 → 175 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>126 → <mark>154</mark> → 161 → 218 → 224 → 260 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 71 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>108 → 129 → 175 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>108 → 128 → 174 → 205 → 246 → 272 → 288 → 351 → 354 → 395 → 445</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 72 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>116 → 138 → 162 → 210 → 237 → 262 → 307 → 320 → 376 → 392 → 424</div><b>Source</b><div>114 → 128 → 174 → 205 → 246 → 272 → 288 → 351 → 354 → 395 → 445</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 73 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 182 → 194 → 231 → 256 → 291 → 328 → 375 → 389 → 445</div><b>Source</b><div>102 → 130 → 180 → 200 → 239 → 281 → 305 → 337 → 356 → 401 → 418</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 74 · Leave out <small><strong>Missed recall</strong></small></summary>
+        <div class="inside"><b>Location</b><div>114 → 144 → 175 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>107 → 133 → 191 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 75 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>117 → 150 → 180 → 211 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>107 → 133 → 191 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 76 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div><mark>104</mark> → 151 → 171 → 223 → 243 → 281 → 290 → 323 → 359 → 393 → 428</div><b>Source</b><div>121 → 153 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 77 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>113 → 148 → 176 → 212 → 254 → 261 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>122 → 131 → 180 → 200 → 239 → 281 → 305 → 337 → 356 → 401 → 418</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 78 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>105 → 137 → 177 → 192 → 235 → 286 → 302 → 329 → 375 → 389 → 445</div><b>Source</b><div>105 → 142 → 183 → 220 → 227 → 273 → 298 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 79 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div><mark>104</mark> → 151 → 171 → 223 → 243 → 281 → 290 → 323 → 359 → 393 → 428</div><b>Source</b><div>107 → 133 → 191 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 80 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>122 → 146 → 183 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>114 → 128 → 174 → 205 → 246 → 272 → 288 → 351 → 354 → 395 → 445</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 81 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>97 → 150 → 180 → 211 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>112 → 132 → 176 → 202 → 255 → 269 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 82 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>114 → 144 → 175 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>116 → 152 → 185 → 223 → 236 → 264 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 83 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>115 → 157 → <mark>167</mark> → 212 → 254 → 261 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>97 → 156 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 84 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 182 → 194 → 231 → 256 → 291 → 328 → 375 → 389 → 445</div><b>Source</b><div>112 → 132 → 176 → 202 → 255 → 269 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 85 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>113 → 148 → 176 → 212 → 254 → 261 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>107 → 133 → 191 → 216 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 86 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div><mark>104</mark> → 151 → 171 → 223 → 243 → 281 → 290 → 323 → 359 → 393 → 428</div><b>Source</b><div>109 → 142 → 183 → 220 → 227 → 273 → 298 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 87 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>110 → 145 → 176 → 212 → 254 → 261 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>109 → 142 → 183 → 220 → 227 → 273 → 298 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 88 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>98 → 152 → 188 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>104 → 131 → 180 → 200 → 239 → 281 → 305 → 337 → 356 → 401 → 418</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 89 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>118 → 135 → 188 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>98 → 141 → 173 → 196 → 238 → 259 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 90 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>97 → 150 → 180 → 211 → 233 → 275 → 309 → 320 → 376 → 392 → 424</div><b>Source</b><div>118 → 139 → 170 → 209 → 254 → 280 → 291 → 332 → 370 → 413 → 425</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 91 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>106 → 159 → 182 → 194 → 231 → 256 → 291 → 328 → 375 → 389 → 445</div><b>Source</b><div>103 → <mark>154</mark> → 161 → 218 → 224 → 260 → 293 → 333 → 368 → 398 → 440</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 92 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>125 → 143 → 169 → 205 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div>112 → 132 → 176 → 202 → 255 → 269 → 311 → 339 → 361 → 403 → 419</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details><details ><summary>Parcel 93 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>113 → 148 → 176 → 212 → 254 → 261 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div><mark>113</mark> → 147 → 172 → 210 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 94 · Recall <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>119 → 155 → 169 → 205 → 238 → 284 → 311 → 339 → 364 → 404 → 435</div><b>Source</b><div><mark>113</mark> → 147 → 172 → 210 → <mark>247</mark> → 256 → 308 → 320 → 369 → 411 → 427</div>
+        <b>Individual clearance</b> No &nbsp; · &nbsp; <b>Correct decision</b> Recall</div></details><details ><summary>Parcel 95 · Leave out <small>Correct</small></summary>
+        <div class="inside"><b>Location</b><div>108 → 129 → 175 → 195 → 230 → 276 → 318 → 326 → 369 → 389 → 445</div><b>Source</b><div>124 → 145 → 184 → 211 → 243 → 279 → 317 → 328 → 372 → 411 → 427</div>
+        <b>Individual clearance</b> Yes &nbsp; · &nbsp; <b>Correct decision</b> Leave out</div></details></details></body></html>

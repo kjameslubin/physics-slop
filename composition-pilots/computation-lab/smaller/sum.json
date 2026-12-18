@@ -1,0 +1,177 @@
+{
+  "presence": false,
+  "depth": 14,
+  "ops": [
+    "step0",
+    "step1",
+    "step2",
+    "step3",
+    "save",
+    "mask",
+    "negate",
+    "pop"
+  ],
+  "program": [
+    "step2",
+    "save",
+    "step1",
+    "step1",
+    "mask",
+    "step2",
+    "negate",
+    "pop",
+    "pop",
+    "pop",
+    "pop",
+    "pop"
+  ],
+  "rounds": [
+    {
+      "status": "match",
+      "program": [
+        "step2",
+        "step1",
+        "step1",
+        "step2",
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "pop"
+      ],
+      "proposals": 13872,
+      "states": 4195,
+      "map_groups": 869,
+      "examples": [
+        312
+      ],
+      "failure": {
+        "q": 564,
+        "got": [
+          1,
+          10,
+          22,
+          34,
+          35
+        ],
+        "expected": [
+          69,
+          92,
+          112,
+          156,
+          513
+        ]
+      }
+    },
+    {
+      "status": "match",
+      "program": [
+        "step2",
+        "step1",
+        "step1",
+        "step2",
+        "negate",
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "pop"
+      ],
+      "proposals": 40032,
+      "states": 8861,
+      "map_groups": 2230,
+      "examples": [
+        312,
+        564
+      ],
+      "failure": {
+        "q": 541,
+        "got": [
+          314,
+          541,
+          451,
+          522,
+          16
+        ],
+        "expected": [
+          314,
+          451,
+          522,
+          16,
+          42
+        ]
+      }
+    },
+    {
+      "status": "match",
+      "program": [
+        "step2",
+        "step0",
+        "step0",
+        "step1",
+        "step1",
+        "step2",
+        "negate",
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "pop"
+      ],
+      "proposals": 74976,
+      "states": 9508,
+      "map_groups": 4046,
+      "examples": [
+        312,
+        564,
+        541
+      ],
+      "failure": {
+        "q": 327,
+        "got": [
+          35,
+          171,
+          355,
+          624,
+          265
+        ],
+        "expected": [
+          35,
+          171,
+          321,
+          355,
+          624
+        ]
+      }
+    },
+    {
+      "status": "match",
+      "program": [
+        "step2",
+        "save",
+        "step1",
+        "step1",
+        "mask",
+        "step2",
+        "negate",
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "pop"
+      ],
+      "proposals": 75256,
+      "states": 9483,
+      "map_groups": 4050,
+      "examples": [
+        312,
+        564,
+        541,
+        327
+      ]
+    }
+  ],
+  "proposals": 204136,
+  "verifier_queries": 309,
+  "fit_ms": 2522.415874991566
+}

@@ -1,0 +1,35 @@
+# ARGUMENT LAB    |    Paste one teaching line at a time at the lab prompt.
+# You can also paste the entire file. Lines starting with # and blank lines do nothing.
+# Start with a fresh session. Type model or history at any time.
+# The list is the exact output in order. A number is one printed line.
+# Keep the spaces INSIDE " red ". They are part of the search text.
+
+# 1   No flags. Same word, new file. Then a phrase with spaces.
+teach grep apple basket.txt => ["apple"]
+teach grep apple market.txt => ["apple", "pineapple", "apple pie", "apple"]
+teach grep " red " paint.txt => ["wet red clay", "deep red ink"]
+
+# 2   One new flag. Compare the same inputs with the earlier answers.
+teach grep -i apple market.txt => ["apple", "Apple", "pineapple", "APPLE", "apple pie", "apple"]
+teach grep -i " red " paint.txt => ["wet red clay", "wet RED sand", "deep red ink"]
+
+# 3   One different flag.
+teach grep -v apple market.txt => ["pear", "Apple", "APPLE", "plum"]
+teach grep -v " red " paint.txt => ["red", "red sky", "wet RED sand", "infrared"]
+
+# 4   One last flag. The final two examples check an absent term and repeated hits.
+teach grep -c apple market.txt => 4
+teach grep -c " red " paint.txt => 2
+teach grep -c lemon basket.txt => 0
+teach grep -c bus station.txt => 3
+# STOP teaching. The following optional commands only inspect the learner.
+# Type these yourself without the # when ready.
+# history
+# model
+# trace grep -ivc blue notes.txt
+# grep -c -v -i blue notes.txt
+# exam
+#
+# The exam scores every earlier leader on separate inputs with plain commands,
+# single flags, pairs and triples. The exam never changes the candidate set.
+# Use undo if a copied answer was wrong. Type q to leave the lab.

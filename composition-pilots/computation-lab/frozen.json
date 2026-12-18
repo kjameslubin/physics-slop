@@ -1,0 +1,155 @@
+{
+  "rounds": [
+    {
+      "examples": [
+        312
+      ],
+      "program": [
+        "follow 2 1",
+        "follow 1 2",
+        "ascending",
+        "first 5"
+      ],
+      "proposals": 596,
+      "failure": {
+        "q": 564,
+        "got": [
+          1,
+          10,
+          22,
+          34,
+          35
+        ],
+        "length": 5,
+        "expected": [
+          69,
+          92,
+          112,
+          156,
+          513
+        ]
+      }
+    },
+    {
+      "examples": [
+        312,
+        564
+      ],
+      "program": [
+        "follow 2 1",
+        "follow 1 2",
+        "frequent",
+        "first 5"
+      ],
+      "proposals": 1100,
+      "failure": {
+        "q": 541,
+        "got": [
+          314,
+          541,
+          451,
+          522,
+          16
+        ],
+        "length": 5,
+        "expected": [
+          314,
+          451,
+          522,
+          16,
+          42
+        ]
+      }
+    },
+    {
+      "examples": [
+        312,
+        564,
+        541
+      ],
+      "program": [
+        "follow 2 0",
+        "follow 0 1",
+        "follow 1 2",
+        "frequent",
+        "first 5"
+      ],
+      "proposals": 3368,
+      "failure": {
+        "q": 327,
+        "got": [
+          35,
+          265,
+          371,
+          69,
+          92
+        ],
+        "length": 5,
+        "expected": [
+          35,
+          171,
+          321,
+          355,
+          624
+        ]
+      }
+    },
+    {
+      "examples": [
+        312,
+        564,
+        541,
+        327
+      ],
+      "program": [
+        "follow 2 1",
+        "follow 1 2",
+        "drop_input",
+        "frequent",
+        "first 5"
+      ],
+      "proposals": 7757
+    }
+  ],
+  "proposals": 12821,
+  "instructions": 21,
+  "verifier_queries": 309,
+  "fit_ms": 355.75774998869747,
+  "cache": [
+    "follow 2 1",
+    "follow 1 2"
+  ],
+  "program": [
+    "follow 2 1",
+    "follow 1 2",
+    "drop_input",
+    "frequent",
+    "first 5"
+  ],
+  "trials": [
+    {
+      "cache": [],
+      "ms": 34.65987497474998
+    },
+    {
+      "cache": [
+        "follow 1 2"
+      ],
+      "ms": 20.745417015859857
+    },
+    {
+      "cache": [
+        "follow 2 1"
+      ],
+      "ms": 21.87837500241585
+    },
+    {
+      "cache": [
+        "follow 2 1",
+        "follow 1 2"
+      ],
+      "ms": 8.263583004008979
+    }
+  ],
+  "tune_ms": 260.8349999936763
+}

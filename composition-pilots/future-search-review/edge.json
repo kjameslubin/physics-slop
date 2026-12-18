@@ -1,0 +1,1428 @@
+{
+  "1009": {
+    "blend_base": {
+      "previous": 17,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "blend_dedup": {
+      "previous": 19,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "blend_hand": {
+      "previous": 15,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "blend_mined": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "blend_table": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "future_base": {
+      "previous": 6,
+      "failed": []
+    },
+    "future_hand": {
+      "previous": 5,
+      "failed": []
+    },
+    "future_mined": {
+      "previous": 9,
+      "failed": []
+    },
+    "future_table": {
+      "previous": 9,
+      "failed": []
+    },
+    "review_base": {
+      "previous": 15,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "review_hand": {
+      "previous": 13,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "review_mined": {
+      "previous": 19,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "review_table": {
+      "previous": 19,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_none": {
+      "previous": 17,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_A": {
+      "previous": 17,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_B": {
+      "previous": 19,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "sort",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_AB": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_C": {
+      "previous": 17,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "left",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_AC": {
+      "previous": 16,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_BC": {
+      "previous": 21,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "left",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_ABC": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_first_three_new": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "probe_blend_base_base": {
+      "previous": 17,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "probe_blend_base_random": {
+      "previous": 17,
+      "failed": []
+    },
+    "probe_blend_base_contrast": {
+      "previous": 18,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "probe_blend_mined_base": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "probe_blend_mined_random": {
+      "previous": 22,
+      "failed": []
+    },
+    "probe_blend_mined_contrast": {
+      "previous": 28,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    }
+  },
+  "2017": {
+    "blend_base": {
+      "previous": 18,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "countLF"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "blend_dedup": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "countLF"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "blend_hand": {
+      "previous": 16,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "countLF"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "blend_mined": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "blend_table": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "future_base": {
+      "previous": 7,
+      "failed": []
+    },
+    "future_hand": {
+      "previous": 6,
+      "failed": []
+    },
+    "future_mined": {
+      "previous": 10,
+      "failed": []
+    },
+    "future_table": {
+      "previous": 10,
+      "failed": []
+    },
+    "review_base": {
+      "previous": 16,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "countLF"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "review_hand": {
+      "previous": 15,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "countLF"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "review_mined": {
+      "previous": 18,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "review_table": {
+      "previous": 18,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_none": {
+      "previous": 18,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "countLF"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_A": {
+      "previous": 18,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_B": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "sort",
+            "countLF"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_AB": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_C": {
+      "previous": 18,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "left",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_AC": {
+      "previous": 18,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_BC": {
+      "previous": 21,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "left",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_ABC": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "calls_first_three_new": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "probe_blend_base_base": {
+      "previous": 18,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "countLF"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "probe_blend_base_random": {
+      "previous": 18,
+      "failed": []
+    },
+    "probe_blend_base_contrast": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "countLF"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "probe_blend_mined_base": {
+      "previous": 20,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    "probe_blend_mined_random": {
+      "previous": 23,
+      "failed": []
+    },
+    "probe_blend_mined_contrast": {
+      "previous": 28,
+      "failed": [
+        {
+          "task": 22,
+          "program": [
+            "arg1",
+            "has",
+            "keep",
+            "right",
+            "unique",
+            "length"
+          ],
+          "goal": [
+            "init",
+            "+1",
+            "last",
+            "uniq",
+            "count"
+          ],
+          "expected": [
+            "0\n",
+            "1\n"
+          ],
+          "observed": [
+            "1\n",
+            "2\n"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2670 @@
+{
+ "demonstrations": 32113,
+ "verification": 117239,
+ "rows": [
+  {
+   "flip": false,
+   "task": "all",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 187502,
+      "inner": 2008573,
+      "requests": 446712,
+      "uncached": 8498
+     },
+     "nfits": 8,
+     "valid": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f7",
+        "count"
+       ],
+       "at": 4074,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f7",
+        "reverse",
+        "count"
+       ],
+       "at": 8922,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "cd",
+        "f7",
+        "count"
+       ],
+       "at": 9138,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f7",
+        "reverse",
+        "map(up)",
+        "count"
+       ],
+       "at": 13466,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "cd",
+        "f7",
+        "reverse",
+        "count"
+       ],
+       "at": 14240,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f7",
+        "reverse",
+        "map(up)",
+        "map(up)",
+        "count"
+       ],
+       "at": 18224,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "cd",
+        "f7",
+        "reverse",
+        "map(base)",
+        "count"
+       ],
+       "at": 19826,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f7",
+        "reverse",
+        "map(up)",
+        "map(up)",
+        "map(up)",
+        "count"
+       ],
+       "at": 22800,
+       "matches": 24
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196582,
+      "inner": 2310542,
+      "requests": 494378,
+      "uncached": 9862
+     },
+     "nfits": 10,
+     "valid": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f14",
+        "f7",
+        "count"
+       ],
+       "at": 505,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f7",
+        "reverse",
+        "count"
+       ],
+       "at": 4565,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "cd",
+        "f7",
+        "count"
+       ],
+       "at": 4781,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f7",
+        "reverse",
+        "map(up)",
+        "count"
+       ],
+       "at": 9333,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "cd",
+        "f7",
+        "reverse",
+        "count"
+       ],
+       "at": 10107,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f7",
+        "reverse",
+        "map(up)",
+        "map(up)",
+        "count"
+       ],
+       "at": 13813,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "cd",
+        "f7",
+        "reverse",
+        "map(base)",
+        "count"
+       ],
+       "at": 15415,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f7",
+        "reverse",
+        "map(up)",
+        "map(up)",
+        "map(up)",
+        "count"
+       ],
+       "at": 18453,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "cd",
+        "f7",
+        "reverse",
+        "map(base)",
+        "map(lower)",
+        "count"
+       ],
+       "at": 20139,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f7",
+        "reverse",
+        "map(up)",
+        "map(up)",
+        "map(up)",
+        "map(up)",
+        "count"
+       ],
+       "at": 23157,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": false,
+   "task": "direct",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 187936,
+      "inner": 1416996,
+      "requests": 330253,
+      "uncached": 5683
+     },
+     "nfits": 3,
+     "valid": [
+      0,
+      1,
+      2
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f10",
+        "f12",
+        "entries",
+        "filter(file)",
+        "filter(base ends1)",
+        "count"
+       ],
+       "at": 13466,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "entries",
+        "filter(file)",
+        "filter(base ends1)",
+        "reverse",
+        "count"
+       ],
+       "at": 18287,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "entries",
+        "filter(file)",
+        "filter(base ends1)",
+        "reverse",
+        "map(base)",
+        "count"
+       ],
+       "at": 22863,
+       "matches": 24
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 197016,
+      "inner": 1249118,
+      "requests": 304604,
+      "uncached": 5629
+     },
+     "nfits": 4,
+     "valid": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f14",
+        "entries",
+        "filter(file)",
+        "filter(base ends1)",
+        "count"
+       ],
+       "at": 9333,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "entries",
+        "filter(file)",
+        "filter(base ends1)",
+        "reverse",
+        "count"
+       ],
+       "at": 13867,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "entries",
+        "filter(file)",
+        "filter(base ends1)",
+        "reverse",
+        "map(base)",
+        "count"
+       ],
+       "at": 18475,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "entries",
+        "filter(file)",
+        "filter(base ends1)",
+        "reverse",
+        "map(base)",
+        "map(upper)",
+        "count"
+       ],
+       "at": 23115,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": false,
+   "task": "dirs",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 188092,
+      "inner": 1464001,
+      "requests": 332447,
+      "uncached": 5976
+     },
+     "nfits": 4,
+     "valid": [],
+     "first": false,
+     "active": 3,
+     "winner": 2,
+     "success": false,
+     "random": 0.0,
+     "fits": [
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f7",
+        "map(base)",
+        "filter(contains1 not)",
+        "count"
+       ],
+       "at": 13466,
+       "matches": 0
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f7",
+        "map(base)",
+        "filter(contains1 not)",
+        "reverse",
+        "count"
+       ],
+       "at": 18296,
+       "matches": 0
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f8",
+        "map(up)",
+        "unique",
+        "count",
+        "minus1"
+       ],
+       "at": 19906,
+       "matches": 20
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f7",
+        "map(base)",
+        "filter(contains1 not)",
+        "reverse",
+        "map(lower)",
+        "count"
+       ],
+       "at": 22872,
+       "matches": 0
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196989,
+      "inner": 1301912,
+      "requests": 310165,
+      "uncached": 6015
+     },
+     "nfits": 5,
+     "valid": [],
+     "first": false,
+     "active": 3,
+     "winner": 2,
+     "success": false,
+     "random": 0.0,
+     "fits": [
+      {
+       "code": [
+        "f14",
+        "f7",
+        "map(base)",
+        "filter(contains1 not)",
+        "count"
+       ],
+       "at": 9333,
+       "matches": 0
+      },
+      {
+       "code": [
+        "f14",
+        "f7",
+        "map(base)",
+        "filter(contains1 not)",
+        "reverse",
+        "count"
+       ],
+       "at": 13876,
+       "matches": 0
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(up)",
+        "unique",
+        "count",
+        "minus1"
+       ],
+       "at": 16476,
+       "matches": 20
+      },
+      {
+       "code": [
+        "f14",
+        "f7",
+        "map(base)",
+        "filter(contains1 not)",
+        "reverse",
+        "map(lower)",
+        "count"
+       ],
+       "at": 18484,
+       "matches": 0
+      },
+      {
+       "code": [
+        "f14",
+        "f7",
+        "map(base)",
+        "filter(contains1 not)",
+        "reverse",
+        "map(lower)",
+        "map(resolve)",
+        "count"
+       ],
+       "at": 23196,
+       "matches": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": false,
+   "task": "labels",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 187868,
+      "inner": 1427769,
+      "requests": 335191,
+      "uncached": 5974
+     },
+     "nfits": 3,
+     "valid": [
+      0,
+      1,
+      2
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f8",
+        "map(base)",
+        "unique"
+       ],
+       "at": 9057,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f8",
+        "map(base)",
+        "sort",
+        "unique"
+       ],
+       "at": 14098,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f8",
+        "reverse",
+        "map(base)",
+        "unique",
+        "sort"
+       ],
+       "at": 19244,
+       "matches": 24
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196276,
+      "inner": 1249667,
+      "requests": 304098,
+      "uncached": 5577
+     },
+     "nfits": 3,
+     "valid": [
+      0,
+      1,
+      2
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique"
+       ],
+       "at": 4731,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "sort",
+        "unique"
+       ],
+       "at": 10200,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "reverse",
+        "map(base)",
+        "unique",
+        "sort"
+       ],
+       "at": 16036,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": false,
+   "task": "distinct",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 188015,
+      "inner": 1430717,
+      "requests": 335041,
+      "uncached": 5974
+     },
+     "nfits": 3,
+     "valid": [
+      0,
+      1,
+      2
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f8",
+        "map(base)",
+        "unique",
+        "count"
+       ],
+       "at": 13466,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "count"
+       ],
+       "at": 18296,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "count"
+       ],
+       "at": 22872,
+       "matches": 24
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196904,
+      "inner": 1278595,
+      "requests": 309449,
+      "uncached": 6242
+     },
+     "nfits": 4,
+     "valid": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "count"
+       ],
+       "at": 9333,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "count"
+       ],
+       "at": 13876,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "count"
+       ],
+       "at": 18484,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "map(resolve)",
+        "count"
+       ],
+       "at": 23124,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": false,
+   "task": "casefold",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 187892,
+      "inner": 1523392,
+      "requests": 339547,
+      "uncached": 6047
+     },
+     "nfits": 3,
+     "valid": [
+      0,
+      1,
+      2
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f7",
+        "map(base)",
+        "filter(lower ends1)",
+        "count"
+       ],
+       "at": 13466,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f7",
+        "map(base)",
+        "filter(lower ends1)",
+        "reverse",
+        "count"
+       ],
+       "at": 18296,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f7",
+        "map(base)",
+        "filter(lower ends1)",
+        "reverse",
+        "map(lower)",
+        "count"
+       ],
+       "at": 22872,
+       "matches": 24
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196547,
+      "inner": 1443699,
+      "requests": 335705,
+      "uncached": 6706
+     },
+     "nfits": 4,
+     "valid": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f14",
+        "f7",
+        "map(base)",
+        "filter(lower ends1)",
+        "count"
+       ],
+       "at": 9333,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f7",
+        "map(base)",
+        "filter(lower ends1)",
+        "reverse",
+        "count"
+       ],
+       "at": 13876,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f7",
+        "map(base)",
+        "filter(lower ends1)",
+        "reverse",
+        "map(lower)",
+        "count"
+       ],
+       "at": 18484,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f7",
+        "map(base)",
+        "filter(lower ends1)",
+        "reverse",
+        "map(lower)",
+        "map(resolve)",
+        "count"
+       ],
+       "at": 23124,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": false,
+   "task": "basename",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 187826,
+      "inner": 1431071,
+      "requests": 333813,
+      "uncached": 5969
+     },
+     "nfits": 8,
+     "valid": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "first": true,
+     "active": 3,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f10",
+        "f12",
+        "base"
+       ],
+       "at": 480,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "cd",
+        "base"
+       ],
+       "at": 4343,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "closure(up)",
+        "map(base)",
+        "first"
+       ],
+       "at": 11089,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f7",
+        "first",
+        "up",
+        "base"
+       ],
+       "at": 14572,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f7",
+        "map(up)",
+        "map(base)",
+        "last"
+       ],
+       "at": 15084,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f8",
+        "map(up)",
+        "sort",
+        "map(base)",
+        "first"
+       ],
+       "at": 19787,
+       "matches": 22
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f7",
+        "first",
+        "up",
+        "cd",
+        "base"
+       ],
+       "at": 21126,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "f8",
+        "last",
+        "up",
+        "cd",
+        "up",
+        "base"
+       ],
+       "at": 23585,
+       "matches": 24
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196169,
+      "inner": 1254474,
+      "requests": 305234,
+      "uncached": 5575
+     },
+     "nfits": 7,
+     "valid": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6
+     ],
+     "first": true,
+     "active": 3,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f14",
+        "base"
+       ],
+       "at": 51,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "cd",
+        "base"
+       ],
+       "at": 784,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "closure(up)",
+        "map(base)",
+        "first"
+       ],
+       "at": 6821,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f7",
+        "first",
+        "up",
+        "base"
+       ],
+       "at": 10675,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f7",
+        "map(up)",
+        "map(base)",
+        "last"
+       ],
+       "at": 11195,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "f8",
+        "map(up)",
+        "sort",
+        "map(base)",
+        "first"
+       ],
+       "at": 16224,
+       "matches": 22
+      },
+      {
+       "code": [
+        "f14",
+        "f7",
+        "first",
+        "up",
+        "cd",
+        "base"
+       ],
+       "at": 17013,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": false,
+   "task": "lines",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 187257,
+      "inner": 1166508,
+      "requests": 270929,
+      "uncached": 4822
+     },
+     "nfits": 3,
+     "valid": [
+      0,
+      1,
+      2
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f10",
+        "f12",
+        "read",
+        "lines",
+        "filter(trim contains1)",
+        "count"
+       ],
+       "at": 13483,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "read",
+        "lines",
+        "filter(trim contains1)",
+        "reverse",
+        "count"
+       ],
+       "at": 18319,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f10",
+        "f12",
+        "read",
+        "lines",
+        "filter(trim contains1)",
+        "reverse",
+        "map(upper)",
+        "count"
+       ],
+       "at": 23068,
+       "matches": 24
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 195729,
+      "inner": 1020961,
+      "requests": 256734,
+      "uncached": 5522
+     },
+     "nfits": 4,
+     "valid": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f14",
+        "read",
+        "lines",
+        "filter(trim contains1)",
+        "count"
+       ],
+       "at": 9180,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "read",
+        "lines",
+        "filter(trim contains1)",
+        "reverse",
+        "count"
+       ],
+       "at": 13788,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "read",
+        "lines",
+        "filter(trim contains1)",
+        "reverse",
+        "map(upper)",
+        "count"
+       ],
+       "at": 18560,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f14",
+        "read",
+        "lines",
+        "filter(trim contains1)",
+        "reverse",
+        "map(upper)",
+        "map(resolve)",
+        "count"
+       ],
+       "at": 23200,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": true,
+   "task": "all",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 187635,
+      "inner": 2028100,
+      "requests": 448587,
+      "uncached": 8482
+     },
+     "nfits": 8,
+     "valid": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f7",
+        "count"
+       ],
+       "at": 4074,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f7",
+        "reverse",
+        "count"
+       ],
+       "at": 8922,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "cd",
+        "f7",
+        "count"
+       ],
+       "at": 9138,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f7",
+        "reverse",
+        "map(up)",
+        "count"
+       ],
+       "at": 13466,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "cd",
+        "f7",
+        "reverse",
+        "count"
+       ],
+       "at": 14240,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f7",
+        "reverse",
+        "map(up)",
+        "map(up)",
+        "count"
+       ],
+       "at": 18224,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "cd",
+        "f7",
+        "reverse",
+        "map(base)",
+        "count"
+       ],
+       "at": 19826,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f7",
+        "reverse",
+        "map(up)",
+        "map(up)",
+        "map(up)",
+        "count"
+       ],
+       "at": 22800,
+       "matches": 24
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196365,
+      "inner": 2313740,
+      "requests": 495192,
+      "uncached": 9834
+     },
+     "nfits": 10,
+     "valid": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f15",
+        "f7",
+        "count"
+       ],
+       "at": 505,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f7",
+        "reverse",
+        "count"
+       ],
+       "at": 4565,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "cd",
+        "f7",
+        "count"
+       ],
+       "at": 4781,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f7",
+        "reverse",
+        "map(up)",
+        "count"
+       ],
+       "at": 9333,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "cd",
+        "f7",
+        "reverse",
+        "count"
+       ],
+       "at": 10107,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f7",
+        "reverse",
+        "map(up)",
+        "map(up)",
+        "count"
+       ],
+       "at": 13813,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "cd",
+        "f7",
+        "reverse",
+        "map(base)",
+        "count"
+       ],
+       "at": 15415,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f7",
+        "reverse",
+        "map(up)",
+        "map(up)",
+        "map(up)",
+        "count"
+       ],
+       "at": 18453,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "cd",
+        "f7",
+        "reverse",
+        "map(base)",
+        "map(lower)",
+        "count"
+       ],
+       "at": 20097,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f7",
+        "reverse",
+        "map(up)",
+        "map(up)",
+        "map(up)",
+        "map(up)",
+        "count"
+       ],
+       "at": 23157,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": true,
+   "task": "direct",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 188069,
+      "inner": 1436027,
+      "requests": 332112,
+      "uncached": 5667
+     },
+     "nfits": 3,
+     "valid": [
+      0,
+      1,
+      2
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f11",
+        "f13",
+        "entries",
+        "filter(file)",
+        "filter(base ends0)",
+        "count"
+       ],
+       "at": 13466,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "entries",
+        "filter(file)",
+        "filter(base ends0)",
+        "reverse",
+        "count"
+       ],
+       "at": 18287,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "entries",
+        "filter(file)",
+        "filter(base ends0)",
+        "reverse",
+        "map(base)",
+        "count"
+       ],
+       "at": 22863,
+       "matches": 24
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196729,
+      "inner": 1251295,
+      "requests": 304973,
+      "uncached": 5651
+     },
+     "nfits": 4,
+     "valid": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f15",
+        "entries",
+        "filter(file)",
+        "filter(base ends0)",
+        "count"
+       ],
+       "at": 9333,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "entries",
+        "filter(file)",
+        "filter(base ends0)",
+        "reverse",
+        "count"
+       ],
+       "at": 13867,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "entries",
+        "filter(file)",
+        "filter(base ends0)",
+        "reverse",
+        "map(base)",
+        "count"
+       ],
+       "at": 18475,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "entries",
+        "filter(file)",
+        "filter(base ends0)",
+        "reverse",
+        "map(base)",
+        "map(upper)",
+        "count"
+       ],
+       "at": 23115,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": true,
+   "task": "dirs",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 188254,
+      "inner": 1483921,
+      "requests": 334338,
+      "uncached": 5960
+     },
+     "nfits": 4,
+     "valid": [],
+     "first": false,
+     "active": 3,
+     "winner": 2,
+     "success": false,
+     "random": 0.0,
+     "fits": [
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f7",
+        "map(base)",
+        "filter(contains0 not)",
+        "count"
+       ],
+       "at": 13466,
+       "matches": 0
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f7",
+        "map(base)",
+        "filter(contains0 not)",
+        "reverse",
+        "count"
+       ],
+       "at": 18296,
+       "matches": 0
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f9",
+        "map(up)",
+        "unique",
+        "count",
+        "minus1"
+       ],
+       "at": 19906,
+       "matches": 20
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f7",
+        "map(base)",
+        "filter(contains0 not)",
+        "reverse",
+        "map(lower)",
+        "count"
+       ],
+       "at": 22872,
+       "matches": 0
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196758,
+      "inner": 1306660,
+      "requests": 311351,
+      "uncached": 6028
+     },
+     "nfits": 5,
+     "valid": [],
+     "first": false,
+     "active": 3,
+     "winner": 2,
+     "success": false,
+     "random": 0.0,
+     "fits": [
+      {
+       "code": [
+        "f15",
+        "f7",
+        "map(base)",
+        "filter(contains0 not)",
+        "count"
+       ],
+       "at": 9333,
+       "matches": 0
+      },
+      {
+       "code": [
+        "f15",
+        "f7",
+        "map(base)",
+        "filter(contains0 not)",
+        "reverse",
+        "count"
+       ],
+       "at": 13876,
+       "matches": 0
+      },
+      {
+       "code": [
+        "f15",
+        "f9",
+        "map(up)",
+        "unique",
+        "count",
+        "minus1"
+       ],
+       "at": 16476,
+       "matches": 20
+      },
+      {
+       "code": [
+        "f15",
+        "f7",
+        "map(base)",
+        "filter(contains0 not)",
+        "reverse",
+        "map(lower)",
+        "count"
+       ],
+       "at": 18484,
+       "matches": 0
+      },
+      {
+       "code": [
+        "f15",
+        "f7",
+        "map(base)",
+        "filter(contains0 not)",
+        "reverse",
+        "map(lower)",
+        "map(resolve)",
+        "count"
+       ],
+       "at": 23196,
+       "matches": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": true,
+   "task": "labels",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 188001,
+      "inner": 1445188,
+      "requests": 336998,
+      "uncached": 5958
+     },
+     "nfits": 3,
+     "valid": [
+      0,
+      1,
+      2
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f9",
+        "map(base)",
+        "unique"
+       ],
+       "at": 9057,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f9",
+        "map(base)",
+        "sort",
+        "unique"
+       ],
+       "at": 14098,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f9",
+        "reverse",
+        "map(base)",
+        "unique",
+        "sort"
+       ],
+       "at": 19244,
+       "matches": 24
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196038,
+      "inner": 1252123,
+      "requests": 304614,
+      "uncached": 5591
+     },
+     "nfits": 3,
+     "valid": [
+      0,
+      1,
+      2
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f15",
+        "f9",
+        "map(base)",
+        "unique"
+       ],
+       "at": 4731,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f9",
+        "map(base)",
+        "sort",
+        "unique"
+       ],
+       "at": 10200,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f9",
+        "reverse",
+        "map(base)",
+        "unique",
+        "sort"
+       ],
+       "at": 16036,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": true,
+   "task": "distinct",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 188148,
+      "inner": 1448012,
+      "requests": 336844,
+      "uncached": 5958
+     },
+     "nfits": 3,
+     "valid": [
+      0,
+      1,
+      2
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f9",
+        "map(base)",
+        "unique",
+        "count"
+       ],
+       "at": 13466,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f9",
+        "map(base)",
+        "unique",
+        "reverse",
+        "count"
+       ],
+       "at": 18296,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f9",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "count"
+       ],
+       "at": 22872,
+       "matches": 24
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196673,
+      "inner": 1283343,
+      "requests": 310635,
+      "uncached": 6263
+     },
+     "nfits": 4,
+     "valid": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f15",
+        "f9",
+        "map(base)",
+        "unique",
+        "count"
+       ],
+       "at": 9333,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f9",
+        "map(base)",
+        "unique",
+        "reverse",
+        "count"
+       ],
+       "at": 13876,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f9",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "count"
+       ],
+       "at": 18484,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f9",
+        "map(base)",
+        "unique",
+        "reverse",
+        "map(upper)",
+        "map(resolve)",
+        "count"
+       ],
+       "at": 23124,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": true,
+   "task": "casefold",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 188039,
+      "inner": 1543305,
+      "requests": 341434,
+      "uncached": 6031
+     },
+     "nfits": 3,
+     "valid": [
+      0,
+      1,
+      2
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f7",
+        "map(base)",
+        "filter(lower ends0)",
+        "count"
+       ],
+       "at": 13466,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f7",
+        "map(base)",
+        "filter(lower ends0)",
+        "reverse",
+        "count"
+       ],
+       "at": 18296,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f7",
+        "map(base)",
+        "filter(lower ends0)",
+        "reverse",
+        "map(lower)",
+        "count"
+       ],
+       "at": 22872,
+       "matches": 24
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196316,
+      "inner": 1448447,
+      "requests": 336891,
+      "uncached": 6719
+     },
+     "nfits": 4,
+     "valid": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f15",
+        "f7",
+        "map(base)",
+        "filter(lower ends0)",
+        "count"
+       ],
+       "at": 9333,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f7",
+        "map(base)",
+        "filter(lower ends0)",
+        "reverse",
+        "count"
+       ],
+       "at": 13876,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f7",
+        "map(base)",
+        "filter(lower ends0)",
+        "reverse",
+        "map(lower)",
+        "count"
+       ],
+       "at": 18484,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f7",
+        "map(base)",
+        "filter(lower ends0)",
+        "reverse",
+        "map(lower)",
+        "map(resolve)",
+        "count"
+       ],
+       "at": 23124,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": true,
+   "task": "basename",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 187952,
+      "inner": 1442655,
+      "requests": 335425,
+      "uncached": 5969
+     },
+     "nfits": 8,
+     "valid": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "first": true,
+     "active": 3,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f11",
+        "f13",
+        "base"
+       ],
+       "at": 480,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "cd",
+        "base"
+       ],
+       "at": 4343,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "closure(up)",
+        "map(base)",
+        "first"
+       ],
+       "at": 11089,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f7",
+        "first",
+        "up",
+        "base"
+       ],
+       "at": 14572,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f7",
+        "map(up)",
+        "map(base)",
+        "last"
+       ],
+       "at": 15084,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f9",
+        "map(up)",
+        "sort",
+        "map(base)",
+        "first"
+       ],
+       "at": 19787,
+       "matches": 22
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f7",
+        "first",
+        "up",
+        "cd",
+        "base"
+       ],
+       "at": 21168,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "f9",
+        "last",
+        "up",
+        "cd",
+        "up",
+        "base"
+       ],
+       "at": 23585,
+       "matches": 24
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 196050,
+      "inner": 1254138,
+      "requests": 305032,
+      "uncached": 5585
+     },
+     "nfits": 7,
+     "valid": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6
+     ],
+     "first": true,
+     "active": 3,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f15",
+        "base"
+       ],
+       "at": 51,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "cd",
+        "base"
+       ],
+       "at": 784,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "closure(up)",
+        "map(base)",
+        "first"
+       ],
+       "at": 6821,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f7",
+        "first",
+        "up",
+        "base"
+       ],
+       "at": 10675,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f7",
+        "map(up)",
+        "map(base)",
+        "last"
+       ],
+       "at": 11195,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "f9",
+        "map(up)",
+        "sort",
+        "map(base)",
+        "first"
+       ],
+       "at": 16224,
+       "matches": 22
+      },
+      {
+       "code": [
+        "f15",
+        "f7",
+        "first",
+        "up",
+        "cd",
+        "base"
+       ],
+       "at": 17013,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  },
+  {
+   "flip": true,
+   "task": "lines",
+   "runs": {
+    "base_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 187496,
+      "inner": 1163326,
+      "requests": 272530,
+      "uncached": 4814
+     },
+     "nfits": 3,
+     "valid": [
+      0,
+      1,
+      2
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f11",
+        "f13",
+        "read",
+        "lines",
+        "filter(trim contains0)",
+        "count"
+       ],
+       "at": 13483,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "read",
+        "lines",
+        "filter(trim contains0)",
+        "reverse",
+        "count"
+       ],
+       "at": 18319,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f11",
+        "f13",
+        "read",
+        "lines",
+        "filter(trim contains0)",
+        "reverse",
+        "map(upper)",
+        "count"
+       ],
+       "at": 22995,
+       "matches": 24
+      }
+     ]
+    },
+    "plus_recent": {
+     "attempts": 24000,
+     "costs": {
+      "steps": 195753,
+      "inner": 1023837,
+      "requests": 256826,
+      "uncached": 5522
+     },
+     "nfits": 4,
+     "valid": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "first": true,
+     "active": 0,
+     "winner": 0,
+     "success": true,
+     "random": 1.0,
+     "fits": [
+      {
+       "code": [
+        "f15",
+        "read",
+        "lines",
+        "filter(trim contains0)",
+        "count"
+       ],
+       "at": 9180,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "read",
+        "lines",
+        "filter(trim contains0)",
+        "reverse",
+        "count"
+       ],
+       "at": 13788,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "read",
+        "lines",
+        "filter(trim contains0)",
+        "reverse",
+        "map(upper)",
+        "count"
+       ],
+       "at": 18560,
+       "matches": 24
+      },
+      {
+       "code": [
+        "f15",
+        "read",
+        "lines",
+        "filter(trim contains0)",
+        "reverse",
+        "map(upper)",
+        "map(resolve)",
+        "count"
+       ],
+       "at": 23200,
+       "matches": 24
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

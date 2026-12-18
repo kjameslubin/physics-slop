@@ -1,0 +1,4880 @@
+[
+ {
+  "seed": 8100523,
+  "flip": false,
+  "task": "last_matching_path",
+  "scope": "current",
+  "run": {
+   "attempts": 155,
+   "code": [
+    "f8",
+    "last"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "last"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1867,
+    "inner": 11884,
+    "requests": 9197,
+    "uncached": 645
+   },
+   "ms": 14.951249992009252,
+   "lanes": [
+    89,
+    64
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.7805555555555556
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.4388888888888889
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 155
+  }
+ },
+ {
+  "seed": 8100523,
+  "flip": false,
+  "task": "last_matching_path",
+  "scope": "config",
+  "run": {
+   "attempts": 187,
+   "code": [
+    "f14",
+    "f8",
+    "last"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "last"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 2123,
+    "inner": 12212,
+    "requests": 9309,
+    "uncached": 645
+   },
+   "ms": 14.27562499884516,
+   "lanes": [
+    96,
+    89
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.7805555555555556
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.7805555555555556
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 187
+  }
+ },
+ {
+  "seed": 8100523,
+  "flip": false,
+  "task": "names_in_path_order",
+  "scope": "current",
+  "run": {
+   "attempts": 206,
+   "code": [
+    "f8",
+    "map(base)"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "map(base)"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 2275,
+    "inner": 13599,
+    "requests": 10019,
+    "uncached": 701
+   },
+   "ms": 15.307041991036385,
+   "lanes": [
+    108,
+    96
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.2263888888888889,
+       0.2263888888888889,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 206
+  }
+ },
+ {
+  "seed": 8100523,
+  "flip": false,
+  "task": "names_in_path_order",
+  "scope": "config",
+  "run": {
+   "attempts": 238,
+   "code": [
+    "f14",
+    "f8",
+    "map(base)"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "map(base)"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 2531,
+    "inner": 16110,
+    "requests": 10857,
+    "uncached": 860
+   },
+   "ms": 19.88283297396265,
+   "lanes": [
+    128,
+    108
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.20158730158730157,
+       0.20158730158730157,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 238
+  }
+ },
+ {
+  "seed": 8100523,
+  "flip": false,
+  "task": "children",
+  "scope": "current",
+  "run": {
+   "attempts": 67,
+   "code": [
+    "f2",
+    "count"
+   ],
+   "raw": [
+    "entries",
+    "map(base)",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 870,
+    "inner": 5460,
+    "requests": 3897,
+    "uncached": 629
+   },
+   "ms": 10.03941599628888,
+   "lanes": [
+    33,
+    32
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       1.0,
+       1.0,
+       1.0000000000000002,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.8861111111111111,
+       0.5619514869490164,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 67
+  }
+ },
+ {
+  "seed": 8100523,
+  "flip": false,
+  "task": "children",
+  "scope": "config",
+  "run": {
+   "attempts": 99,
+   "code": [
+    "f14",
+    "f2",
+    "count"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "entries",
+    "map(base)",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1229,
+    "inner": 8019,
+    "requests": 6118,
+    "uncached": 645
+   },
+   "ms": 11.942458979319781,
+   "lanes": [
+    64,
+    33
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.3333333333333333,
+       0.8861111111111111,
+       0.8126928493096159,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 99
+  }
+ },
+ {
+  "seed": 8100523,
+  "flip": false,
+  "task": "upper_first",
+  "scope": "current",
+  "run": {
+   "attempts": 12765,
+   "code": [
+    "f8",
+    "first",
+    "base",
+    "upper"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "first",
+    "base",
+    "upper"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 100678,
+    "inner": 885372,
+    "requests": 244574,
+    "uncached": 3670
+   },
+   "ms": 350.30166601063684,
+   "lanes": [
+    6395,
+    6368
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.3333333333333333,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 12765
+  }
+ },
+ {
+  "seed": 8100523,
+  "flip": false,
+  "task": "upper_first",
+  "scope": "config",
+  "run": {
+   "attempts": 12902,
+   "code": [
+    "f14",
+    "f8",
+    "first",
+    "base",
+    "upper"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "first",
+    "base",
+    "upper"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 101865,
+    "inner": 889072,
+    "requests": 245180,
+    "uncached": 3690
+   },
+   "ms": 340.9045840089675,
+   "lanes": [
+    6464,
+    6436
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.5,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 12902
+  }
+ },
+ {
+  "seed": 8100523,
+  "flip": false,
+  "task": "unique_file_count",
+  "scope": "current",
+  "run": {
+   "attempts": 7758,
+   "code": [
+    "f7",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 61356,
+    "inner": 486540,
+    "requests": 142288,
+    "uncached": 3397
+   },
+   "ms": 210.68241700413637,
+   "lanes": [
+    3884,
+    3872
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.16666666666666666,
+       0.8782051282051282,
+       0.9684768451770325,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.16666666666666666,
+       0.7977614977614977,
+       0.6836780897009049,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.16666666666666666,
+       0.8782051282051282,
+       0.9684768451770325,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.16666666666666666,
+       0.7995091896407686,
+       0.8864505333649103,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.16666666666666666,
+       0.8782051282051282,
+       0.9684768451770325,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.16666666666666666,
+       0.7995091896407686,
+       0.8864505333649103,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 7758
+  }
+ },
+ {
+  "seed": 8100523,
+  "flip": false,
+  "task": "unique_file_count",
+  "scope": "config",
+  "run": {
+   "attempts": 8321,
+   "code": [
+    "f14",
+    "f7",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 65732,
+    "inner": 533447,
+    "requests": 157465,
+    "uncached": 3397
+   },
+   "ms": 217.24962501320988,
+   "lanes": [
+    4160,
+    4159
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.16666666666666666,
+       0.8177248677248677,
+       0.6760248650657146,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.9513431013431015,
+       0.9964880303265762,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.16666666666666666,
+       0.8177248677248677,
+       0.8716424532758061,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.9513431013431015,
+       0.9964880303265762,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.3333333333333333,
+       0.9513431013431015,
+       0.9964880303265762,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.9513431013431015,
+       0.9964880303265762,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 8321
+  }
+ },
+ {
+  "seed": 8101523,
+  "flip": true,
+  "task": "last_matching_path",
+  "scope": "current",
+  "run": {
+   "attempts": 90,
+   "code": [
+    "f9",
+    "last"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "last"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1258,
+    "inner": 8993,
+    "requests": 6789,
+    "uncached": 633
+   },
+   "ms": 12.693625001702458,
+   "lanes": [
+    56,
+    32
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.7888888888888889
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.4222222222222223
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 90
+  }
+ },
+ {
+  "seed": 8101523,
+  "flip": true,
+  "task": "last_matching_path",
+  "scope": "config",
+  "run": {
+   "attempts": 122,
+   "code": [
+    "f15",
+    "f9",
+    "last"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "last"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1631,
+    "inner": 11817,
+    "requests": 9116,
+    "uncached": 633
+   },
+   "ms": 14.189916022587568,
+   "lanes": [
+    64,
+    56
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.7777777777777778
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.7777777777777778
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 122
+  }
+ },
+ {
+  "seed": 8101523,
+  "flip": true,
+  "task": "names_in_path_order",
+  "scope": "current",
+  "run": {
+   "attempts": 141,
+   "code": [
+    "f9",
+    "map(base)"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "map(base)"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1783,
+    "inner": 13163,
+    "requests": 9800,
+    "uncached": 687
+   },
+   "ms": 17.22124998923391,
+   "lanes": [
+    75,
+    64
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 141
+  }
+ },
+ {
+  "seed": 8101523,
+  "flip": true,
+  "task": "names_in_path_order",
+  "scope": "config",
+  "run": {
+   "attempts": 173,
+   "code": [
+    "f15",
+    "f9",
+    "map(base)"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "map(base)"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 2025,
+    "inner": 15297,
+    "requests": 10496,
+    "uncached": 843
+   },
+   "ms": 18.909000005805865,
+   "lanes": [
+    96,
+    75
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 173
+  }
+ },
+ {
+  "seed": 8101523,
+  "flip": true,
+  "task": "children",
+  "scope": "current",
+  "run": {
+   "attempts": 67,
+   "code": [
+    "f2",
+    "count"
+   ],
+   "raw": [
+    "entries",
+    "map(base)",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 870,
+    "inner": 5280,
+    "requests": 3787,
+    "uncached": 617
+   },
+   "ms": 10.41012501809746,
+   "lanes": [
+    33,
+    32
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       1.0,
+       1.0,
+       1.0000000000000002,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.16666666666666666,
+       0.7118686868686869,
+       0.6369245289147206,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 67
+  }
+ },
+ {
+  "seed": 8101523,
+  "flip": true,
+  "task": "children",
+  "scope": "config",
+  "run": {
+   "attempts": 99,
+   "code": [
+    "f15",
+    "f2",
+    "count"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "entries",
+    "map(base)",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1243,
+    "inner": 8104,
+    "requests": 6114,
+    "uncached": 633
+   },
+   "ms": 12.319875007960945,
+   "lanes": [
+    64,
+    33
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.16666666666666666,
+       0.7118686868686869,
+       0.7001400420140049,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0000000000000002,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 99
+  }
+ },
+ {
+  "seed": 8101523,
+  "flip": true,
+  "task": "upper_first",
+  "scope": "current",
+  "run": {
+   "attempts": 12762,
+   "code": [
+    "f9",
+    "first",
+    "base",
+    "upper"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "first",
+    "base",
+    "upper"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 100738,
+    "inner": 851768,
+    "requests": 235446,
+    "uncached": 3565
+   },
+   "ms": 338.7397500046063,
+   "lanes": [
+    6392,
+    6368
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 12762
+  }
+ },
+ {
+  "seed": 8101523,
+  "flip": true,
+  "task": "upper_first",
+  "scope": "config",
+  "run": {
+   "attempts": 12902,
+   "code": [
+    "f15",
+    "f9",
+    "first",
+    "base",
+    "upper"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "first",
+    "base",
+    "upper"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 101949,
+    "inner": 855473,
+    "requests": 236064,
+    "uncached": 3585
+   },
+   "ms": 330.76375001110137,
+   "lanes": [
+    6464,
+    6436
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 12902
+  }
+ },
+ {
+  "seed": 8101523,
+  "flip": true,
+  "task": "unique_file_count",
+  "scope": "current",
+  "run": {
+   "attempts": 7758,
+   "code": [
+    "f7",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 61398,
+    "inner": 465780,
+    "requests": 136490,
+    "uncached": 3291
+   },
+   "ms": 196.43970800098032,
+   "lanes": [
+    3884,
+    3872
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.16666666666666666,
+       0.8862628384687209,
+       0.9911600549831886,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.16666666666666666,
+       0.7380750785162551,
+       0.58309518948453,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.16666666666666666,
+       0.8862628384687209,
+       0.9911600549831886,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.16666666666666666,
+       0.7380750785162551,
+       0.7096179512915214,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.3333333333333333,
+       0.8862628384687209,
+       0.9911600549831886,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.16666666666666666,
+       0.7380750785162551,
+       0.7096179512915214,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 7758
+  }
+ },
+ {
+  "seed": 8101523,
+  "flip": true,
+  "task": "unique_file_count",
+  "scope": "config",
+  "run": {
+   "attempts": 8321,
+   "code": [
+    "f15",
+    "f7",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 65804,
+    "inner": 510251,
+    "requests": 151111,
+    "uncached": 3291
+   },
+   "ms": 221.79083299124613,
+   "lanes": [
+    4160,
+    4159
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.16666666666666666,
+       0.7001262626262627,
+       0.8537126298948332,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.8890882509303561,
+       0.9760057069882373,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.16666666666666666,
+       0.7001262626262627,
+       0.8537126298948332,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.8890882509303561,
+       0.9760057069882373,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.3333333333333333,
+       0.8890882509303561,
+       0.9760057069882373,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.8890882509303561,
+       0.9760057069882373,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 8321
+  }
+ },
+ {
+  "seed": 8102523,
+  "flip": false,
+  "task": "last_matching_path",
+  "scope": "current",
+  "run": {
+   "attempts": 155,
+   "code": [
+    "f8",
+    "last"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "last"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1867,
+    "inner": 12525,
+    "requests": 9782,
+    "uncached": 689
+   },
+   "ms": 14.785957988351583,
+   "lanes": [
+    89,
+    64
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.7888888888888889
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.4222222222222222
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 155
+  }
+ },
+ {
+  "seed": 8102523,
+  "flip": false,
+  "task": "last_matching_path",
+  "scope": "config",
+  "run": {
+   "attempts": 187,
+   "code": [
+    "f14",
+    "f8",
+    "last"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "last"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 2123,
+    "inner": 12883,
+    "requests": 9906,
+    "uncached": 689
+   },
+   "ms": 15.161541989073157,
+   "lanes": [
+    96,
+    89
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.8083333333333335
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.8083333333333335
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 187
+  }
+ },
+ {
+  "seed": 8102523,
+  "flip": false,
+  "task": "names_in_path_order",
+  "scope": "current",
+  "run": {
+   "attempts": 206,
+   "code": [
+    "f8",
+    "map(base)"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "map(base)"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 2275,
+    "inner": 14390,
+    "requests": 10682,
+    "uncached": 751
+   },
+   "ms": 17.338791978545487,
+   "lanes": [
+    108,
+    96
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.15575396825396823,
+       0.15575396825396823,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 206
+  }
+ },
+ {
+  "seed": 8102523,
+  "flip": false,
+  "task": "names_in_path_order",
+  "scope": "config",
+  "run": {
+   "attempts": 238,
+   "code": [
+    "f14",
+    "f8",
+    "map(base)"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "map(base)"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 2531,
+    "inner": 17081,
+    "requests": 11560,
+    "uncached": 922
+   },
+   "ms": 20.207791007123888,
+   "lanes": [
+    128,
+    108
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.2698412698412698,
+       0.2698412698412698,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 238
+  }
+ },
+ {
+  "seed": 8102523,
+  "flip": false,
+  "task": "children",
+  "scope": "current",
+  "run": {
+   "attempts": 67,
+   "code": [
+    "f2",
+    "count"
+   ],
+   "raw": [
+    "entries",
+    "map(base)",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 870,
+    "inner": 5730,
+    "requests": 4121,
+    "uncached": 673
+   },
+   "ms": 11.783917027059942,
+   "lanes": [
+    33,
+    32
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       1.0,
+       1.0,
+       0.9999999999999999,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.7602813852813853,
+       0.40279919440241685,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 67
+  }
+ },
+ {
+  "seed": 8102523,
+  "flip": false,
+  "task": "children",
+  "scope": "config",
+  "run": {
+   "attempts": 99,
+   "code": [
+    "f14",
+    "f2",
+    "count"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "entries",
+    "map(base)",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1229,
+    "inner": 8438,
+    "requests": 6494,
+    "uncached": 689
+   },
+   "ms": 12.76754098944366,
+   "lanes": [
+    64,
+    33
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.16666666666666666,
+       0.7602813852813853,
+       0.1574693318357913,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0000000000000002,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 99
+  }
+ },
+ {
+  "seed": 8102523,
+  "flip": false,
+  "task": "upper_first",
+  "scope": "current",
+  "run": {
+   "attempts": 12765,
+   "code": [
+    "f8",
+    "first",
+    "base",
+    "upper"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "first",
+    "base",
+    "upper"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 100586,
+    "inner": 912336,
+    "requests": 250998,
+    "uncached": 3853
+   },
+   "ms": 360.5920420086477,
+   "lanes": [
+    6395,
+    6368
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.8333333333333334,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 12765
+  }
+ },
+ {
+  "seed": 8102523,
+  "flip": false,
+  "task": "upper_first",
+  "scope": "config",
+  "run": {
+   "attempts": 12902,
+   "code": [
+    "f14",
+    "f8",
+    "first",
+    "base",
+    "upper"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "first",
+    "base",
+    "upper"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 101773,
+    "inner": 916154,
+    "requests": 251624,
+    "uncached": 3873
+   },
+   "ms": 351.05233298963867,
+   "lanes": [
+    6464,
+    6436
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.6666666666666666,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 12902
+  }
+ },
+ {
+  "seed": 8102523,
+  "flip": false,
+  "task": "unique_file_count",
+  "scope": "current",
+  "run": {
+   "attempts": 7758,
+   "code": [
+    "f7",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 61276,
+    "inner": 499695,
+    "requests": 145166,
+    "uncached": 3559
+   },
+   "ms": 217.78212499339134,
+   "lanes": [
+    3884,
+    3872
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.16666666666666666,
+       0.8830882352941177,
+       0.920833255425498,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.8724358974358976,
+       0.6072291764459878,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.16666666666666666,
+       0.8830882352941177,
+       0.920833255425498,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.8724358974358976,
+       0.8057308647092299,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.5,
+       0.8830882352941177,
+       0.936281675898539,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.9115079365079365,
+       0.8057308647092299,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 7758
+  }
+ },
+ {
+  "seed": 8102523,
+  "flip": false,
+  "task": "unique_file_count",
+  "scope": "config",
+  "run": {
+   "attempts": 8321,
+   "code": [
+    "f14",
+    "f7",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 65620,
+    "inner": 544995,
+    "requests": 159965,
+    "uncached": 3559
+   },
+   "ms": 223.2364579977002,
+   "lanes": [
+    4160,
+    4159
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.16666666666666666,
+       0.7925310800310802,
+       0.44756424130849287,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.9269119769119768,
+       0.9925693497069861,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.16666666666666666,
+       0.7925310800310802,
+       0.8962581595302719,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.9269119769119768,
+       0.9925693497069861,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.3333333333333333,
+       0.9269119769119768,
+       0.9925693497069861,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.9269119769119768,
+       0.9925693497069861,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 8321
+  }
+ },
+ {
+  "seed": 8103523,
+  "flip": true,
+  "task": "last_matching_path",
+  "scope": "current",
+  "run": {
+   "attempts": 90,
+   "code": [
+    "f9",
+    "last"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "last"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1258,
+    "inner": 9474,
+    "requests": 7186,
+    "uncached": 664
+   },
+   "ms": 13.107834005495533,
+   "lanes": [
+    56,
+    32
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.8083333333333335
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.3833333333333333
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 90
+  }
+ },
+ {
+  "seed": 8103523,
+  "flip": true,
+  "task": "last_matching_path",
+  "scope": "config",
+  "run": {
+   "attempts": 122,
+   "code": [
+    "f15",
+    "f9",
+    "last"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "last"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1631,
+    "inner": 12399,
+    "requests": 9621,
+    "uncached": 664
+   },
+   "ms": 14.686540991533548,
+   "lanes": [
+    64,
+    56
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.7583333333333333
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.7583333333333333
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 122
+  }
+ },
+ {
+  "seed": 8103523,
+  "flip": true,
+  "task": "names_in_path_order",
+  "scope": "current",
+  "run": {
+   "attempts": 141,
+   "code": [
+    "f9",
+    "map(base)"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "map(base)"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1783,
+    "inner": 13741,
+    "requests": 10301,
+    "uncached": 714
+   },
+   "ms": 15.685082995332778,
+   "lanes": [
+    75,
+    64
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 141
+  }
+ },
+ {
+  "seed": 8103523,
+  "flip": true,
+  "task": "names_in_path_order",
+  "scope": "config",
+  "run": {
+   "attempts": 173,
+   "code": [
+    "f15",
+    "f9",
+    "map(base)"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "map(base)"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 2025,
+    "inner": 16015,
+    "requests": 11101,
+    "uncached": 874
+   },
+   "ms": 19.186707999324426,
+   "lanes": [
+    96,
+    75
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 173
+  }
+ },
+ {
+  "seed": 8103523,
+  "flip": true,
+  "task": "children",
+  "scope": "current",
+  "run": {
+   "attempts": 67,
+   "code": [
+    "f2",
+    "count"
+   ],
+   "raw": [
+    "entries",
+    "map(base)",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 870,
+    "inner": 5571,
+    "requests": 4019,
+    "uncached": 648
+   },
+   "ms": 11.218166997423396,
+   "lanes": [
+    33,
+    32
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.826388888888889,
+       0.7801894976054938,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 67
+  }
+ },
+ {
+  "seed": 8103523,
+  "flip": true,
+  "task": "children",
+  "scope": "config",
+  "run": {
+   "attempts": 99,
+   "code": [
+    "f15",
+    "f2",
+    "count"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "entries",
+    "map(base)",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1243,
+    "inner": 8496,
+    "requests": 6454,
+    "uncached": 664
+   },
+   "ms": 12.050374993123114,
+   "lanes": [
+    64,
+    33
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.3333333333333333,
+       0.8239494301994302,
+       0.7801894976054938,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0000000000000002,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 99
+  }
+ },
+ {
+  "seed": 8103523,
+  "flip": true,
+  "task": "upper_first",
+  "scope": "current",
+  "run": {
+   "attempts": 12549,
+   "code": [
+    "f9",
+    "first",
+    "base",
+    "upper"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "first",
+    "base",
+    "upper"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 98838,
+    "inner": 910098,
+    "requests": 254441,
+    "uncached": 3750
+   },
+   "ms": 356.69766599312425,
+   "lanes": [
+    6275,
+    6272
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 12549
+  }
+ },
+ {
+  "seed": 8103523,
+  "flip": true,
+  "task": "upper_first",
+  "scope": "config",
+  "run": {
+   "attempts": 12657,
+   "code": [
+    "f15",
+    "f9",
+    "first",
+    "base",
+    "upper"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "first",
+    "base",
+    "upper"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 99800,
+    "inner": 912070,
+    "requests": 255004,
+    "uncached": 3770
+   },
+   "ms": 346.22291699633934,
+   "lanes": [
+    6336,
+    6319
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 12657
+  }
+ },
+ {
+  "seed": 8103523,
+  "flip": true,
+  "task": "unique_file_count",
+  "scope": "current",
+  "run": {
+   "attempts": 7693,
+   "code": [
+    "f7",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 60801,
+    "inner": 492849,
+    "requests": 145888,
+    "uncached": 3482
+   },
+   "ms": 215.09695798158646,
+   "lanes": [
+    3851,
+    3840
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.5,
+       0.9496794871794871,
+       0.9938120233033697,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.8617724867724869,
+       0.7110301750097783,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.5,
+       0.9496794871794871,
+       0.9938120233033697,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.8617724867724869,
+       0.805629233294362,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.5,
+       0.9496794871794871,
+       0.9938120233033697,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.8617724867724869,
+       0.805629233294362,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 7693
+  }
+ },
+ {
+  "seed": 8103523,
+  "flip": true,
+  "task": "unique_file_count",
+  "scope": "config",
+  "run": {
+   "attempts": 8256,
+   "code": [
+    "f15",
+    "f7",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 65147,
+    "inner": 547808,
+    "requests": 164013,
+    "uncached": 3482
+   },
+   "ms": 223.93041700706817,
+   "lanes": [
+    4128,
+    4126
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.16666666666666666,
+       0.7889957264957266,
+       0.8196544575174143,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.8204772079772079,
+       0.9693813131983187,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.16666666666666666,
+       0.7889957264957266,
+       0.8196544575174143,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.8204772079772079,
+       0.9693813131983187,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.16666666666666666,
+       0.8204772079772079,
+       0.9693813131983187,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.9058080808080807,
+       0.9693813131983187,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 8256
+  }
+ },
+ {
+  "seed": 8104523,
+  "flip": false,
+  "task": "last_matching_path",
+  "scope": "current",
+  "run": {
+   "attempts": 155,
+   "code": [
+    "f8",
+    "last"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "last"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1867,
+    "inner": 10656,
+    "requests": 8245,
+    "uncached": 594
+   },
+   "ms": 11.43725001020357,
+   "lanes": [
+    89,
+    64
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.7777777777777778
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.4444444444444444
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 155
+  }
+ },
+ {
+  "seed": 8104523,
+  "flip": false,
+  "task": "last_matching_path",
+  "scope": "config",
+  "run": {
+   "attempts": 187,
+   "code": [
+    "f14",
+    "f8",
+    "last"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "last"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 2123,
+    "inner": 10909,
+    "requests": 8327,
+    "uncached": 594
+   },
+   "ms": 11.287000001175329,
+   "lanes": [
+    96,
+    89
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.7944444444444444
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.7944444444444444
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 187
+  }
+ },
+ {
+  "seed": 8104523,
+  "flip": false,
+  "task": "names_in_path_order",
+  "scope": "current",
+  "run": {
+   "attempts": 206,
+   "code": [
+    "f8",
+    "map(base)"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "map(base)"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 2275,
+    "inner": 11991,
+    "requests": 8870,
+    "uncached": 635
+   },
+   "ms": 12.463916995329782,
+   "lanes": [
+    108,
+    96
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.2738095238095238,
+       0.2738095238095238,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 206
+  }
+ },
+ {
+  "seed": 8104523,
+  "flip": false,
+  "task": "names_in_path_order",
+  "scope": "config",
+  "run": {
+   "attempts": 238,
+   "code": [
+    "f14",
+    "f8",
+    "map(base)"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "map(base)"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 2531,
+    "inner": 14110,
+    "requests": 9623,
+    "uncached": 763
+   },
+   "ms": 14.858916983939707,
+   "lanes": [
+    128,
+    108
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.21587301587301586,
+       0.21587301587301586,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 238
+  }
+ },
+ {
+  "seed": 8104523,
+  "flip": false,
+  "task": "children",
+  "scope": "current",
+  "run": {
+   "attempts": 67,
+   "code": [
+    "f2",
+    "count"
+   ],
+   "raw": [
+    "entries",
+    "map(base)",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 870,
+    "inner": 4882,
+    "requests": 3477,
+    "uncached": 578
+   },
+   "ms": 7.917542010545731,
+   "lanes": [
+    33,
+    32
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.7164983164983165,
+       0.16823164622761327,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 67
+  }
+ },
+ {
+  "seed": 8104523,
+  "flip": false,
+  "task": "children",
+  "scope": "config",
+  "run": {
+   "attempts": 99,
+   "code": [
+    "f14",
+    "f2",
+    "count"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "entries",
+    "map(base)",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1229,
+    "inner": 7187,
+    "requests": 5474,
+    "uncached": 594
+   },
+   "ms": 8.84574998053722,
+   "lanes": [
+    64,
+    33
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.6940235690235691,
+       0.43852900965351466,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0000000000000002,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 99
+  }
+ },
+ {
+  "seed": 8104523,
+  "flip": false,
+  "task": "upper_first",
+  "scope": "current",
+  "run": {
+   "attempts": 12552,
+   "code": [
+    "f8",
+    "first",
+    "base",
+    "upper"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "first",
+    "base",
+    "upper"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 99006,
+    "inner": 784213,
+    "requests": 217400,
+    "uncached": 3350
+   },
+   "ms": 298.26349997892976,
+   "lanes": [
+    6278,
+    6272
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.5,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 12552
+  }
+ },
+ {
+  "seed": 8104523,
+  "flip": false,
+  "task": "upper_first",
+  "scope": "config",
+  "run": {
+   "attempts": 12657,
+   "code": [
+    "f14",
+    "f8",
+    "first",
+    "base",
+    "upper"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)",
+    "first",
+    "base",
+    "upper"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 99951,
+    "inner": 786126,
+    "requests": 217926,
+    "uncached": 3370
+   },
+   "ms": 299.08554200665094,
+   "lanes": [
+    6336,
+    6319
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.3333333333333333,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 12657
+  }
+ },
+ {
+  "seed": 8104523,
+  "flip": false,
+  "task": "unique_file_count",
+  "scope": "current",
+  "run": {
+   "attempts": 7693,
+   "code": [
+    "f7",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 60869,
+    "inner": 425868,
+    "requests": 124382,
+    "uncached": 3087
+   },
+   "ms": 188.1016250117682,
+   "lanes": [
+    3851,
+    3840
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.3333333333333333,
+       0.9079237891737892,
+       0.9920553737499918,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.16666666666666666,
+       0.6358828220283328,
+       0.11122559966400972,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.3333333333333333,
+       0.9079237891737892,
+       0.9920553737499918,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.16666666666666666,
+       0.7481670698582463,
+       0.7587529892760991,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.3333333333333333,
+       0.9079237891737892,
+       0.9920553737499918,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.16666666666666666,
+       0.7481670698582463,
+       0.7587529892760991,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 7693
+  }
+ },
+ {
+  "seed": 8104523,
+  "flip": false,
+  "task": "unique_file_count",
+  "scope": "config",
+  "run": {
+   "attempts": 8256,
+   "code": [
+    "f14",
+    "f7",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join0 file)",
+    "first",
+    "cd",
+    "join0",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 65229,
+    "inner": 467286,
+    "requests": 137724,
+    "uncached": 3087
+   },
+   "ms": 218.805832992075,
+   "lanes": [
+    4128,
+    4126
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.16666666666666666,
+       0.6491193991193992,
+       0.14535047493345277,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.9354700854700854,
+       0.9805030827589934,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.16666666666666666,
+       0.7179412363235893,
+       0.42531764098489977,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.9354700854700854,
+       0.9805030827589934,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.5,
+       0.9354700854700854,
+       0.9805030827589934,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.9354700854700854,
+       0.9805030827589934,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 8256
+  }
+ },
+ {
+  "seed": 8105523,
+  "flip": true,
+  "task": "last_matching_path",
+  "scope": "current",
+  "run": {
+   "attempts": 90,
+   "code": [
+    "f9",
+    "last"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "last"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1258,
+    "inner": 9663,
+    "requests": 7345,
+    "uncached": 676
+   },
+   "ms": 11.30287500564009,
+   "lanes": [
+    56,
+    32
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.775
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.45
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 90
+  }
+ },
+ {
+  "seed": 8105523,
+  "flip": true,
+  "task": "last_matching_path",
+  "scope": "config",
+  "run": {
+   "attempts": 122,
+   "code": [
+    "f15",
+    "f9",
+    "last"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "last"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1631,
+    "inner": 12677,
+    "requests": 9851,
+    "uncached": 676
+   },
+   "ms": 12.102374981623143,
+   "lanes": [
+    64,
+    56
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.763888888888889
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.763888888888889
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 122
+  }
+ },
+ {
+  "seed": 8105523,
+  "flip": true,
+  "task": "names_in_path_order",
+  "scope": "current",
+  "run": {
+   "attempts": 141,
+   "code": [
+    "f9",
+    "map(base)"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "map(base)"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1783,
+    "inner": 14168,
+    "requests": 10608,
+    "uncached": 731
+   },
+   "ms": 14.284082979429513,
+   "lanes": [
+    75,
+    64
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 141
+  }
+ },
+ {
+  "seed": 8105523,
+  "flip": true,
+  "task": "names_in_path_order",
+  "scope": "config",
+  "run": {
+   "attempts": 173,
+   "code": [
+    "f15",
+    "f9",
+    "map(base)"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "map(base)"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 2025,
+    "inner": 16723,
+    "requests": 11518,
+    "uncached": 910
+   },
+   "ms": 17.512040998553857,
+   "lanes": [
+    96,
+    75
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 173
+  }
+ },
+ {
+  "seed": 8105523,
+  "flip": true,
+  "task": "children",
+  "scope": "current",
+  "run": {
+   "attempts": 67,
+   "code": [
+    "f2",
+    "count"
+   ],
+   "raw": [
+    "entries",
+    "map(base)",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 870,
+    "inner": 5670,
+    "requests": 4101,
+    "uncached": 660
+   },
+   "ms": 8.558417001040652,
+   "lanes": [
+    33,
+    32
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       1.0,
+       1.0,
+       0.9999999999999998,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.16666666666666666,
+       0.763047138047138,
+       0.27288841145490766,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 67
+  }
+ },
+ {
+  "seed": 8105523,
+  "flip": true,
+  "task": "children",
+  "scope": "config",
+  "run": {
+   "attempts": 99,
+   "code": [
+    "f15",
+    "f2",
+    "count"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "entries",
+    "map(base)",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 1243,
+    "inner": 8684,
+    "requests": 6607,
+    "uncached": 676
+   },
+   "ms": 9.778750012628734,
+   "lanes": [
+    64,
+    33
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.16666666666666666,
+       0.763047138047138,
+       0.7571976388484816,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.9999999999999997,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 99
+  }
+ },
+ {
+  "seed": 8105523,
+  "flip": true,
+  "task": "upper_first",
+  "scope": "current",
+  "run": {
+   "attempts": 12549,
+   "code": [
+    "f9",
+    "first",
+    "base",
+    "upper"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "first",
+    "base",
+    "upper"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 99058,
+    "inner": 943385,
+    "requests": 262143,
+    "uncached": 3817
+   },
+   "ms": 348.1359170109499,
+   "lanes": [
+    6275,
+    6272
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 12549
+  }
+ },
+ {
+  "seed": 8105523,
+  "flip": true,
+  "task": "upper_first",
+  "scope": "config",
+  "run": {
+   "attempts": 12657,
+   "code": [
+    "f15",
+    "f9",
+    "first",
+    "base",
+    "upper"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)",
+    "first",
+    "base",
+    "upper"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 100020,
+    "inner": 945317,
+    "requests": 262677,
+    "uncached": 3837
+   },
+   "ms": 355.37358300643973,
+   "lanes": [
+    6336,
+    6319
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 12657
+  }
+ },
+ {
+  "seed": 8105523,
+  "flip": true,
+  "task": "unique_file_count",
+  "scope": "current",
+  "run": {
+   "attempts": 7693,
+   "code": [
+    "f7",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "raw": [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 60929,
+    "inner": 510988,
+    "requests": 150365,
+    "uncached": 3546
+   },
+   "ms": 231.48437499185093,
+   "lanes": [
+    3851,
+    3840
+   ],
+   "winner": 0,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.16666666666666666,
+       0.9094017094017094,
+       0.9361804234189632,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.7676899489399488,
+       0.4780914437337575,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.16666666666666666,
+       0.9094017094017094,
+       0.9361804234189632,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.7676899489399488,
+       0.4780914437337575,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.16666666666666666,
+       0.9094017094017094,
+       0.9361804234189632,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.16666666666666666,
+       0.7676899489399488,
+       0.4780914437337575,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 7693
+  }
+ },
+ {
+  "seed": 8105523,
+  "flip": true,
+  "task": "unique_file_count",
+  "scope": "config",
+  "run": {
+   "attempts": 8256,
+   "code": [
+    "f15",
+    "f7",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "raw": [
+    "closure(up)",
+    "filter(join1 file)",
+    "first",
+    "cd",
+    "join1",
+    "read",
+    "trim",
+    "resolve",
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "map(base)",
+    "unique",
+    "count"
+   ],
+   "stats": {},
+   "costs": {
+    "steps": 65307,
+    "inner": 565929,
+    "requests": 168318,
+    "uncached": 3546
+   },
+   "ms": 241.98558300849982,
+   "lanes": [
+    4128,
+    4126
+   ],
+   "winner": 1,
+   "events": [
+    {
+     "at": 32,
+     "x": [
+      [
+       0.3333333333333333,
+       0.8071095571095572,
+       0.7866781555746067,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.8252398064898063,
+       0.9886230654859615,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 128,
+     "x": [
+      [
+       0.3333333333333333,
+       0.8071095571095572,
+       0.7866781555746067,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.8252398064898063,
+       0.9886230654859615,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "at": 512,
+     "x": [
+      [
+       0.3333333333333333,
+       0.8252398064898063,
+       0.9886230654859615,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.3333333333333333,
+       0.857819264069264,
+       0.9886230654859615,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ]
+    }
+   ],
+   "matches": 16,
+   "ok": true,
+   "charge": 8256
+  }
+ }
+]

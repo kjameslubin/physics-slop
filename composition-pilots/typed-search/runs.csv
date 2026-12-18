@@ -1,0 +1,817 @@
+split,seed,task,flip,arm,first_attempt,strict_first,charged,attempts,inner,first_code,strict_question
+known,729379,all,0,base,4851,1,4851,24000,2413570,f10 f12 f7 count,True
+known,729379,direct,0,base,,0,24000,24000,597306,,False
+known,729379,dirs,0,base,14039,0,24000,24000,1103025,f10 f7 map(base) filter(lower contains1) filter(ends1 not) count,False
+known,729379,labels,0,base,13388,0,24000,24000,1141805,f10 f12 f8 map(base) unique,True
+known,729379,distinct,0,base,,0,24000,24000,896560,,False
+known,729379,casefold,0,base,14757,1,14757,24000,1980834,f10 f12 f7 map(base) filter(lower ends1) count,True
+known,729379,basename,0,base,1247,1,1247,24000,523446,f10 f12 base,True
+known,729379,lines,0,base,,0,24000,24000,814324,,False
+known,729379,all,1,base,4406,1,4406,24000,2390845,f11 f13 f7 count,True
+known,729379,direct,1,base,,0,24000,24000,594586,,False
+known,729379,dirs,1,base,17250,0,24000,24000,1087864,f11 f7 map(base) filter(ends0 not) filter(lower contains0) count,False
+known,729379,labels,1,base,13205,0,24000,24000,1113520,f11 f13 f9 map(base) unique,True
+known,729379,distinct,1,base,,0,24000,24000,886722,,False
+known,729379,casefold,1,base,14370,1,14370,24000,1958120,f11 f13 f7 map(base) filter(lower ends0) count,True
+known,729379,basename,1,base,1156,1,1156,24000,514552,f11 f13 base,True
+known,729379,lines,1,base,,0,24000,24000,814670,,False
+known,854207,all,0,base,4876,1,4876,24000,2601707,f10 f12 f7 count,True
+known,854207,direct,0,base,,0,24000,24000,768205,,False
+known,854207,dirs,0,base,18774,0,24000,24000,1126450,f10 f7 map(base) filter(ends1 not) filter(contains0 not) filter(lower contains1) count,False
+known,854207,labels,0,base,13479,0,24000,24000,1224737,f10 f12 f8 map(base) unique,False
+known,854207,distinct,0,base,,0,24000,24000,1024714,,False
+known,854207,casefold,0,base,14691,1,14691,24000,2204786,f10 f12 f7 map(base) filter(lower ends1) count,True
+known,854207,basename,0,base,1093,1,1093,24000,541034,f10 f12 base,True
+known,854207,lines,0,base,,0,24000,24000,837630,,False
+known,854207,all,1,base,4357,1,4357,24000,2554126,f11 f13 f7 count,True
+known,854207,direct,1,base,,0,24000,24000,767029,,False
+known,854207,dirs,1,base,,0,24000,24000,1094658,,False
+known,854207,labels,1,base,13323,0,24000,24000,1209440,f11 f13 f9 map(base) unique,True
+known,854207,distinct,1,base,,0,24000,24000,1025989,,False
+known,854207,casefold,1,base,14365,1,14365,24000,2154729,f11 f13 f7 map(base) filter(lower ends0) count,True
+known,854207,basename,1,base,1087,1,1087,24000,537023,f11 f13 base,True
+known,854207,lines,1,base,,0,24000,24000,840089,,False
+known,729379,all,0,pair,721,1,721,24000,2371837,f14 f7 count,True
+known,729379,direct,0,pair,9959,1,9959,24000,631770,f14 entries filter(base ends1) filter(file) count,True
+known,729379,dirs,0,pair,9690,1,9690,24000,1105617,f14 closure(entries) filter(file not) count minus1,True
+known,729379,labels,0,pair,9062,0,24000,24000,1201118,f14 f8 map(base) unique,True
+known,729379,distinct,0,pair,12210,1,12210,24000,900992,f14 f8 map(base) unique count,True
+known,729379,casefold,0,pair,10125,1,10125,24000,1962020,f14 f7 map(base) filter(lower ends1) count,True
+known,729379,basename,0,pair,55,1,55,24000,579245,f14 base,True
+known,729379,lines,0,pair,13103,1,13103,24000,814045,f14 read lines filter(contains1) count,True
+known,729379,all,1,pair,817,1,817,24000,2399130,f15 f7 count,True
+known,729379,direct,1,pair,10465,1,10465,24000,630803,f15 entries filter(base ends0) filter(file) count,True
+known,729379,dirs,1,pair,10067,1,10067,24000,1104970,f15 closure(entries) filter(file not) count minus1,True
+known,729379,labels,1,pair,8950,0,24000,24000,1175505,f15 f9 map(base) unique,True
+known,729379,distinct,1,pair,12439,1,12439,24000,906506,f15 f9 map(base) unique count,True
+known,729379,casefold,1,pair,10140,1,10140,24000,1945990,f15 f7 map(base) filter(lower ends0) count,True
+known,729379,basename,1,pair,54,1,54,24000,555123,f15 base,True
+known,729379,lines,1,pair,12996,0,24000,24000,812217,f15 read words filter(trim contains0) count,False
+known,854207,all,0,pair,694,1,694,24000,2609535,f14 f7 count,True
+known,854207,direct,0,pair,9674,1,9674,24000,792244,f14 entries filter(base ends1) filter(file) count,True
+known,854207,dirs,0,pair,9636,1,9636,24000,1124816,f14 closure(entries) filter(file not) count minus1,True
+known,854207,labels,0,pair,8900,0,24000,24000,1319442,f14 f8 map(base) unique,True
+known,854207,distinct,0,pair,11736,1,11736,24000,1017128,f14 f8 map(base) unique count,True
+known,854207,casefold,0,pair,9928,1,9928,24000,2194760,f14 f7 map(base) filter(lower ends1) count,True
+known,854207,basename,0,pair,53,1,53,24000,593266,f14 base,True
+known,854207,lines,0,pair,12923,1,12923,24000,825747,f14 read lines filter(contains1) count,True
+known,854207,all,1,pair,736,1,736,24000,2619155,f15 f7 count,True
+known,854207,direct,1,pair,9994,1,9994,24000,803609,f15 entries filter(base ends0) filter(file) count,True
+known,854207,dirs,1,pair,10031,1,10031,24000,1127786,f15 closure(entries) filter(file not) count minus1,True
+known,854207,labels,1,pair,8826,0,24000,24000,1268155,f15 f9 map(base) unique,True
+known,854207,distinct,1,pair,12170,1,12170,24000,1009191,f15 f9 map(base) unique count,True
+known,854207,casefold,1,pair,10028,1,10028,24000,2169016,f15 f7 map(base) filter(lower ends0) count,True
+known,854207,basename,1,pair,50,1,50,24000,580328,f15 base,True
+known,854207,lines,1,pair,13001,0,24000,24000,825804,f15 read words filter(trim contains0) count,False
+known,729379,all,0,chosen,722,1,722,24000,2351362,f14 f7 count,True
+known,729379,direct,0,chosen,10040,1,10040,24000,635432,f14 entries filter(base ends1) filter(file) count,True
+known,729379,dirs,0,chosen,9772,1,9772,24000,1099002,f14 closure(entries) filter(file not) count minus1,True
+known,729379,labels,0,chosen,9144,0,24000,24000,1200886,f14 f8 map(base) unique,True
+known,729379,distinct,0,chosen,12314,1,12314,24000,903755,f14 f8 map(base) unique count,True
+known,729379,casefold,0,chosen,10202,1,10202,24000,1944111,f14 f7 map(base) filter(lower ends1) count,True
+known,729379,basename,0,chosen,57,1,57,24000,581022,f14 base,True
+known,729379,lines,0,chosen,8022,1,8022,24000,811879,f14 read f16 count,True
+known,729379,all,1,chosen,817,1,817,24000,2396359,f15 f7 count,True
+known,729379,direct,1,chosen,10540,1,10540,24000,634524,f15 entries filter(base ends0) filter(file) count,True
+known,729379,dirs,1,chosen,10145,1,10145,24000,1105627,f15 closure(entries) filter(file not) count minus1,True
+known,729379,labels,1,chosen,9032,0,24000,24000,1177084,f15 f9 map(base) unique,True
+known,729379,distinct,1,chosen,12567,1,12567,24000,909195,f15 f9 map(base) unique count,True
+known,729379,casefold,1,chosen,10222,1,10222,24000,1943470,f15 f7 map(base) filter(lower ends0) count,True
+known,729379,basename,1,chosen,56,1,56,24000,556686,f15 base,True
+known,729379,lines,1,chosen,8341,1,8341,24000,808676,f15 read f17 count,True
+known,854207,all,0,chosen,696,1,696,24000,2588278,f14 f7 count,True
+known,854207,direct,0,chosen,9756,1,9756,24000,793544,f14 entries filter(base ends1) filter(file) count,True
+known,854207,dirs,0,chosen,9718,1,9718,24000,1120586,f14 closure(entries) filter(file not) count minus1,True
+known,854207,labels,0,chosen,8982,0,24000,24000,1322368,f14 f8 map(base) unique,True
+known,854207,distinct,0,chosen,11821,1,11821,24000,1020691,f14 f8 map(base) unique count,True
+known,854207,casefold,0,chosen,10002,1,10002,24000,2173059,f14 f7 map(base) filter(lower ends1) count,True
+known,854207,basename,0,chosen,55,1,55,24000,582454,f14 base,True
+known,854207,lines,0,chosen,7745,1,7745,24000,831527,f14 read f16 count,True
+known,854207,all,1,chosen,738,1,738,24000,2611463,f15 f7 count,True
+known,854207,direct,1,chosen,10070,1,10070,24000,807372,f15 entries filter(base ends0) filter(file) count,True
+known,854207,dirs,1,chosen,10109,1,10109,24000,1129446,f15 closure(entries) filter(file not) count minus1,True
+known,854207,labels,1,chosen,8908,0,24000,24000,1269567,f15 f9 map(base) unique,True
+known,854207,distinct,1,chosen,12286,1,12286,24000,1013190,f15 f9 map(base) unique count,True
+known,854207,casefold,1,chosen,10107,1,10107,24000,2157787,f15 f7 map(base) filter(lower ends0) count,True
+known,854207,basename,1,chosen,49,1,49,24000,580566,f15 base,True
+known,854207,lines,1,chosen,8221,1,8221,24000,825224,f15 read f17 count,True
+known,729379,all,0,all,752,1,752,24000,2523616,f14 f7 count,True
+known,729379,direct,0,all,10732,1,10732,24000,671272,f14 entries filter(base ends1) filter(file) count,True
+known,729379,dirs,0,all,10449,1,10449,24000,1163119,f14 closure(entries) filter(file not) count minus1,True
+known,729379,labels,0,all,9755,0,24000,24000,1238757,f14 f8 map(base) unique,True
+known,729379,distinct,0,all,13069,1,13069,24000,954621,f14 f8 map(base) unique count,True
+known,729379,casefold,0,all,10892,1,10892,24000,2070203,f14 f7 map(base) filter(lower ends1) count,True
+known,729379,basename,0,all,57,1,57,24000,615428,f14 base,True
+known,729379,lines,0,all,8579,1,8579,24000,873354,f14 read f16 count,True
+known,729379,all,1,all,844,1,844,24000,2493368,f15 f7 count,True
+known,729379,direct,1,all,11225,1,11225,24000,674964,f15 entries filter(base ends0) filter(file) count,True
+known,729379,dirs,1,all,10816,1,10816,24000,1167710,f15 closure(entries) filter(file not) count minus1,True
+known,729379,labels,1,all,9639,0,24000,24000,1214248,f15 f9 map(base) unique,True
+known,729379,distinct,1,all,13367,1,13367,24000,956435,f15 f9 map(base) unique count,True
+known,729379,casefold,1,all,10913,1,10913,24000,2038173,f15 f7 map(base) filter(lower ends0) count,True
+known,729379,basename,1,all,56,1,56,24000,587770,f15 base,True
+known,729379,lines,1,all,8931,1,8931,24000,864156,f15 read f17 count,True
+known,854207,all,0,all,727,1,727,24000,2764847,f14 f7 count,True
+known,854207,direct,0,all,10444,1,10444,24000,857527,f14 entries filter(base ends1) filter(file) count,True
+known,854207,dirs,0,all,10406,1,10406,24000,1183215,f14 closure(entries) filter(file not) count minus1,True
+known,854207,labels,0,all,9580,0,24000,24000,1379118,f14 f8 map(base) unique,True
+known,854207,distinct,0,all,12565,1,12565,24000,1087867,f14 f8 map(base) unique count,True
+known,854207,casefold,0,all,10693,1,10693,24000,2335496,f14 f7 map(base) filter(lower ends1) count,True
+known,854207,basename,0,all,55,1,55,24000,613327,f14 base,True
+known,854207,lines,0,all,8271,1,8271,24000,891433,f14 read f16 count,True
+known,854207,all,1,all,768,1,768,24000,2763643,f15 f7 count,True
+known,854207,direct,1,all,10753,1,10753,24000,861815,f15 entries filter(base ends0) filter(file) count,True
+known,854207,dirs,1,all,10780,1,10780,24000,1187400,f15 closure(entries) filter(file not) count minus1,True
+known,854207,labels,1,all,9504,0,24000,24000,1314637,f15 f9 map(base) unique,True
+known,854207,distinct,1,all,13123,1,13123,24000,1076449,f15 f9 map(base) unique count,True
+known,854207,casefold,1,all,10807,1,10807,24000,2306175,f15 f7 map(base) filter(lower ends0) count,True
+known,854207,basename,1,all,49,1,49,24000,619121,f15 base,True
+known,854207,lines,1,all,8810,1,8810,24000,882405,f15 read f17 count,True
+known,729379,all,0,recent,505,1,505,24000,2214608,f14 f7 count,True
+known,729379,direct,0,recent,9269,1,9269,24000,1171275,f14 entries filter(file) filter(base ends1) count,True
+known,729379,dirs,0,recent,9269,0,24000,24000,1242345,f14 f7 map(base) filter(contains1 not) count,False
+known,729379,labels,0,recent,4731,0,24000,24000,1171705,f14 f8 map(base) unique,True
+known,729379,distinct,0,recent,9269,1,9269,24000,1198534,f14 f8 map(base) unique count,True
+known,729379,casefold,0,recent,9269,1,9269,24000,1376156,f14 f7 map(base) filter(lower ends1) count,True
+known,729379,basename,0,recent,51,1,51,24000,1168782,f14 base,True
+known,729379,lines,0,recent,9116,1,9116,24000,924036,f14 read lines filter(trim contains1) count,True
+known,729379,all,1,recent,505,1,505,24000,2220743,f15 f7 count,True
+known,729379,direct,1,recent,9269,1,9269,24000,1179002,f15 entries filter(file) filter(base ends0) count,True
+known,729379,dirs,1,recent,9269,0,24000,24000,1249049,f15 f7 map(base) filter(contains0 not) count,False
+known,729379,labels,1,recent,4731,0,24000,24000,1179643,f15 f9 map(base) unique,True
+known,729379,distinct,1,recent,9269,1,9269,24000,1207077,f15 f9 map(base) unique count,True
+known,729379,casefold,1,recent,9269,1,9269,24000,1381202,f15 f7 map(base) filter(lower ends0) count,True
+known,729379,basename,1,recent,51,1,51,24000,1176479,f15 base,True
+known,729379,lines,1,recent,9116,1,9116,24000,925888,f15 read lines filter(trim contains0) count,True
+known,854207,all,0,recent,505,1,505,24000,2392924,f14 f7 count,True
+known,854207,direct,0,recent,9272,1,9272,24000,1268968,f14 entries filter(file) filter(base ends1) count,True
+known,854207,dirs,0,recent,9272,0,24000,24000,1325694,f14 f7 map(base) filter(contains1 not) count,False
+known,854207,labels,0,recent,4702,0,24000,24000,1264132,f14 f8 map(base) unique,True
+known,854207,distinct,0,recent,9272,1,9272,24000,1298413,f14 f8 map(base) unique count,True
+known,854207,casefold,0,recent,9272,1,9272,24000,1485769,f14 f7 map(base) filter(lower ends1) count,True
+known,854207,basename,0,recent,51,1,51,24000,1267782,f14 base,True
+known,854207,lines,0,recent,9119,1,9119,24000,965694,f14 read lines filter(trim contains1) count,True
+known,854207,all,1,recent,505,1,505,24000,2404073,f15 f7 count,True
+known,854207,direct,1,recent,9272,1,9272,24000,1278594,f15 entries filter(file) filter(base ends0) count,True
+known,854207,dirs,1,recent,9272,0,24000,24000,1335320,f15 f7 map(base) filter(contains0 not) count,False
+known,854207,labels,1,recent,4702,0,24000,24000,1270824,f15 f9 map(base) unique,True
+known,854207,distinct,1,recent,9272,1,9272,24000,1306751,f15 f9 map(base) unique count,True
+known,854207,casefold,1,recent,9272,1,9272,24000,1495395,f15 f7 map(base) filter(lower ends0) count,True
+known,854207,basename,1,recent,51,1,51,24000,1269397,f15 base,True
+known,854207,lines,1,recent,9119,1,9119,24000,966246,f15 read lines filter(trim contains0) count,True
+known,729379,all,0,rule,507,1,507,24000,2512236,f14 f7 count,True
+known,729379,direct,0,rule,9378,1,9378,24000,655868,f14 entries filter(base ends1) filter(file) count,True
+known,729379,dirs,0,rule,9351,0,24000,24000,1219460,f14 f7 map(base) filter(contains1 not) count,True
+known,729379,labels,0,rule,4805,0,24000,24000,1340852,f14 f8 map(base) unique,True
+known,729379,distinct,0,rule,9351,1,9351,24000,937065,f14 f8 map(base) unique count,True
+known,729379,casefold,0,rule,9351,1,9351,24000,2071493,f14 f7 map(base) filter(lower ends1) count,True
+known,729379,basename,0,rule,478,1,478,24000,812500,f14 base,True
+known,729379,lines,0,rule,4432,1,4432,24000,866917,f14 read f16 count,True
+known,729379,all,1,rule,507,1,507,24000,2512914,f15 f7 count,True
+known,729379,direct,1,rule,9378,1,9378,24000,655690,f15 entries filter(base ends0) filter(file) count,True
+known,729379,dirs,1,rule,9351,0,24000,24000,1219442,f15 f7 map(base) filter(contains0 not) count,True
+known,729379,labels,1,rule,4805,0,24000,24000,1340832,f15 f9 map(base) unique,True
+known,729379,distinct,1,rule,9351,1,9351,24000,937523,f15 f9 map(base) unique count,True
+known,729379,casefold,1,rule,9351,1,9351,24000,2070288,f15 f7 map(base) filter(lower ends0) count,True
+known,729379,basename,1,rule,478,1,478,24000,812510,f15 base,True
+known,729379,lines,1,rule,4432,1,4432,24000,862453,f15 read f17 count,True
+known,854207,all,0,rule,507,1,507,24000,2734679,f14 f7 count,True
+known,854207,direct,0,rule,9354,1,9354,24000,808035,f14 entries filter(base ends1) filter(file) count,True
+known,854207,dirs,0,rule,9354,0,24000,24000,1209174,f14 f7 map(base) filter(contains1 not) count,True
+known,854207,labels,0,rule,4851,0,24000,24000,1421305,f14 f8 map(base) unique,True
+known,854207,distinct,0,rule,9354,1,9354,24000,1033185,f14 f8 map(base) unique count,True
+known,854207,casefold,0,rule,9354,1,9354,24000,2291538,f14 f7 map(base) filter(lower ends1) count,True
+known,854207,basename,0,rule,478,1,478,24000,877036,f14 base,True
+known,854207,lines,0,rule,4403,1,4403,24000,886288,f14 read f16 count,True
+known,854207,all,1,rule,507,1,507,24000,2735451,f15 f7 count,True
+known,854207,direct,1,rule,9354,1,9354,24000,807730,f15 entries filter(base ends0) filter(file) count,True
+known,854207,dirs,1,rule,9354,0,24000,24000,1209148,f15 f7 map(base) filter(contains0 not) count,True
+known,854207,labels,1,rule,4851,0,24000,24000,1421305,f15 f9 map(base) unique,True
+known,854207,distinct,1,rule,9354,1,9354,24000,1032235,f15 f9 map(base) unique count,True
+known,854207,casefold,1,rule,9354,1,9354,24000,2291538,f15 f7 map(base) filter(lower ends0) count,True
+known,854207,basename,1,rule,478,1,478,24000,873504,f15 base,True
+known,854207,lines,1,rule,4403,1,4403,24000,879422,f15 read f17 count,True
+known,729379,all,0,old,505,1,505,24000,2036580,f14 f7 count,True
+known,729379,direct,0,old,,0,24000,24000,1096475,,False
+known,729379,dirs,0,old,,0,24000,24000,1096475,,False
+known,729379,labels,0,old,,0,24000,24000,1096475,,False
+known,729379,distinct,0,old,,0,24000,24000,1096475,,False
+known,729379,casefold,0,old,,0,24000,24000,1096475,,False
+known,729379,basename,0,old,476,1,476,24000,1096544,f14 base,True
+known,729379,lines,0,old,,0,24000,24000,961904,,False
+known,729379,all,1,old,505,1,505,24000,2037994,f15 f7 count,True
+known,729379,direct,1,old,,0,24000,24000,1086944,,False
+known,729379,dirs,1,old,,0,24000,24000,1086944,,False
+known,729379,labels,1,old,,0,24000,24000,1086944,,False
+known,729379,distinct,1,old,,0,24000,24000,1086944,,False
+known,729379,casefold,1,old,,0,24000,24000,1086944,,False
+known,729379,basename,1,old,476,1,476,24000,1089029,f15 base,True
+known,729379,lines,1,old,,0,24000,24000,957970,,False
+known,854207,all,0,old,505,1,505,24000,2210073,f14 f7 count,True
+known,854207,direct,0,old,,0,24000,24000,1129757,,False
+known,854207,dirs,0,old,,0,24000,24000,1129757,,False
+known,854207,labels,0,old,,0,24000,24000,1129757,,False
+known,854207,distinct,0,old,,0,24000,24000,1129757,,False
+known,854207,casefold,0,old,,0,24000,24000,1129757,,False
+known,854207,basename,0,old,476,1,476,24000,1132572,f14 base,True
+known,854207,lines,0,old,,0,24000,24000,1004280,,False
+known,854207,all,1,old,505,1,505,24000,2211462,f15 f7 count,True
+known,854207,direct,1,old,,0,24000,24000,1129849,,False
+known,854207,dirs,1,old,,0,24000,24000,1129849,,False
+known,854207,labels,1,old,,0,24000,24000,1129849,,False
+known,854207,distinct,1,old,,0,24000,24000,1129849,,False
+known,854207,casefold,1,old,,0,24000,24000,1129849,,False
+known,854207,basename,1,old,476,1,476,24000,1129179,f15 base,True
+known,854207,lines,1,old,,0,24000,24000,1004019,,False
+known,729379,all,0,guide,721,1,721,24000,1796358,f14 f7 count,True
+known,729379,direct,0,guide,,0,24000,24000,521929,,False
+known,729379,dirs,0,guide,,0,24000,24000,711747,,False
+known,729379,labels,0,guide,,0,24000,24000,593975,,False
+known,729379,distinct,0,guide,,0,24000,24000,633021,,False
+known,729379,casefold,0,guide,,0,24000,24000,771775,,False
+known,729379,basename,0,guide,55,1,55,24000,579245,f14 base,True
+known,729379,lines,0,guide,,0,24000,24000,571843,,False
+known,729379,all,1,guide,817,1,817,24000,1796170,f15 f7 count,True
+known,729379,direct,1,guide,,0,24000,24000,541963,,False
+known,729379,dirs,1,guide,,0,24000,24000,662750,,False
+known,729379,labels,1,guide,,0,24000,24000,562878,,False
+known,729379,distinct,1,guide,,0,24000,24000,646875,,False
+known,729379,casefold,1,guide,,0,24000,24000,707131,,False
+known,729379,basename,1,guide,54,1,54,24000,555123,f15 base,True
+known,729379,lines,1,guide,,0,24000,24000,561655,,False
+known,854207,all,0,guide,694,1,694,24000,1945964,f14 f7 count,True
+known,854207,direct,0,guide,,0,24000,24000,634892,,False
+known,854207,dirs,0,guide,,0,24000,24000,793427,,False
+known,854207,labels,0,guide,,0,24000,24000,634720,,False
+known,854207,distinct,0,guide,,0,24000,24000,741972,,False
+known,854207,casefold,0,guide,,0,24000,24000,834968,,False
+known,854207,basename,0,guide,53,1,53,24000,593697,f14 base,True
+known,854207,lines,0,guide,,0,24000,24000,624876,,False
+known,854207,all,1,guide,736,1,736,24000,1931187,f15 f7 count,True
+known,854207,direct,1,guide,,0,24000,24000,628687,,False
+known,854207,dirs,1,guide,,0,24000,24000,730249,,False
+known,854207,labels,1,guide,,0,24000,24000,612780,,False
+known,854207,distinct,1,guide,,0,24000,24000,710432,,False
+known,854207,casefold,1,guide,,0,24000,24000,771702,,False
+known,854207,basename,1,guide,50,1,50,24000,580328,f15 base,True
+known,854207,lines,1,guide,,0,24000,24000,598342,,False
+known,729379,all,0,rule_pair,505,1,505,24000,2545624,f14 f7 count,True
+known,729379,direct,0,rule_pair,9296,1,9296,24000,655842,f14 entries filter(base ends1) filter(file) count,True
+known,729379,dirs,0,rule_pair,9269,0,24000,24000,1228068,f14 f7 map(base) filter(contains1 not) count,True
+known,729379,labels,0,rule_pair,4787,0,24000,24000,1348107,f14 f8 map(base) unique,True
+known,729379,distinct,0,rule_pair,9269,1,9269,24000,942176,f14 f8 map(base) unique count,True
+known,729379,casefold,0,rule_pair,9269,1,9269,24000,2100777,f14 f7 map(base) filter(lower ends1) count,True
+known,729379,basename,0,rule_pair,476,1,476,24000,821348,f14 base,True
+known,729379,lines,0,rule_pair,9116,1,9116,24000,871642,f14 read lines filter(trim contains1) count,True
+known,729379,all,1,rule_pair,505,1,505,24000,2546302,f15 f7 count,True
+known,729379,direct,1,rule_pair,9296,1,9296,24000,655716,f15 entries filter(base ends0) filter(file) count,True
+known,729379,dirs,1,rule_pair,9269,0,24000,24000,1228050,f15 f7 map(base) filter(contains0 not) count,True
+known,729379,labels,1,rule_pair,4787,0,24000,24000,1348087,f15 f9 map(base) unique,True
+known,729379,distinct,1,rule_pair,9269,1,9269,24000,942791,f15 f9 map(base) unique count,True
+known,729379,casefold,1,rule_pair,9269,1,9269,24000,2100776,f15 f7 map(base) filter(lower ends0) count,True
+known,729379,basename,1,rule_pair,476,1,476,24000,822036,f15 base,True
+known,729379,lines,1,rule_pair,9116,1,9116,24000,871616,f15 read lines filter(trim contains0) count,True
+known,854207,all,0,rule_pair,505,1,505,24000,2775036,f14 f7 count,True
+known,854207,direct,0,rule_pair,9272,1,9272,24000,808658,f14 entries filter(base ends1) filter(file) count,True
+known,854207,dirs,0,rule_pair,9272,0,24000,24000,1216943,f14 f7 map(base) filter(contains1 not) count,True
+known,854207,labels,0,rule_pair,4833,0,24000,24000,1428700,f14 f8 map(base) unique,True
+known,854207,distinct,0,rule_pair,9272,1,9272,24000,1039375,f14 f8 map(base) unique count,True
+known,854207,casefold,0,rule_pair,9272,1,9272,24000,2323888,f14 f7 map(base) filter(lower ends1) count,True
+known,854207,basename,0,rule_pair,476,1,476,24000,889251,f14 base,True
+known,854207,lines,0,rule_pair,9119,1,9119,24000,888253,f14 read lines filter(trim contains1) count,True
+known,854207,all,1,rule_pair,505,1,505,24000,2775808,f15 f7 count,True
+known,854207,direct,1,rule_pair,9272,1,9272,24000,808353,f15 entries filter(base ends0) filter(file) count,True
+known,854207,dirs,1,rule_pair,9272,0,24000,24000,1216917,f15 f7 map(base) filter(contains0 not) count,True
+known,854207,labels,1,rule_pair,4833,0,24000,24000,1428700,f15 f9 map(base) unique,True
+known,854207,distinct,1,rule_pair,9272,1,9272,24000,1038425,f15 f9 map(base) unique count,True
+known,854207,casefold,1,rule_pair,9272,1,9272,24000,2322663,f15 f7 map(base) filter(lower ends0) count,True
+known,854207,basename,1,rule_pair,476,1,476,24000,885850,f15 base,True
+known,854207,lines,1,rule_pair,9119,1,9119,24000,888226,f15 read lines filter(trim contains0) count,True
+new,729379,folded_names,0,base,11913,0,24000,24000,1720192,f10 f12 f8 map(base) sort,False
+new,729379,root_total,0,base,9726,0,24000,24000,1206190,f10 f12 f2 filter(lower contains1) count,False
+new,729379,directory_names,0,base,11219,1,11219,24000,1066501,f10 f12 entries filter(file not) map(base),True
+new,729379,first_hit,0,base,,0,24000,24000,527604,,False
+new,729379,miss_lines,0,base,,0,24000,24000,705229,,False
+new,729379,last_line,0,base,,0,24000,24000,493833,,False
+new,729379,immediate_names,0,base,536,1,536,24000,1165940,f0 f2 filter(resolve file),True
+new,729379,local_folded_count,0,base,408,0,24000,24000,1467616,f8 count plus1,False
+new,729379,local_last_name,0,base,480,0,24000,24000,885213,f8 map(base) last,False
+new,729379,log_different,0,base,1073,1,1073,24000,756280,f3 unique count,True
+new,729379,log_sorted,0,base,104,1,104,24000,684238,f3 sort,True
+new,729379,log_last_upper,0,base,437,1,437,24000,431743,f3 last upper,True
+new,729379,folded_names,1,base,12009,0,24000,24000,1642969,f11 f13 f9 map(base) sort,False
+new,729379,root_total,1,base,9776,1,9776,24000,1206527,f11 f13 entries filter(dir not) count,True
+new,729379,directory_names,1,base,11090,1,11090,24000,1077536,f11 f13 entries filter(file not) map(base),True
+new,729379,first_hit,1,base,,0,24000,24000,515289,,False
+new,729379,miss_lines,1,base,,0,24000,24000,700052,,False
+new,729379,last_line,1,base,,0,24000,24000,481077,,False
+new,729379,immediate_names,1,base,886,1,886,24000,1170025,f1 f2 filter(resolve file),True
+new,729379,local_folded_count,1,base,405,0,24000,24000,1433128,f9 count plus1,False
+new,729379,local_last_name,1,base,434,0,24000,24000,906958,f9 map(base) last,False
+new,729379,log_different,1,base,1357,1,1357,24000,760833,f4 unique count,True
+new,729379,log_sorted,1,base,200,1,200,24000,690649,f4 sort,True
+new,729379,log_last_upper,1,base,457,1,457,24000,446434,f4 map(upper) last,True
+new,854207,folded_names,0,base,12004,0,24000,24000,1975594,f10 f12 f8 map(base) sort,False
+new,854207,root_total,0,base,9529,0,24000,24000,1278514,f10 f12 f2 filter(lower contains1) count,False
+new,854207,directory_names,0,base,11116,1,11116,24000,1095024,f10 f12 entries filter(file not) map(base),True
+new,854207,first_hit,0,base,,0,24000,24000,544257,,False
+new,854207,miss_lines,0,base,,0,24000,24000,750872,,False
+new,854207,last_line,0,base,,0,24000,24000,514457,,False
+new,854207,immediate_names,0,base,536,1,536,24000,1203073,f0 f2 filter(resolve file),True
+new,854207,local_folded_count,0,base,408,0,24000,24000,1470098,f8 count plus1,False
+new,854207,local_last_name,0,base,484,0,24000,24000,884747,f8 map(base) last,False
+new,854207,log_different,0,base,1048,1,1048,24000,803470,f3 unique count,True
+new,854207,log_sorted,0,base,105,1,105,24000,853941,f3 sort,True
+new,854207,log_last_upper,0,base,437,1,437,24000,459286,f3 last upper,True
+new,854207,folded_names,1,base,11854,0,24000,24000,1906787,f11 f13 f9 map(base) sort,False
+new,854207,root_total,1,base,9791,1,9791,24000,1264548,f11 f13 entries filter(dir not) count,True
+new,854207,directory_names,1,base,11086,1,11086,24000,1081192,f11 f13 entries filter(file not) map(base),True
+new,854207,first_hit,1,base,,0,24000,24000,534782,,False
+new,854207,miss_lines,1,base,,0,24000,24000,751119,,False
+new,854207,last_line,1,base,,0,24000,24000,504482,,False
+new,854207,immediate_names,1,base,872,1,872,24000,1180681,f1 f2 filter(resolve file),True
+new,854207,local_folded_count,1,base,405,0,24000,24000,1466456,f9 count plus1,False
+new,854207,local_last_name,1,base,436,0,24000,24000,898227,f9 map(base) last,False
+new,854207,log_different,1,base,1301,1,1301,24000,807029,f4 unique count,True
+new,854207,log_sorted,1,base,226,1,226,24000,848648,f4 sort,True
+new,854207,log_last_upper,1,base,458,1,458,24000,494093,f4 map(upper) last,True
+new,729379,folded_names,0,pair,7105,0,24000,24000,1698276,f14 f8 map(base) sort,False
+new,729379,root_total,0,pair,4766,0,24000,24000,1204722,f14 f2 filter(lower contains1) count,False
+new,729379,directory_names,0,pair,5768,1,5768,24000,1127343,f14 entries filter(file not) map(base),True
+new,729379,first_hit,0,pair,,0,24000,24000,563751,,False
+new,729379,miss_lines,0,pair,,0,24000,24000,704761,,False
+new,729379,last_line,0,pair,,0,24000,24000,510582,,False
+new,729379,immediate_names,0,pair,544,1,544,24000,1160817,f0 f2 filter(resolve file),True
+new,729379,local_folded_count,0,pair,416,0,24000,24000,1466070,f8 count plus1,False
+new,729379,local_last_name,0,pair,488,0,24000,24000,883659,f8 map(base) last,False
+new,729379,log_different,0,pair,1079,1,1079,24000,746276,f3 unique count,True
+new,729379,log_sorted,0,pair,106,1,106,24000,677644,f3 sort,True
+new,729379,log_last_upper,0,pair,443,1,443,24000,429854,f3 last upper,True
+new,729379,folded_names,1,pair,7556,0,24000,24000,1606381,f15 f9 map(base) sort,False
+new,729379,root_total,1,pair,5369,1,5369,24000,1207656,f15 entries filter(dir not) count,True
+new,729379,directory_names,1,pair,6261,1,6261,24000,1082093,f15 entries filter(file not) map(base),True
+new,729379,first_hit,1,pair,,0,24000,24000,556296,,False
+new,729379,miss_lines,1,pair,,0,24000,24000,700648,,False
+new,729379,last_line,1,pair,,0,24000,24000,504757,,False
+new,729379,immediate_names,1,pair,894,1,894,24000,1159207,f1 f2 filter(resolve file),True
+new,729379,local_folded_count,1,pair,413,0,24000,24000,1430622,f9 count plus1,False
+new,729379,local_last_name,1,pair,442,0,24000,24000,906875,f9 map(base) last,False
+new,729379,log_different,1,pair,1362,1,1362,24000,751524,f4 unique count,True
+new,729379,log_sorted,1,pair,202,1,202,24000,681106,f4 sort,True
+new,729379,log_last_upper,1,pair,463,1,463,24000,444448,f4 map(upper) last,True
+new,854207,folded_names,0,pair,6962,0,24000,24000,1994342,f14 f8 map(base) sort,False
+new,854207,root_total,0,pair,4654,0,24000,24000,1222540,f14 f2 filter(lower contains1) count,False
+new,854207,directory_names,0,pair,5212,1,5212,24000,1130004,f14 entries filter(file not) map(base),True
+new,854207,first_hit,0,pair,,0,24000,24000,591678,,False
+new,854207,miss_lines,0,pair,,0,24000,24000,758448,,False
+new,854207,last_line,0,pair,,0,24000,24000,525372,,False
+new,854207,immediate_names,0,pair,544,1,544,24000,1198054,f0 f2 filter(resolve file),True
+new,854207,local_folded_count,0,pair,416,0,24000,24000,1468454,f8 count plus1,False
+new,854207,local_last_name,0,pair,492,0,24000,24000,883412,f8 map(base) last,False
+new,854207,log_different,0,pair,1054,1,1054,24000,793637,f3 unique count,True
+new,854207,log_sorted,0,pair,107,1,107,24000,845868,f3 sort,True
+new,854207,log_last_upper,0,pair,443,1,443,24000,457154,f3 last upper,True
+new,854207,folded_names,1,pair,7146,0,24000,24000,1943452,f15 f9 map(base) sort,False
+new,854207,root_total,1,pair,5187,1,5187,24000,1245635,f15 entries filter(dir not) count,True
+new,854207,directory_names,1,pair,5978,1,5978,24000,1077750,f15 entries filter(file not) map(base),True
+new,854207,first_hit,1,pair,,0,24000,24000,581951,,False
+new,854207,miss_lines,1,pair,,0,24000,24000,756970,,False
+new,854207,last_line,1,pair,,0,24000,24000,523228,,False
+new,854207,immediate_names,1,pair,880,1,880,24000,1170403,f1 f2 filter(resolve file),True
+new,854207,local_folded_count,1,pair,413,0,24000,24000,1464728,f9 count plus1,False
+new,854207,local_last_name,1,pair,444,0,24000,24000,898528,f9 map(base) last,False
+new,854207,log_different,1,pair,1306,1,1306,24000,798083,f4 unique count,True
+new,854207,log_sorted,1,pair,228,1,228,24000,839357,f4 sort,True
+new,854207,log_last_upper,1,pair,464,1,464,24000,490697,f4 map(upper) last,True
+new,729379,folded_names,0,chosen,7178,0,24000,24000,1701483,f14 f8 map(base) sort,False
+new,729379,root_total,0,chosen,4784,0,24000,24000,1201536,f14 f2 filter(lower contains1) count,False
+new,729379,directory_names,0,chosen,5782,1,5782,24000,1124572,f14 entries filter(file not) map(base),True
+new,729379,first_hit,0,chosen,,0,24000,24000,565404,,False
+new,729379,miss_lines,0,chosen,,0,24000,24000,702755,,False
+new,729379,last_line,0,chosen,,0,24000,24000,512800,,False
+new,729379,immediate_names,0,chosen,542,1,542,24000,1159690,f0 f2 filter(resolve file),True
+new,729379,local_folded_count,0,chosen,418,0,24000,24000,1468457,f8 count plus1,False
+new,729379,local_last_name,0,chosen,490,0,24000,24000,886203,f8 map(base) last,False
+new,729379,log_different,0,chosen,1083,1,1083,24000,742992,f3 unique count,True
+new,729379,log_sorted,0,chosen,108,1,108,24000,682403,f3 sort,True
+new,729379,log_last_upper,0,chosen,444,1,444,24000,433693,f3 last upper,True
+new,729379,folded_names,1,chosen,7638,0,24000,24000,1603160,f15 f9 map(base) sort,False
+new,729379,root_total,1,chosen,5385,1,5385,24000,1207371,f15 entries filter(dir not) count,True
+new,729379,directory_names,1,chosen,6292,1,6292,24000,1080830,f15 entries filter(file not) map(base),True
+new,729379,first_hit,1,chosen,,0,24000,24000,557373,,False
+new,729379,miss_lines,1,chosen,,0,24000,24000,702032,,False
+new,729379,last_line,1,chosen,,0,24000,24000,507758,,False
+new,729379,immediate_names,1,chosen,898,1,898,24000,1155404,f1 f2 filter(resolve file),True
+new,729379,local_folded_count,1,chosen,415,0,24000,24000,1431454,f9 count plus1,False
+new,729379,local_last_name,1,chosen,443,0,24000,24000,908957,f9 map(base) last,False
+new,729379,log_different,1,chosen,1372,1,1372,24000,749540,f4 unique count,True
+new,729379,log_sorted,1,chosen,204,1,204,24000,688324,f4 sort,True
+new,729379,log_last_upper,1,chosen,463,1,463,24000,450542,f4 map(upper) last,True
+new,854207,folded_names,0,chosen,7030,0,24000,24000,1997932,f14 f8 map(base) sort,False
+new,854207,root_total,0,chosen,4672,0,24000,24000,1225609,f14 f2 filter(lower contains1) count,False
+new,854207,directory_names,0,chosen,5221,1,5221,24000,1127888,f14 entries filter(file not) map(base),True
+new,854207,first_hit,0,chosen,,0,24000,24000,583376,,False
+new,854207,miss_lines,0,chosen,,0,24000,24000,763452,,False
+new,854207,last_line,0,chosen,,0,24000,24000,529268,,False
+new,854207,immediate_names,0,chosen,542,1,542,24000,1195804,f0 f2 filter(resolve file),True
+new,854207,local_folded_count,0,chosen,418,0,24000,24000,1471184,f8 count plus1,False
+new,854207,local_last_name,0,chosen,494,0,24000,24000,885943,f8 map(base) last,False
+new,854207,log_different,0,chosen,1058,1,1058,24000,795528,f3 unique count,True
+new,854207,log_sorted,0,chosen,109,1,109,24000,838556,f3 sort,True
+new,854207,log_last_upper,0,chosen,444,1,444,24000,462220,f3 last upper,True
+new,854207,folded_names,1,chosen,7217,0,24000,24000,1941050,f15 f9 map(base) sort,False
+new,854207,root_total,1,chosen,5200,1,5200,24000,1246862,f15 entries filter(dir not) count,True
+new,854207,directory_names,1,chosen,6001,1,6001,24000,1076367,f15 entries filter(file not) map(base),True
+new,854207,first_hit,1,chosen,,0,24000,24000,582655,,False
+new,854207,miss_lines,1,chosen,,0,24000,24000,759557,,False
+new,854207,last_line,1,chosen,,0,24000,24000,528594,,False
+new,854207,immediate_names,1,chosen,884,1,884,24000,1166821,f1 f2 filter(resolve file),True
+new,854207,local_folded_count,1,chosen,415,0,24000,24000,1465712,f9 count plus1,False
+new,854207,local_last_name,1,chosen,444,0,24000,24000,900364,f9 map(base) last,False
+new,854207,log_different,1,chosen,1316,1,1316,24000,802005,f4 unique count,True
+new,854207,log_sorted,1,chosen,230,1,230,24000,842138,f4 sort,True
+new,854207,log_last_upper,1,chosen,464,1,464,24000,495438,f4 map(upper) last,True
+new,729379,folded_names,0,all,7601,0,24000,24000,1759454,f14 f8 map(base) sort,False
+new,729379,root_total,0,all,5158,0,24000,24000,1280378,f14 f2 filter(lower contains1) count,False
+new,729379,directory_names,0,all,6166,1,6166,24000,1164755,f14 entries filter(file not) map(base),True
+new,729379,first_hit,0,all,,0,24000,24000,596593,,False
+new,729379,miss_lines,0,all,,0,24000,24000,754061,,False
+new,729379,last_line,0,all,,0,24000,24000,537614,,False
+new,729379,immediate_names,0,all,567,1,567,24000,1215103,f0 f2 filter(resolve file),True
+new,729379,local_folded_count,0,all,449,0,24000,24000,1522069,f8 count plus1,False
+new,729379,local_last_name,0,all,521,0,24000,24000,927220,f8 map(base) last,False
+new,729379,log_different,0,all,1113,1,1113,24000,759428,f3 unique count,True
+new,729379,log_sorted,0,all,108,1,108,24000,707878,f3 sort,True
+new,729379,log_last_upper,0,all,477,1,477,24000,457047,f3 last upper,True
+new,729379,folded_names,1,all,8025,0,24000,24000,1698629,f15 f9 map(base) sort,False
+new,729379,root_total,1,all,5985,1,5985,24000,1279173,f15 entries filter(file) count,True
+new,729379,directory_names,1,all,6670,1,6670,24000,1113060,f15 entries filter(file not) map(base),True
+new,729379,first_hit,1,all,,0,24000,24000,588784,,False
+new,729379,miss_lines,1,all,,0,24000,24000,751048,,False
+new,729379,last_line,1,all,,0,24000,24000,531077,,False
+new,729379,immediate_names,1,all,923,1,923,24000,1180489,f1 f2 filter(resolve file),True
+new,729379,local_folded_count,1,all,446,0,24000,24000,1514917,f9 count plus1,False
+new,729379,local_last_name,1,all,474,0,24000,24000,970409,f9 map(base) last,False
+new,729379,log_different,1,all,1437,1,1437,24000,768193,f4 unique count,True
+new,729379,log_sorted,1,all,209,1,209,24000,710521,f4 sort,True
+new,729379,log_last_upper,1,all,496,1,496,24000,473718,f4 map(upper) last,True
+new,854207,folded_names,0,all,7453,0,24000,24000,2078662,f14 f8 map(base) sort,False
+new,854207,root_total,0,all,5053,0,24000,24000,1297341,f14 f2 filter(lower contains1) count,False
+new,854207,directory_names,0,all,5620,1,5620,24000,1178228,f14 entries filter(file not) map(base),True
+new,854207,first_hit,0,all,,0,24000,24000,612038,,False
+new,854207,miss_lines,0,all,,0,24000,24000,817123,,False
+new,854207,last_line,0,all,,0,24000,24000,549448,,False
+new,854207,immediate_names,0,all,567,1,567,24000,1256402,f0 f2 filter(resolve file),True
+new,854207,local_folded_count,0,all,449,0,24000,24000,1523880,f8 count plus1,False
+new,854207,local_last_name,0,all,523,0,24000,24000,927951,f8 map(base) last,False
+new,854207,log_different,0,all,1091,1,1091,24000,818117,f3 unique count,True
+new,854207,log_sorted,0,all,109,1,109,24000,867168,f3 sort,True
+new,854207,log_last_upper,0,all,477,1,477,24000,485204,f3 last upper,True
+new,854207,folded_names,1,all,7632,0,24000,24000,2038045,f15 f9 map(base) sort,False
+new,854207,root_total,1,all,5797,1,5797,24000,1319575,f15 entries filter(file) count,True
+new,854207,directory_names,1,all,6372,1,6372,24000,1112402,f15 entries filter(file not) map(base),True
+new,854207,first_hit,1,all,,0,24000,24000,619782,,False
+new,854207,miss_lines,1,all,,0,24000,24000,808576,,False
+new,854207,last_line,1,all,,0,24000,24000,556830,,False
+new,854207,immediate_names,1,all,909,1,909,24000,1203241,f1 f2 filter(resolve file),True
+new,854207,local_folded_count,1,all,446,0,24000,24000,1528499,f9 count plus1,False
+new,854207,local_last_name,1,all,475,0,24000,24000,956116,f9 map(base) last,False
+new,854207,log_different,1,all,1378,1,1378,24000,825056,f4 unique count,True
+new,854207,log_sorted,1,all,233,1,233,24000,869145,f4 sort,True
+new,854207,log_last_upper,1,all,497,1,497,24000,518199,f4 map(upper) last,True
+new,729379,folded_names,0,recent,4733,0,24000,24000,1166373,f14 f8 map(base) sort,False
+new,729379,root_total,0,recent,4565,0,24000,24000,1301205,f14 f2 filter(lower contains1) count,False
+new,729379,directory_names,0,recent,6182,1,6182,24000,1167985,f14 entries filter(file not) map(base),True
+new,729379,first_hit,0,recent,4581,1,4581,24000,1194099,f14 f8 first base,True
+new,729379,miss_lines,0,recent,9116,1,9116,24000,834698,f14 read lines filter(contains1 not) count,True
+new,729379,last_line,0,recent,4985,1,4985,24000,826898,f14 read lines last,True
+new,729379,immediate_names,0,recent,1344,1,1344,24000,885724,f0 f2 filter(resolve file),True
+new,729379,local_folded_count,0,recent,414,0,24000,24000,1269978,closure(entries) filter(base ends1) count,False
+new,729379,local_last_name,0,recent,504,0,24000,24000,888831,f8 last base,False
+new,729379,log_different,0,recent,430,1,430,24000,579729,f3 unique count,True
+new,729379,log_sorted,0,recent,136,1,136,24000,337619,f3 sort,True
+new,729379,log_last_upper,0,recent,995,1,995,24000,342530,f3 last upper,True
+new,729379,folded_names,1,recent,4733,0,24000,24000,1174311,f15 f9 map(base) sort,False
+new,729379,root_total,1,recent,4565,0,24000,24000,1306655,f15 f2 filter(lower contains0) count,False
+new,729379,directory_names,1,recent,6182,1,6182,24000,1175923,f15 entries filter(file not) map(base),True
+new,729379,first_hit,1,recent,4581,1,4581,24000,1202037,f15 f9 first base,True
+new,729379,miss_lines,1,recent,9116,1,9116,24000,834111,f15 read lines filter(contains0 not) count,True
+new,729379,last_line,1,recent,4985,1,4985,24000,831028,f15 read lines last,True
+new,729379,immediate_names,1,recent,1344,1,1344,24000,886268,f1 f2 filter(resolve file),True
+new,729379,local_folded_count,1,recent,414,0,24000,24000,1269978,closure(entries) filter(base ends0) count,False
+new,729379,local_last_name,1,recent,459,0,24000,24000,889647,f9 last base,False
+new,729379,log_different,1,recent,430,1,430,24000,579697,f4 unique count,True
+new,729379,log_sorted,1,recent,136,1,136,24000,337632,f4 sort,True
+new,729379,log_last_upper,1,recent,995,1,995,24000,342470,f4 last upper,True
+new,854207,folded_names,0,recent,4704,0,24000,24000,1257560,f14 f8 map(base) sort,False
+new,854207,root_total,0,recent,4536,0,24000,24000,1384936,f14 f2 filter(lower contains1) count,False
+new,854207,directory_names,0,recent,6153,1,6153,24000,1261726,f14 entries filter(file not) map(base),True
+new,854207,first_hit,0,recent,4552,1,4552,24000,1293206,f14 f8 first base,True
+new,854207,miss_lines,0,recent,9128,1,9128,24000,919300,f14 read lines filter(contains1 not) count,True
+new,854207,last_line,0,recent,4956,1,4956,24000,939073,f14 read lines last,True
+new,854207,immediate_names,0,recent,1344,1,1344,24000,883766,f0 f2 filter(resolve file),True
+new,854207,local_folded_count,0,recent,414,0,24000,24000,1271487,closure(entries) filter(base ends1) count,False
+new,854207,local_last_name,0,recent,504,0,24000,24000,886799,f8 last base,False
+new,854207,log_different,0,recent,430,1,430,24000,654600,f3 unique count,True
+new,854207,log_sorted,0,recent,136,1,136,24000,321874,f3 sort,True
+new,854207,log_last_upper,0,recent,995,1,995,24000,325458,f3 last upper,True
+new,854207,folded_names,1,recent,4704,0,24000,24000,1264252,f15 f9 map(base) sort,False
+new,854207,root_total,1,recent,4536,0,24000,24000,1394564,f15 f2 filter(lower contains0) count,False
+new,854207,directory_names,1,recent,6153,1,6153,24000,1270280,f15 entries filter(file not) map(base),True
+new,854207,first_hit,1,recent,4552,1,4552,24000,1302832,f15 f9 first base,True
+new,854207,miss_lines,1,recent,9128,1,9128,24000,919484,f15 read lines filter(contains0 not) count,True
+new,854207,last_line,1,recent,4956,1,4956,24000,939775,f15 read lines last,True
+new,854207,immediate_names,1,recent,1344,1,1344,24000,884310,f1 f2 filter(resolve file),True
+new,854207,local_folded_count,1,recent,414,0,24000,24000,1271487,closure(entries) filter(base ends0) count,False
+new,854207,local_last_name,1,recent,459,0,24000,24000,887615,f9 last base,False
+new,854207,log_different,1,recent,430,1,430,24000,654600,f4 unique count,True
+new,854207,log_sorted,1,recent,136,1,136,24000,317445,f4 sort,True
+new,854207,log_last_upper,1,recent,995,1,995,24000,325661,f4 last upper,True
+new,729379,folded_names,0,rule,4615,0,24000,24000,1750703,f14 f8 map(base) sort,False
+new,729379,root_total,0,rule,4583,1,4583,24000,1357755,f14 entries filter(file) count,True
+new,729379,directory_names,0,rule,4598,1,4598,24000,1208052,f14 entries filter(file not) map(base),True
+new,729379,first_hit,0,rule,,0,24000,24000,773445,,False
+new,729379,miss_lines,0,rule,9227,1,9227,24000,790045,f14 read lines filter(contains1 not) count,True
+new,729379,last_line,0,rule,,0,24000,24000,835074,,False
+new,729379,immediate_names,0,rule,547,1,547,24000,1277903,f0 f2 filter(resolve file),True
+new,729379,local_folded_count,0,rule,416,0,24000,24000,1471302,closure(entries) filter(base ends1) count,False
+new,729379,local_last_name,0,rule,2385,0,24000,24000,1020631,f8 last base,False
+new,729379,log_different,0,rule,432,1,432,24000,789632,f3 unique count,True
+new,729379,log_sorted,0,rule,34,1,34,24000,760600,f3 sort,True
+new,729379,log_last_upper,0,rule,1538,1,1538,24000,511403,f3 last upper,True
+new,729379,folded_names,1,rule,4615,0,24000,24000,1750703,f15 f9 map(base) sort,False
+new,729379,root_total,1,rule,4583,1,4583,24000,1358766,f15 entries filter(file) count,True
+new,729379,directory_names,1,rule,4598,1,4598,24000,1208051,f15 entries filter(file not) map(base),True
+new,729379,first_hit,1,rule,,0,24000,24000,773445,,False
+new,729379,miss_lines,1,rule,9227,1,9227,24000,789107,f15 read lines filter(contains0 not) count,True
+new,729379,last_line,1,rule,,0,24000,24000,834712,,False
+new,729379,immediate_names,1,rule,547,1,547,24000,1277903,f1 f2 filter(resolve file),True
+new,729379,local_folded_count,1,rule,416,0,24000,24000,1471302,closure(entries) filter(base ends0) count,False
+new,729379,local_last_name,1,rule,2388,0,24000,24000,997001,f9 last base,False
+new,729379,log_different,1,rule,432,1,432,24000,789632,f4 unique count,True
+new,729379,log_sorted,1,rule,34,1,34,24000,760600,f4 sort,True
+new,729379,log_last_upper,1,rule,1538,1,1538,24000,491797,f4 last upper,True
+new,854207,folded_names,0,rule,4586,0,24000,24000,1977494,f14 f8 map(base) sort,False
+new,854207,root_total,0,rule,4554,1,4554,24000,1371949,f14 entries filter(file) count,True
+new,854207,directory_names,0,rule,4569,1,4569,24000,1219158,f14 entries filter(file not) map(base),True
+new,854207,first_hit,0,rule,,0,24000,24000,811510,,False
+new,854207,miss_lines,0,rule,,0,24000,24000,840028,,False
+new,854207,last_line,0,rule,,0,24000,24000,882006,,False
+new,854207,immediate_names,0,rule,547,1,547,24000,1338815,f0 f2 filter(resolve file),True
+new,854207,local_folded_count,0,rule,416,0,24000,24000,1472795,closure(entries) filter(base ends1) count,False
+new,854207,local_last_name,0,rule,2385,0,24000,24000,1023757,f8 last base,False
+new,854207,log_different,0,rule,432,1,432,24000,882773,f3 unique count,True
+new,854207,log_sorted,0,rule,34,1,34,24000,928743,f3 sort,True
+new,854207,log_last_upper,0,rule,1538,1,1538,24000,557802,f3 last upper,True
+new,854207,folded_names,1,rule,4586,0,24000,24000,1977494,f15 f9 map(base) sort,False
+new,854207,root_total,1,rule,4554,1,4554,24000,1371949,f15 entries filter(file) count,True
+new,854207,directory_names,1,rule,4569,1,4569,24000,1219158,f15 entries filter(file not) map(base),True
+new,854207,first_hit,1,rule,,0,24000,24000,811458,,False
+new,854207,miss_lines,1,rule,,0,24000,24000,840735,,False
+new,854207,last_line,1,rule,,0,24000,24000,881993,,False
+new,854207,immediate_names,1,rule,547,1,547,24000,1338815,f1 f2 filter(resolve file),True
+new,854207,local_folded_count,1,rule,416,0,24000,24000,1472795,closure(entries) filter(base ends0) count,False
+new,854207,local_last_name,1,rule,2388,0,24000,24000,1000081,f9 last base,False
+new,854207,log_different,1,rule,432,1,432,24000,882364,f4 unique count,True
+new,854207,log_sorted,1,rule,34,1,34,24000,928743,f4 sort,True
+new,854207,log_last_upper,1,rule,1538,1,1538,24000,529438,f4 last upper,True
+early,729379,folded_names,0,recent_base,8958,0,24000,8958,438916,f10 f12 f8 map(base) sort,
+early,729379,root_total,0,recent_base,8794,0,24000,8794,426877,f10 f12 f2 filter(lower contains1) count,
+early,729379,directory_names,0,recent_base,10393,1,10393,10393,571562,f10 f12 entries filter(file not) map(base),
+early,729379,first_hit,0,recent_base,8808,1,8808,8808,427232,f10 f12 f8 first base,
+early,729379,folded_names,1,recent_base,8958,0,24000,8958,446814,f11 f13 f9 map(base) sort,
+early,729379,root_total,1,recent_base,8794,0,24000,8794,434775,f11 f13 f2 filter(lower contains0) count,
+early,729379,directory_names,1,recent_base,10393,1,10393,10393,579460,f11 f13 entries filter(file not) map(base),
+early,729379,first_hit,1,recent_base,8808,1,8808,8808,435130,f11 f13 f9 first base,
+early,729379,miss_lines,0,recent_base,13227,1,13227,13227,568500,f10 f12 read lines filter(contains1 not) count,
+early,729379,last_line,0,recent_base,9373,1,9373,9373,387596,f10 f12 read lines last,
+early,729379,miss_lines,1,recent_base,13227,1,13227,13227,572612,f11 f13 read lines filter(contains0 not) count,
+early,729379,last_line,1,recent_base,9373,1,9373,9373,391708,f11 f13 read lines last,
+early,729379,immediate_names,0,recent_base,1330,1,1330,1330,78858,f0 f2 filter(resolve file),
+early,729379,local_folded_count,0,recent_base,406,0,24000,406,20862,closure(entries) filter(base ends1) count,
+early,729379,local_last_name,0,recent_base,492,0,24000,492,21350,f8 last base,
+early,729379,immediate_names,1,recent_base,1330,1,1330,1330,78858,f1 f2 filter(resolve file),
+early,729379,local_folded_count,1,recent_base,406,0,24000,406,20862,closure(entries) filter(base ends0) count,
+early,729379,local_last_name,1,recent_base,447,0,24000,447,21292,f9 last base,
+early,729379,log_different,0,recent_base,424,1,424,424,9135,f3 unique count,
+early,729379,log_sorted,0,recent_base,134,1,134,134,2251,f3 sort,
+early,729379,log_last_upper,0,recent_base,987,1,987,987,16927,f3 last upper,
+early,729379,log_different,1,recent_base,424,1,424,424,9135,f4 unique count,
+early,729379,log_sorted,1,recent_base,134,1,134,134,2251,f4 sort,
+early,729379,log_last_upper,1,recent_base,987,1,987,987,16927,f4 last upper,
+early,854207,folded_names,0,recent_base,9027,0,24000,9027,473111,f10 f12 f8 map(base) sort,
+early,854207,root_total,0,recent_base,8863,0,24000,8863,459278,f10 f12 f2 filter(lower contains1) count,
+early,854207,directory_names,0,recent_base,10462,1,10462,10462,615302,f10 f12 entries filter(file not) map(base),
+early,854207,first_hit,0,recent_base,8877,1,8877,8877,459633,f10 f12 f8 first base,
+early,854207,folded_names,1,recent_base,9027,0,24000,9027,483781,f11 f13 f9 map(base) sort,
+early,854207,root_total,1,recent_base,8863,0,24000,8863,469948,f11 f13 f2 filter(lower contains0) count,
+early,854207,directory_names,1,recent_base,10462,1,10462,10462,625972,f11 f13 entries filter(file not) map(base),
+early,854207,first_hit,1,recent_base,8877,1,8877,8877,470303,f11 f13 f9 first base,
+early,854207,miss_lines,0,recent_base,13410,1,13410,13410,594384,f10 f12 read lines filter(contains1 not) count,
+early,854207,last_line,0,recent_base,9442,1,9442,9442,416088,f10 f12 read lines last,
+early,854207,miss_lines,1,recent_base,13410,1,13410,13410,602345,f11 f13 read lines filter(contains0 not) count,
+early,854207,last_line,1,recent_base,9442,1,9442,9442,424049,f11 f13 read lines last,
+early,854207,immediate_names,0,recent_base,1330,1,1330,1330,78902,f0 f2 filter(resolve file),
+early,854207,local_folded_count,0,recent_base,406,0,24000,406,20864,closure(entries) filter(base ends1) count,
+early,854207,local_last_name,0,recent_base,492,0,24000,492,21352,f8 last base,
+early,854207,immediate_names,1,recent_base,1330,1,1330,1330,78902,f1 f2 filter(resolve file),
+early,854207,local_folded_count,1,recent_base,406,0,24000,406,20864,closure(entries) filter(base ends0) count,
+early,854207,local_last_name,1,recent_base,447,0,24000,447,21294,f9 last base,
+early,854207,log_different,0,recent_base,424,1,424,424,10019,f3 unique count,
+early,854207,log_sorted,0,recent_base,134,1,134,134,2267,f3 sort,
+early,854207,log_last_upper,0,recent_base,987,1,987,987,17813,f3 last upper,
+early,854207,log_different,1,recent_base,424,1,424,424,10019,f4 unique count,
+early,854207,log_sorted,1,recent_base,134,1,134,134,2267,f4 sort,
+early,854207,log_last_upper,1,recent_base,987,1,987,987,17813,f4 last upper,
+early,729379,folded_names,0,base,11913,0,24000,11913,744938,f10 f12 f8 map(base) sort,
+early,729379,root_total,0,base,9726,0,24000,9726,425734,f10 f12 f2 filter(lower contains1) count,
+early,729379,directory_names,0,base,11219,1,11219,11219,496341,f10 f12 entries filter(file not) map(base),
+early,729379,first_hit,0,base,,0,24000,24000,527604,,
+early,729379,folded_names,1,base,12009,0,24000,12009,719700,f11 f13 f9 map(base) sort,
+early,729379,root_total,1,base,9776,1,9776,9776,426901,f11 f13 entries filter(dir not) count,
+early,729379,directory_names,1,base,11090,1,11090,11090,478546,f11 f13 entries filter(file not) map(base),
+early,729379,first_hit,1,base,,0,24000,24000,515289,,
+early,729379,miss_lines,0,base,,0,24000,24000,705229,,
+early,729379,last_line,0,base,,0,24000,24000,493833,,
+early,729379,miss_lines,1,base,,0,24000,24000,700052,,
+early,729379,last_line,1,base,,0,24000,24000,481077,,
+early,729379,immediate_names,0,base,536,1,536,536,25834,f0 f2 filter(resolve file),
+early,729379,local_folded_count,0,base,408,0,24000,408,20878,f8 count plus1,
+early,729379,local_last_name,0,base,480,0,24000,480,21536,f8 map(base) last,
+early,729379,immediate_names,1,base,886,1,886,886,49219,f1 f2 filter(resolve file),
+early,729379,local_folded_count,1,base,405,0,24000,405,20854,f9 count plus1,
+early,729379,local_last_name,1,base,434,0,24000,434,21126,f9 map(base) last,
+early,729379,log_different,0,base,1073,1,1073,1073,23812,f3 unique count,
+early,729379,log_sorted,0,base,104,1,104,104,2444,f3 sort,
+early,729379,log_last_upper,0,base,437,1,437,437,9255,f3 last upper,
+early,729379,log_different,1,base,1357,1,1357,1357,30690,f4 unique count,
+early,729379,log_sorted,1,base,200,1,200,200,4913,f4 sort,
+early,729379,log_last_upper,1,base,457,1,457,457,9438,f4 map(upper) last,
+early,854207,folded_names,0,base,12004,0,24000,12004,857449,f10 f12 f8 map(base) sort,
+early,854207,root_total,0,base,9529,0,24000,9529,445395,f10 f12 f2 filter(lower contains1) count,
+early,854207,directory_names,0,base,11116,1,11116,11116,517120,f10 f12 entries filter(file not) map(base),
+early,854207,first_hit,0,base,,0,24000,24000,544257,,
+early,854207,folded_names,1,base,11854,0,24000,11854,799866,f11 f13 f9 map(base) sort,
+early,854207,root_total,1,base,9791,1,9791,9791,463160,f11 f13 entries filter(dir not) count,
+early,854207,directory_names,1,base,11086,1,11086,11086,500094,f11 f13 entries filter(file not) map(base),
+early,854207,first_hit,1,base,,0,24000,24000,534782,,
+early,854207,miss_lines,0,base,,0,24000,24000,750872,,
+early,854207,last_line,0,base,,0,24000,24000,514457,,
+early,854207,miss_lines,1,base,,0,24000,24000,751119,,
+early,854207,last_line,1,base,,0,24000,24000,504482,,
+early,854207,immediate_names,0,base,536,1,536,536,25853,f0 f2 filter(resolve file),
+early,854207,local_folded_count,0,base,408,0,24000,408,20880,f8 count plus1,
+early,854207,local_last_name,0,base,484,0,24000,484,21578,f8 map(base) last,
+early,854207,immediate_names,1,base,872,1,872,872,47962,f1 f2 filter(resolve file),
+early,854207,local_folded_count,1,base,405,0,24000,405,20856,f9 count plus1,
+early,854207,local_last_name,1,base,436,0,24000,436,21144,f9 map(base) last,
+early,854207,log_different,0,base,1048,1,1048,1048,23766,f3 unique count,
+early,854207,log_sorted,0,base,105,1,105,105,2534,f3 sort,
+early,854207,log_last_upper,0,base,437,1,437,437,10139,f3 last upper,
+early,854207,log_different,1,base,1301,1,1301,1301,30947,f4 unique count,
+early,854207,log_sorted,1,base,226,1,226,226,5545,f4 sort,
+early,854207,log_last_upper,1,base,458,1,458,458,10330,f4 map(upper) last,
+early,729379,folded_names,0,chosen,7178,0,24000,7178,383168,f14 f8 map(base) sort,
+early,729379,root_total,0,chosen,4784,0,24000,4784,190929,f14 f2 filter(lower contains1) count,
+early,729379,directory_names,0,chosen,5782,1,5782,5782,258642,f14 entries filter(file not) map(base),
+early,729379,first_hit,0,chosen,,0,24000,24000,565404,,
+early,729379,folded_names,1,chosen,7638,0,24000,7638,412562,f15 f9 map(base) sort,
+early,729379,root_total,1,chosen,5385,1,5385,5385,219253,f15 entries filter(dir not) count,
+early,729379,directory_names,1,chosen,6292,1,6292,6292,287523,f15 entries filter(file not) map(base),
+early,729379,first_hit,1,chosen,,0,24000,24000,557373,,
+early,729379,miss_lines,0,chosen,,0,24000,24000,702755,,
+early,729379,last_line,0,chosen,,0,24000,24000,512800,,
+early,729379,miss_lines,1,chosen,,0,24000,24000,702032,,
+early,729379,last_line,1,chosen,,0,24000,24000,507758,,
+early,729379,immediate_names,0,chosen,542,1,542,542,25900,f0 f2 filter(resolve file),
+early,729379,local_folded_count,0,chosen,418,0,24000,418,20976,f8 count plus1,
+early,729379,local_last_name,0,chosen,490,0,24000,490,21666,f8 map(base) last,
+early,729379,immediate_names,1,chosen,898,1,898,898,49397,f1 f2 filter(resolve file),
+early,729379,local_folded_count,1,chosen,415,0,24000,415,20952,f9 count plus1,
+early,729379,local_last_name,1,chosen,443,0,24000,443,21216,f9 map(base) last,
+early,729379,log_different,0,chosen,1083,1,1083,1083,23988,f3 unique count,
+early,729379,log_sorted,0,chosen,108,1,108,108,2504,f3 sort,
+early,729379,log_last_upper,0,chosen,444,1,444,444,9343,f3 last upper,
+early,729379,log_different,1,chosen,1372,1,1372,1372,31243,f4 unique count,
+early,729379,log_sorted,1,chosen,204,1,204,204,4973,f4 sort,
+early,729379,log_last_upper,1,chosen,463,1,463,463,9518,f4 map(upper) last,
+early,854207,folded_names,0,chosen,7030,0,24000,7030,410617,f14 f8 map(base) sort,
+early,854207,root_total,0,chosen,4672,0,24000,4672,198731,f14 f2 filter(lower contains1) count,
+early,854207,directory_names,0,chosen,5221,1,5221,5221,238882,f14 entries filter(file not) map(base),
+early,854207,first_hit,0,chosen,,0,24000,24000,583376,,
+early,854207,folded_names,1,chosen,7217,0,24000,7217,430815,f15 f9 map(base) sort,
+early,854207,root_total,1,chosen,5200,1,5200,5200,220661,f15 entries filter(dir not) count,
+early,854207,directory_names,1,chosen,6001,1,6001,6001,284261,f15 entries filter(file not) map(base),
+early,854207,first_hit,1,chosen,,0,24000,24000,582655,,
+early,854207,miss_lines,0,chosen,,0,24000,24000,763452,,
+early,854207,last_line,0,chosen,,0,24000,24000,529268,,
+early,854207,miss_lines,1,chosen,,0,24000,24000,759557,,
+early,854207,last_line,1,chosen,,0,24000,24000,528594,,
+early,854207,immediate_names,0,chosen,542,1,542,542,25919,f0 f2 filter(resolve file),
+early,854207,local_folded_count,0,chosen,418,0,24000,418,20978,f8 count plus1,
+early,854207,local_last_name,0,chosen,494,0,24000,494,21708,f8 map(base) last,
+early,854207,immediate_names,1,chosen,884,1,884,884,48140,f1 f2 filter(resolve file),
+early,854207,local_folded_count,1,chosen,415,0,24000,415,20954,f9 count plus1,
+early,854207,local_last_name,1,chosen,444,0,24000,444,21226,f9 map(base) last,
+early,854207,log_different,0,chosen,1058,1,1058,1058,23942,f3 unique count,
+early,854207,log_sorted,0,chosen,109,1,109,109,2594,f3 sort,
+early,854207,log_last_upper,0,chosen,444,1,444,444,10227,f3 last upper,
+early,854207,log_different,1,chosen,1316,1,1316,1316,31516,f4 unique count,
+early,854207,log_sorted,1,chosen,230,1,230,230,5605,f4 sort,
+early,854207,log_last_upper,1,chosen,464,1,464,464,10410,f4 map(upper) last,
+early,729379,folded_names,0,recent,4733,0,24000,4733,199450,f14 f8 map(base) sort,
+early,729379,root_total,0,recent,4565,0,24000,4565,186942,f14 f2 filter(lower contains1) count,
+early,729379,directory_names,0,recent,6182,1,6182,6182,333250,f14 entries filter(file not) map(base),
+early,729379,first_hit,0,recent,4581,1,4581,4581,187548,f14 f8 first base,
+early,729379,folded_names,1,recent,4733,0,24000,4733,199450,f15 f9 map(base) sort,
+early,729379,root_total,1,recent,4565,0,24000,4565,186942,f15 f2 filter(lower contains0) count,
+early,729379,directory_names,1,recent,6182,1,6182,6182,333250,f15 entries filter(file not) map(base),
+early,729379,first_hit,1,recent,4581,1,4581,4581,187548,f15 f9 first base,
+early,729379,miss_lines,0,recent,9116,1,9116,9116,408078,f14 read lines filter(contains1 not) count,
+early,729379,last_line,0,recent,4985,1,4985,4985,170784,f14 read lines last,
+early,729379,miss_lines,1,recent,9116,1,9116,9116,408078,f15 read lines filter(contains0 not) count,
+early,729379,last_line,1,recent,4985,1,4985,4985,170784,f15 read lines last,
+early,729379,immediate_names,0,recent,1344,1,1344,1344,78974,f0 f2 filter(resolve file),
+early,729379,local_folded_count,0,recent,414,0,24000,414,20912,closure(entries) filter(base ends1) count,
+early,729379,local_last_name,0,recent,504,0,24000,504,21446,f8 last base,
+early,729379,immediate_names,1,recent,1344,1,1344,1344,78974,f1 f2 filter(resolve file),
+early,729379,local_folded_count,1,recent,414,0,24000,414,20912,closure(entries) filter(base ends0) count,
+early,729379,local_last_name,1,recent,459,0,24000,459,21388,f9 last base,
+early,729379,log_different,0,recent,430,1,430,430,9183,f3 unique count,
+early,729379,log_sorted,0,recent,136,1,136,136,2263,f3 sort,
+early,729379,log_last_upper,0,recent,995,1,995,995,16999,f3 last upper,
+early,729379,log_different,1,recent,430,1,430,430,9183,f4 unique count,
+early,729379,log_sorted,1,recent,136,1,136,136,2263,f4 sort,
+early,729379,log_last_upper,1,recent,995,1,995,995,16999,f4 last upper,
+early,854207,folded_names,0,recent,4704,0,24000,4704,211394,f14 f8 map(base) sort,
+early,854207,root_total,0,recent,4536,0,24000,4536,197092,f14 f2 filter(lower contains1) count,
+early,854207,directory_names,0,recent,6153,1,6153,6153,354739,f14 entries filter(file not) map(base),
+early,854207,first_hit,0,recent,4552,1,4552,4552,197698,f14 f8 first base,
+early,854207,folded_names,1,recent,4704,0,24000,4704,211394,f15 f9 map(base) sort,
+early,854207,root_total,1,recent,4536,0,24000,4536,197092,f15 f2 filter(lower contains0) count,
+early,854207,directory_names,1,recent,6153,1,6153,6153,354739,f15 entries filter(file not) map(base),
+early,854207,first_hit,1,recent,4552,1,4552,4552,197698,f15 f9 first base,
+early,854207,miss_lines,0,recent,9128,1,9128,9128,433657,f14 read lines filter(contains1 not) count,
+early,854207,last_line,0,recent,4956,1,4956,4956,180822,f14 read lines last,
+early,854207,miss_lines,1,recent,9128,1,9128,9128,433657,f15 read lines filter(contains0 not) count,
+early,854207,last_line,1,recent,4956,1,4956,4956,180822,f15 read lines last,
+early,854207,immediate_names,0,recent,1344,1,1344,1344,79018,f0 f2 filter(resolve file),
+early,854207,local_folded_count,0,recent,414,0,24000,414,20914,closure(entries) filter(base ends1) count,
+early,854207,local_last_name,0,recent,504,0,24000,504,21448,f8 last base,
+early,854207,immediate_names,1,recent,1344,1,1344,1344,79018,f1 f2 filter(resolve file),
+early,854207,local_folded_count,1,recent,414,0,24000,414,20914,closure(entries) filter(base ends0) count,
+early,854207,local_last_name,1,recent,459,0,24000,459,21390,f9 last base,
+early,854207,log_different,0,recent,430,1,430,430,10067,f3 unique count,
+early,854207,log_sorted,0,recent,136,1,136,136,2279,f3 sort,
+early,854207,log_last_upper,0,recent,995,1,995,995,17885,f3 last upper,
+early,854207,log_different,1,recent,430,1,430,430,10067,f4 unique count,
+early,854207,log_sorted,1,recent,136,1,136,136,2279,f4 sort,
+early,854207,log_last_upper,1,recent,995,1,995,995,17885,f4 last upper,
+early,729379,folded_names,0,pair,7105,0,24000,7105,381368,f14 f8 map(base) sort,
+early,729379,root_total,0,pair,4766,0,24000,4766,190497,f14 f2 filter(lower contains1) count,
+early,729379,directory_names,0,pair,5768,1,5768,5768,258146,f14 entries filter(file not) map(base),
+early,729379,first_hit,0,pair,,0,24000,24000,563751,,
+early,729379,folded_names,1,pair,7556,0,24000,7556,410594,f15 f9 map(base) sort,
+early,729379,root_total,1,pair,5369,1,5369,5369,218741,f15 entries filter(dir not) count,
+early,729379,directory_names,1,pair,6261,1,6261,6261,286667,f15 entries filter(file not) map(base),
+early,729379,first_hit,1,pair,,0,24000,24000,556296,,
+early,729379,miss_lines,0,pair,,0,24000,24000,704761,,
+early,729379,last_line,0,pair,,0,24000,24000,510582,,
+early,729379,miss_lines,1,pair,,0,24000,24000,700648,,
+early,729379,last_line,1,pair,,0,24000,24000,504757,,
+early,729379,immediate_names,0,pair,544,1,544,544,25884,f0 f2 filter(resolve file),
+early,729379,local_folded_count,0,pair,416,0,24000,416,20928,f8 count plus1,
+early,729379,local_last_name,0,pair,488,0,24000,488,21586,f8 map(base) last,
+early,729379,immediate_names,1,pair,894,1,894,894,49269,f1 f2 filter(resolve file),
+early,729379,local_folded_count,1,pair,413,0,24000,413,20904,f9 count plus1,
+early,729379,local_last_name,1,pair,442,0,24000,442,21176,f9 map(base) last,
+early,729379,log_different,0,pair,1079,1,1079,1079,23860,f3 unique count,
+early,729379,log_sorted,0,pair,106,1,106,106,2456,f3 sort,
+early,729379,log_last_upper,0,pair,443,1,443,443,9303,f3 last upper,
+early,729379,log_different,1,pair,1362,1,1362,1362,30731,f4 unique count,
+early,729379,log_sorted,1,pair,202,1,202,202,4925,f4 sort,
+early,729379,log_last_upper,1,pair,463,1,463,463,9486,f4 map(upper) last,
+early,854207,folded_names,0,pair,6962,0,24000,6962,408921,f14 f8 map(base) sort,
+early,854207,root_total,0,pair,4654,0,24000,4654,198299,f14 f2 filter(lower contains1) count,
+early,854207,directory_names,0,pair,5212,1,5212,5212,238522,f14 entries filter(file not) map(base),
+early,854207,first_hit,0,pair,,0,24000,24000,591678,,
+early,854207,folded_names,1,pair,7146,0,24000,7146,429063,f15 f9 map(base) sort,
+early,854207,root_total,1,pair,5187,1,5187,5187,220237,f15 entries filter(dir not) count,
+early,854207,directory_names,1,pair,5978,1,5978,5978,283533,f15 entries filter(file not) map(base),
+early,854207,first_hit,1,pair,,0,24000,24000,581951,,
+early,854207,miss_lines,0,pair,,0,24000,24000,758448,,
+early,854207,last_line,0,pair,,0,24000,24000,525372,,
+early,854207,miss_lines,1,pair,,0,24000,24000,756970,,
+early,854207,last_line,1,pair,,0,24000,24000,523228,,
+early,854207,immediate_names,0,pair,544,1,544,544,25903,f0 f2 filter(resolve file),
+early,854207,local_folded_count,0,pair,416,0,24000,416,20930,f8 count plus1,
+early,854207,local_last_name,0,pair,492,0,24000,492,21628,f8 map(base) last,
+early,854207,immediate_names,1,pair,880,1,880,880,48012,f1 f2 filter(resolve file),
+early,854207,local_folded_count,1,pair,413,0,24000,413,20906,f9 count plus1,
+early,854207,local_last_name,1,pair,444,0,24000,444,21194,f9 map(base) last,
+early,854207,log_different,0,pair,1054,1,1054,1054,23814,f3 unique count,
+early,854207,log_sorted,0,pair,107,1,107,107,2546,f3 sort,
+early,854207,log_last_upper,0,pair,443,1,443,443,10187,f3 last upper,
+early,854207,log_different,1,pair,1306,1,1306,1306,30988,f4 unique count,
+early,854207,log_sorted,1,pair,228,1,228,228,5557,f4 sort,
+early,854207,log_last_upper,1,pair,464,1,464,464,10378,f4 map(upper) last,

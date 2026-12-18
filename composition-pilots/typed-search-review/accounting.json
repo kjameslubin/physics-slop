@@ -1,0 +1,394 @@
+{
+ "original": {
+  "aggregate": {
+   "base": {
+    "n": 48,
+    "ok": 32,
+    "by10": 24,
+    "charge": 563484,
+    "actual": 254270,
+    "costs": {
+     "steps": 2000448,
+     "inner": 12376460,
+     "requests": 3581264,
+     "uncached": 89880
+    },
+    "stages": {
+     "ordinary": 48
+    }
+   },
+   "pair": {
+    "n": 48,
+    "ok": 32,
+    "by10": 32,
+    "charge": 494926,
+    "actual": 151584,
+    "costs": {
+     "steps": 1259190,
+     "inner": 6725568,
+     "requests": 2215634,
+     "uncached": 69434
+    },
+    "stages": {
+     "ordinary": 48
+    }
+   },
+   "prefix": {
+    "n": 48,
+    "ok": 32,
+    "by10": 32,
+    "charge": 423288,
+    "actual": 48962,
+    "costs": {
+     "steps": 397560,
+     "inner": 3054498,
+     "requests": 1021880,
+     "uncached": 53956
+    },
+    "stages": {
+     "prefix": 24,
+     "ordinary": 24
+    }
+   },
+   "dual": {
+    "n": 48,
+    "ok": 32,
+    "by10": 32,
+    "charge": 472770,
+    "actual": 110678,
+    "costs": {
+     "steps": 888538,
+     "inner": 4772166,
+     "requests": 1602160,
+     "uncached": 64390
+    },
+    "stages": {
+     "joint": 24,
+     "ordinary": 24
+    }
+   },
+   "last": {
+    "n": 48,
+    "ok": 16,
+    "by10": 16,
+    "charge": 779620,
+    "actual": 458934,
+    "costs": {
+     "steps": 3768695,
+     "inner": 21218556,
+     "requests": 5353623,
+     "uncached": 117542
+    },
+    "stages": {
+     "ordinary": 48
+    }
+   },
+   "revisit": {
+    "n": 48,
+    "ok": 32,
+    "by10": 24,
+    "charge": 570058,
+    "actual": 245820,
+    "costs": {
+     "steps": 2055841,
+     "inner": 12040659,
+     "requests": 3663452,
+     "uncached": 86173
+    },
+    "stages": {
+     "ordinary": 48
+    }
+   }
+  },
+  "relative_to_pair": {
+   "base": {
+    "same_code": 48,
+    "common": 32
+   },
+   "pair": {
+    "same_code": 48,
+    "common": 32
+   },
+   "prefix": {
+    "same_code": 48,
+    "common": 32
+   },
+   "dual": {
+    "same_code": 48,
+    "common": 32
+   },
+   "last": {
+    "same_code": 28,
+    "loss": 16,
+    "common": 16
+   },
+   "revisit": {
+    "same_code": 48,
+    "common": 32
+   }
+  },
+  "free_choice": {
+   "charge": {
+    "best": 494806,
+    "saved": 120,
+    "relative": 0.0002424604890428064
+   },
+   "attempts": {
+    "best": 151384,
+    "saved": 200,
+    "relative": 0.0013194004644289635
+   },
+   "inner": {
+    "best": 6723992,
+    "saved": 1576,
+    "relative": 0.0002343296506703969
+   },
+   "uncached": {
+    "best": 69434,
+    "saved": 0,
+    "relative": 0.0
+   }
+  }
+ },
+ "matched": {
+  "aggregate": {
+   "base": {
+    "n": 40,
+    "ok": 40,
+    "by10": 32,
+    "charge": 192450,
+    "actual": 192450,
+    "costs": {
+     "steps": 1521752,
+     "inner": 12813190,
+     "requests": 3383414,
+     "uncached": 93348
+    },
+    "stages": {
+     "ordinary": 40
+    }
+   },
+   "pair": {
+    "n": 40,
+    "ok": 40,
+    "by10": 40,
+    "charge": 129014,
+    "actual": 129014,
+    "costs": {
+     "steps": 1095140,
+     "inner": 8261844,
+     "requests": 2389166,
+     "uncached": 76650
+    },
+    "stages": {
+     "ordinary": 40
+    }
+   },
+   "prefix": {
+    "n": 40,
+    "ok": 40,
+    "by10": 32,
+    "charge": 230490,
+    "actual": 230490,
+    "costs": {
+     "steps": 1844034,
+     "inner": 15141180,
+     "requests": 4139598,
+     "uncached": 140704
+    },
+    "stages": {
+     "prefix": 12,
+     "ordinary": 28
+    }
+   },
+   "hard": {
+    "n": 40,
+    "ok": 22,
+    "by10": 22,
+    "charge": 493621,
+    "actual": 493621,
+    "costs": {
+     "steps": 3849554,
+     "inner": 28771226,
+     "requests": 6517099,
+     "uncached": 154962
+    },
+    "stages": {
+     "prefix": 22,
+     "prefix exhausted": 18
+    }
+   },
+   "dual": {
+    "n": 40,
+    "ok": 38,
+    "by10": 36,
+    "charge": 163800,
+    "actual": 163800,
+    "costs": {
+     "steps": 1298681,
+     "inner": 10357313,
+     "requests": 2761345,
+     "uncached": 87702
+    },
+    "stages": {
+     "joint": 40
+    }
+   },
+   "last": {
+    "n": 40,
+    "ok": 32,
+    "by10": 32,
+    "charge": 272106,
+    "actual": 272106,
+    "costs": {
+     "steps": 2248718,
+     "inner": 16236052,
+     "requests": 4038900,
+     "uncached": 108684
+    },
+    "stages": {
+     "ordinary": 40
+    }
+   },
+   "revisit": {
+    "n": 40,
+    "ok": 40,
+    "by10": 32,
+    "charge": 189430,
+    "actual": 189430,
+    "costs": {
+     "steps": 1600470,
+     "inner": 12638078,
+     "requests": 3481246,
+     "uncached": 89308
+    },
+    "stages": {
+     "ordinary": 40
+    }
+   }
+  },
+  "relative_to_pair": {
+   "base": {
+    "common": 40,
+    "same_code": 40
+   },
+   "pair": {
+    "common": 40,
+    "same_code": 40
+   },
+   "prefix": {
+    "common": 40,
+    "same_code": 40
+   },
+   "hard": {
+    "common": 22,
+    "same_code": 20,
+    "loss": 18
+   },
+   "dual": {
+    "common": 38,
+    "same_code": 38,
+    "loss": 2
+   },
+   "last": {
+    "common": 32,
+    "same_code": 32,
+    "loss": 8
+   },
+   "revisit": {
+    "common": 40,
+    "same_code": 40
+   }
+  },
+  "free_choice": {
+   "charge": {
+    "best": 120790,
+    "saved": 8224,
+    "relative": 0.06374501992031872
+   },
+   "attempts": {
+    "best": 120790,
+    "saved": 8224,
+    "relative": 0.06374501992031872
+   },
+   "inner": {
+    "best": 7888050,
+    "saved": 373794,
+    "relative": 0.045243410550961746
+   },
+   "uncached": {
+    "best": 74524,
+    "saved": 2126,
+    "relative": 0.027736464448793217
+   }
+  }
+ },
+ "fresh": {
+  "aggregate": {
+   "pair": {
+    "n": 40,
+    "ok": 40,
+    "by10": 40,
+    "charge": 128622,
+    "actual": 128622,
+    "costs": {
+     "steps": 1092926,
+     "inner": 8280685,
+     "requests": 2424247,
+     "uncached": 76354
+    },
+    "stages": {
+     "ordinary": 40
+    }
+   },
+   "dual": {
+    "n": 40,
+    "ok": 36,
+    "by10": 36,
+    "charge": 190512,
+    "actual": 190512,
+    "costs": {
+     "steps": 1509585,
+     "inner": 12001950,
+     "requests": 3102571,
+     "uncached": 92432
+    },
+    "stages": {
+     "joint": 40
+    }
+   },
+   "last": {
+    "n": 40,
+    "ok": 32,
+    "by10": 32,
+    "charge": 271674,
+    "actual": 271674,
+    "costs": {
+     "steps": 2247654,
+     "inner": 16455038,
+     "requests": 4113270,
+     "uncached": 109508
+    },
+    "stages": {
+     "ordinary": 40
+    }
+   }
+  },
+  "relative_to_pair": {
+   "pair": {
+    "common": 40,
+    "same_code": 40
+   },
+   "dual": {
+    "common": 36,
+    "same_code": 36,
+    "loss": 4
+   },
+   "last": {
+    "common": 32,
+    "same_code": 32,
+    "loss": 8
+   }
+  }
+ }
+}

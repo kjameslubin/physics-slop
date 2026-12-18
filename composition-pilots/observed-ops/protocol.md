@@ -1,0 +1,11 @@
+# First test of executable vocabulary on local streams
+
+Question: Can new tokens reduce the work of a small neural controller when observations arrive one at a time? How much survives a cheap deterministic control?
+
+Use public CPython source modules from the installed standard library. Copy only an allowlist into disposable fixtures, with disjoint training, development and final modules. Use local shell utilities for labels. No network, tracing of user activity, external data, project documents, global filesystem enumeration or writes by the learner. Each episode consists of read-only commands plus directory changes. Include missing paths, wrong types, broken links, hidden entries, nested directories and no matches.
+
+Provide demonstrations of program execution. Verify each against its command before using it for training. The learner receives an opaque task ID, an operand register and the latest observation type. The supplied interpreter owns local iterators and registers. Costs include every VM operation, every charged interaction and every neural decision. No command-specific action masks, shell execution inside the learner, or access to a snapshot of the test tree. Check output, status, current directory and previous directory after each command, retaining predicted state.
+
+Train a small feedforward policy before expansion. Fork it into a primitive baseline and a policy with new executable tokens. Use the same observations, batches, number of updates, padded matrix sizes and seeds. Initialize added choices by splitting probability among actions with the same first operation. Learn repeated paths that return to the same observable state. Inside a token, branch on subsequent local observations. Return to the controller on a new branch. Track the cost of the expanded program. Compare with a direct lookup table from the same supervision. No claim of a speedup relative to a symbolic interpreter unless wall time improves. Evaluate on longer streams than training, with three neural seeds.
+
+The first run uses the available OS. A Docker run requires access to a local engine. Exclude public repository downloads, system-wide event collection, strace, writes and LLM guidance from this pilot. A limited command grammar and supervised traces do not establish that an agent can infer the programs from raw events.

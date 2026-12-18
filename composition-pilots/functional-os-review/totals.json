@@ -1,0 +1,375 @@
+{
+ "same_expanded_first_fits": 16,
+ "scores": {
+  "original": {
+   "base": [
+    "all",
+    "basename"
+   ],
+   "expanded": [
+    "all",
+    "basename"
+   ]
+  },
+  "forward": {
+   "base_forward": [
+    "all",
+    "basename"
+   ],
+   "plus_forward": [
+    "all",
+    "basename"
+   ]
+  },
+  "recent": {
+   "base_recent": [
+    "all",
+    "direct",
+    "labels",
+    "distinct",
+    "casefold",
+    "basename",
+    "lines"
+   ],
+   "plus_recent": [
+    "all",
+    "direct",
+    "labels",
+    "distinct",
+    "casefold",
+    "basename",
+    "lines"
+   ]
+  },
+  "fresh": {
+   "base_recent": [
+    "all",
+    "direct",
+    "labels",
+    "distinct",
+    "casefold",
+    "basename",
+    "lines"
+   ],
+   "plus_recent": [
+    "all",
+    "direct",
+    "labels",
+    "distinct",
+    "casefold",
+    "basename",
+    "lines"
+   ],
+   "base_recent_10k": [
+    "all",
+    "labels",
+    "basename"
+   ],
+   "plus_recent_10k": [
+    "all",
+    "direct",
+    "labels",
+    "distinct",
+    "casefold",
+    "basename",
+    "lines"
+   ]
+  }
+ },
+ "six_other_goals": {
+  "base_recent": {
+   "passed_both": [
+    "all",
+    "direct",
+    "distinct",
+    "casefold",
+    "basename",
+    "lines"
+   ],
+   "attempts": 288000,
+   "cost": {
+    "steps": 2260409,
+    "inner": 16682684,
+    "requests": 3841790,
+    "uncached": 64211
+   },
+   "first_fit": [
+    {
+     "task": "direct",
+     "flip": false,
+     "passed": true,
+     "charged": 13146,
+     "attempts": 13146,
+     "inner": 760305
+    },
+    {
+     "task": "dirs",
+     "flip": false,
+     "passed": false,
+     "charged": 24000,
+     "attempts": 13146,
+     "inner": 760305
+    },
+    {
+     "task": "labels",
+     "flip": false,
+     "passed": false,
+     "charged": 24000,
+     "attempts": 8924,
+     "inner": 461404
+    },
+    {
+     "task": "distinct",
+     "flip": false,
+     "passed": true,
+     "charged": 13146,
+     "attempts": 13146,
+     "inner": 760305
+    },
+    {
+     "task": "casefold",
+     "flip": false,
+     "passed": true,
+     "charged": 13146,
+     "attempts": 13146,
+     "inner": 760305
+    },
+    {
+     "task": "lines",
+     "flip": false,
+     "passed": true,
+     "charged": 13163,
+     "attempts": 13163,
+     "inner": 569964
+    },
+    {
+     "task": "direct",
+     "flip": true,
+     "passed": true,
+     "charged": 13146,
+     "attempts": 13146,
+     "inner": 797691
+    },
+    {
+     "task": "dirs",
+     "flip": true,
+     "passed": false,
+     "charged": 24000,
+     "attempts": 13146,
+     "inner": 797691
+    },
+    {
+     "task": "labels",
+     "flip": true,
+     "passed": false,
+     "charged": 24000,
+     "attempts": 8924,
+     "inner": 472903
+    },
+    {
+     "task": "distinct",
+     "flip": true,
+     "passed": true,
+     "charged": 13146,
+     "attempts": 13146,
+     "inner": 797691
+    },
+    {
+     "task": "casefold",
+     "flip": true,
+     "passed": true,
+     "charged": 13146,
+     "attempts": 13146,
+     "inner": 797691
+    },
+    {
+     "task": "lines",
+     "flip": true,
+     "passed": true,
+     "charged": 13163,
+     "attempts": 13163,
+     "inner": 578753
+    }
+   ],
+   "capped_attempts": 201202,
+   "correct_attempts": 105202,
+   "correct_inner": 5822705
+  },
+  "plus_recent": {
+   "passed_both": [
+    "all",
+    "direct",
+    "distinct",
+    "casefold",
+    "basename",
+    "lines"
+   ],
+   "attempts": 288000,
+   "cost": {
+    "steps": 2357585,
+    "inner": 15080892,
+    "requests": 3650018,
+    "uncached": 73587
+   },
+   "first_fit": [
+    {
+     "task": "direct",
+     "flip": false,
+     "passed": true,
+     "charged": 9237,
+     "attempts": 9237,
+     "inner": 558741
+    },
+    {
+     "task": "dirs",
+     "flip": false,
+     "passed": false,
+     "charged": 24000,
+     "attempts": 9237,
+     "inner": 558741
+    },
+    {
+     "task": "labels",
+     "flip": false,
+     "passed": false,
+     "charged": 24000,
+     "attempts": 4731,
+     "inner": 210718
+    },
+    {
+     "task": "distinct",
+     "flip": false,
+     "passed": true,
+     "charged": 9237,
+     "attempts": 9237,
+     "inner": 558741
+    },
+    {
+     "task": "casefold",
+     "flip": false,
+     "passed": true,
+     "charged": 9237,
+     "attempts": 9237,
+     "inner": 558741
+    },
+    {
+     "task": "lines",
+     "flip": false,
+     "passed": true,
+     "charged": 9084,
+     "attempts": 9084,
+     "inner": 417880
+    },
+    {
+     "task": "direct",
+     "flip": true,
+     "passed": true,
+     "charged": 9237,
+     "attempts": 9237,
+     "inner": 566705
+    },
+    {
+     "task": "dirs",
+     "flip": true,
+     "passed": false,
+     "charged": 24000,
+     "attempts": 9237,
+     "inner": 566705
+    },
+    {
+     "task": "labels",
+     "flip": true,
+     "passed": false,
+     "charged": 24000,
+     "attempts": 4731,
+     "inner": 210718
+    },
+    {
+     "task": "distinct",
+     "flip": true,
+     "passed": true,
+     "charged": 9237,
+     "attempts": 9237,
+     "inner": 566705
+    },
+    {
+     "task": "casefold",
+     "flip": true,
+     "passed": true,
+     "charged": 9237,
+     "attempts": 9237,
+     "inner": 566705
+    },
+    {
+     "task": "lines",
+     "flip": true,
+     "passed": true,
+     "charged": 9084,
+     "attempts": 9084,
+     "inner": 417867
+    }
+   ],
+   "capped_attempts": 169590,
+   "correct_attempts": 73590,
+   "correct_inner": 4212085
+  },
+  "base_recent_10k": {
+   "passed_both": [
+    "all",
+    "basename"
+   ],
+   "attempts": 120000,
+   "cost": {
+    "steps": 946353,
+    "inner": 6749428,
+    "requests": 1854850,
+    "uncached": 40028
+   }
+  },
+  "plus_recent_10k": {
+   "passed_both": [
+    "all",
+    "direct",
+    "distinct",
+    "casefold",
+    "basename",
+    "lines"
+   ],
+   "attempts": 120000,
+   "cost": {
+    "steps": 1004841,
+    "inner": 7003847,
+    "requests": 2015707,
+    "uncached": 40024
+   }
+  }
+ },
+ "mined_without_test_outcomes": [
+  [
+   [
+    "f10",
+    "f12"
+   ],
+   [
+    "all",
+    "basename",
+    "project"
+   ]
+  ],
+  [
+   [
+    "f11",
+    "f13"
+   ],
+   [
+    "all",
+    "basename",
+    "project"
+   ]
+  ]
+ ],
+ "randomized": {
+  "(False, False)": 18,
+  "(False, True)": 6
+ }
+}

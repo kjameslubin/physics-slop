@@ -1,0 +1,68 @@
+{
+  "basic": {
+    "adapters": {
+      "checked": 516,
+      "matched": []
+    },
+    "bytes": {
+      "checked": 132,
+      "matched": []
+    },
+    "held_out": []
+  },
+  "fixed": {
+    "adapters": {
+      "checked": 516,
+      "matched": [
+        [
+          [
+            "grep",
+            "lines",
+            "wc"
+          ],
+          "first",
+          true
+        ],
+        [
+          [
+            "grep",
+            "lines",
+            "wc"
+          ],
+          "max",
+          true
+        ]
+      ]
+    },
+    "bytes": {
+      "checked": 132,
+      "matched": []
+    },
+    "held_out": [
+      {
+        "correct": 368,
+        "program": [
+          [
+            "grep",
+            "lines",
+            "wc"
+          ],
+          "first",
+          true
+        ]
+      },
+      {
+        "correct": 368,
+        "program": [
+          [
+            "grep",
+            "lines",
+            "wc"
+          ],
+          "max",
+          true
+        ]
+      }
+    ]
+  }
+}

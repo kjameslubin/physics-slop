@@ -1,0 +1,265 @@
+{
+  "trajectory": 35,
+  "direct_moves": 6,
+  "summary": {
+    "scratch": {
+      "candidates": 42.5,
+      "policy_fits": 1.0,
+      "ms": 0.7272080034017563,
+      "mean_hits": {
+        "ordinary": 942.55,
+        "exact": 4221.06,
+        "sessions": 131.28,
+        "links": 756.6,
+        "state": 849.48,
+        "pipe": 103.2,
+        "newline": 336.0,
+        "mixed": 1233.23
+      },
+      "guards": [
+        {
+          "guard": [
+            "test",
+            true,
+            true,
+            2,
+            "eq",
+            "3332373638"
+          ],
+          "count": 12
+        },
+        {
+          "guard": [
+            "test",
+            true,
+            true,
+            0,
+            "eq",
+            "706c61696e"
+          ],
+          "count": 14
+        },
+        {
+          "guard": [
+            "test",
+            true,
+            false,
+            2,
+            "eq",
+            "3136333834"
+          ],
+          "count": 11
+        },
+        {
+          "guard": [
+            "test",
+            true,
+            true,
+            0,
+            "start",
+            "70"
+          ],
+          "count": 11
+        },
+        {
+          "guard": [
+            "test",
+            true,
+            false,
+            2,
+            "start",
+            "31"
+          ],
+          "count": 12
+        },
+        {
+          "guard": [
+            "test",
+            true,
+            true,
+            1,
+            "eq",
+            "39"
+          ],
+          "count": 12
+        },
+        {
+          "guard": [
+            "test",
+            true,
+            true,
+            2,
+            "start",
+            "33"
+          ],
+          "count": 15
+        },
+        {
+          "guard": [
+            "test",
+            true,
+            true,
+            4,
+            "eq",
+            "333335373336313735"
+          ],
+          "count": 13
+        }
+      ]
+    },
+    "parts": {
+      "candidates": 7.0,
+      "policy_fits": 1.0,
+      "ms": 0.681083008646965,
+      "mean_hits": {
+        "ordinary": 1152.0,
+        "exact": 5040.0,
+        "sessions": 288.0,
+        "links": 864.0,
+        "state": 912.0,
+        "pipe": 288.0,
+        "newline": 384.0,
+        "mixed": 1440.0
+      },
+      "guards": [
+        {
+          "guard": [
+            "test",
+            true,
+            false,
+            2,
+            "eq",
+            "3136333834"
+          ],
+          "count": 100
+        }
+      ]
+    },
+    "ls": {
+      "candidates": 8.0,
+      "policy_fits": 1.0,
+      "ms": 0.8053749948740005,
+      "mean_hits": {
+        "ordinary": 737.37,
+        "exact": 4043.49,
+        "sessions": 174.72,
+        "links": 801.78,
+        "state": 852.33,
+        "pipe": 288.0,
+        "newline": 0.0,
+        "mixed": 1364.01
+      },
+      "guards": [
+        {
+          "guard": [
+            "call",
+            true,
+            "3",
+            "/"
+          ],
+          "count": 51
+        },
+        {
+          "guard": [
+            "call",
+            true,
+            "03",
+            "/"
+          ],
+          "count": 49
+        }
+      ]
+    },
+    "simple": {
+      "candidates": 5.0,
+      "policy_fits": 1.0,
+      "ms": 0.7617080062627792,
+      "mean_hits": {
+        "ordinary": 1152.0,
+        "exact": 5040.0,
+        "sessions": 288.0,
+        "links": 864.0,
+        "state": 912.0,
+        "pipe": 288.0,
+        "newline": 384.0,
+        "mixed": 1440.0
+      },
+      "guards": [
+        {
+          "guard": [
+            "test",
+            true,
+            false,
+            2,
+            "eq",
+            "3136333834"
+          ],
+          "count": 100
+        }
+      ]
+    },
+    "simple_parts": {
+      "candidates": 3.5,
+      "policy_fits": 1.0,
+      "ms": 0.7808749973773956,
+      "mean_hits": {
+        "ordinary": 1152.0,
+        "exact": 5040.0,
+        "sessions": 288.0,
+        "links": 864.0,
+        "state": 912.0,
+        "pipe": 288.0,
+        "newline": 384.0,
+        "mixed": 1440.0
+      },
+      "guards": [
+        {
+          "guard": [
+            "test",
+            true,
+            false,
+            2,
+            "eq",
+            "3136333834"
+          ],
+          "count": 100
+        }
+      ]
+    },
+    "simple_ls": {
+      "candidates": 8.0,
+      "policy_fits": 1.0,
+      "ms": 0.9601039886474609,
+      "mean_hits": {
+        "ordinary": 737.37,
+        "exact": 4043.49,
+        "sessions": 174.72,
+        "links": 801.78,
+        "state": 852.33,
+        "pipe": 288.0,
+        "newline": 0.0,
+        "mixed": 1364.01
+      },
+      "guards": [
+        {
+          "guard": [
+            "call",
+            true,
+            "3",
+            "/"
+          ],
+          "count": 51
+        },
+        {
+          "guard": [
+            "call",
+            true,
+            "03",
+            "/"
+          ],
+          "count": 49
+        }
+      ]
+    }
+  }
+}

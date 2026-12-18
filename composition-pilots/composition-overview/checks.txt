@@ -1,0 +1,24 @@
+Character prediction, paired seeds 9 {'early_pct': 62.26463317871094, 'late_pct': 62.19978332519531, 'changed_pct': 23.142581515842014}
+append 5 seeds {'mixed': 2361.4, 'old': 2400, 'changed': 0, 'update_macs': 3145728000, 'total_macs': 61361356800}
+replay 5 seeds {'mixed': 2384, 'old': 2390.6, 'changed': 9.4, 'update_macs': 19464192000, 'total_macs': 77679820800}
+plain 579 / 580 transitions 234475552 recorded seconds 10.505752301425673
+mined 579 / 580 transitions 53273664 recorded seconds 2.9205067388829775
+Examples ('', 'c') survivors 78480
+Predictions for -cv {'1\n': 49440, '2\n': 24720, '3\n': 2880, '0\n': 1440}
+Examples ('', 'cv') survivors 297600
+Examples ('c', 'cv') survivors 8640
+Examples ('', 'c', 'cv') survivors 0
+fixed 48 blocks 208 interpretations first 160 last 104 all matching candidates pass 80 expected under uniform selection 132.22175324675325
+typed 48 blocks 208 interpretations first 208 last 136 all matching candidates pass 120 expected under uniform selection 166.8022513434278
+1009 review original 19 lost with tabs [22, 24, 25, 26, 33, 34, 35, 39, 40, 41] lost with spaces [22]
+1009 future original 9 lost with tabs [24, 25, 26, 32, 39] lost with spaces []
+1009 blend original 20 lost with tabs [22, 24, 25, 26, 32, 34, 35, 39, 40, 41] lost with spaces [22]
+Neural solves missed by hand rule [27, 28, 29, 47]
+Neural solves missed by both other methods [(27, 'up +a first uniq count'), (28, 'up +a first uniq count'), (29, 'up +a first uniq count')]
+2017 review original 18 lost with tabs [22, 24, 25, 26, 33, 34, 35, 39, 40, 41] lost with spaces [22]
+2017 future original 10 lost with tabs [24, 25, 26, 32, 39] lost with spaces []
+2017 blend original 20 lost with tabs [22, 24, 25, 26, 32, 34, 35, 39, 40, 41] lost with spaces [22]
+Neural solves missed by hand rule [15, 27, 28, 29, 47]
+Neural solves missed by both other methods [(27, 'up +a first uniq count'), (28, 'up +a first uniq count'), (29, 'up +a first uniq count')]
+Distinct failed cases checked against local Unix tools 44
+Cases reconciled by excluding LF from the sort key 30

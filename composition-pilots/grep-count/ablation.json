@@ -1,0 +1,121 @@
+{
+  "basic": {
+    "both": {
+      "mean_steps": 7640.1,
+      "median_steps": 6193.5,
+      "percent": 100.0,
+      "policies": {
+        "7": 100
+      }
+    },
+    "no-parents": {
+      "mean_steps": 6606.0,
+      "median_steps": 4527.0,
+      "percent": 98.93478260869566,
+      "policies": {
+        "7": 51,
+        "8": 49
+      }
+    },
+    "omit-hit": {
+      "mean_steps": 7636.86,
+      "median_steps": 6185.5,
+      "percent": 100.0,
+      "policies": {
+        "7": 100
+      }
+    },
+    "omit-line": {
+      "mean_steps": 6469.82,
+      "median_steps": 4192.0,
+      "percent": 100.0,
+      "policies": {
+        "7": 100
+      }
+    },
+    "omit-matcher-and-miss": {
+      "mean_steps": 6624.8,
+      "median_steps": 4537.5,
+      "percent": 98.93478260869566,
+      "policies": {
+        "7": 51,
+        "8": 49
+      }
+    },
+    "omit-miss": {
+      "mean_steps": 7795.08,
+      "median_steps": 6195.5,
+      "percent": 98.93478260869566,
+      "policies": {
+        "7": 51,
+        "8": 49
+      }
+    }
+  },
+  "fixed": {
+    "both": {
+      "mean_steps": 1103.37,
+      "median_steps": 760.5,
+      "percent": 100.0,
+      "policies": {
+        "0": 100
+      }
+    },
+    "no-parents": {
+      "mean_steps": 2642.65,
+      "median_steps": 1898.5,
+      "percent": 85.6929347826087,
+      "policies": {
+        "0": 14,
+        "1": 33,
+        "2": 23,
+        "3": 11,
+        "4": 4,
+        "5": 8,
+        "6": 7
+      }
+    },
+    "omit-hit": {
+      "mean_steps": 1099.15,
+      "median_steps": 760.5,
+      "percent": 100.0,
+      "policies": {
+        "0": 100
+      }
+    },
+    "omit-line": {
+      "mean_steps": 2723.63,
+      "median_steps": 1936.5,
+      "percent": 85.6929347826087,
+      "policies": {
+        "0": 25,
+        "1": 33,
+        "2": 23,
+        "5": 19
+      }
+    },
+    "omit-matcher-and-miss": {
+      "mean_steps": 2643.8,
+      "median_steps": 1953.0,
+      "percent": 85.6929347826087,
+      "policies": {
+        "0": 14,
+        "1": 33,
+        "2": 23,
+        "3": 11,
+        "4": 4,
+        "5": 8,
+        "6": 7
+      }
+    },
+    "omit-miss": {
+      "mean_steps": 1281.18,
+      "median_steps": 916.0,
+      "percent": 100.0,
+      "policies": {
+        "0": 51,
+        "3": 49
+      }
+    }
+  }
+}

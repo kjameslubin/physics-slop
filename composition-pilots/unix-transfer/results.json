@@ -1,0 +1,963 @@
+{
+  "source_ms": 52.663000009488314,
+  "source_attempts": 13219,
+  "source": {
+    "all": {
+      "program": [
+        "repeat",
+        [
+          "|",
+          "s",
+          [
+            "out",
+            "s"
+          ]
+        ],
+        "X"
+      ],
+      "text": "repeat((s | out(s)), X)",
+      "price": 6,
+      "attempts": 392,
+      "distinct": 116,
+      "steps": 178,
+      "ms": 3.277749987319112
+    },
+    "files": {
+      "program": [
+        "&",
+        "Y",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ]
+      ],
+      "text": "(Y & repeat((s | out(s)), X))",
+      "price": 8,
+      "attempts": 3153,
+      "distinct": 839,
+      "steps": 959,
+      "ms": 13.339333003386855
+    },
+    "dirs": {
+      "program": [
+        "in",
+        [
+          "out",
+          [
+            "repeat",
+            [
+              "|",
+              "s",
+              [
+                "out",
+                "s"
+              ]
+            ],
+            "X"
+          ]
+        ]
+      ],
+      "text": "in(out(repeat((s | out(s)), X)))",
+      "price": 8,
+      "attempts": 2767,
+      "distinct": 870,
+      "steps": 926,
+      "ms": 13.250834017526358
+    },
+    "names": {
+      "program": [
+        "&",
+        "Y",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ]
+      ],
+      "text": "(Y & repeat((s | out(s)), X))",
+      "price": 8,
+      "attempts": 6907,
+      "distinct": 2074,
+      "steps": 2264,
+      "ms": 22.659707989078015
+    }
+  },
+  "learned": [
+    "(s | out(s))"
+  ],
+  "trials": [
+    {
+      "split": 0,
+      "method": "learned_reverse",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 1078,
+      "distinct": 590,
+      "steps": 1107,
+      "ms": 13.44945898745209
+    },
+    {
+      "split": 0,
+      "method": "learned",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 9,
+      "attempts": 123591,
+      "distinct": 50099,
+      "steps": 62930,
+      "ms": 405.2806659892667
+    },
+    {
+      "split": 0,
+      "method": "plain",
+      "build": null,
+      "deep": null,
+      "program": null,
+      "text": null,
+      "price": null,
+      "attempts": 250000,
+      "distinct": 106577,
+      "steps": 114430,
+      "ms": 591.215624997858
+    },
+    {
+      "split": 0,
+      "method": "screened_loops",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 9197,
+      "distinct": 2585,
+      "steps": 6515,
+      "ms": 39.68200000235811
+    },
+    {
+      "split": 0,
+      "method": "all_loops",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 33876,
+      "distinct": 4432,
+      "steps": 21269,
+      "ms": 140.82304199109785
+    },
+    {
+      "split": 1,
+      "method": "learned_reverse",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 1094,
+      "distinct": 618,
+      "steps": 1092,
+      "ms": 12.433083000360057
+    },
+    {
+      "split": 1,
+      "method": "all_loops",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 37270,
+      "distinct": 5132,
+      "steps": 24047,
+      "ms": 154.89137498661876
+    },
+    {
+      "split": 1,
+      "method": "screened_loops",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 10205,
+      "distinct": 3151,
+      "steps": 8022,
+      "ms": 43.52304100757465
+    },
+    {
+      "split": 1,
+      "method": "plain",
+      "build": null,
+      "deep": null,
+      "program": null,
+      "text": null,
+      "price": null,
+      "attempts": 250000,
+      "distinct": 104822,
+      "steps": 98990,
+      "ms": 524.8798340035137
+    },
+    {
+      "split": 1,
+      "method": "learned",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 9,
+      "attempts": 135914,
+      "distinct": 57965,
+      "steps": 66036,
+      "ms": 409.75866600638255
+    },
+    {
+      "split": 2,
+      "method": "learned_reverse",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 1078,
+      "distinct": 607,
+      "steps": 1138,
+      "ms": 14.380125008756295
+    },
+    {
+      "split": 2,
+      "method": "learned",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 9,
+      "attempts": 137266,
+      "distinct": 57999,
+      "steps": 71199,
+      "ms": 466.5179579751566
+    },
+    {
+      "split": 2,
+      "method": "all_loops",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 29900,
+      "distinct": 4208,
+      "steps": 20124,
+      "ms": 134.2443750181701
+    },
+    {
+      "split": 2,
+      "method": "screened_loops",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 8360,
+      "distinct": 2562,
+      "steps": 6597,
+      "ms": 40.20245801075362
+    },
+    {
+      "split": 2,
+      "method": "plain",
+      "build": null,
+      "deep": null,
+      "program": null,
+      "text": null,
+      "price": null,
+      "attempts": 250000,
+      "distinct": 103531,
+      "steps": 97130,
+      "ms": 540.6635419931263
+    },
+    {
+      "split": 3,
+      "method": "plain",
+      "build": null,
+      "deep": null,
+      "program": null,
+      "text": null,
+      "price": null,
+      "attempts": 250000,
+      "distinct": 109131,
+      "steps": 120036,
+      "ms": 576.688083994668
+    },
+    {
+      "split": 3,
+      "method": "learned_reverse",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 1090,
+      "distinct": 604,
+      "steps": 1187,
+      "ms": 12.66270800260827
+    },
+    {
+      "split": 3,
+      "method": "all_loops",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 35176,
+      "distinct": 4629,
+      "steps": 21637,
+      "ms": 136.1951660073828
+    },
+    {
+      "split": 3,
+      "method": "screened_loops",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 9656,
+      "distinct": 2791,
+      "steps": 7113,
+      "ms": 38.49829101818614
+    },
+    {
+      "split": 3,
+      "method": "learned",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 9,
+      "attempts": 126729,
+      "distinct": 51903,
+      "steps": 64512,
+      "ms": 370.89762499090284
+    },
+    {
+      "split": 4,
+      "method": "all_loops",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 31484,
+      "distinct": 4283,
+      "steps": 19624,
+      "ms": 132.98529101302847
+    },
+    {
+      "split": 4,
+      "method": "screened_loops",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 8657,
+      "distinct": 2579,
+      "steps": 6206,
+      "ms": 38.23095798725262
+    },
+    {
+      "split": 4,
+      "method": "plain",
+      "build": null,
+      "deep": null,
+      "program": null,
+      "text": null,
+      "price": null,
+      "attempts": 250000,
+      "distinct": 104878,
+      "steps": 112428,
+      "ms": 625.2118330157828
+    },
+    {
+      "split": 4,
+      "method": "learned_reverse",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 5,
+      "attempts": 1070,
+      "distinct": 582,
+      "steps": 956,
+      "ms": 13.93824999104254
+    },
+    {
+      "split": 4,
+      "method": "learned",
+      "build": 120,
+      "deep": 120,
+      "program": [
+        "&",
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "out",
+              "s"
+            ]
+          ],
+          "X"
+        ],
+        [
+          "repeat",
+          [
+            "|",
+            "s",
+            [
+              "in",
+              "s"
+            ]
+          ],
+          "Y"
+        ]
+      ],
+      "text": "(repeat((s | out(s)), X) & repeat((s | in(s)), Y))",
+      "price": 9,
+      "attempts": 118839,
+      "distinct": 47403,
+      "steps": 56752,
+      "ms": 402.7713749965187
+    }
+  ],
+  "screened": [
+    "out(in(s))",
+    "in(out(s))",
+    "out(out(in(s)))",
+    "out(in(out(s)))",
+    "out(in(in(s)))",
+    "in(out(out(s)))",
+    "in(out(in(s)))",
+    "in(in(out(s)))",
+    "(s | out(s))",
+    "(s | in(s))"
+  ],
+  "limit": 250000
+}

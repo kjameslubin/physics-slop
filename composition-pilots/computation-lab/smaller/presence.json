@@ -1,0 +1,68 @@
+{
+  "presence": true,
+  "depth": 14,
+  "ops": [
+    "step0",
+    "step1",
+    "step2",
+    "step3",
+    "save",
+    "mask",
+    "negate",
+    "pop"
+  ],
+  "program": null,
+  "rounds": [
+    {
+      "status": "match",
+      "program": [
+        "step2",
+        "step1",
+        "step1",
+        "step2",
+        "pop",
+        "pop",
+        "pop",
+        "pop",
+        "pop"
+      ],
+      "proposals": 6320,
+      "states": 1473,
+      "map_groups": 176,
+      "examples": [
+        312
+      ],
+      "failure": {
+        "q": 564,
+        "got": [
+          1,
+          10,
+          22,
+          34,
+          35
+        ],
+        "expected": [
+          69,
+          92,
+          112,
+          156,
+          513
+        ]
+      }
+    },
+    {
+      "status": "depth exhausted",
+      "program": null,
+      "proposals": 13720,
+      "states": 1715,
+      "map_groups": 350,
+      "examples": [
+        312,
+        564
+      ]
+    }
+  ],
+  "proposals": 20040,
+  "verifier_queries": 2,
+  "fit_ms": 123.36183301522397
+}

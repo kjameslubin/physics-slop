@@ -1,0 +1,5648 @@
+{
+ "1009": [
+  {
+   "j": 0,
+   "domain": "generated",
+   "shape": "+a sort skip first",
+   "initial": [
+    "arg0",
+    "has",
+    "keep",
+    "left",
+    "sort",
+    "dropfirst"
+   ],
+   "work": 16534,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 7343
+    },
+    "actions": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "reverse",
+      "droplast",
+      "reverse"
+     ],
+     "ok": false,
+     "work": 5341
+    },
+    "wide_primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 5320
+    },
+    "wide_mixed": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 2821
+    }
+   }
+  },
+  {
+   "j": 1,
+   "domain": "generated",
+   "shape": "+a sort skip first",
+   "initial": [
+    "arg1",
+    "has",
+    "keep",
+    "left",
+    "sort",
+    "dropfirst"
+   ],
+   "work": 12789,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 2947
+    },
+    "actions": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 1547
+    },
+    "wide_primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 5257
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 2793
+    }
+   }
+  },
+  {
+   "j": 2,
+   "domain": "generated",
+   "shape": "+a sort skip first",
+   "initial": [
+    "arg2",
+    "has",
+    "keep",
+    "left",
+    "sort",
+    "dropfirst"
+   ],
+   "work": 15295,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 3283
+    },
+    "actions": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 1960
+    },
+    "wide_primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 5565
+    },
+    "wide_mixed": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 2905
+    }
+   }
+  },
+  {
+   "j": 15,
+   "domain": "generated",
+   "shape": "last -a +b sort",
+   "initial": [
+    "right",
+    "arg1",
+    "has",
+    "keep"
+   ],
+   "work": 1141,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 588
+    },
+    "actions": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 273
+    },
+    "wide_primitive": {
+     "path": [
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 644
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 385
+    }
+   }
+  },
+  {
+   "j": 16,
+   "domain": "generated",
+   "shape": "last -a +b sort",
+   "initial": [
+    "right",
+    "arg2",
+    "has",
+    "keep"
+   ],
+   "work": 1624,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 217
+    },
+    "actions": {
+     "path": [
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 217
+    },
+    "wide_primitive": {
+     "path": [
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 350
+    },
+    "wide_mixed": {
+     "path": [
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 350
+    }
+   }
+  },
+  {
+   "j": 17,
+   "domain": "generated",
+   "shape": "last -a +b sort",
+   "initial": [
+    "right",
+    "arg0",
+    "has",
+    "keep"
+   ],
+   "work": 1344,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 819
+    },
+    "actions": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 847
+    },
+    "wide_primitive": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 1036
+    },
+    "wide_mixed": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 1015
+    }
+   }
+  },
+  {
+   "j": 18,
+   "domain": "generated",
+   "shape": "words +a sort head",
+   "initial": [
+    "left",
+    "arg0",
+    "equal",
+    "keep",
+    "last"
+   ],
+   "work": 6755,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 1582
+    },
+    "actions": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 2072
+    },
+    "wide_primitive": {
+     "path": [
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 2716
+    },
+    "wide_mixed": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 2618
+    }
+   }
+  },
+  {
+   "j": 19,
+   "domain": "generated",
+   "shape": "words +a sort head",
+   "initial": [
+    "words",
+    "arg1",
+    "equal",
+    "keep",
+    "unique"
+   ],
+   "work": 6440,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "arg1",
+      "prefix",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 1946
+    },
+    "actions": {
+     "path": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 2065
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "arg1",
+      "prefix",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 2653
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 2569
+    }
+   }
+  },
+  {
+   "j": 20,
+   "domain": "generated",
+   "shape": "words +a sort head",
+   "initial": [
+    "right",
+    "arg2",
+    "equal",
+    "keep",
+    "last"
+   ],
+   "work": 6265,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg2",
+      "prefix",
+      "keep",
+      "left",
+      "first"
+     ],
+     "ok": false,
+     "work": 1533
+    },
+    "actions": {
+     "path": [
+      "arg2",
+      "suffix",
+      "keep",
+      "right",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 1736
+    },
+    "wide_primitive": {
+     "path": [
+      "right",
+      "arg2",
+      "has",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 2667
+    },
+    "wide_mixed": {
+     "path": [
+      "arg2",
+      "prefix",
+      "keep",
+      "left",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 2450
+    }
+   }
+  },
+  {
+   "j": 21,
+   "domain": "generated",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6587,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1897
+    },
+    "actions": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1988
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2884
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2527
+    }
+   }
+  },
+  {
+   "j": 22,
+   "domain": "generated",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6384,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1694
+    },
+    "actions": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1715
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2898
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2898
+    }
+   }
+  },
+  {
+   "j": 23,
+   "domain": "source",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6237,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2149
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 7840
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2926
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2779
+    }
+   }
+  },
+  {
+   "j": 25,
+   "domain": "source",
+   "shape": "+a first low uniq count",
+   "initial": [
+    "arg1",
+    "has",
+    "keep",
+    "left",
+    "unique",
+    "countLF"
+   ],
+   "work": 11914,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2982
+    },
+    "actions": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 294
+    },
+    "wide_primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 3927
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 371
+    }
+   }
+  },
+  {
+   "j": 26,
+   "domain": "generated",
+   "shape": "+a first low uniq count",
+   "initial": [
+    "arg2",
+    "has",
+    "keep",
+    "left",
+    "unique",
+    "countLF"
+   ],
+   "work": 11326,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2464
+    },
+    "actions": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 252
+    },
+    "wide_primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 5103
+    },
+    "wide_mixed": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 392
+    }
+   }
+  },
+  {
+   "j": 26,
+   "domain": "source",
+   "shape": "+a first low uniq count",
+   "initial": [
+    "arg2",
+    "has",
+    "keep",
+    "left",
+    "unique",
+    "countLF"
+   ],
+   "work": 11984,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 3332
+    },
+    "actions": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2135
+    },
+    "wide_primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 5985
+    },
+    "wide_mixed": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2919
+    }
+   }
+  },
+  {
+   "j": 32,
+   "domain": "generated",
+   "shape": "skip init +a count",
+   "initial": [
+    "arg2",
+    "has",
+    "keep",
+    "arg1",
+    "suffix",
+    "reject",
+    "dropfirst",
+    "length"
+   ],
+   "work": 11459,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 3927
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 3710
+    },
+    "wide_primitive": {
+     "path": [
+      "arg1",
+      "suffix",
+      "reject",
+      "arg2",
+      "has",
+      "keep",
+      "dropfirst",
+      "countLF"
+     ],
+     "ok": false,
+     "work": 5922
+    },
+    "wide_mixed": {
+     "path": null,
+     "ok": false,
+     "work": 7119
+    }
+   }
+  },
+  {
+   "j": 53,
+   "domain": "generated",
+   "shape": "words up -a uniq sort",
+   "initial": [
+    "words",
+    "upper",
+    "unique",
+    "sort",
+    "arg0",
+    "prefix",
+    "reject"
+   ],
+   "work": 16716,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "ok": true,
+     "work": 4039
+    },
+    "actions": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "ok": true,
+     "work": 2807
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "ok": true,
+     "work": 7063
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "ok": true,
+     "work": 3822
+    }
+   }
+  },
+  {
+   "j": 54,
+   "domain": "generated",
+   "shape": "words up -a uniq sort",
+   "initial": [
+    "words",
+    "upper",
+    "unique",
+    "sort",
+    "arg1",
+    "equal",
+    "reject"
+   ],
+   "work": 16786,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 4060
+    },
+    "actions": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 2779
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 6398
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 4186
+    }
+   }
+  },
+  {
+   "j": 55,
+   "domain": "generated",
+   "shape": "words up -a uniq sort",
+   "initial": [
+    "words",
+    "upper",
+    "unique",
+    "sort",
+    "arg2",
+    "suffix",
+    "reject"
+   ],
+   "work": 17437,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 3388
+    },
+    "actions": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 2282
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 6468
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 3423
+    }
+   }
+  },
+  {
+   "j": 61,
+   "domain": "generated",
+   "shape": "sort skip -a count",
+   "initial": [
+    "droplast",
+    "arg2",
+    "has",
+    "reject",
+    "length"
+   ],
+   "work": 6517,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 3682
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 3689
+    },
+    "wide_primitive": {
+     "path": [
+      "droplast",
+      "arg2",
+      "has",
+      "reject",
+      "length"
+     ],
+     "ok": false,
+     "work": 2828
+    },
+    "wide_mixed": {
+     "path": null,
+     "ok": false,
+     "work": 5719
+    }
+   }
+  },
+  {
+   "j": 62,
+   "domain": "source",
+   "shape": "first uniq low uniq count",
+   "initial": [
+    "left",
+    "unique",
+    "length"
+   ],
+   "work": 6398,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 3115
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 3780
+    },
+    "wide_primitive": {
+     "path": null,
+     "ok": false,
+     "work": 4424
+    },
+    "wide_mixed": {
+     "path": null,
+     "ok": false,
+     "work": 4445
+    }
+   }
+  },
+  {
+   "j": 63,
+   "domain": "source",
+   "shape": "last uniq up uniq count",
+   "initial": [
+    "right",
+    "unique",
+    "countLF"
+   ],
+   "work": 6377,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "unique",
+      "right",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 1925
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 3521
+    },
+    "wide_primitive": {
+     "path": [
+      "unique",
+      "right",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 3822
+    },
+    "wide_mixed": {
+     "path": [
+      "unique",
+      "right",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2394
+    }
+   }
+  }
+ ],
+ "2017": [
+  {
+   "j": 0,
+   "domain": "generated",
+   "shape": "+a sort skip first",
+   "initial": [
+    "arg0",
+    "has",
+    "keep",
+    "left",
+    "sort",
+    "dropfirst"
+   ],
+   "work": 15344,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 2947
+    },
+    "actions": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 1778
+    },
+    "wide_primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 5628
+    },
+    "wide_mixed": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 2933
+    }
+   }
+  },
+  {
+   "j": 1,
+   "domain": "generated",
+   "shape": "+a sort skip first",
+   "initial": [
+    "arg1",
+    "has",
+    "keep",
+    "left",
+    "sort",
+    "dropfirst"
+   ],
+   "work": 13895,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 2982
+    },
+    "actions": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 1687
+    },
+    "wide_primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 5418
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 2807
+    }
+   }
+  },
+  {
+   "j": 2,
+   "domain": "generated",
+   "shape": "+a sort skip first",
+   "initial": [
+    "arg2",
+    "has",
+    "keep",
+    "left",
+    "sort",
+    "dropfirst"
+   ],
+   "work": 14434,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 9107
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 9226
+    },
+    "wide_primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 5572
+    },
+    "wide_mixed": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 2947
+    }
+   }
+  },
+  {
+   "j": 7,
+   "domain": "generated",
+   "shape": "+a -b sort head",
+   "initial": [
+    "arg0",
+    "has",
+    "keep",
+    "arg2",
+    "has",
+    "reject",
+    "arg1",
+    "has",
+    "keep",
+    "first"
+   ],
+   "work": 15015,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "arg0",
+      "has",
+      "keep",
+      "arg2",
+      "has",
+      "reject",
+      "first"
+     ],
+     "ok": false,
+     "work": 4613
+    },
+    "actions": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "sort",
+      "arg1",
+      "has",
+      "keep",
+      "arg2",
+      "has",
+      "reject",
+      "first"
+     ],
+     "ok": false,
+     "work": 3780
+    },
+    "wide_primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "arg1",
+      "has",
+      "keep",
+      "arg2",
+      "has",
+      "reject",
+      "first"
+     ],
+     "ok": false,
+     "work": 6776
+    },
+    "wide_mixed": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "sort",
+      "arg1",
+      "has",
+      "keep",
+      "arg2",
+      "has",
+      "reject",
+      "first"
+     ],
+     "ok": false,
+     "work": 5460
+    }
+   }
+  },
+  {
+   "j": 15,
+   "domain": "generated",
+   "shape": "last -a +b sort",
+   "initial": [
+    "right",
+    "arg1",
+    "has",
+    "keep"
+   ],
+   "work": 1253,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 469
+    },
+    "actions": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 287
+    },
+    "wide_primitive": {
+     "path": [
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 700
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 378
+    }
+   }
+  },
+  {
+   "j": 16,
+   "domain": "generated",
+   "shape": "last -a +b sort",
+   "initial": [
+    "right",
+    "arg2",
+    "has",
+    "keep"
+   ],
+   "work": 1029,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 413
+    },
+    "actions": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 385
+    },
+    "wide_primitive": {
+     "path": [
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 350
+    },
+    "wide_mixed": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 539
+    }
+   }
+  },
+  {
+   "j": 17,
+   "domain": "generated",
+   "shape": "last -a +b sort",
+   "initial": [
+    "right",
+    "arg0",
+    "has",
+    "keep"
+   ],
+   "work": 1582,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 833
+    },
+    "actions": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 854
+    },
+    "wide_primitive": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 1316
+    },
+    "wide_mixed": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 1323
+    }
+   }
+  },
+  {
+   "j": 18,
+   "domain": "generated",
+   "shape": "words +a sort head",
+   "initial": [
+    "left",
+    "arg0",
+    "equal",
+    "keep",
+    "last"
+   ],
+   "work": 6538,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "unique"
+     ],
+     "ok": false,
+     "work": 1589
+    },
+    "actions": {
+     "path": [
+      "left",
+      "arg0",
+      "has",
+      "keep",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 1974
+    },
+    "wide_primitive": {
+     "path": [
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "unique"
+     ],
+     "ok": false,
+     "work": 2716
+    },
+    "wide_mixed": {
+     "path": [
+      "left",
+      "arg0",
+      "has",
+      "keep",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 2639
+    }
+   }
+  },
+  {
+   "j": 19,
+   "domain": "generated",
+   "shape": "words +a sort head",
+   "initial": [
+    "words",
+    "arg1",
+    "equal",
+    "keep",
+    "first"
+   ],
+   "work": 6398,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "arg1",
+      "prefix",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 1652
+    },
+    "actions": {
+     "path": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 1848
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "arg1",
+      "prefix",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 2723
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 2583
+    }
+   }
+  },
+  {
+   "j": 20,
+   "domain": "generated",
+   "shape": "words +a sort head",
+   "initial": [
+    "words",
+    "arg2",
+    "equal",
+    "keep",
+    "first"
+   ],
+   "work": 6272,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "arg2",
+      "prefix",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 2471
+    },
+    "actions": {
+     "path": [
+      "words",
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 2289
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "arg2",
+      "suffix",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 3276
+    },
+    "wide_mixed": {
+     "path": null,
+     "ok": false,
+     "work": 12285
+    }
+   }
+  },
+  {
+   "j": 22,
+   "domain": "generated",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6804,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1764
+    },
+    "actions": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1841
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2758
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2779
+    }
+   }
+  },
+  {
+   "j": 22,
+   "domain": "source",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6146,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 6937
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 7224
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 3325
+    },
+    "wide_mixed": {
+     "path": null,
+     "ok": false,
+     "work": 10563
+    }
+   }
+  },
+  {
+   "j": 23,
+   "domain": "generated",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6244,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1568
+    },
+    "actions": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1582
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2842
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2569
+    }
+   }
+  },
+  {
+   "j": 23,
+   "domain": "source",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 5586,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2114
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 6692
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 3003
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 3143
+    }
+   }
+  },
+  {
+   "j": 24,
+   "domain": "generated",
+   "shape": "+a first low uniq count",
+   "initial": [
+    "arg0",
+    "has",
+    "keep",
+    "left",
+    "unique",
+    "length"
+   ],
+   "work": 11277,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2821
+    },
+    "actions": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 294
+    },
+    "wide_primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 4487
+    },
+    "wide_mixed": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 399
+    }
+   }
+  },
+  {
+   "j": 24,
+   "domain": "source",
+   "shape": "+a first low uniq count",
+   "initial": [
+    "arg0",
+    "has",
+    "keep",
+    "left",
+    "unique",
+    "length"
+   ],
+   "work": 11935,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 3717
+    },
+    "actions": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "unique",
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 1897
+    },
+    "wide_primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 4284
+    },
+    "wide_mixed": {
+     "path": [
+      "unique",
+      "sort",
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2520
+    }
+   }
+  },
+  {
+   "j": 25,
+   "domain": "generated",
+   "shape": "+a first low uniq count",
+   "initial": [
+    "arg1",
+    "has",
+    "keep",
+    "left",
+    "unique",
+    "countLF"
+   ],
+   "work": 11130,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2947
+    },
+    "actions": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 245
+    },
+    "wide_primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 3997
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 371
+    }
+   }
+  },
+  {
+   "j": 25,
+   "domain": "source",
+   "shape": "+a first low uniq count",
+   "initial": [
+    "arg1",
+    "has",
+    "keep",
+    "left",
+    "unique",
+    "countLF"
+   ],
+   "work": 11788,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2611
+    },
+    "actions": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 532
+    },
+    "wide_primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 3983
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 420
+    }
+   }
+  },
+  {
+   "j": 36,
+   "domain": "source",
+   "shape": "+a head last low",
+   "initial": [
+    "arg0",
+    "has",
+    "keep",
+    "right",
+    "first"
+   ],
+   "work": 6524,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "right",
+      "first"
+     ],
+     "ok": false,
+     "work": 1645
+    },
+    "actions": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "right",
+      "first"
+     ],
+     "ok": false,
+     "work": 336
+    },
+    "wide_primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "right",
+      "first"
+     ],
+     "ok": false,
+     "work": 2821
+    },
+    "wide_mixed": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "right",
+      "first"
+     ],
+     "ok": false,
+     "work": 378
+    }
+   }
+  },
+  {
+   "j": 40,
+   "domain": "generated",
+   "shape": "-a tail first up",
+   "initial": [
+    "left",
+    "upper",
+    "arg0",
+    "equal",
+    "reject",
+    "last"
+   ],
+   "work": 13783,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 6594
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 6356
+    },
+    "wide_primitive": {
+     "path": null,
+     "ok": false,
+     "work": 13468
+    },
+    "wide_mixed": {
+     "path": null,
+     "ok": false,
+     "work": 13125
+    }
+   }
+  },
+  {
+   "j": 42,
+   "domain": "source",
+   "shape": "first sort skip head",
+   "initial": [
+    "left",
+    "sort",
+    "unique",
+    "arg0",
+    "equal",
+    "reject",
+    "first"
+   ],
+   "work": 18795,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 7651
+    },
+    "actions": {
+     "path": [
+      "arg2",
+      "has",
+      "reject",
+      "left",
+      "sort",
+      "first"
+     ],
+     "ok": false,
+     "work": 2023
+    },
+    "wide_primitive": {
+     "path": null,
+     "ok": false,
+     "work": 14063
+    },
+    "wide_mixed": {
+     "path": [
+      "arg2",
+      "has",
+      "reject",
+      "left",
+      "sort",
+      "first"
+     ],
+     "ok": false,
+     "work": 3556
+    }
+   }
+  },
+  {
+   "j": 52,
+   "domain": "source",
+   "shape": "words low +a uniq count",
+   "initial": [
+    "words",
+    "arg2",
+    "has",
+    "keep",
+    "unique",
+    "countLF"
+   ],
+   "work": 7350,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 3066
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 4403
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 4039
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 3003
+    }
+   }
+  },
+  {
+   "j": 53,
+   "domain": "generated",
+   "shape": "words up -a uniq sort",
+   "initial": [
+    "words",
+    "upper",
+    "unique",
+    "sort",
+    "arg0",
+    "prefix",
+    "reject"
+   ],
+   "work": 17451,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "ok": true,
+     "work": 4074
+    },
+    "actions": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "ok": true,
+     "work": 2814
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "ok": true,
+     "work": 7021
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "ok": true,
+     "work": 3794
+    }
+   }
+  },
+  {
+   "j": 54,
+   "domain": "generated",
+   "shape": "words up -a uniq sort",
+   "initial": [
+    "words",
+    "upper",
+    "unique",
+    "sort",
+    "arg1",
+    "suffix",
+    "reject"
+   ],
+   "work": 16940,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 3199
+    },
+    "actions": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 2296
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 6363
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 3633
+    }
+   }
+  },
+  {
+   "j": 55,
+   "domain": "generated",
+   "shape": "words up -a uniq sort",
+   "initial": [
+    "words",
+    "upper",
+    "unique",
+    "sort",
+    "arg2",
+    "suffix",
+    "reject"
+   ],
+   "work": 17381,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 3801
+    },
+    "actions": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 2611
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 6706
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 3717
+    }
+   }
+  },
+  {
+   "j": 60,
+   "domain": "generated",
+   "shape": "sort skip -a count",
+   "initial": [
+    "arg1",
+    "has",
+    "reject",
+    "lower",
+    "arg1",
+    "suffix",
+    "reject",
+    "length"
+   ],
+   "work": 11977,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "reject",
+      "lower",
+      "arg1",
+      "suffix",
+      "reject",
+      "length"
+     ],
+     "ok": false,
+     "work": 2415
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 3801
+    },
+    "wide_primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "reject",
+      "lower",
+      "arg1",
+      "suffix",
+      "reject",
+      "length"
+     ],
+     "ok": false,
+     "work": 4473
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "reject",
+      "lower",
+      "arg1",
+      "suffix",
+      "reject",
+      "length"
+     ],
+     "ok": false,
+     "work": 4263
+    }
+   }
+  },
+  {
+   "j": 63,
+   "domain": "source",
+   "shape": "last uniq up uniq count",
+   "initial": [
+    "right",
+    "unique",
+    "length"
+   ],
+   "work": 6440,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 3297
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 3640
+    },
+    "wide_primitive": {
+     "path": [
+      "unique",
+      "right",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 3710
+    },
+    "wide_mixed": {
+     "path": [
+      "unique",
+      "right",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2443
+    }
+   }
+  }
+ ],
+ "3571": [
+  {
+   "j": 2,
+   "domain": "generated",
+   "shape": "+a sort skip first",
+   "initial": [
+    "arg2",
+    "has",
+    "keep",
+    "left",
+    "sort",
+    "dropfirst"
+   ],
+   "work": 14259,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 2954
+    },
+    "actions": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 1652
+    },
+    "wide_primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 5313
+    },
+    "wide_mixed": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 2604
+    }
+   }
+  },
+  {
+   "j": 7,
+   "domain": "generated",
+   "shape": "+a -b sort head",
+   "initial": [
+    "arg1",
+    "has",
+    "keep",
+    "arg2",
+    "has",
+    "reject",
+    "first"
+   ],
+   "work": 6608,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "arg2",
+      "has",
+      "reject",
+      "first"
+     ],
+     "ok": false,
+     "work": 2044
+    },
+    "actions": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "sort",
+      "arg2",
+      "has",
+      "reject",
+      "first"
+     ],
+     "ok": true,
+     "work": 1981
+    },
+    "wide_primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "arg2",
+      "has",
+      "reject",
+      "first"
+     ],
+     "ok": false,
+     "work": 3031
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "arg2",
+      "has",
+      "reject",
+      "first"
+     ],
+     "ok": false,
+     "work": 2947
+    }
+   }
+  },
+  {
+   "j": 11,
+   "domain": "source",
+   "shape": "-a +b sort tail",
+   "initial": [
+    "arg0",
+    "has",
+    "keep",
+    "arg2",
+    "has",
+    "reject",
+    "last"
+   ],
+   "work": 6664,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "arg2",
+      "has",
+      "reject",
+      "last"
+     ],
+     "ok": false,
+     "work": 1736
+    },
+    "actions": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "arg2",
+      "has",
+      "reject",
+      "last"
+     ],
+     "ok": false,
+     "work": 1904
+    },
+    "wide_primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "arg2",
+      "has",
+      "reject",
+      "last"
+     ],
+     "ok": false,
+     "work": 2800
+    },
+    "wide_mixed": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "arg2",
+      "has",
+      "reject",
+      "last"
+     ],
+     "ok": false,
+     "work": 2842
+    }
+   }
+  },
+  {
+   "j": 12,
+   "domain": "generated",
+   "shape": "first +a -b count",
+   "initial": [
+    "arg0",
+    "has",
+    "keep",
+    "arg0",
+    "suffix",
+    "reject",
+    "left",
+    "arg0",
+    "has",
+    "keep",
+    "length"
+   ],
+   "work": 17087,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 5166
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 4627
+    },
+    "wide_primitive": {
+     "path": null,
+     "ok": false,
+     "work": 7707
+    },
+    "wide_mixed": {
+     "path": null,
+     "ok": false,
+     "work": 5229
+    }
+   }
+  },
+  {
+   "j": 15,
+   "domain": "generated",
+   "shape": "last -a +b sort",
+   "initial": [
+    "right",
+    "arg1",
+    "has",
+    "keep"
+   ],
+   "work": 1302,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 455
+    },
+    "actions": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 252
+    },
+    "wide_primitive": {
+     "path": [
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 700
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 378
+    }
+   }
+  },
+  {
+   "j": 16,
+   "domain": "generated",
+   "shape": "last -a +b sort",
+   "initial": [
+    "right",
+    "arg2",
+    "has",
+    "keep"
+   ],
+   "work": 1022,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 231
+    },
+    "actions": {
+     "path": [
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 238
+    },
+    "wide_primitive": {
+     "path": [
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 364
+    },
+    "wide_mixed": {
+     "path": [
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 357
+    }
+   }
+  },
+  {
+   "j": 17,
+   "domain": "generated",
+   "shape": "last -a +b sort",
+   "initial": [
+    "right",
+    "arg0",
+    "has",
+    "keep"
+   ],
+   "work": 938,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 805
+    },
+    "actions": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 1064
+    },
+    "wide_primitive": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 1344
+    },
+    "wide_mixed": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 1344
+    }
+   }
+  },
+  {
+   "j": 18,
+   "domain": "generated",
+   "shape": "words +a sort head",
+   "initial": [
+    "left",
+    "arg0",
+    "equal",
+    "keep",
+    "last"
+   ],
+   "work": 6293,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "unique"
+     ],
+     "ok": false,
+     "work": 1575
+    },
+    "actions": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 2016
+    },
+    "wide_primitive": {
+     "path": [
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "unique"
+     ],
+     "ok": false,
+     "work": 2681
+    },
+    "wide_mixed": {
+     "path": [
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "unique",
+      "sort"
+     ],
+     "ok": false,
+     "work": 2912
+    }
+   }
+  },
+  {
+   "j": 19,
+   "domain": "generated",
+   "shape": "words +a sort head",
+   "initial": [
+    "words",
+    "arg1",
+    "equal",
+    "keep",
+    "first"
+   ],
+   "work": 6258,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 1932
+    },
+    "actions": {
+     "path": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 1715
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "arg1",
+      "equal",
+      "keep",
+      "unique"
+     ],
+     "ok": false,
+     "work": 2737
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 2513
+    }
+   }
+  },
+  {
+   "j": 20,
+   "domain": "generated",
+   "shape": "words +a sort head",
+   "initial": [
+    "left",
+    "arg2",
+    "equal",
+    "keep",
+    "last"
+   ],
+   "work": 6251,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg2",
+      "prefix",
+      "keep",
+      "left",
+      "first"
+     ],
+     "ok": false,
+     "work": 1694
+    },
+    "actions": {
+     "path": [
+      "arg2",
+      "prefix",
+      "keep",
+      "left",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 1729
+    },
+    "wide_primitive": {
+     "path": [
+      "arg2",
+      "prefix",
+      "keep",
+      "left",
+      "first"
+     ],
+     "ok": false,
+     "work": 2667
+    },
+    "wide_mixed": {
+     "path": [
+      "arg2",
+      "prefix",
+      "keep",
+      "left",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 2688
+    }
+   }
+  },
+  {
+   "j": 21,
+   "domain": "generated",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6727,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1582
+    },
+    "actions": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1589
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2849
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2786
+    }
+   }
+  },
+  {
+   "j": 21,
+   "domain": "source",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6069,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2415
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 7749
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2870
+    },
+    "wide_mixed": {
+     "path": null,
+     "ok": false,
+     "work": 9982
+    }
+   }
+  },
+  {
+   "j": 22,
+   "domain": "generated",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6636,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1680
+    },
+    "actions": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1673
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2870
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2562
+    }
+   }
+  },
+  {
+   "j": 22,
+   "domain": "source",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 5978,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2492
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 7371
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2961
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2793
+    }
+   }
+  },
+  {
+   "j": 23,
+   "domain": "generated",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6930,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1638
+    },
+    "actions": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1631
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2919
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2863
+    }
+   }
+  },
+  {
+   "j": 23,
+   "domain": "source",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6272,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2051
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 6545
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 3031
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 3150
+    }
+   }
+  },
+  {
+   "j": 24,
+   "domain": "generated",
+   "shape": "+a first low uniq count",
+   "initial": [
+    "arg0",
+    "has",
+    "keep",
+    "left",
+    "unique",
+    "length"
+   ],
+   "work": 11732,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2681
+    },
+    "actions": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 252
+    },
+    "wide_primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 4459
+    },
+    "wide_mixed": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 406
+    }
+   }
+  },
+  {
+   "j": 24,
+   "domain": "source",
+   "shape": "+a first low uniq count",
+   "initial": [
+    "arg0",
+    "has",
+    "keep",
+    "left",
+    "unique",
+    "length"
+   ],
+   "work": 12390,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 3626
+    },
+    "actions": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "unique",
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2394
+    },
+    "wide_primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 5425
+    },
+    "wide_mixed": {
+     "path": [
+      "unique",
+      "sort",
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2632
+    }
+   }
+  },
+  {
+   "j": 25,
+   "domain": "source",
+   "shape": "+a first low uniq count",
+   "initial": [
+    "arg1",
+    "has",
+    "keep",
+    "left",
+    "unique",
+    "length"
+   ],
+   "work": 12026,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 3360
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 4445
+    },
+    "wide_primitive": {
+     "path": null,
+     "ok": false,
+     "work": 5117
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "unique",
+      "sort",
+      "left",
+      "unique",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 4305
+    }
+   }
+  },
+  {
+   "j": 26,
+   "domain": "generated",
+   "shape": "+a first low uniq count",
+   "initial": [
+    "arg2",
+    "has",
+    "keep",
+    "left",
+    "unique",
+    "countLF"
+   ],
+   "work": 11200,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2590
+    },
+    "actions": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 259
+    },
+    "wide_primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 4858
+    },
+    "wide_mixed": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 399
+    }
+   }
+  },
+  {
+   "j": 26,
+   "domain": "source",
+   "shape": "+a first low uniq count",
+   "initial": [
+    "arg2",
+    "has",
+    "keep",
+    "left",
+    "unique",
+    "countLF"
+   ],
+   "work": 11858,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2744
+    },
+    "actions": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 350
+    },
+    "wide_primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 4970
+    },
+    "wide_mixed": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 476
+    }
+   }
+  },
+  {
+   "j": 40,
+   "domain": "generated",
+   "shape": "-a tail first up",
+   "initial": [
+    "left",
+    "upper",
+    "last"
+   ],
+   "work": 6657,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 7679
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 6944
+    },
+    "wide_primitive": {
+     "path": [
+      "left",
+      "upper",
+      "last"
+     ],
+     "ok": false,
+     "work": 3052
+    },
+    "wide_mixed": {
+     "path": [
+      "left",
+      "upper",
+      "last"
+     ],
+     "ok": false,
+     "work": 3290
+    }
+   }
+  },
+  {
+   "j": 40,
+   "domain": "source",
+   "shape": "-a tail first up",
+   "initial": [
+    "last",
+    "left",
+    "upper"
+   ],
+   "work": 6342,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 7812
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 7616
+    },
+    "wide_primitive": {
+     "path": null,
+     "ok": false,
+     "work": 13552
+    },
+    "wide_mixed": {
+     "path": null,
+     "ok": false,
+     "work": 13769
+    }
+   }
+  },
+  {
+   "j": 53,
+   "domain": "generated",
+   "shape": "words up -a uniq sort",
+   "initial": [
+    "words",
+    "upper",
+    "unique",
+    "sort",
+    "arg0",
+    "prefix",
+    "reject"
+   ],
+   "work": 17423,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "ok": true,
+     "work": 4053
+    },
+    "actions": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "ok": true,
+     "work": 2814
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "ok": true,
+     "work": 7126
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg0",
+      "has",
+      "reject"
+     ],
+     "ok": true,
+     "work": 3829
+    }
+   }
+  },
+  {
+   "j": 54,
+   "domain": "generated",
+   "shape": "words up -a uniq sort",
+   "initial": [
+    "words",
+    "upper",
+    "unique",
+    "sort",
+    "arg1",
+    "suffix",
+    "reject"
+   ],
+   "work": 16912,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 3437
+    },
+    "actions": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 2380
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 6384
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 3647
+    }
+   }
+  },
+  {
+   "j": 55,
+   "domain": "generated",
+   "shape": "words up -a uniq sort",
+   "initial": [
+    "words",
+    "upper",
+    "unique",
+    "sort",
+    "arg2",
+    "suffix",
+    "reject"
+   ],
+   "work": 16737,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 4081
+    },
+    "actions": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 2716
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 6979
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 3731
+    }
+   }
+  },
+  {
+   "j": 57,
+   "domain": "generated",
+   "shape": "sort init +a count",
+   "initial": [
+    "arg1",
+    "has",
+    "keep",
+    "countLF"
+   ],
+   "work": 770,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "countLF"
+     ],
+     "ok": false,
+     "work": 203
+    },
+    "actions": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "countLF"
+     ],
+     "ok": false,
+     "work": 217
+    },
+    "wide_primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "countLF"
+     ],
+     "ok": false,
+     "work": 336
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "countLF"
+     ],
+     "ok": false,
+     "work": 357
+    }
+   }
+  },
+  {
+   "j": 63,
+   "domain": "source",
+   "shape": "last uniq up uniq count",
+   "initial": [
+    "right",
+    "unique",
+    "countLF"
+   ],
+   "work": 6391,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 3185
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 3535
+    },
+    "wide_primitive": {
+     "path": [
+      "unique",
+      "right",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 3710
+    },
+    "wide_mixed": {
+     "path": [
+      "unique",
+      "right",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2443
+    }
+   }
+  }
+ ],
+ "4903": [
+  {
+   "j": 0,
+   "domain": "generated",
+   "shape": "+a sort skip first",
+   "initial": [
+    "arg0",
+    "has",
+    "keep",
+    "left",
+    "sort",
+    "dropfirst"
+   ],
+   "work": 14945,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 3283
+    },
+    "actions": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 2149
+    },
+    "wide_primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 5614
+    },
+    "wide_mixed": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 3563
+    }
+   }
+  },
+  {
+   "j": 1,
+   "domain": "generated",
+   "shape": "+a sort skip first",
+   "initial": [
+    "arg1",
+    "has",
+    "keep",
+    "left",
+    "sort",
+    "dropfirst"
+   ],
+   "work": 14819,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 3129
+    },
+    "actions": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 1722
+    },
+    "wide_primitive": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 5334
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 2618
+    }
+   }
+  },
+  {
+   "j": 2,
+   "domain": "generated",
+   "shape": "+a sort skip first",
+   "initial": [
+    "arg2",
+    "has",
+    "keep",
+    "left",
+    "sort",
+    "dropfirst"
+   ],
+   "work": 15071,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 9296
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 9149
+    },
+    "wide_primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 5516
+    },
+    "wide_mixed": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "sort",
+      "dropfirst"
+     ],
+     "ok": false,
+     "work": 3017
+    }
+   }
+  },
+  {
+   "j": 15,
+   "domain": "generated",
+   "shape": "last -a +b sort",
+   "initial": [
+    "right",
+    "arg1",
+    "has",
+    "keep"
+   ],
+   "work": 833,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 455
+    },
+    "actions": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 287
+    },
+    "wide_primitive": {
+     "path": [
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 700
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "right",
+      "arg1",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 378
+    }
+   }
+  },
+  {
+   "j": 16,
+   "domain": "generated",
+   "shape": "last -a +b sort",
+   "initial": [
+    "right",
+    "arg2",
+    "has",
+    "keep"
+   ],
+   "work": 1876,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 413
+    },
+    "actions": {
+     "path": [
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 441
+    },
+    "wide_primitive": {
+     "path": [
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 350
+    },
+    "wide_mixed": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "right",
+      "arg2",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 483
+    }
+   }
+  },
+  {
+   "j": 17,
+   "domain": "generated",
+   "shape": "last -a +b sort",
+   "initial": [
+    "right",
+    "arg0",
+    "has",
+    "keep"
+   ],
+   "work": 924,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 805
+    },
+    "actions": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 840
+    },
+    "wide_primitive": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 980
+    },
+    "wide_mixed": {
+     "path": [
+      "right",
+      "arg0",
+      "has",
+      "keep"
+     ],
+     "ok": false,
+     "work": 980
+    }
+   }
+  },
+  {
+   "j": 18,
+   "domain": "generated",
+   "shape": "words +a sort head",
+   "initial": [
+    "right",
+    "arg0",
+    "equal",
+    "keep",
+    "unique"
+   ],
+   "work": 6328,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "unique"
+     ],
+     "ok": false,
+     "work": 1547
+    },
+    "actions": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "right",
+      "arg0",
+      "equal",
+      "keep",
+      "unique",
+      "sort"
+     ],
+     "ok": false,
+     "work": 1771
+    },
+    "wide_primitive": {
+     "path": [
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "unique"
+     ],
+     "ok": false,
+     "work": 2646
+    },
+    "wide_mixed": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "right",
+      "arg0",
+      "equal",
+      "keep",
+      "unique",
+      "sort"
+     ],
+     "ok": false,
+     "work": 2835
+    }
+   }
+  },
+  {
+   "j": 19,
+   "domain": "generated",
+   "shape": "words +a sort head",
+   "initial": [
+    "words",
+    "arg1",
+    "equal",
+    "keep",
+    "first"
+   ],
+   "work": 6286,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "arg1",
+      "prefix",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 1918
+    },
+    "actions": {
+     "path": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 1764
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "arg1",
+      "prefix",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 2674
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 2513
+    }
+   }
+  },
+  {
+   "j": 20,
+   "domain": "generated",
+   "shape": "words +a sort head",
+   "initial": [
+    "words",
+    "arg2",
+    "equal",
+    "keep",
+    "last"
+   ],
+   "work": 6335,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "arg2",
+      "prefix",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 2107
+    },
+    "actions": {
+     "path": [
+      "words",
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 2191
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "arg2",
+      "has",
+      "keep",
+      "first"
+     ],
+     "ok": false,
+     "work": 2765
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "arg2",
+      "has",
+      "keep",
+      "unique",
+      "first"
+     ],
+     "ok": false,
+     "work": 2429
+    }
+   }
+  },
+  {
+   "j": 21,
+   "domain": "generated",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6804,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1652
+    },
+    "actions": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1645
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2863
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2828
+    }
+   }
+  },
+  {
+   "j": 22,
+   "domain": "source",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6174,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2191
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 6601
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2835
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2758
+    }
+   }
+  },
+  {
+   "j": 23,
+   "domain": "generated",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6804,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1666
+    },
+    "actions": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 1659
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2821
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2583
+    }
+   }
+  },
+  {
+   "j": 23,
+   "domain": "source",
+   "shape": "words -a sort tail",
+   "initial": [
+    "words",
+    "sort",
+    "last"
+   ],
+   "work": 6146,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 2555
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 7469
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 3003
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "unique",
+      "sort",
+      "last"
+     ],
+     "ok": false,
+     "work": 3115
+    }
+   }
+  },
+  {
+   "j": 24,
+   "domain": "generated",
+   "shape": "+a first low uniq count",
+   "initial": [
+    "arg0",
+    "has",
+    "keep",
+    "left",
+    "unique",
+    "length"
+   ],
+   "work": 11683,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2863
+    },
+    "actions": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 245
+    },
+    "wide_primitive": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 4221
+    },
+    "wide_mixed": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "unique",
+      "left",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 371
+    }
+   }
+  },
+  {
+   "j": 25,
+   "domain": "source",
+   "shape": "+a first low uniq count",
+   "initial": [
+    "arg1",
+    "has",
+    "keep",
+    "left",
+    "unique",
+    "countLF"
+   ],
+   "work": 11949,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 3535
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 5474
+    },
+    "wide_primitive": {
+     "path": null,
+     "ok": false,
+     "work": 5705
+    },
+    "wide_mixed": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "unique",
+      "sort",
+      "left",
+      "unique",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 4284
+    }
+   }
+  },
+  {
+   "j": 42,
+   "domain": "source",
+   "shape": "first sort skip head",
+   "initial": [
+    "sort",
+    "left",
+    "unique",
+    "arg0",
+    "equal",
+    "reject",
+    "first"
+   ],
+   "work": 18389,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 6517
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 7490
+    },
+    "wide_primitive": {
+     "path": null,
+     "ok": false,
+     "work": 13076
+    },
+    "wide_mixed": {
+     "path": null,
+     "ok": false,
+     "work": 17381
+    }
+   }
+  },
+  {
+   "j": 50,
+   "domain": "generated",
+   "shape": "words low +a uniq count",
+   "initial": [
+    "arg2",
+    "has",
+    "keep",
+    "arg1",
+    "has",
+    "keep",
+    "arg2",
+    "suffix",
+    "reject",
+    "unique",
+    "length"
+   ],
+   "work": 16849,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "arg2",
+      "suffix",
+      "reject",
+      "arg2",
+      "has",
+      "keep",
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "countLF"
+     ],
+     "ok": false,
+     "work": 4634
+    },
+    "actions": {
+     "path": [
+      "arg1",
+      "has",
+      "keep",
+      "arg2",
+      "has",
+      "keep",
+      "left",
+      "arg1",
+      "has",
+      "keep",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 4186
+    },
+    "wide_primitive": {
+     "path": [
+      "arg2",
+      "has",
+      "keep",
+      "arg1",
+      "has",
+      "keep",
+      "arg2",
+      "suffix",
+      "reject",
+      "unique",
+      "countLF"
+     ],
+     "ok": false,
+     "work": 7343
+    },
+    "wide_mixed": {
+     "path": [
+      "arg0",
+      "has",
+      "keep",
+      "arg2",
+      "has",
+      "keep",
+      "right",
+      "arg0",
+      "has",
+      "keep",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 4753
+    }
+   }
+  },
+  {
+   "j": 54,
+   "domain": "generated",
+   "shape": "words up -a uniq sort",
+   "initial": [
+    "words",
+    "upper",
+    "unique",
+    "sort",
+    "arg1",
+    "prefix",
+    "reject"
+   ],
+   "work": 16716,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 3423
+    },
+    "actions": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 2394
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 6671
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg1",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 3892
+    }
+   }
+  },
+  {
+   "j": 55,
+   "domain": "generated",
+   "shape": "words up -a uniq sort",
+   "initial": [
+    "words",
+    "upper",
+    "unique",
+    "sort",
+    "arg2",
+    "suffix",
+    "reject"
+   ],
+   "work": 16737,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 3717
+    },
+    "actions": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 2576
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 6902
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "equal",
+      "reject"
+     ],
+     "ok": false,
+     "work": 3675
+    }
+   }
+  },
+  {
+   "j": 55,
+   "domain": "source",
+   "shape": "words up -a uniq sort",
+   "initial": [
+    "words",
+    "upper",
+    "unique",
+    "sort",
+    "arg2",
+    "suffix",
+    "reject"
+   ],
+   "work": 16737,
+   "attempts": {
+    "primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "has",
+      "reject"
+     ],
+     "ok": true,
+     "work": 4207
+    },
+    "actions": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "has",
+      "reject",
+      "left"
+     ],
+     "ok": true,
+     "work": 3318
+    },
+    "wide_primitive": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "has",
+      "reject"
+     ],
+     "ok": true,
+     "work": 7203
+    },
+    "wide_mixed": {
+     "path": [
+      "words",
+      "upper",
+      "unique",
+      "sort",
+      "arg2",
+      "has",
+      "reject",
+      "left"
+     ],
+     "ok": true,
+     "work": 4935
+    }
+   }
+  },
+  {
+   "j": 63,
+   "domain": "source",
+   "shape": "last uniq up uniq count",
+   "initial": [
+    "right",
+    "unique",
+    "length"
+   ],
+   "work": 6433,
+   "attempts": {
+    "primitive": {
+     "path": null,
+     "ok": false,
+     "work": 3241
+    },
+    "actions": {
+     "path": null,
+     "ok": false,
+     "work": 3591
+    },
+    "wide_primitive": {
+     "path": [
+      "unique",
+      "right",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 3458
+    },
+    "wide_mixed": {
+     "path": [
+      "unique",
+      "sort",
+      "right",
+      "unique",
+      "length"
+     ],
+     "ok": false,
+     "work": 2457
+    }
+   }
+  }
+ ]
+}

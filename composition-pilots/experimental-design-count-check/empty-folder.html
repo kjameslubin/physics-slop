@@ -1,0 +1,111 @@
+<div id="count-lab-9532742">
+  <style>
+    #count-lab-9532742 {display:grid;gap:15px;--file-ink:var(--viz-series-1);--dir-ink:var(--viz-series-2)}
+    #count-lab-9532742 .lab-head {padding-right:82px}
+    #count-lab-9532742 .lab-stage {display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:start}
+    #count-lab-9532742 .lab-folder {background:var(--muted);color:var(--foreground);border-radius:14px;padding:14px;min-width:0}
+    #count-lab-9532742 .lab-folder h3 {font-weight:500;font-size:var(--font-size-base)}
+    #count-lab-9532742 .lab-files {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 4px;margin-top:12px}
+    #count-lab-9532742 .lab-file {display:grid;gap:3px;justify-items:center;font-size:12px;font-weight:500}
+    #count-lab-9532742 .lab-file svg {width:25px;height:29px}
+    #count-lab-9532742 .lab-dir {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}
+    #count-lab-9532742 .lab-dir svg {width:24px;height:21px;color:var(--dir-ink)}
+    #count-lab-9532742 .lab-directory {font-size:13px;font-weight:500}
+    #count-lab-9532742 .lab-nested {font-size:13px}
+    #count-lab-9532742 .lab-count {display:grid;grid-template-columns:1fr auto;align-items:center;padding:8px 10px;gap:5px;border-radius:9px;min-height:44px}
+    #count-lab-9532742 .lab-count strong {font-size:20px;font-weight:500}
+    #count-lab-9532742 .lab-count.isMatch {background:color-mix(in srgb,var(--file-ink) 13%,transparent)}
+    #count-lab-9532742 .lab-row-label {display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+    #count-lab-9532742 .lab-answer {display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin:0 8px 9px}
+    #count-lab-9532742 .lab-outcome {display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}
+    #count-lab-9532742 .lab-outcome strong {font-weight:500}
+    #count-lab-9532742 #lab-other {color:var(--muted-foreground)}
+    @media(max-width:570px){#count-lab-9532742 .lab-stage{grid-template-columns:1fr;gap:14px} #count-lab-9532742 .lab-files{gap:7px 3px}}
+  </style>
+  <div class="lab-head">
+    <h2>Which rule counts every file?</h2>
+    <div class="text-small text-muted">Replay · 107 candidate programs</div>
+  </div>
+  <div class="viz-controls">
+    <div class="viz-row" role="group" aria-label="Starting folder">
+      <button class="btn" id="lab-start" aria-pressed="false" type="button">Original</button>
+      <button class="btn" id="lab-seven" aria-pressed="true" type="button">After 7 edits</button>
+    </div>
+    <button class="btn btn-primary" id="lab-toggle" type="button">Add empty folder</button>
+  </div>
+  <div class="lab-stage">
+    <div class="lab-folder">
+      <h3 id="lab-summary"></h3>
+      <div class="lab-files" id="lab-files"></div>
+      <div id="lab-folders"></div>
+    </div>
+    <div aria-live="polite" aria-atomic="true" class="tabular-nums">
+      <div class="lab-answer"><strong id="lab-key"></strong><span class="text-small" id="lab-matches"></span></div>
+      <div id="lab-counts"></div>
+    </div>
+  </div>
+  <hr>
+  <div class="lab-outcome tabular-nums" aria-live="polite">
+    <strong id="lab-agree"></strong>
+    <span id="lab-other"></span>
+  </div>
+  <script>
+    (() => {
+      const root = document.getElementById("count-lab-9532742")
+      const el = id => root.querySelector("#lab-" + id)
+      const first = ["a2998.txt","b5633.txt","c1360.txt","d4874.txt","e9540.txt","f8487.txt","g2747.txt"]
+      const later = ["a2998.txt","c1360.txt!","d4874.txt","e9540.txt","f8487.txt ","G2747.TXT","znew5","znew6"]
+      const rules = ["Top-level items, folders included","Top-level files only","All files at every depth","All files ending in .txt"]
+      const runs = [[107,77],[90,60],[45,15],[30,0]]
+      let edited = true, empty = false
+      const fileIcon = '<svg viewBox="0 0 28 32" aria-hidden="true"><path d="M6 1h10l8 8v19a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V4a3 3 0 0 1 3-3Z" fill="currentColor" opacity=".16"/><path d="M6 1h10l8 8v19a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V4a3 3 0 0 1 3-3ZM16 1v9h8M8 16h11m-11 5h8" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg>'
+      const folderIcon = '<svg viewBox="0 0 28 24" aria-hidden="true"><path fill="currentColor" opacity=".28" d="M2 3h10l3 3h11v15H2Z"/><path d="M2 3h10l3 3h11v15H2ZM2 9h24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>'
+      const render = () => {
+        const top = edited ? later : first
+        const dirs = edited ? [["b5633.txt"], ["b5633.txt"]] : []
+        if (empty) dirs.push([])
+        const all = top.concat(...dirs)
+        const counts = [top.length + dirs.length, top.length, all.length, all.filter(f => f.endsWith(".txt")).length]
+        const target = all.length
+        const n = counts.filter(c => c === target).length
+        const [agree, fail] = runs[2 * Number(edited) + Number(empty)]
+        el("start").setAttribute("aria-pressed",String(!edited))
+        el("seven").setAttribute("aria-pressed",String(edited))
+        el("toggle").textContent = empty ? "Remove empty folder" : "Add empty folder"
+        el("summary").textContent = top.length+" files · "+dirs.length+" "+(dirs.length===1?"folder":"folders")+" at top level"
+        el("files").innerHTML = top.map(name => {
+          const ext = name.includes(".") ? name.slice(name.indexOf(".")).replace(" ","␣") : "no ext."
+          const color = name.endsWith(".txt") ? "var(--file-ink)" : "var(--muted-foreground)"
+          return '<div class="lab-file" aria-label="'+name.replace(" "," trailing space")+'"><span style="color:'+color+'">'+fileIcon+'</span><span>'+ext+'</span></div>'
+        }).join("")
+        el("folders").innerHTML = dirs.map((files,i) => '<div class="lab-dir">'+folderIcon+'<span class="lab-directory">'+(files.length?"Folder "+(i+1):"Empty folder")+'</span><span class="lab-nested">'+(files.length?"1 file · .txt":"0 files")+'</span></div>').join("")
+        el("key").textContent = "Answer · "+target
+        el("matches").textContent = n===1 ? "1 matching rule" : n+" matching rules"
+        el("counts").innerHTML = counts.map((value,i) => {
+          const hit = value === target
+          return '<div class="lab-count'+(hit?" isMatch":"")+'"><div class="lab-row-label">'+rules[i]+(hit?'<span aria-label="matches">✓</span>':'')+'</div><strong>'+value+'</strong></div>'
+        }).join("")
+        el("agree").textContent = agree+" of 107 programs return "+target
+        el("other").textContent = fail ? fail+" of those fail on other folders" : "All "+agree+" pass the 24 other folder tests"
+      }
+      const restore = state => {
+        edited = typeof state?.modelContent?.sevenEdits==="boolean" ? state.modelContent.sevenEdits : true
+        empty = state?.modelContent?.emptyFolder===true
+        render()
+      }
+      const change = (e, f) => {
+        edited = e
+        empty = f
+        render()
+        window.openai?.setWidgetState?.({modelContent:{sevenEdits:edited,emptyFolder:empty},privateContent:null})?.catch(()=>{})
+      }
+      el("start").onclick = () => change(false,false)
+      el("seven").onclick = () => change(true,false)
+      el("toggle").onclick = () => change(edited,!empty)
+      window.addEventListener("openai:set_globals",e=>{
+        if(e.detail?.globals && "widgetState" in e.detail.globals) restore(e.detail.globals.widgetState)
+      })
+      restore(window.openai?.widgetState)
+    })()
+  </script>
+</div>

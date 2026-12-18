@@ -1,0 +1,218 @@
+[
+  {
+    "work": {
+      "attempts": 450000,
+      "valid": 144596
+    },
+    "depth": 6,
+    "unique": 54814,
+    "seconds": 1.527145541011123,
+    "matched": {
+      "J": {
+        "program": [
+          "countLF"
+        ],
+        "work": {
+          "attempts": 4,
+          "valid": 4
+        },
+        "seconds": 5.2791001508012414e-05
+      },
+      "G": {
+        "program": [
+          "sort",
+          "last"
+        ],
+        "work": {
+          "attempts": 603,
+          "valid": 299
+        },
+        "seconds": 0.0034039159945677966
+      },
+      "H": {
+        "program": [
+          "left",
+          "unique",
+          "sort"
+        ],
+        "work": {
+          "attempts": 4925,
+          "valid": 2013
+        },
+        "seconds": 0.021742957993410528
+      },
+      "F": {
+        "program": [
+          "arg0",
+          "has",
+          "reject",
+          "unique",
+          "sort"
+        ],
+        "work": {
+          "attempts": 59910,
+          "valid": 20988
+        },
+        "seconds": 0.22159045800799504
+      },
+      "D": {
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "unique",
+          "sort"
+        ],
+        "work": {
+          "attempts": 60715,
+          "valid": 21360
+        },
+        "seconds": 0.22459670799435116
+      }
+    }
+  },
+  {
+    "work": {
+      "attempts": 450000,
+      "valid": 148117
+    },
+    "depth": 6,
+    "unique": 58242,
+    "seconds": 1.6671148329915013,
+    "matched": {
+      "J": {
+        "program": [
+          "length"
+        ],
+        "work": {
+          "attempts": 27,
+          "valid": 20
+        },
+        "seconds": 0.0002988330088555813
+      },
+      "G": {
+        "program": [
+          "sort",
+          "last"
+        ],
+        "work": {
+          "attempts": 457,
+          "valid": 250
+        },
+        "seconds": 0.002958166995085776
+      },
+      "H": {
+        "program": [
+          "left",
+          "unique",
+          "sort"
+        ],
+        "work": {
+          "attempts": 7646,
+          "valid": 3061
+        },
+        "seconds": 0.03254516699234955
+      },
+      "D": {
+        "program": [
+          "unique",
+          "sort",
+          "arg0",
+          "has",
+          "keep"
+        ],
+        "work": {
+          "attempts": 164577,
+          "valid": 56336
+        },
+        "seconds": 0.6338508749904577
+      },
+      "F": {
+        "program": [
+          "unique",
+          "sort",
+          "arg0",
+          "has",
+          "reject"
+        ],
+        "work": {
+          "attempts": 164605,
+          "valid": 56337
+        },
+        "seconds": 0.6338682500063442
+      }
+    }
+  },
+  {
+    "work": {
+      "attempts": 450000,
+      "valid": 146385
+    },
+    "depth": 6,
+    "unique": 56398,
+    "seconds": 1.5962037080025766,
+    "matched": {
+      "J": {
+        "program": [
+          "countLF"
+        ],
+        "work": {
+          "attempts": 18,
+          "valid": 12
+        },
+        "seconds": 0.0002119160199072212
+      },
+      "G": {
+        "program": [
+          "sort",
+          "last"
+        ],
+        "work": {
+          "attempts": 318,
+          "valid": 140
+        },
+        "seconds": 0.0017602909938432276
+      },
+      "H": {
+        "program": [
+          "left",
+          "sort",
+          "unique"
+        ],
+        "work": {
+          "attempts": 6628,
+          "valid": 2679
+        },
+        "seconds": 0.02818270801799372
+      },
+      "F": {
+        "program": [
+          "arg0",
+          "has",
+          "reject",
+          "sort",
+          "unique"
+        ],
+        "work": {
+          "attempts": 122548,
+          "valid": 40688
+        },
+        "seconds": 0.4507656659989152
+      },
+      "D": {
+        "program": [
+          "arg0",
+          "has",
+          "keep",
+          "sort",
+          "unique"
+        ],
+        "work": {
+          "attempts": 123318,
+          "valid": 41036
+        },
+        "seconds": 0.4538931660063099
+      }
+    }
+  }
+]

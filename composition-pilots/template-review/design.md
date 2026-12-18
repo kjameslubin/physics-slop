@@ -1,0 +1,8 @@
+# Review protocol for Step 5
+
+This review follows inspection of the source code and scores. Reuse the existing solver and generators. Preserve the source results in their original directory.
+
+* Every call shifts three registers and appends one result. For a seven-call program, result five must equal the first target register and result six must equal the second. Prune a branch immediately if either check fails on the first training record. This uses forward operations only. Retain the original verification on all 64 records, with no candidate limit.
+* Compare fixed primitive search, single-slot search and the learned arrangement under the same rule, including all fallbacks. Precompute jump indices for the two stopping points on the sorted candidate lists and charge for this construction. Use the same underlying code for each method. Include training and failed checks. Record primitive updates and the median complete-stream time per method and seed over five runs, alternating order. Elapsed times exclude task generation, input, logging and held-out scoring.
+* Run the original layout inputs, the original control with changing order, and a fresh set of eight streams. Fresh stream IDs are the source IDs plus 240000. Draw examples separately as in the source. Score after saving the choices. Compare the actual program, full task results and all 1024 test records. Confirm any unchanged source choices and compare with the original timings only within their own comparisons.
+* The new algorithm uses a known property of the machine. It does not address a setting where the transitions are opaque or the target does not expose the last three outputs. Any difference between the conditions measures sensitivity to the baseline in this specific machine.

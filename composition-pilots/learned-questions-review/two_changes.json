@@ -1,0 +1,702 @@
+{
+  "892631.00": {
+    "before": [
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "reverse_distinct_fields",
+    "edits": 10086,
+    "work": 90878,
+    "matched": 284,
+    "passing": [
+      [
+        "left",
+        "arg0",
+        "has",
+        "keep",
+        "unique",
+        "reverse"
+      ]
+    ]
+  },
+  "892631.01": {
+    "before": [
+      "arg1",
+      "prefix",
+      "keep",
+      "words",
+      "first"
+    ],
+    "group": "reverse_distinct_fields",
+    "edits": 5043,
+    "work": 31585,
+    "matched": 10,
+    "passing": []
+  },
+  "892631.02": {
+    "before": [
+      "left",
+      "arg2",
+      "prefix",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "reverse_distinct_fields",
+    "edits": 10086,
+    "work": 86814,
+    "matched": 305,
+    "passing": [
+      [
+        "left",
+        "arg2",
+        "has",
+        "keep",
+        "unique",
+        "reverse"
+      ]
+    ]
+  },
+  "892631.24": {
+    "before": [
+      "right",
+      "arg0",
+      "equal",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "normalize_field_then_filter",
+    "edits": 10086,
+    "work": 94898,
+    "matched": 269,
+    "passing": []
+  },
+  "892631.25": {
+    "before": [
+      "left",
+      "arg1",
+      "equal",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "normalize_field_then_filter",
+    "edits": 10086,
+    "work": 94844,
+    "matched": 269,
+    "passing": [
+      [
+        "left",
+        "lower",
+        "unique",
+        "arg1",
+        "has",
+        "keep"
+      ]
+    ]
+  },
+  "892631.26": {
+    "before": [
+      "left",
+      "arg2",
+      "suffix",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "normalize_field_then_filter",
+    "edits": 10086,
+    "work": 88788,
+    "matched": 324,
+    "passing": [
+      [
+        "left",
+        "lower",
+        "unique",
+        "arg2",
+        "has",
+        "keep"
+      ]
+    ]
+  },
+  "892631.33": {
+    "before": [
+      "arg1",
+      "prefix",
+      "keep",
+      "arg0",
+      "has",
+      "reject",
+      "unique",
+      "length"
+    ],
+    "group": "two_scopes",
+    "edits": 5535,
+    "work": 67378,
+    "matched": 56,
+    "passing": []
+  },
+  "892631.34": {
+    "before": [
+      "arg2",
+      "prefix",
+      "keep",
+      "arg1",
+      "has",
+      "reject",
+      "countLF"
+    ],
+    "group": "two_scopes",
+    "edits": 2009,
+    "work": 14237,
+    "matched": 2,
+    "passing": []
+  },
+  "892631.35": {
+    "before": [
+      "arg1",
+      "suffix",
+      "keep",
+      "arg2",
+      "has",
+      "reject",
+      "length"
+    ],
+    "group": "two_scopes",
+    "edits": 2009,
+    "work": 16252,
+    "matched": 5,
+    "passing": []
+  },
+  "892631.38": {
+    "before": [
+      "arg1",
+      "equal",
+      "keep"
+    ],
+    "group": "inspect_only_an_end",
+    "edits": 0,
+    "work": 0,
+    "matched": 0,
+    "passing": []
+  },
+  "892631.50": {
+    "before": [
+      "arg2",
+      "has",
+      "keep",
+      "arg0",
+      "has",
+      "reject",
+      "unique",
+      "length"
+    ],
+    "group": "change_case_between_filters",
+    "edits": 5535,
+    "work": 46840,
+    "matched": 4,
+    "passing": [
+      [
+        "arg2",
+        "has",
+        "keep",
+        "lower",
+        "arg0",
+        "has",
+        "reject",
+        "length"
+      ]
+    ]
+  },
+  "892632.00": {
+    "before": [
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "reverse_distinct_fields",
+    "edits": 10086,
+    "work": 108040,
+    "matched": 280,
+    "passing": [
+      [
+        "left",
+        "arg0",
+        "has",
+        "keep",
+        "unique",
+        "reverse"
+      ]
+    ]
+  },
+  "892632.01": {
+    "before": [
+      "left",
+      "arg1",
+      "prefix",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "reverse_distinct_fields",
+    "edits": 10086,
+    "work": 87218,
+    "matched": 267,
+    "passing": [
+      [
+        "left",
+        "arg1",
+        "has",
+        "keep",
+        "unique",
+        "reverse"
+      ]
+    ]
+  },
+  "892632.02": {
+    "before": [
+      "left",
+      "arg2",
+      "prefix",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "reverse_distinct_fields",
+    "edits": 10086,
+    "work": 86878,
+    "matched": 264,
+    "passing": [
+      [
+        "left",
+        "arg2",
+        "has",
+        "keep",
+        "unique",
+        "reverse"
+      ]
+    ]
+  },
+  "892632.21": {
+    "before": [
+      "left",
+      "unique",
+      "sort",
+      "arg0",
+      "prefix",
+      "reject",
+      "arg2",
+      "suffix",
+      "reject",
+      "last"
+    ],
+    "group": "field_from_extreme_row",
+    "edits": 25215,
+    "work": 316222,
+    "matched": 313,
+    "passing": [
+      [
+        "arg0",
+        "has",
+        "reject",
+        "unique",
+        "sort",
+        "arg0",
+        "prefix",
+        "reject",
+        "left",
+        "last"
+      ]
+    ]
+  },
+  "892632.24": {
+    "before": [
+      "right",
+      "arg0",
+      "equal",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "normalize_field_then_filter",
+    "edits": 10086,
+    "work": 99638,
+    "matched": 269,
+    "passing": []
+  },
+  "892632.25": {
+    "before": [
+      "left",
+      "arg1",
+      "equal",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "normalize_field_then_filter",
+    "edits": 10086,
+    "work": 86804,
+    "matched": 269,
+    "passing": [
+      [
+        "left",
+        "lower",
+        "unique",
+        "arg1",
+        "has",
+        "keep"
+      ]
+    ]
+  },
+  "892632.26": {
+    "before": [
+      "left",
+      "arg2",
+      "suffix",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "normalize_field_then_filter",
+    "edits": 10086,
+    "work": 101372,
+    "matched": 328,
+    "passing": [
+      [
+        "left",
+        "lower",
+        "unique",
+        "arg2",
+        "has",
+        "keep"
+      ]
+    ]
+  },
+  "892632.33": {
+    "before": [
+      "arg1",
+      "prefix",
+      "keep",
+      "countLF"
+    ],
+    "group": "two_scopes",
+    "edits": 164,
+    "work": 552,
+    "matched": 0,
+    "passing": []
+  },
+  "892632.34": {
+    "before": [
+      "arg2",
+      "prefix",
+      "keep",
+      "arg1",
+      "has",
+      "reject",
+      "countLF"
+    ],
+    "group": "two_scopes",
+    "edits": 2009,
+    "work": 13041,
+    "matched": 1,
+    "passing": []
+  },
+  "892632.35": {
+    "before": [
+      "arg1",
+      "suffix",
+      "keep",
+      "arg2",
+      "has",
+      "reject",
+      "length"
+    ],
+    "group": "two_scopes",
+    "edits": 2009,
+    "work": 16117,
+    "matched": 7,
+    "passing": []
+  },
+  "892632.36": {
+    "before": [
+      "arg2",
+      "suffix",
+      "keep",
+      "left",
+      "arg0",
+      "equal",
+      "reject",
+      "unique",
+      "sort",
+      "dropfirst"
+    ],
+    "group": "inspect_only_an_end",
+    "edits": 25215,
+    "work": 667448,
+    "matched": 10,
+    "passing": []
+  },
+  "892632.39": {
+    "before": [
+      "right",
+      "last",
+      "arg2",
+      "equal",
+      "reject"
+    ],
+    "group": "inspect_only_an_end",
+    "edits": 5043,
+    "work": 31723,
+    "matched": 4,
+    "passing": []
+  },
+  "892632.40": {
+    "before": [
+      "right",
+      "last",
+      "arg1",
+      "suffix",
+      "reject"
+    ],
+    "group": "inspect_only_an_end",
+    "edits": 5043,
+    "work": 32406,
+    "matched": 4,
+    "passing": []
+  },
+  "892633.00": {
+    "before": [
+      "left",
+      "arg0",
+      "equal",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "reverse_distinct_fields",
+    "edits": 10086,
+    "work": 90782,
+    "matched": 280,
+    "passing": [
+      [
+        "left",
+        "arg0",
+        "has",
+        "keep",
+        "unique",
+        "reverse"
+      ]
+    ]
+  },
+  "892633.01": {
+    "before": [
+      "left",
+      "arg1",
+      "prefix",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "reverse_distinct_fields",
+    "edits": 10086,
+    "work": 86936,
+    "matched": 257,
+    "passing": [
+      [
+        "left",
+        "arg1",
+        "has",
+        "keep",
+        "unique",
+        "reverse"
+      ]
+    ]
+  },
+  "892633.02": {
+    "before": [
+      "left",
+      "arg2",
+      "prefix",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "reverse_distinct_fields",
+    "edits": 10086,
+    "work": 88818,
+    "matched": 300,
+    "passing": [
+      [
+        "left",
+        "arg2",
+        "has",
+        "keep",
+        "unique",
+        "reverse"
+      ]
+    ]
+  },
+  "892633.24": {
+    "before": [
+      "right",
+      "arg0",
+      "equal",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "normalize_field_then_filter",
+    "edits": 10086,
+    "work": 87542,
+    "matched": 275,
+    "passing": []
+  },
+  "892633.25": {
+    "before": [
+      "left",
+      "arg1",
+      "equal",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "normalize_field_then_filter",
+    "edits": 10086,
+    "work": 87696,
+    "matched": 269,
+    "passing": [
+      [
+        "left",
+        "lower",
+        "unique",
+        "arg1",
+        "has",
+        "keep"
+      ]
+    ]
+  },
+  "892633.26": {
+    "before": [
+      "right",
+      "arg2",
+      "suffix",
+      "keep",
+      "unique",
+      "sort"
+    ],
+    "group": "normalize_field_then_filter",
+    "edits": 10086,
+    "work": 89778,
+    "matched": 279,
+    "passing": []
+  },
+  "892633.33": {
+    "before": [
+      "arg1",
+      "prefix",
+      "keep",
+      "arg0",
+      "has",
+      "reject",
+      "countLF"
+    ],
+    "group": "two_scopes",
+    "edits": 2009,
+    "work": 14425,
+    "matched": 1,
+    "passing": []
+  },
+  "892633.34": {
+    "before": [
+      "arg2",
+      "prefix",
+      "keep",
+      "arg1",
+      "has",
+      "reject",
+      "countLF"
+    ],
+    "group": "two_scopes",
+    "edits": 2009,
+    "work": 12015,
+    "matched": 1,
+    "passing": []
+  },
+  "892633.35": {
+    "before": [
+      "arg0",
+      "prefix",
+      "keep",
+      "arg2",
+      "has",
+      "reject",
+      "length"
+    ],
+    "group": "two_scopes",
+    "edits": 2009,
+    "work": 14954,
+    "matched": 1,
+    "passing": []
+  },
+  "892633.37": {
+    "before": [
+      "first",
+      "left",
+      "arg0",
+      "suffix",
+      "keep"
+    ],
+    "group": "inspect_only_an_end",
+    "edits": 5043,
+    "work": 91775,
+    "matched": 9,
+    "passing": [
+      [
+        "first",
+        "arg1",
+        "has",
+        "keep",
+        "left"
+      ]
+    ]
+  },
+  "892633.40": {
+    "before": [
+      "right",
+      "last",
+      "arg2",
+      "suffix",
+      "reject"
+    ],
+    "group": "inspect_only_an_end",
+    "edits": 5043,
+    "work": 45021,
+    "matched": 4,
+    "passing": []
+  },
+  "892633.41": {
+    "before": [
+      "right",
+      "last",
+      "arg0",
+      "equal",
+      "reject",
+      "arg2",
+      "has",
+      "reject"
+    ],
+    "group": "inspect_only_an_end",
+    "edits": 10086,
+    "work": 134278,
+    "matched": 32,
+    "passing": []
+  }
+}

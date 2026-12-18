@@ -1,0 +1,5010 @@
+{
+ "totals": {
+  "learn192": {
+   "n": 16,
+   "correct": 16,
+   "by1000": 0,
+   "by3000": 8,
+   "by10000": 12,
+   "charge": 110334,
+   "actual": 110334,
+   "inner": 13669188,
+   "requests": 3882575,
+   "stats": {}
+  },
+  "pos_learn192": {
+   "n": 16,
+   "correct": 16,
+   "by1000": 0,
+   "by3000": 8,
+   "by10000": 16,
+   "charge": 73470,
+   "actual": 73470,
+   "inner": 9104069,
+   "requests": 2790739,
+   "stats": {}
+  },
+  "pos_hand192": {
+   "n": 16,
+   "correct": 16,
+   "by1000": 0,
+   "by3000": 8,
+   "by10000": 16,
+   "charge": 67326,
+   "actual": 67326,
+   "inner": 8291477,
+   "requests": 2618671,
+   "stats": {}
+  }
+ },
+ "rows": [
+  {
+   "task": "first_name",
+   "scope": "current",
+   "seed": 87401741,
+   "flip": false,
+   "runs": {
+    "learn192": {
+     "attempts": 1484,
+     "code": [
+      "f8",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12639,
+      "inner": 175350,
+      "requests": 74837,
+      "uncached": 2727
+     },
+     "lanes": [
+      970,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1484,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 1484,
+     "code": [
+      "f8",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12639,
+      "inner": 175350,
+      "requests": 74837,
+      "uncached": 2727
+     },
+     "lanes": [
+      970,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.11471444008846197,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.11471444008846197,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1484,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 1484,
+     "code": [
+      "f8",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12639,
+      "inner": 175350,
+      "requests": 74837,
+      "uncached": 2727
+     },
+     "lanes": [
+      970,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1484,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "first_name",
+   "scope": "config",
+   "seed": 87401741,
+   "flip": false,
+   "runs": {
+    "learn192": {
+     "attempts": 2973,
+     "code": [
+      "f14",
+      "f8",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 24300,
+      "inner": 353827,
+      "requests": 111783,
+      "uncached": 3575
+     },
+     "lanes": [
+      2048,
+      923
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 2973,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 1437,
+     "code": [
+      "f14",
+      "f8",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12277,
+      "inner": 175264,
+      "requests": 74829,
+      "uncached": 2727
+     },
+     "lanes": [
+      512,
+      923
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.8852855599115381,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.8852855599115381,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1437,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 1437,
+     "code": [
+      "f14",
+      "f8",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12277,
+      "inner": 175264,
+      "requests": 74829,
+      "uncached": 2727
+     },
+     "lanes": [
+      512,
+      923
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 512,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1437,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "lower_last",
+   "scope": "current",
+   "seed": 87401741,
+   "flip": false,
+   "runs": {
+    "learn192": {
+     "attempts": 8542,
+     "code": [
+      "f8",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 68335,
+      "inner": 995122,
+      "requests": 277663,
+      "uncached": 5850
+     },
+     "lanes": [
+      6492,
+      2048
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 8542,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 7006,
+     "code": [
+      "f8",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 56289,
+      "inner": 783365,
+      "requests": 231129,
+      "uncached": 5395
+     },
+     "lanes": [
+      6492,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.11763517770327446,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.3333333333333333,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.11763517770327446,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.3333333333333333,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 7006,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 7006,
+     "code": [
+      "f8",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 56289,
+      "inner": 783365,
+      "requests": 231129,
+      "uncached": 5395
+     },
+     "lanes": [
+      6492,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.3333333333333333,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.3333333333333333,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 7006,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "lower_last",
+   "scope": "config",
+   "seed": 87401741,
+   "flip": false,
+   "runs": {
+    "learn192": {
+     "attempts": 14754,
+     "code": [
+      "f14",
+      "f8",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 116995,
+      "inner": 1780293,
+      "requests": 481857,
+      "uncached": 6418
+     },
+     "lanes": [
+      8192,
+      6560
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 14754,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 7074,
+     "code": [
+      "f14",
+      "f8",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 56219,
+      "inner": 883355,
+      "requests": 256610,
+      "uncached": 5547
+     },
+     "lanes": [
+      512,
+      6560
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.8192483242851748,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.8192483242851748,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 7074,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 7074,
+     "code": [
+      "f14",
+      "f8",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 56219,
+      "inner": 883355,
+      "requests": 256610,
+      "uncached": 5547
+     },
+     "lanes": [
+      512,
+      6560
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 512,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 7074,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "first_name",
+   "scope": "current",
+   "seed": 87401741,
+   "flip": true,
+   "runs": {
+    "learn192": {
+     "attempts": 1439,
+     "code": [
+      "f9",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12293,
+      "inner": 178428,
+      "requests": 75733,
+      "uncached": 2727
+     },
+     "lanes": [
+      925,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1439,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 1439,
+     "code": [
+      "f9",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12293,
+      "inner": 178428,
+      "requests": 75733,
+      "uncached": 2727
+     },
+     "lanes": [
+      925,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.11471444008846197,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.11471444008846197,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1439,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 1439,
+     "code": [
+      "f9",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12293,
+      "inner": 178428,
+      "requests": 75733,
+      "uncached": 2727
+     },
+     "lanes": [
+      925,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1439,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "first_name",
+   "scope": "config",
+   "seed": 87401741,
+   "flip": true,
+   "runs": {
+    "learn192": {
+     "attempts": 2973,
+     "code": [
+      "f15",
+      "f9",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 24300,
+      "inner": 358062,
+      "requests": 112993,
+      "uncached": 3575
+     },
+     "lanes": [
+      2048,
+      923
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 2973,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 1437,
+     "code": [
+      "f15",
+      "f9",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12277,
+      "inner": 178400,
+      "requests": 75725,
+      "uncached": 2727
+     },
+     "lanes": [
+      512,
+      923
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.8852855599115381,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.8852855599115381,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1437,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 1437,
+     "code": [
+      "f15",
+      "f9",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12277,
+      "inner": 178400,
+      "requests": 75725,
+      "uncached": 2727
+     },
+     "lanes": [
+      512,
+      923
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 512,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1437,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "lower_last",
+   "scope": "current",
+   "seed": 87401741,
+   "flip": true,
+   "runs": {
+    "learn192": {
+     "attempts": 8539,
+     "code": [
+      "f9",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 68311,
+      "inner": 995098,
+      "requests": 277663,
+      "uncached": 5850
+     },
+     "lanes": [
+      6489,
+      2048
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 8539,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 7003,
+     "code": [
+      "f9",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 56265,
+      "inner": 786477,
+      "requests": 232025,
+      "uncached": 5395
+     },
+     "lanes": [
+      6489,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.11763517770327446,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.3333333333333333,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.11763517770327446,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.3333333333333333,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 7003,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 7003,
+     "code": [
+      "f9",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 56265,
+      "inner": 786477,
+      "requests": 232025,
+      "uncached": 5395
+     },
+     "lanes": [
+      6489,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.3333333333333333,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.3333333333333333,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 7003,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "lower_last",
+   "scope": "config",
+   "seed": 87401741,
+   "flip": true,
+   "runs": {
+    "learn192": {
+     "attempts": 14754,
+     "code": [
+      "f15",
+      "f9",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 116995,
+      "inner": 1780293,
+      "requests": 481857,
+      "uncached": 6418
+     },
+     "lanes": [
+      8192,
+      6560
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 14754,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 7074,
+     "code": [
+      "f15",
+      "f9",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 56219,
+      "inner": 886491,
+      "requests": 257506,
+      "uncached": 5547
+     },
+     "lanes": [
+      512,
+      6560
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.8192483242851748,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.8192483242851748,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 7074,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 7074,
+     "code": [
+      "f15",
+      "f9",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 56219,
+      "inner": 886491,
+      "requests": 257506,
+      "uncached": 5547
+     },
+     "lanes": [
+      512,
+      6560
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 512,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 7074,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "first_name",
+   "scope": "current",
+   "seed": 98272609,
+   "flip": false,
+   "runs": {
+    "learn192": {
+     "attempts": 1484,
+     "code": [
+      "f8",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12639,
+      "inner": 183581,
+      "requests": 78466,
+      "uncached": 2827
+     },
+     "lanes": [
+      970,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1484,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 1484,
+     "code": [
+      "f8",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12639,
+      "inner": 183581,
+      "requests": 78466,
+      "uncached": 2827
+     },
+     "lanes": [
+      970,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.11471444008846197,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.11471444008846197,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1484,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 1484,
+     "code": [
+      "f8",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12639,
+      "inner": 183581,
+      "requests": 78466,
+      "uncached": 2827
+     },
+     "lanes": [
+      970,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1484,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "first_name",
+   "scope": "config",
+   "seed": 98272609,
+   "flip": false,
+   "runs": {
+    "learn192": {
+     "attempts": 2973,
+     "code": [
+      "f14",
+      "f8",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 24358,
+      "inner": 386405,
+      "requests": 118848,
+      "uncached": 3815
+     },
+     "lanes": [
+      2048,
+      923
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 2973,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 1437,
+     "code": [
+      "f14",
+      "f8",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12277,
+      "inner": 183522,
+      "requests": 78476,
+      "uncached": 2827
+     },
+     "lanes": [
+      512,
+      923
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.8852855599115381,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.8852855599115381,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1437,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 1437,
+     "code": [
+      "f14",
+      "f8",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12277,
+      "inner": 183522,
+      "requests": 78476,
+      "uncached": 2827
+     },
+     "lanes": [
+      512,
+      923
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 512,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1437,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "lower_last",
+   "scope": "current",
+   "seed": 98272609,
+   "flip": false,
+   "runs": {
+    "learn192": {
+     "attempts": 8452,
+     "code": [
+      "f8",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 67603,
+      "inner": 1057619,
+      "requests": 295521,
+      "uncached": 6032
+     },
+     "lanes": [
+      6402,
+      2048
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 8452,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 8452,
+     "code": [
+      "f8",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 67603,
+      "inner": 1057619,
+      "requests": 295521,
+      "uncached": 6032
+     },
+     "lanes": [
+      6402,
+      2048
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.3766587843799805,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.8333333333333334,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.3766587843799805,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.8333333333333334,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.3766587843799805,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.8333333333333334,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.3766587843799805,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.8333333333333334,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 8452,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 6916,
+     "code": [
+      "f8",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 55559,
+      "inner": 853098,
+      "requests": 250112,
+      "uncached": 5585
+     },
+     "lanes": [
+      6402,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.8333333333333334,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.8333333333333334,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 6916,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "lower_last",
+   "scope": "config",
+   "seed": 98272609,
+   "flip": false,
+   "runs": {
+    "learn192": {
+     "attempts": 14553,
+     "code": [
+      "f14",
+      "f8",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 115193,
+      "inner": 1894889,
+      "requests": 499576,
+      "uncached": 6634
+     },
+     "lanes": [
+      8192,
+      6359
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 14553,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 8409,
+     "code": [
+      "f14",
+      "f8",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 66691,
+      "inner": 1098211,
+      "requests": 301548,
+      "uncached": 5976
+     },
+     "lanes": [
+      2048,
+      6359
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.7325323227417084,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.6666666666666666,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.7325323227417084,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.6666666666666666,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.7325323227417084,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.6666666666666666,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.7325323227417084,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.6666666666666666,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 8409,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 6873,
+     "code": [
+      "f14",
+      "f8",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 54610,
+      "inner": 895328,
+      "requests": 261176,
+      "uncached": 5718
+     },
+     "lanes": [
+      512,
+      6359
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 512,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.6666666666666666,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.6666666666666666,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 6873,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "first_name",
+   "scope": "current",
+   "seed": 98272609,
+   "flip": true,
+   "runs": {
+    "learn192": {
+     "attempts": 1439,
+     "code": [
+      "f9",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12293,
+      "inner": 186869,
+      "requests": 79422,
+      "uncached": 2827
+     },
+     "lanes": [
+      925,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1439,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 1439,
+     "code": [
+      "f9",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12293,
+      "inner": 186869,
+      "requests": 79422,
+      "uncached": 2827
+     },
+     "lanes": [
+      925,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.11471444008846197,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.11471444008846197,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1439,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 1439,
+     "code": [
+      "f9",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12293,
+      "inner": 186869,
+      "requests": 79422,
+      "uncached": 2827
+     },
+     "lanes": [
+      925,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1439,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "first_name",
+   "scope": "config",
+   "seed": 98272609,
+   "flip": true,
+   "runs": {
+    "learn192": {
+     "attempts": 2973,
+     "code": [
+      "f15",
+      "f9",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 24370,
+      "inner": 390881,
+      "requests": 121266,
+      "uncached": 3815
+     },
+     "lanes": [
+      2048,
+      923
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 2973,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 1437,
+     "code": [
+      "f15",
+      "f9",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12277,
+      "inner": 186868,
+      "requests": 79432,
+      "uncached": 2827
+     },
+     "lanes": [
+      512,
+      923
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.8852855599115381,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.8852855599115381,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1437,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 1437,
+     "code": [
+      "f15",
+      "f9",
+      "first",
+      "base"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 12277,
+      "inner": 186868,
+      "requests": 79432,
+      "uncached": 2827
+     },
+     "lanes": [
+      512,
+      923
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 512,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.5,
+         0.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 1437,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "lower_last",
+   "scope": "current",
+   "seed": 98272609,
+   "flip": true,
+   "runs": {
+    "learn192": {
+     "attempts": 8449,
+     "code": [
+      "f9",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 67579,
+      "inner": 1057582,
+      "requests": 295514,
+      "uncached": 6032
+     },
+     "lanes": [
+      6399,
+      2048
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 8449,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 8449,
+     "code": [
+      "f9",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 67579,
+      "inner": 1057582,
+      "requests": 295514,
+      "uncached": 6032
+     },
+     "lanes": [
+      6399,
+      2048
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.3766587843799805,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.8333333333333334,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.3766587843799805,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.8333333333333334,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.3766587843799805,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.8333333333333334,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.3766587843799805,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.8333333333333334,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 8449,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 6913,
+     "code": [
+      "f9",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 55535,
+      "inner": 856407,
+      "requests": 251061,
+      "uncached": 5585
+     },
+     "lanes": [
+      6399,
+      512
+     ],
+     "winner": 0,
+     "events": [
+      {
+       "end": 512,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.8333333333333334,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.0,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.8333333333333334,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 6913,
+     "extra": 24
+    }
+   }
+  },
+  {
+   "task": "lower_last",
+   "scope": "config",
+   "seed": 98272609,
+   "flip": true,
+   "runs": {
+    "learn192": {
+     "attempts": 14553,
+     "code": [
+      "f15",
+      "f9",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 115193,
+      "inner": 1894889,
+      "requests": 499576,
+      "uncached": 6634
+     },
+     "lanes": [
+      8192,
+      6359
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.5,
+       "lead": 0,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 14553,
+     "extra": 24
+    },
+    "pos_learn192": {
+     "attempts": 8409,
+     "code": [
+      "f15",
+      "f9",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 66703,
+      "inner": 1102687,
+      "requests": 303966,
+      "uncached": 5976
+     },
+     "lanes": [
+      2048,
+      6359
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 128,
+       "p": 0.7325323227417084,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.6666666666666666,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 512,
+       "p": 0.7325323227417084,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.6666666666666666,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 2048,
+       "p": 0.7325323227417084,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.6666666666666666,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 0.7325323227417084,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.6666666666666666,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 8409,
+     "extra": 24
+    },
+    "pos_hand192": {
+     "attempts": 6873,
+     "code": [
+      "f15",
+      "f9",
+      "last",
+      "base",
+      "lower"
+     ],
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base",
+      "lower"
+     ],
+     "stats": {},
+     "costs": {
+      "steps": 54610,
+      "inner": 898674,
+      "requests": 262132,
+      "uncached": 5718
+     },
+     "lanes": [
+      512,
+      6359
+     ],
+     "winner": 1,
+     "events": [
+      {
+       "end": 512,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.6666666666666666,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      },
+      {
+       "end": 8192,
+       "p": 1.0,
+       "lead": 1,
+       "x": [
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.6666666666666666,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     ],
+     "matches": 48,
+     "ok": true,
+     "charge": 6873,
+     "extra": 24
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "sample_ms": 1252.0522499978542,
+ "train": {
+  "features_ms": 0.0004590153694152832,
+  "fit_ms": 296.58337500691414,
+  "rows": 25324,
+  "weights": 6987
+ },
+ "counts": {
+  "walks": 7800,
+  "multiple_calls": 141,
+  "changed_wd_integer": 42,
+  "depth_eight": 135,
+  "barred_edges": 45
+ },
+ "split_ms": 2.816041976213455,
+ "split_error": 3.5762786865234375e-07,
+ "expanded_weights": 7526,
+ "calls": [
+  {
+   "name": "f14",
+   "src": "P",
+   "dst": "P",
+   "body": [
+    "f10",
+    "f12"
+   ],
+   "from_tasks": [
+    "all",
+    "basename",
+    "project"
+   ]
+  },
+  {
+   "name": "f15",
+   "src": "P",
+   "dst": "P",
+   "body": [
+    "f11",
+    "f13"
+   ],
+   "from_tasks": [
+    "all",
+    "basename",
+    "project"
+   ]
+  },
+  {
+   "name": "f16",
+   "src": "S",
+   "dst": "SS",
+   "body": [
+    "lines",
+    "filter(trim contains1)"
+   ],
+   "from_tasks": [
+    "f3"
+   ]
+  },
+  {
+   "name": "f17",
+   "src": "S",
+   "dst": "SS",
+   "body": [
+    "lines",
+    "filter(trim contains0)"
+   ],
+   "from_tasks": [
+    "f4"
+   ]
+  },
+  {
+   "name": "f18",
+   "src": "SS",
+   "dst": "I",
+   "body": [
+    "filter(trim contains1)",
+    "count"
+   ],
+   "from_tasks": [
+    "f5"
+   ]
+  },
+  {
+   "name": "f19",
+   "src": "SS",
+   "dst": "I",
+   "body": [
+    "filter(trim contains0)",
+    "count"
+   ],
+   "from_tasks": [
+    "f6"
+   ]
+  },
+  {
+   "name": "f20",
+   "src": "PP",
+   "dst": "PP",
+   "body": [
+    "filter(dir not)",
+    "sort"
+   ],
+   "from_tasks": [
+    "f7"
+   ]
+  },
+  {
+   "name": "f21",
+   "src": "PP",
+   "dst": "PP",
+   "body": [
+    "sort",
+    "filter(base ends1)"
+   ],
+   "from_tasks": [
+    "f8"
+   ]
+  },
+  {
+   "name": "f22",
+   "src": "PP",
+   "dst": "PP",
+   "body": [
+    "sort",
+    "filter(base ends0)"
+   ],
+   "from_tasks": [
+    "f9"
+   ]
+  },
+  {
+   "name": "f23",
+   "src": "PP",
+   "dst": "P",
+   "body": [
+    "first",
+    "cd"
+   ],
+   "from_tasks": [
+    "f10",
+    "f11"
+   ]
+  },
+  {
+   "name": "f24",
+   "src": "S",
+   "dst": "P",
+   "body": [
+    "trim",
+    "resolve"
+   ],
+   "from_tasks": [
+    "f12",
+    "f13"
+   ]
+  }
+ ]
+}

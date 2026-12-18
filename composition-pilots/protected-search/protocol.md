@@ -1,0 +1,20 @@
+# Protected primitive search
+
+The earlier 180 attempts are development data. We replayed the nine regressions there and measured a first version of the new method. The original three calls are retired. The beam remains eight states wide. No question optimization is part of this run.
+
+## Primary test
+
+Use 24 new program patterns in 12 groups. Rotate argument positions for patterns with operands. Test 64 definitions on generated input and the same 64 on windows from six standard-library files. A large part of each program can be familiar. Check that complete templates do not occur in either previous experiment or the normalized training programs. Each attempt has six demonstrations plus the independent review's fixed example. Check exact stdout on 52 additional inputs. Check each distinct expected output against Unix. Preserve outcomes by domain and task, including regressions, first-fit errors and budget failures.
+
+Offer both arms identical primary searches and stop if either finds an exact fit to the demonstrations. Never use verification data to decide when to continue.
+
+1. Run the original primitive search with 1,600 proposals. If it fails to fit, run the learned primitive policy with 12 choices per state.
+2. For unanswered tasks only, spend the remaining budget on a broader search. Use the same policy with 20 choices per state and half the action score weight. Compare primitive expressions alone against primitives plus gated calls. The primary gate mixes the predicted call distribution and historical frequencies equally. This choice reflects the better performance of the frequency control during development. Always report separate fully learned and frequency-only controls. The latter still uses learned primitive preferences.
+3. The primary comparison is the **mixed broader search against the equally funded broader primitive search**, with the identical prefix. All arms have the same limit of 48,000 primitive applications per task. Charge calls at their full body length on each example and include all earlier passes. Time includes feature extraction, neural inference and unsuccessful attempts. The primitive budget measures interpreter work only. Report elapsed costs separately. A protected answer cannot be displaced. The primitive fallback remains a real competitor and can find answers the library misses.
+4. As a secondary comparison allow each selector to act directly after the first original search with 12 choices per state. This measures the effect of giving the library an earlier opportunity. Report all results without selecting a winner on test data. A credible transfer win should improve verified solves over the funded primitive alternative across the new domains. A tie or an improvement only over a weaker search does not establish the claim.
+
+## Hypothesis coverage
+
+Separately, without a seventh answer, run the original primitive search on the first six examples. For each task with a first fit collect up to 12 rival programs two ways. Use the previous one-edit generator or a learned primitive beam which continues after finding matches. Retain up to four different program paths reaching one identical intermediate state in a layer. Collect different complete programs before discarding duplicate states. Include the original first fit in both sets. The collector cannot see the seventh answer or any checks. Measure coverage on wrong first fits. Compare the first surviving program when shown the same fixed seventh example. Charge generation and survival checks. Report actual costs as well as the shared ceiling. Coverage is an offline diagnostic, not the solve count of a deployable selector.
+
+Training uses the verified earlier search programs and random one- and two-expression problems. The later 180 attempts are used for development diagnostics only. The code, policy, tasks, earlier artifacts and comparison rules are hashed before the first new examples are generated. All tests use local source files and generated records with predetermined operations.

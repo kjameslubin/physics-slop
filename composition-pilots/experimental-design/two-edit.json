@@ -1,0 +1,458 @@
+{
+ "beam": {
+  "steps": 9589,
+  "at": [
+   1397,
+   1517,
+   5770,
+   6294,
+   6295,
+   6312,
+   6875,
+   8202,
+   9260
+  ],
+  "cost": {
+   "steps": 74252,
+   "inner": 706896,
+   "requests": 152527,
+   "uncached": 4787
+  },
+  "ms": 277.9985420056619,
+  "programs": [
+   [
+    "f15",
+    "f2",
+    "first",
+    "lower"
+   ],
+   [
+    "f15",
+    "f2",
+    "map(lower)",
+    "first"
+   ],
+   [
+    "f15",
+    "f9",
+    "map(base)",
+    "map(lower)",
+    "first"
+   ],
+   [
+    "f15",
+    "f2",
+    "first",
+    "lower",
+    "trim"
+   ],
+   [
+    "f15",
+    "f2",
+    "first",
+    "lower",
+    "lower"
+   ],
+   [
+    "f15",
+    "f2",
+    "first",
+    "upper",
+    "lower"
+   ],
+   [
+    "f15",
+    "cd",
+    "f2",
+    "first",
+    "lower"
+   ],
+   [
+    "f15",
+    "f7",
+    "map(base)",
+    "map(lower)",
+    "first"
+   ],
+   [
+    "f15",
+    "f11",
+    "f9",
+    "map(base)",
+    "map(lower)",
+    "first"
+   ]
+  ]
+ },
+ "hits": [
+  11,
+  11,
+  24,
+  11,
+  11,
+  11,
+  11,
+  11,
+  24
+ ],
+ "one_edit": {
+  "tested": 84,
+  "hits": [
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   20,
+   20,
+   11,
+   20,
+   20,
+   11,
+   20,
+   20,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11
+  ]
+ },
+ "choices": {
+  "active": {
+   "stats": {
+    "actions": [
+     [
+      "write",
+      1,
+      0,
+      1
+     ]
+    ],
+    "index": 4,
+    "distinct": 3,
+    "split": 2,
+    "raw_split": 14,
+    "steps": [
+     {
+      "candidate": 4,
+      "groups": 3,
+      "score": 2
+     },
+     {
+      "candidate": 12,
+      "groups": 3,
+      "score": 2
+     },
+     {
+      "candidate": 24,
+      "groups": 3,
+      "score": 2
+     },
+     {
+      "candidate": 36,
+      "groups": 3,
+      "score": 2
+     }
+    ],
+    "choices": 48,
+    "edits": 120,
+    "files": [
+     "link4.cfg",
+     "other/not here.py",
+     "repo/files 15/!new0",
+     "repo/files 15/CAP54.py",
+     "repo/files 15/copy4-Nine8.py",
+     "repo/files 15/g 0/copy4-Foxtrot86.py",
+     "repo/files 15/g 0/copy4-zed31.py",
+     "repo/files 15/g 1/Nine8.py",
+     "repo/files 15/g 1/bravo49.dat",
+     "repo/files 15/g 1/copy4-MiX68.dat",
+     "repo/files 15/g 1/copy4-xyz73.dat",
+     "repo/files 15/g 2/copy4-_New7.dat",
+     "repo/files 15/g 3/copy4-Ab73.dat",
+     "repo/files 15/g 3/copy4-delta60.py",
+     "repo/files 15/g 4/flat17.py",
+     "repo/kid0/kid1/noise/outside.py",
+     "repo/link4.cfg"
+    ],
+    "cost": {
+     "steps": 7889,
+     "inner": 27526,
+     "requests": 14197,
+     "uncached": 2987
+    },
+    "ms": 279.7572090057656
+   },
+   "predictions": [
+    [
+     "S",
+     "!new0"
+    ],
+    [
+     "S",
+     "!new0"
+    ],
+    [
+     "S",
+     "cap54.py"
+    ],
+    [
+     "S",
+     "!new0"
+    ],
+    [
+     "S",
+     "!new0"
+    ],
+    [
+     "S",
+     "!new0"
+    ],
+    [
+     "S",
+     "!new0"
+    ],
+    [
+     "S",
+     "!new0"
+    ],
+    [
+     "S",
+     "cap54.py"
+    ]
+   ],
+   "answer": "cap54.py",
+   "index": 2,
+   "checks": 24
+  },
+  "random": {
+   "stats": {
+    "actions": [
+     [
+      "write",
+      1,
+      0,
+      1
+     ]
+    ],
+    "index": 4,
+    "distinct": 3,
+    "split": 2,
+    "raw_split": 14,
+    "steps": [
+     {
+      "candidate": 4,
+      "groups": 3,
+      "score": 2
+     },
+     {
+      "candidate": 13,
+      "groups": 3,
+      "score": 2
+     },
+     {
+      "candidate": 24,
+      "groups": 3,
+      "score": 2
+     },
+     {
+      "candidate": 36,
+      "groups": 3,
+      "score": 2
+     }
+    ],
+    "choices": 48,
+    "edits": 120,
+    "files": [
+     "link4.cfg",
+     "other/not here.py",
+     "repo/files 15/!new0",
+     "repo/files 15/CAP54.py",
+     "repo/files 15/copy4-Nine8.py",
+     "repo/files 15/g 0/copy4-Foxtrot86.py",
+     "repo/files 15/g 0/copy4-zed31.py",
+     "repo/files 15/g 1/Nine8.py",
+     "repo/files 15/g 1/bravo49.dat",
+     "repo/files 15/g 1/copy4-MiX68.dat",
+     "repo/files 15/g 1/copy4-xyz73.dat",
+     "repo/files 15/g 2/copy4-_New7.dat",
+     "repo/files 15/g 3/copy4-Ab73.dat",
+     "repo/files 15/g 3/copy4-delta60.py",
+     "repo/files 15/g 4/flat17.py",
+     "repo/kid0/kid1/noise/outside.py",
+     "repo/link4.cfg"
+    ],
+    "cost": {
+     "steps": 7889,
+     "inner": 26190,
+     "requests": 13612,
+     "uncached": 2851
+    },
+    "ms": 243.72075000428595
+   },
+   "predictions": [
+    [
+     "S",
+     "!new0"
+    ],
+    [
+     "S",
+     "!new0"
+    ],
+    [
+     "S",
+     "cap54.py"
+    ],
+    [
+     "S",
+     "!new0"
+    ],
+    [
+     "S",
+     "!new0"
+    ],
+    [
+     "S",
+     "!new0"
+    ],
+    [
+     "S",
+     "!new0"
+    ],
+    [
+     "S",
+     "!new0"
+    ],
+    [
+     "S",
+     "cap54.py"
+    ]
+   ],
+   "answer": "cap54.py",
+   "index": 2,
+   "checks": 24
+  },
+  "syntax": {
+   "stats": {
+    "actions": [
+     [
+      "nest",
+      0,
+      0,
+      1
+     ],
+     [
+      "suffix",
+      0,
+      0,
+      1
+     ]
+    ],
+    "index": 19,
+    "distinct": 9,
+    "split": 20,
+    "raw_split": 20,
+    "steps": [
+     {
+      "candidate": 8,
+      "groups": 9,
+      "score": 18
+     },
+     {
+      "candidate": 19,
+      "groups": 9,
+      "score": 20
+     },
+     {
+      "candidate": 24,
+      "groups": 9,
+      "score": 20
+     },
+     {
+      "candidate": 36,
+      "groups": 9,
+      "score": 20
+     }
+    ],
+    "choices": 48,
+    "edits": 120,
+    "files": [
+     "link4.cfg",
+     "other/not here.py",
+     "repo/files 15/0extra0/CAP54link4.cfg",
+     "repo/files 15/copy4-Nine8.py",
+     "repo/files 15/g 0/copy4-Foxtrot86.py",
+     "repo/files 15/g 0/copy4-zed31.py",
+     "repo/files 15/g 1/Nine8.py",
+     "repo/files 15/g 1/bravo49.dat",
+     "repo/files 15/g 1/copy4-MiX68.dat",
+     "repo/files 15/g 1/copy4-xyz73.dat",
+     "repo/files 15/g 2/copy4-_New7.dat",
+     "repo/files 15/g 3/copy4-Ab73.dat",
+     "repo/files 15/g 3/copy4-delta60.py",
+     "repo/files 15/g 4/flat17.py",
+     "repo/kid0/kid1/noise/outside.py",
+     "repo/link4.cfg"
+    ],
+    "cost": {
+     "steps": 7889,
+     "inner": 26114,
+     "requests": 13765,
+     "uncached": 2891
+    },
+    "ms": 247.1182500012219
+   },
+   "predictions": [
+    [
+     "S",
+     "0extra0"
+    ],
+    [
+     "S",
+     "0extra0"
+    ],
+    [
+     "S",
+     "copy4-nine8.py"
+    ],
+    [
+     "S",
+     "0extra0"
+    ],
+    [
+     "S",
+     "0extra0"
+    ],
+    [
+     "S",
+     "0extra0"
+    ],
+    [
+     "S",
+     "0extra0"
+    ],
+    [
+     "S",
+     "cap54link4.cfg"
+    ],
+    [
+     "S",
+     "copy4-nine8.py"
+    ]
+   ],
+   "answer": "copy4-nine8.py",
+   "index": 2,
+   "checks": 24
+  }
+ }
+}

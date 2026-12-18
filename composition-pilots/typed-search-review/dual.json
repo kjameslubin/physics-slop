@@ -1,0 +1,8453 @@
+{
+ "totals": {
+  "original": {
+   "pair": {
+    "n": 48,
+    "ok": 32,
+    "by10": 32,
+    "charge": 494926,
+    "actual": 151584,
+    "costs": {
+     "steps": 1259190,
+     "inner": 6725568,
+     "requests": 2215634,
+     "uncached": 69434
+    },
+    "stages": {
+     "ordinary": 48
+    }
+   },
+   "dual": {
+    "n": 48,
+    "ok": 32,
+    "by10": 32,
+    "charge": 472770,
+    "actual": 110678,
+    "costs": {
+     "steps": 888538,
+     "inner": 4772166,
+     "requests": 1602160,
+     "uncached": 64390
+    },
+    "stages": {
+     "joint": 24,
+     "ordinary": 24
+    }
+   }
+  },
+  "matched": {
+   "pair": {
+    "n": 40,
+    "ok": 40,
+    "by10": 40,
+    "charge": 129014,
+    "actual": 129014,
+    "costs": {
+     "steps": 1095140,
+     "inner": 8261844,
+     "requests": 2389166,
+     "uncached": 76650
+    },
+    "stages": {
+     "ordinary": 40
+    }
+   },
+   "dual": {
+    "n": 40,
+    "ok": 38,
+    "by10": 36,
+    "charge": 163800,
+    "actual": 163800,
+    "costs": {
+     "steps": 1298681,
+     "inner": 10357313,
+     "requests": 2761345,
+     "uncached": 87702
+    },
+    "stages": {
+     "joint": 40
+    }
+   }
+  },
+  "fresh": {
+   "pair": {
+    "n": 40,
+    "ok": 40,
+    "by10": 40,
+    "charge": 128622,
+    "actual": 128622,
+    "costs": {
+     "steps": 1092926,
+     "inner": 8280685,
+     "requests": 2424247,
+     "uncached": 76354
+    },
+    "stages": {
+     "ordinary": 40
+    }
+   },
+   "dual": {
+    "n": 40,
+    "ok": 36,
+    "by10": 36,
+    "charge": 190512,
+    "actual": 190512,
+    "costs": {
+     "steps": 1509585,
+     "inner": 12001950,
+     "requests": 3102571,
+     "uncached": 92432
+    },
+    "stages": {
+     "joint": 40
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "task": "folded_names",
+   "seed": 729379,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "sort"
+     ],
+     "stage": "ordinary",
+     "attempts": 4733,
+     "costs": {
+      "steps": 39753,
+      "inner": 199450,
+      "requests": 72391,
+      "uncached": 2086
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)",
+      "sort"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f8",
+      "map(base)",
+      "sort"
+     ],
+     "stage": "joint",
+     "attempts": 3715,
+     "costs": {
+      "steps": 30429,
+      "inner": 156007,
+      "requests": 56904,
+      "uncached": 2028
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)",
+      "sort"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "root_total",
+   "seed": 729379,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f2",
+      "filter(lower contains1)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 4565,
+     "costs": {
+      "steps": 38213,
+      "inner": 186942,
+      "requests": 69411,
+      "uncached": 2086
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "filter(lower contains1)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f2",
+      "filter(lower contains1)",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 896,
+     "costs": {
+      "steps": 7603,
+      "inner": 54086,
+      "requests": 23363,
+      "uncached": 1501
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "filter(lower contains1)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "directory_names",
+   "seed": 729379,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 6182,
+     "costs": {
+      "steps": 51631,
+      "inner": 333250,
+      "requests": 102576,
+      "uncached": 2879
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 6182
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 6180,
+     "costs": {
+      "steps": 48715,
+      "inner": 326801,
+      "requests": 98500,
+      "uncached": 2970
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 6180
+    }
+   }
+  },
+  {
+   "task": "first_hit",
+   "seed": 729379,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "first",
+      "base"
+     ],
+     "stage": "ordinary",
+     "attempts": 4581,
+     "costs": {
+      "steps": 38481,
+      "inner": 187548,
+      "requests": 69779,
+      "uncached": 2086
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "success": true,
+     "charge": 4581
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f8",
+      "first",
+      "base"
+     ],
+     "stage": "joint",
+     "attempts": 3631,
+     "costs": {
+      "steps": 29729,
+      "inner": 150825,
+      "requests": 56557,
+      "uncached": 2028
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "success": true,
+     "charge": 3631
+    }
+   }
+  },
+  {
+   "task": "miss_lines",
+   "seed": 729379,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "read",
+      "lines",
+      "filter(contains1 not)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 9116,
+     "costs": {
+      "steps": 75934,
+      "inner": 408078,
+      "requests": 118706,
+      "uncached": 2843
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "filter(contains1 not)",
+      "count"
+     ],
+     "success": true,
+     "charge": 9116
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "read",
+      "lines",
+      "filter(contains1 not)",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 5802,
+     "costs": {
+      "steps": 45656,
+      "inner": 204752,
+      "requests": 65258,
+      "uncached": 2191
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "filter(contains1 not)",
+      "count"
+     ],
+     "success": true,
+     "charge": 5802
+    }
+   }
+  },
+  {
+   "task": "last_line",
+   "seed": 729379,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "read",
+      "lines",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 4985,
+     "costs": {
+      "steps": 41719,
+      "inner": 170784,
+      "requests": 61353,
+      "uncached": 1883
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "last"
+     ],
+     "success": true,
+     "charge": 4985
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "read",
+      "lines",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 3734,
+     "costs": {
+      "steps": 30742,
+      "inner": 119209,
+      "requests": 44307,
+      "uncached": 1836
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "last"
+     ],
+     "success": true,
+     "charge": 3734
+    }
+   }
+  },
+  {
+   "task": "immediate_names",
+   "seed": 729379,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f0",
+      "f2",
+      "filter(resolve file)"
+     ],
+     "stage": "ordinary",
+     "attempts": 1344,
+     "costs": {
+      "steps": 10377,
+      "inner": 78974,
+      "requests": 20665,
+      "uncached": 1203
+     },
+     "raw": [
+      "join0",
+      "cd",
+      "entries",
+      "map(base)",
+      "filter(resolve file)"
+     ],
+     "success": true,
+     "charge": 1344
+    },
+    "dual": {
+     "code": [
+      "f0",
+      "f2",
+      "filter(resolve file)"
+     ],
+     "stage": "ordinary",
+     "attempts": 1332,
+     "costs": {
+      "steps": 10315,
+      "inner": 78866,
+      "requests": 20613,
+      "uncached": 1205
+     },
+     "raw": [
+      "join0",
+      "cd",
+      "entries",
+      "map(base)",
+      "filter(resolve file)"
+     ],
+     "success": true,
+     "charge": 1332
+    }
+   }
+  },
+  {
+   "task": "local_folded_count",
+   "seed": 729379,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "closure(entries)",
+      "filter(base ends1)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 414,
+     "costs": {
+      "steps": 3259,
+      "inner": 20912,
+      "requests": 9055,
+      "uncached": 706
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(base ends1)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "closure(entries)",
+      "filter(base ends1)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 408,
+     "costs": {
+      "steps": 3227,
+      "inner": 20870,
+      "requests": 9037,
+      "uncached": 708
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(base ends1)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "local_last_name",
+   "seed": 729379,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f8",
+      "last",
+      "base"
+     ],
+     "stage": "ordinary",
+     "attempts": 504,
+     "costs": {
+      "steps": 4000,
+      "inner": 21446,
+      "requests": 9308,
+      "uncached": 710
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "f8",
+      "last",
+      "base"
+     ],
+     "stage": "ordinary",
+     "attempts": 494,
+     "costs": {
+      "steps": 3948,
+      "inner": 21358,
+      "requests": 9266,
+      "uncached": 712
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "log_different",
+   "seed": 729379,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f3",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 430,
+     "costs": {
+      "steps": 3504,
+      "inner": 9183,
+      "requests": 2008,
+      "uncached": 192
+     },
+     "raw": [
+      "join0",
+      "read",
+      "lines",
+      "filter(trim contains1)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 430
+    },
+    "dual": {
+     "code": [
+      "f3",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 427,
+     "costs": {
+      "steps": 3505,
+      "inner": 9175,
+      "requests": 2006,
+      "uncached": 210
+     },
+     "raw": [
+      "join0",
+      "read",
+      "lines",
+      "filter(trim contains1)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 427
+    }
+   }
+  },
+  {
+   "task": "log_sorted",
+   "seed": 729379,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f3",
+      "sort"
+     ],
+     "stage": "ordinary",
+     "attempts": 136,
+     "costs": {
+      "steps": 1243,
+      "inner": 2263,
+      "requests": 836,
+      "uncached": 122
+     },
+     "raw": [
+      "join0",
+      "read",
+      "lines",
+      "filter(trim contains1)",
+      "sort"
+     ],
+     "success": true,
+     "charge": 136
+    },
+    "dual": {
+     "code": [
+      "f3",
+      "sort"
+     ],
+     "stage": "ordinary",
+     "attempts": 137,
+     "costs": {
+      "steps": 1276,
+      "inner": 2291,
+      "requests": 850,
+      "uncached": 140
+     },
+     "raw": [
+      "join0",
+      "read",
+      "lines",
+      "filter(trim contains1)",
+      "sort"
+     ],
+     "success": true,
+     "charge": 137
+    }
+   }
+  },
+  {
+   "task": "log_last_upper",
+   "seed": 729379,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f3",
+      "last",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 995,
+     "costs": {
+      "steps": 7751,
+      "inner": 16999,
+      "requests": 3463,
+      "uncached": 266
+     },
+     "raw": [
+      "join0",
+      "read",
+      "lines",
+      "filter(trim contains1)",
+      "last",
+      "upper"
+     ],
+     "success": true,
+     "charge": 995
+    },
+    "dual": {
+     "code": [
+      "f3",
+      "last",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 990,
+     "costs": {
+      "steps": 7736,
+      "inner": 16967,
+      "requests": 3449,
+      "uncached": 284
+     },
+     "raw": [
+      "join0",
+      "read",
+      "lines",
+      "filter(trim contains1)",
+      "last",
+      "upper"
+     ],
+     "success": true,
+     "charge": 990
+    }
+   }
+  },
+  {
+   "task": "folded_names",
+   "seed": 729379,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "sort"
+     ],
+     "stage": "ordinary",
+     "attempts": 4733,
+     "costs": {
+      "steps": 39753,
+      "inner": 199450,
+      "requests": 72391,
+      "uncached": 2086
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)",
+      "sort"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f9",
+      "map(base)",
+      "sort"
+     ],
+     "stage": "joint",
+     "attempts": 3715,
+     "costs": {
+      "steps": 30429,
+      "inner": 156007,
+      "requests": 56904,
+      "uncached": 2028
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)",
+      "sort"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "root_total",
+   "seed": 729379,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f2",
+      "filter(lower contains0)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 4565,
+     "costs": {
+      "steps": 38213,
+      "inner": 186942,
+      "requests": 69411,
+      "uncached": 2086
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "filter(lower contains0)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f2",
+      "filter(lower contains0)",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 896,
+     "costs": {
+      "steps": 7603,
+      "inner": 54086,
+      "requests": 23363,
+      "uncached": 1501
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "filter(lower contains0)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "directory_names",
+   "seed": 729379,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 6182,
+     "costs": {
+      "steps": 51631,
+      "inner": 333250,
+      "requests": 102576,
+      "uncached": 2879
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 6182
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 6180,
+     "costs": {
+      "steps": 48715,
+      "inner": 326801,
+      "requests": 98500,
+      "uncached": 2970
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 6180
+    }
+   }
+  },
+  {
+   "task": "first_hit",
+   "seed": 729379,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "first",
+      "base"
+     ],
+     "stage": "ordinary",
+     "attempts": 4581,
+     "costs": {
+      "steps": 38481,
+      "inner": 187548,
+      "requests": 69779,
+      "uncached": 2086
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "success": true,
+     "charge": 4581
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f9",
+      "first",
+      "base"
+     ],
+     "stage": "joint",
+     "attempts": 3631,
+     "costs": {
+      "steps": 29729,
+      "inner": 150825,
+      "requests": 56557,
+      "uncached": 2028
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "success": true,
+     "charge": 3631
+    }
+   }
+  },
+  {
+   "task": "miss_lines",
+   "seed": 729379,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "read",
+      "lines",
+      "filter(contains0 not)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 9116,
+     "costs": {
+      "steps": 75934,
+      "inner": 408078,
+      "requests": 118706,
+      "uncached": 2843
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "filter(contains0 not)",
+      "count"
+     ],
+     "success": true,
+     "charge": 9116
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "read",
+      "lines",
+      "filter(contains0 not)",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 5802,
+     "costs": {
+      "steps": 45656,
+      "inner": 204752,
+      "requests": 65258,
+      "uncached": 2191
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "filter(contains0 not)",
+      "count"
+     ],
+     "success": true,
+     "charge": 5802
+    }
+   }
+  },
+  {
+   "task": "last_line",
+   "seed": 729379,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "read",
+      "lines",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 4985,
+     "costs": {
+      "steps": 41719,
+      "inner": 170784,
+      "requests": 61353,
+      "uncached": 1883
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "last"
+     ],
+     "success": true,
+     "charge": 4985
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "read",
+      "lines",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 3734,
+     "costs": {
+      "steps": 30742,
+      "inner": 119209,
+      "requests": 44307,
+      "uncached": 1836
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "last"
+     ],
+     "success": true,
+     "charge": 3734
+    }
+   }
+  },
+  {
+   "task": "immediate_names",
+   "seed": 729379,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f1",
+      "f2",
+      "filter(resolve file)"
+     ],
+     "stage": "ordinary",
+     "attempts": 1344,
+     "costs": {
+      "steps": 10377,
+      "inner": 78974,
+      "requests": 20665,
+      "uncached": 1203
+     },
+     "raw": [
+      "join1",
+      "cd",
+      "entries",
+      "map(base)",
+      "filter(resolve file)"
+     ],
+     "success": true,
+     "charge": 1344
+    },
+    "dual": {
+     "code": [
+      "f1",
+      "f2",
+      "filter(resolve file)"
+     ],
+     "stage": "ordinary",
+     "attempts": 1332,
+     "costs": {
+      "steps": 10315,
+      "inner": 78866,
+      "requests": 20613,
+      "uncached": 1205
+     },
+     "raw": [
+      "join1",
+      "cd",
+      "entries",
+      "map(base)",
+      "filter(resolve file)"
+     ],
+     "success": true,
+     "charge": 1332
+    }
+   }
+  },
+  {
+   "task": "local_folded_count",
+   "seed": 729379,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "closure(entries)",
+      "filter(base ends0)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 414,
+     "costs": {
+      "steps": 3259,
+      "inner": 20912,
+      "requests": 9055,
+      "uncached": 706
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(base ends0)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "closure(entries)",
+      "filter(base ends0)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 408,
+     "costs": {
+      "steps": 3227,
+      "inner": 20870,
+      "requests": 9037,
+      "uncached": 708
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(base ends0)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "local_last_name",
+   "seed": 729379,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f9",
+      "last",
+      "base"
+     ],
+     "stage": "ordinary",
+     "attempts": 459,
+     "costs": {
+      "steps": 3654,
+      "inner": 21388,
+      "requests": 9308,
+      "uncached": 710
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "f9",
+      "last",
+      "base"
+     ],
+     "stage": "ordinary",
+     "attempts": 449,
+     "costs": {
+      "steps": 3602,
+      "inner": 21300,
+      "requests": 9266,
+      "uncached": 712
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "log_different",
+   "seed": 729379,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f4",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 430,
+     "costs": {
+      "steps": 3504,
+      "inner": 9183,
+      "requests": 2008,
+      "uncached": 192
+     },
+     "raw": [
+      "join1",
+      "read",
+      "lines",
+      "filter(trim contains0)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 430
+    },
+    "dual": {
+     "code": [
+      "f4",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 427,
+     "costs": {
+      "steps": 3505,
+      "inner": 9175,
+      "requests": 2006,
+      "uncached": 210
+     },
+     "raw": [
+      "join1",
+      "read",
+      "lines",
+      "filter(trim contains0)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 427
+    }
+   }
+  },
+  {
+   "task": "log_sorted",
+   "seed": 729379,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f4",
+      "sort"
+     ],
+     "stage": "ordinary",
+     "attempts": 136,
+     "costs": {
+      "steps": 1243,
+      "inner": 2263,
+      "requests": 836,
+      "uncached": 122
+     },
+     "raw": [
+      "join1",
+      "read",
+      "lines",
+      "filter(trim contains0)",
+      "sort"
+     ],
+     "success": true,
+     "charge": 136
+    },
+    "dual": {
+     "code": [
+      "f4",
+      "sort"
+     ],
+     "stage": "ordinary",
+     "attempts": 137,
+     "costs": {
+      "steps": 1276,
+      "inner": 2291,
+      "requests": 850,
+      "uncached": 140
+     },
+     "raw": [
+      "join1",
+      "read",
+      "lines",
+      "filter(trim contains0)",
+      "sort"
+     ],
+     "success": true,
+     "charge": 137
+    }
+   }
+  },
+  {
+   "task": "log_last_upper",
+   "seed": 729379,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f4",
+      "last",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 995,
+     "costs": {
+      "steps": 7751,
+      "inner": 16999,
+      "requests": 3463,
+      "uncached": 266
+     },
+     "raw": [
+      "join1",
+      "read",
+      "lines",
+      "filter(trim contains0)",
+      "last",
+      "upper"
+     ],
+     "success": true,
+     "charge": 995
+    },
+    "dual": {
+     "code": [
+      "f4",
+      "last",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 990,
+     "costs": {
+      "steps": 7736,
+      "inner": 16967,
+      "requests": 3449,
+      "uncached": 284
+     },
+     "raw": [
+      "join1",
+      "read",
+      "lines",
+      "filter(trim contains0)",
+      "last",
+      "upper"
+     ],
+     "success": true,
+     "charge": 990
+    }
+   }
+  },
+  {
+   "task": "folded_names",
+   "seed": 854207,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "map(base)",
+      "sort"
+     ],
+     "stage": "ordinary",
+     "attempts": 4704,
+     "costs": {
+      "steps": 39388,
+      "inner": 211394,
+      "requests": 76355,
+      "uncached": 2169
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)",
+      "sort"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f8",
+      "map(base)",
+      "sort"
+     ],
+     "stage": "joint",
+     "attempts": 3688,
+     "costs": {
+      "steps": 30157,
+      "inner": 165828,
+      "requests": 60184,
+      "uncached": 2111
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)",
+      "sort"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "root_total",
+   "seed": 854207,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f2",
+      "filter(lower contains1)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 4536,
+     "costs": {
+      "steps": 37848,
+      "inner": 197092,
+      "requests": 73024,
+      "uncached": 2169
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "filter(lower contains1)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f2",
+      "filter(lower contains1)",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 896,
+     "costs": {
+      "steps": 7603,
+      "inner": 57431,
+      "requests": 24833,
+      "uncached": 1569
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "filter(lower contains1)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "directory_names",
+   "seed": 854207,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 6153,
+     "costs": {
+      "steps": 51250,
+      "inner": 354739,
+      "requests": 108734,
+      "uncached": 3005
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 6153
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 6180,
+     "costs": {
+      "steps": 48656,
+      "inner": 348648,
+      "requests": 104825,
+      "uncached": 3122
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 6180
+    }
+   }
+  },
+  {
+   "task": "first_hit",
+   "seed": 854207,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "first",
+      "base"
+     ],
+     "stage": "ordinary",
+     "attempts": 4552,
+     "costs": {
+      "steps": 38116,
+      "inner": 197698,
+      "requests": 73392,
+      "uncached": 2169
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "success": true,
+     "charge": 4552
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f8",
+      "first",
+      "base"
+     ],
+     "stage": "joint",
+     "attempts": 3604,
+     "costs": {
+      "steps": 29457,
+      "inner": 159905,
+      "requests": 59837,
+      "uncached": 2111
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base"
+     ],
+     "success": true,
+     "charge": 3604
+    }
+   }
+  },
+  {
+   "task": "miss_lines",
+   "seed": 854207,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "read",
+      "lines",
+      "filter(contains1 not)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 9128,
+     "costs": {
+      "steps": 75986,
+      "inner": 433657,
+      "requests": 126502,
+      "uncached": 2967
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "filter(contains1 not)",
+      "count"
+     ],
+     "success": true,
+     "charge": 9128
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "read",
+      "lines",
+      "filter(contains1 not)",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 5775,
+     "costs": {
+      "steps": 45384,
+      "inner": 215221,
+      "requests": 69028,
+      "uncached": 2280
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "filter(contains1 not)",
+      "count"
+     ],
+     "success": true,
+     "charge": 5775
+    }
+   }
+  },
+  {
+   "task": "last_line",
+   "seed": 854207,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "read",
+      "lines",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 4956,
+     "costs": {
+      "steps": 41354,
+      "inner": 180822,
+      "requests": 64867,
+      "uncached": 1966
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "last"
+     ],
+     "success": true,
+     "charge": 4956
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "read",
+      "lines",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 3707,
+     "costs": {
+      "steps": 30470,
+      "inner": 126540,
+      "requests": 46985,
+      "uncached": 1919
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "last"
+     ],
+     "success": true,
+     "charge": 3707
+    }
+   }
+  },
+  {
+   "task": "immediate_names",
+   "seed": 854207,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f0",
+      "f2",
+      "filter(resolve file)"
+     ],
+     "stage": "ordinary",
+     "attempts": 1344,
+     "costs": {
+      "steps": 10377,
+      "inner": 79018,
+      "requests": 20666,
+      "uncached": 1206
+     },
+     "raw": [
+      "join0",
+      "cd",
+      "entries",
+      "map(base)",
+      "filter(resolve file)"
+     ],
+     "success": true,
+     "charge": 1344
+    },
+    "dual": {
+     "code": [
+      "f0",
+      "f2",
+      "filter(resolve file)"
+     ],
+     "stage": "ordinary",
+     "attempts": 1332,
+     "costs": {
+      "steps": 10315,
+      "inner": 78910,
+      "requests": 20614,
+      "uncached": 1208
+     },
+     "raw": [
+      "join0",
+      "cd",
+      "entries",
+      "map(base)",
+      "filter(resolve file)"
+     ],
+     "success": true,
+     "charge": 1332
+    }
+   }
+  },
+  {
+   "task": "local_folded_count",
+   "seed": 854207,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "closure(entries)",
+      "filter(base ends1)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 414,
+     "costs": {
+      "steps": 3259,
+      "inner": 20914,
+      "requests": 9055,
+      "uncached": 706
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(base ends1)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "closure(entries)",
+      "filter(base ends1)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 408,
+     "costs": {
+      "steps": 3227,
+      "inner": 20872,
+      "requests": 9037,
+      "uncached": 708
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(base ends1)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "local_last_name",
+   "seed": 854207,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f8",
+      "last",
+      "base"
+     ],
+     "stage": "ordinary",
+     "attempts": 504,
+     "costs": {
+      "steps": 4000,
+      "inner": 21448,
+      "requests": 9308,
+      "uncached": 710
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "f8",
+      "last",
+      "base"
+     ],
+     "stage": "ordinary",
+     "attempts": 494,
+     "costs": {
+      "steps": 3948,
+      "inner": 21360,
+      "requests": 9266,
+      "uncached": 712
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last",
+      "base"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "log_different",
+   "seed": 854207,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f3",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 430,
+     "costs": {
+      "steps": 3504,
+      "inner": 10067,
+      "requests": 2036,
+      "uncached": 196
+     },
+     "raw": [
+      "join0",
+      "read",
+      "lines",
+      "filter(trim contains1)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 430
+    },
+    "dual": {
+     "code": [
+      "f3",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 427,
+     "costs": {
+      "steps": 3505,
+      "inner": 10059,
+      "requests": 2034,
+      "uncached": 214
+     },
+     "raw": [
+      "join0",
+      "read",
+      "lines",
+      "filter(trim contains1)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 427
+    }
+   }
+  },
+  {
+   "task": "log_sorted",
+   "seed": 854207,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f3",
+      "sort"
+     ],
+     "stage": "ordinary",
+     "attempts": 136,
+     "costs": {
+      "steps": 1243,
+      "inner": 2279,
+      "requests": 836,
+      "uncached": 122
+     },
+     "raw": [
+      "join0",
+      "read",
+      "lines",
+      "filter(trim contains1)",
+      "sort"
+     ],
+     "success": true,
+     "charge": 136
+    },
+    "dual": {
+     "code": [
+      "f3",
+      "sort"
+     ],
+     "stage": "ordinary",
+     "attempts": 137,
+     "costs": {
+      "steps": 1276,
+      "inner": 2307,
+      "requests": 850,
+      "uncached": 140
+     },
+     "raw": [
+      "join0",
+      "read",
+      "lines",
+      "filter(trim contains1)",
+      "sort"
+     ],
+     "success": true,
+     "charge": 137
+    }
+   }
+  },
+  {
+   "task": "log_last_upper",
+   "seed": 854207,
+   "flip": false,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f3",
+      "last",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 995,
+     "costs": {
+      "steps": 7751,
+      "inner": 17885,
+      "requests": 3491,
+      "uncached": 270
+     },
+     "raw": [
+      "join0",
+      "read",
+      "lines",
+      "filter(trim contains1)",
+      "last",
+      "upper"
+     ],
+     "success": true,
+     "charge": 995
+    },
+    "dual": {
+     "code": [
+      "f3",
+      "last",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 990,
+     "costs": {
+      "steps": 7736,
+      "inner": 17853,
+      "requests": 3477,
+      "uncached": 288
+     },
+     "raw": [
+      "join0",
+      "read",
+      "lines",
+      "filter(trim contains1)",
+      "last",
+      "upper"
+     ],
+     "success": true,
+     "charge": 990
+    }
+   }
+  },
+  {
+   "task": "folded_names",
+   "seed": 854207,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "map(base)",
+      "sort"
+     ],
+     "stage": "ordinary",
+     "attempts": 4704,
+     "costs": {
+      "steps": 39388,
+      "inner": 211394,
+      "requests": 76355,
+      "uncached": 2169
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)",
+      "sort"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f9",
+      "map(base)",
+      "sort"
+     ],
+     "stage": "joint",
+     "attempts": 3688,
+     "costs": {
+      "steps": 30157,
+      "inner": 165828,
+      "requests": 60184,
+      "uncached": 2111
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)",
+      "sort"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "root_total",
+   "seed": 854207,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f2",
+      "filter(lower contains0)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 4536,
+     "costs": {
+      "steps": 37848,
+      "inner": 197092,
+      "requests": 73024,
+      "uncached": 2169
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "filter(lower contains0)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f2",
+      "filter(lower contains0)",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 896,
+     "costs": {
+      "steps": 7603,
+      "inner": 57431,
+      "requests": 24833,
+      "uncached": 1569
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "filter(lower contains0)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "directory_names",
+   "seed": 854207,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 6153,
+     "costs": {
+      "steps": 51250,
+      "inner": 354739,
+      "requests": 108734,
+      "uncached": 3005
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 6153
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 6180,
+     "costs": {
+      "steps": 48656,
+      "inner": 348648,
+      "requests": 104825,
+      "uncached": 3122
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "filter(file not)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 6180
+    }
+   }
+  },
+  {
+   "task": "first_hit",
+   "seed": 854207,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "first",
+      "base"
+     ],
+     "stage": "ordinary",
+     "attempts": 4552,
+     "costs": {
+      "steps": 38116,
+      "inner": 197698,
+      "requests": 73392,
+      "uncached": 2169
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "success": true,
+     "charge": 4552
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f9",
+      "first",
+      "base"
+     ],
+     "stage": "joint",
+     "attempts": 3604,
+     "costs": {
+      "steps": 29457,
+      "inner": 159905,
+      "requests": 59837,
+      "uncached": 2111
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base"
+     ],
+     "success": true,
+     "charge": 3604
+    }
+   }
+  },
+  {
+   "task": "miss_lines",
+   "seed": 854207,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "read",
+      "lines",
+      "filter(contains0 not)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 9128,
+     "costs": {
+      "steps": 75986,
+      "inner": 433657,
+      "requests": 126502,
+      "uncached": 2967
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "filter(contains0 not)",
+      "count"
+     ],
+     "success": true,
+     "charge": 9128
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "read",
+      "lines",
+      "filter(contains0 not)",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 5775,
+     "costs": {
+      "steps": 45384,
+      "inner": 215221,
+      "requests": 69028,
+      "uncached": 2280
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "filter(contains0 not)",
+      "count"
+     ],
+     "success": true,
+     "charge": 5775
+    }
+   }
+  },
+  {
+   "task": "last_line",
+   "seed": 854207,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "read",
+      "lines",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 4956,
+     "costs": {
+      "steps": 41354,
+      "inner": 180822,
+      "requests": 64867,
+      "uncached": 1966
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "last"
+     ],
+     "success": true,
+     "charge": 4956
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "read",
+      "lines",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 3707,
+     "costs": {
+      "steps": 30470,
+      "inner": 126540,
+      "requests": 46985,
+      "uncached": 1919
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "read",
+      "lines",
+      "last"
+     ],
+     "success": true,
+     "charge": 3707
+    }
+   }
+  },
+  {
+   "task": "immediate_names",
+   "seed": 854207,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f1",
+      "f2",
+      "filter(resolve file)"
+     ],
+     "stage": "ordinary",
+     "attempts": 1344,
+     "costs": {
+      "steps": 10377,
+      "inner": 79018,
+      "requests": 20666,
+      "uncached": 1206
+     },
+     "raw": [
+      "join1",
+      "cd",
+      "entries",
+      "map(base)",
+      "filter(resolve file)"
+     ],
+     "success": true,
+     "charge": 1344
+    },
+    "dual": {
+     "code": [
+      "f1",
+      "f2",
+      "filter(resolve file)"
+     ],
+     "stage": "ordinary",
+     "attempts": 1332,
+     "costs": {
+      "steps": 10315,
+      "inner": 78910,
+      "requests": 20614,
+      "uncached": 1208
+     },
+     "raw": [
+      "join1",
+      "cd",
+      "entries",
+      "map(base)",
+      "filter(resolve file)"
+     ],
+     "success": true,
+     "charge": 1332
+    }
+   }
+  },
+  {
+   "task": "local_folded_count",
+   "seed": 854207,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "closure(entries)",
+      "filter(base ends0)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 414,
+     "costs": {
+      "steps": 3259,
+      "inner": 20914,
+      "requests": 9055,
+      "uncached": 706
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(base ends0)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "closure(entries)",
+      "filter(base ends0)",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 408,
+     "costs": {
+      "steps": 3227,
+      "inner": 20872,
+      "requests": 9037,
+      "uncached": 708
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(base ends0)",
+      "count"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "local_last_name",
+   "seed": 854207,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f9",
+      "last",
+      "base"
+     ],
+     "stage": "ordinary",
+     "attempts": 459,
+     "costs": {
+      "steps": 3654,
+      "inner": 21390,
+      "requests": 9308,
+      "uncached": 710
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base"
+     ],
+     "success": false,
+     "charge": 24000
+    },
+    "dual": {
+     "code": [
+      "f9",
+      "last",
+      "base"
+     ],
+     "stage": "ordinary",
+     "attempts": 449,
+     "costs": {
+      "steps": 3602,
+      "inner": 21302,
+      "requests": 9266,
+      "uncached": 712
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last",
+      "base"
+     ],
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "log_different",
+   "seed": 854207,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f4",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 430,
+     "costs": {
+      "steps": 3504,
+      "inner": 10067,
+      "requests": 2036,
+      "uncached": 196
+     },
+     "raw": [
+      "join1",
+      "read",
+      "lines",
+      "filter(trim contains0)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 430
+    },
+    "dual": {
+     "code": [
+      "f4",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 427,
+     "costs": {
+      "steps": 3505,
+      "inner": 10059,
+      "requests": 2034,
+      "uncached": 214
+     },
+     "raw": [
+      "join1",
+      "read",
+      "lines",
+      "filter(trim contains0)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 427
+    }
+   }
+  },
+  {
+   "task": "log_sorted",
+   "seed": 854207,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f4",
+      "sort"
+     ],
+     "stage": "ordinary",
+     "attempts": 136,
+     "costs": {
+      "steps": 1243,
+      "inner": 2279,
+      "requests": 836,
+      "uncached": 122
+     },
+     "raw": [
+      "join1",
+      "read",
+      "lines",
+      "filter(trim contains0)",
+      "sort"
+     ],
+     "success": true,
+     "charge": 136
+    },
+    "dual": {
+     "code": [
+      "f4",
+      "sort"
+     ],
+     "stage": "ordinary",
+     "attempts": 137,
+     "costs": {
+      "steps": 1276,
+      "inner": 2307,
+      "requests": 850,
+      "uncached": 140
+     },
+     "raw": [
+      "join1",
+      "read",
+      "lines",
+      "filter(trim contains0)",
+      "sort"
+     ],
+     "success": true,
+     "charge": 137
+    }
+   }
+  },
+  {
+   "task": "log_last_upper",
+   "seed": 854207,
+   "flip": true,
+   "scope": null,
+   "suite": "original",
+   "runs": {
+    "pair": {
+     "code": [
+      "f4",
+      "last",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 995,
+     "costs": {
+      "steps": 7751,
+      "inner": 17885,
+      "requests": 3491,
+      "uncached": 270
+     },
+     "raw": [
+      "join1",
+      "read",
+      "lines",
+      "filter(trim contains0)",
+      "last",
+      "upper"
+     ],
+     "success": true,
+     "charge": 995
+    },
+    "dual": {
+     "code": [
+      "f4",
+      "last",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 990,
+     "costs": {
+      "steps": 7736,
+      "inner": 17853,
+      "requests": 3477,
+      "uncached": 288
+     },
+     "raw": [
+      "join1",
+      "read",
+      "lines",
+      "filter(trim contains0)",
+      "last",
+      "upper"
+     ],
+     "success": true,
+     "charge": 990
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 2252381,
+   "flip": false,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 501,
+     "costs": {
+      "steps": 4803,
+      "inner": 35356,
+      "requests": 15560,
+      "uncached": 1184
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 501
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f8",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 492,
+     "costs": {
+      "steps": 4329,
+      "inner": 34476,
+      "requests": 15075,
+      "uncached": 1275
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 492
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 2252381,
+   "flip": false,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f8",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 122,
+     "costs": {
+      "steps": 1567,
+      "inner": 9176,
+      "requests": 7034,
+      "uncached": 729
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 122
+    },
+    "dual": {
+     "code": [
+      "f8",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 119,
+     "costs": {
+      "steps": 1372,
+      "inner": 8878,
+      "requests": 6876,
+      "uncached": 820
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 119
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 2252381,
+   "flip": false,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 520,
+     "costs": {
+      "steps": 4955,
+      "inner": 36838,
+      "requests": 16314,
+      "uncached": 1242
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 520
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f8",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 511,
+     "costs": {
+      "steps": 4481,
+      "inner": 35958,
+      "requests": 15829,
+      "uncached": 1333
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 511
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 2252381,
+   "flip": false,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f8",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 141,
+     "costs": {
+      "steps": 1719,
+      "inner": 10758,
+      "requests": 7840,
+      "uncached": 791
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 141
+    },
+    "dual": {
+     "code": [
+      "f8",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 138,
+     "costs": {
+      "steps": 1524,
+      "inner": 10460,
+      "requests": 7682,
+      "uncached": 882
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 138
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 2252381,
+   "flip": false,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 472,
+     "costs": {
+      "steps": 4585,
+      "inner": 35354,
+      "requests": 15560,
+      "uncached": 1184
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 472
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4555,
+      "requests": 3390,
+      "uncached": 760
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 2252381,
+   "flip": false,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 35,
+     "costs": {
+      "steps": 442,
+      "inner": 2466,
+      "requests": 1806,
+      "uncached": 381
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 35
+    },
+    "dual": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4555,
+      "requests": 3390,
+      "uncached": 760
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 2252381,
+   "flip": false,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 9187,
+     "costs": {
+      "steps": 76736,
+      "inner": 597993,
+      "requests": 163115,
+      "uncached": 3968
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 9187
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f8",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "joint",
+     "attempts": 10569,
+     "costs": {
+      "steps": 84167,
+      "inner": 740930,
+      "requests": 188717,
+      "uncached": 4229
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 10569
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 2252381,
+   "flip": false,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f8",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 7927,
+     "costs": {
+      "steps": 67643,
+      "inner": 527511,
+      "requests": 142368,
+      "uncached": 3940
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 7927
+    },
+    "dual": {
+     "code": [
+      "f8",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "joint",
+     "attempts": 8987,
+     "costs": {
+      "steps": 70620,
+      "inner": 654420,
+      "requests": 176118,
+      "uncached": 4140
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 8987
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 2252381,
+   "flip": false,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 9140,
+     "costs": {
+      "steps": 76367,
+      "inner": 597432,
+      "requests": 162979,
+      "uncached": 3968
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 9140
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6680,
+     "costs": {
+      "steps": 52432,
+      "inner": 438264,
+      "requests": 120525,
+      "uncached": 3814
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6680
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 2252381,
+   "flip": false,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 4340,
+     "costs": {
+      "steps": 36084,
+      "inner": 300622,
+      "requests": 88358,
+      "uncached": 2777
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 4340
+    },
+    "dual": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6680,
+     "costs": {
+      "steps": 52432,
+      "inner": 438264,
+      "requests": 120525,
+      "uncached": 3814
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6680
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 2252381,
+   "flip": true,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 468,
+     "costs": {
+      "steps": 4553,
+      "inner": 35322,
+      "requests": 15560,
+      "uncached": 1184
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 468
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f9",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 459,
+     "costs": {
+      "steps": 4079,
+      "inner": 34442,
+      "requests": 15075,
+      "uncached": 1275
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 459
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 2252381,
+   "flip": true,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f9",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 89,
+     "costs": {
+      "steps": 1317,
+      "inner": 9142,
+      "requests": 7034,
+      "uncached": 729
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 89
+    },
+    "dual": {
+     "code": [
+      "f9",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 86,
+     "costs": {
+      "steps": 1122,
+      "inner": 8844,
+      "requests": 6876,
+      "uncached": 820
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 86
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 2252381,
+   "flip": true,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 487,
+     "costs": {
+      "steps": 4705,
+      "inner": 36804,
+      "requests": 16314,
+      "uncached": 1242
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 487
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f9",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 478,
+     "costs": {
+      "steps": 4231,
+      "inner": 35924,
+      "requests": 15829,
+      "uncached": 1333
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 478
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 2252381,
+   "flip": true,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f9",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 108,
+     "costs": {
+      "steps": 1469,
+      "inner": 10724,
+      "requests": 7840,
+      "uncached": 791
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 108
+    },
+    "dual": {
+     "code": [
+      "f9",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 105,
+     "costs": {
+      "steps": 1274,
+      "inner": 10426,
+      "requests": 7682,
+      "uncached": 882
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 105
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 2252381,
+   "flip": true,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 472,
+     "costs": {
+      "steps": 4585,
+      "inner": 35354,
+      "requests": 15560,
+      "uncached": 1184
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 472
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4555,
+      "requests": 3390,
+      "uncached": 760
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 2252381,
+   "flip": true,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 35,
+     "costs": {
+      "steps": 442,
+      "inner": 2466,
+      "requests": 1806,
+      "uncached": 381
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 35
+    },
+    "dual": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4555,
+      "requests": 3390,
+      "uncached": 760
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 2252381,
+   "flip": true,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 9187,
+     "costs": {
+      "steps": 76617,
+      "inner": 605341,
+      "requests": 165173,
+      "uncached": 3956
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 9187
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f9",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "joint",
+     "attempts": 10569,
+     "costs": {
+      "steps": 84167,
+      "inner": 740930,
+      "requests": 188717,
+      "uncached": 4229
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 10569
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 2252381,
+   "flip": true,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f9",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 7924,
+     "costs": {
+      "steps": 67514,
+      "inner": 529891,
+      "requests": 143152,
+      "uncached": 3940
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 7924
+    },
+    "dual": {
+     "code": [
+      "f9",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "joint",
+     "attempts": 8984,
+     "costs": {
+      "steps": 70596,
+      "inner": 654396,
+      "requests": 176118,
+      "uncached": 4140
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 8984
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 2252381,
+   "flip": true,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 9140,
+     "costs": {
+      "steps": 76248,
+      "inner": 604780,
+      "requests": 165037,
+      "uncached": 3956
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 9140
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6680,
+     "costs": {
+      "steps": 52432,
+      "inner": 438264,
+      "requests": 120525,
+      "uncached": 3814
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6680
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 2252381,
+   "flip": true,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 4340,
+     "costs": {
+      "steps": 36084,
+      "inner": 300622,
+      "requests": 88358,
+      "uncached": 2777
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 4340
+    },
+    "dual": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6680,
+     "costs": {
+      "steps": 52432,
+      "inner": 438264,
+      "requests": 120525,
+      "uncached": 3814
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6680
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 7821601,
+   "flip": false,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 501,
+     "costs": {
+      "steps": 4803,
+      "inner": 32572,
+      "requests": 14418,
+      "uncached": 1059
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 501
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f8",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 492,
+     "costs": {
+      "steps": 4329,
+      "inner": 31722,
+      "requests": 13953,
+      "uncached": 1144
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 492
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 7821601,
+   "flip": false,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f8",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 122,
+     "costs": {
+      "steps": 1567,
+      "inner": 8236,
+      "requests": 6278,
+      "uncached": 655
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 122
+    },
+    "dual": {
+     "code": [
+      "f8",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 119,
+     "costs": {
+      "steps": 1372,
+      "inner": 7941,
+      "requests": 6122,
+      "uncached": 740
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 119
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 7821601,
+   "flip": false,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 520,
+     "costs": {
+      "steps": 4955,
+      "inner": 33904,
+      "requests": 15094,
+      "uncached": 1111
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 520
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f8",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 511,
+     "costs": {
+      "steps": 4481,
+      "inner": 33054,
+      "requests": 14629,
+      "uncached": 1196
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 511
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 7821601,
+   "flip": false,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f8",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 141,
+     "costs": {
+      "steps": 1719,
+      "inner": 9643,
+      "requests": 6993,
+      "uncached": 710
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 141
+    },
+    "dual": {
+     "code": [
+      "f8",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 138,
+     "costs": {
+      "steps": 1524,
+      "inner": 9348,
+      "requests": 6837,
+      "uncached": 795
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 138
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 7821601,
+   "flip": false,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 472,
+     "costs": {
+      "steps": 4585,
+      "inner": 32570,
+      "requests": 14418,
+      "uncached": 1059
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 472
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4084,
+      "requests": 3021,
+      "uncached": 683
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 7821601,
+   "flip": false,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 35,
+     "costs": {
+      "steps": 442,
+      "inner": 2217,
+      "requests": 1615,
+      "uncached": 343
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 35
+    },
+    "dual": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4084,
+      "requests": 3021,
+      "uncached": 683
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 7821601,
+   "flip": false,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 9123,
+     "costs": {
+      "steps": 76274,
+      "inner": 539661,
+      "requests": 147744,
+      "uncached": 3592
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 9123
+    },
+    "dual": {
+     "code": null,
+     "stage": "joint",
+     "attempts": 24000,
+     "costs": {
+      "steps": 188581,
+      "inner": 1261187,
+      "requests": 277705,
+      "uncached": 6340
+     },
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 7821601,
+   "flip": false,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f8",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 7927,
+     "costs": {
+      "steps": 67656,
+      "inner": 484597,
+      "requests": 131995,
+      "uncached": 3564
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 7927
+    },
+    "dual": {
+     "code": [
+      "f8",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "joint",
+     "attempts": 8987,
+     "costs": {
+      "steps": 70619,
+      "inner": 597404,
+      "requests": 161707,
+      "uncached": 3755
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 8987
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 7821601,
+   "flip": false,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 9076,
+     "costs": {
+      "steps": 75905,
+      "inner": 539100,
+      "requests": 147608,
+      "uncached": 3592
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 9076
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6680,
+     "costs": {
+      "steps": 52404,
+      "inner": 402240,
+      "requests": 111082,
+      "uncached": 3449
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6680
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 7821601,
+   "flip": false,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 4340,
+     "costs": {
+      "steps": 36081,
+      "inner": 277604,
+      "requests": 82148,
+      "uncached": 2504
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 4340
+    },
+    "dual": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6680,
+     "costs": {
+      "steps": 52404,
+      "inner": 402240,
+      "requests": 111082,
+      "uncached": 3449
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6680
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 7821601,
+   "flip": true,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 468,
+     "costs": {
+      "steps": 4553,
+      "inner": 32538,
+      "requests": 14418,
+      "uncached": 1059
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 468
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f9",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 459,
+     "costs": {
+      "steps": 4079,
+      "inner": 31688,
+      "requests": 13953,
+      "uncached": 1144
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 459
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 7821601,
+   "flip": true,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f9",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 89,
+     "costs": {
+      "steps": 1317,
+      "inner": 8202,
+      "requests": 6278,
+      "uncached": 655
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 89
+    },
+    "dual": {
+     "code": [
+      "f9",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 86,
+     "costs": {
+      "steps": 1122,
+      "inner": 7907,
+      "requests": 6122,
+      "uncached": 740
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 86
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 7821601,
+   "flip": true,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 487,
+     "costs": {
+      "steps": 4705,
+      "inner": 33870,
+      "requests": 15094,
+      "uncached": 1111
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 487
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f9",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 478,
+     "costs": {
+      "steps": 4231,
+      "inner": 33020,
+      "requests": 14629,
+      "uncached": 1196
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 478
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 7821601,
+   "flip": true,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f9",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 108,
+     "costs": {
+      "steps": 1469,
+      "inner": 9609,
+      "requests": 6993,
+      "uncached": 710
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 108
+    },
+    "dual": {
+     "code": [
+      "f9",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 105,
+     "costs": {
+      "steps": 1274,
+      "inner": 9314,
+      "requests": 6837,
+      "uncached": 795
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 105
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 7821601,
+   "flip": true,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 472,
+     "costs": {
+      "steps": 4585,
+      "inner": 32570,
+      "requests": 14418,
+      "uncached": 1059
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 472
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4084,
+      "requests": 3021,
+      "uncached": 683
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 7821601,
+   "flip": true,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 35,
+     "costs": {
+      "steps": 442,
+      "inner": 2217,
+      "requests": 1615,
+      "uncached": 343
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 35
+    },
+    "dual": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4084,
+      "requests": 3021,
+      "uncached": 683
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 7821601,
+   "flip": true,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 9123,
+     "costs": {
+      "steps": 76204,
+      "inner": 547522,
+      "requests": 150291,
+      "uncached": 3576
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 9123
+    },
+    "dual": {
+     "code": null,
+     "stage": "joint",
+     "attempts": 24000,
+     "costs": {
+      "steps": 189296,
+      "inner": 1370692,
+      "requests": 304478,
+      "uncached": 5920
+     },
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 7821601,
+   "flip": true,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f9",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 7924,
+     "costs": {
+      "steps": 67527,
+      "inner": 486695,
+      "requests": 132677,
+      "uncached": 3564
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 7924
+    },
+    "dual": {
+     "code": [
+      "f9",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "joint",
+     "attempts": 8984,
+     "costs": {
+      "steps": 70595,
+      "inner": 597380,
+      "requests": 161707,
+      "uncached": 3755
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 8984
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 7821601,
+   "flip": true,
+   "scope": "config",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 9076,
+     "costs": {
+      "steps": 75835,
+      "inner": 546961,
+      "requests": 150155,
+      "uncached": 3576
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 9076
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6680,
+     "costs": {
+      "steps": 52404,
+      "inner": 402240,
+      "requests": 111082,
+      "uncached": 3449
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6680
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 7821601,
+   "flip": true,
+   "scope": "current",
+   "suite": "matched",
+   "runs": {
+    "pair": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 4340,
+     "costs": {
+      "steps": 36081,
+      "inner": 277604,
+      "requests": 82148,
+      "uncached": 2504
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 4340
+    },
+    "dual": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6680,
+     "costs": {
+      "steps": 52404,
+      "inner": 402240,
+      "requests": 111082,
+      "uncached": 3449
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6680
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 9391471,
+   "flip": false,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 501,
+     "costs": {
+      "steps": 4835,
+      "inner": 33646,
+      "requests": 15209,
+      "uncached": 1093
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 501
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f8",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 492,
+     "costs": {
+      "steps": 4361,
+      "inner": 32847,
+      "requests": 14778,
+      "uncached": 1169
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 492
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 9391471,
+   "flip": false,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f8",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 122,
+     "costs": {
+      "steps": 1567,
+      "inner": 8622,
+      "requests": 6596,
+      "uncached": 674
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 122
+    },
+    "dual": {
+     "code": [
+      "f8",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 119,
+     "costs": {
+      "steps": 1372,
+      "inner": 8333,
+      "requests": 6444,
+      "uncached": 750
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 119
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 9391471,
+   "flip": false,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 520,
+     "costs": {
+      "steps": 4987,
+      "inner": 34953,
+      "requests": 15872,
+      "uncached": 1144
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 520
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f8",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 511,
+     "costs": {
+      "steps": 4513,
+      "inner": 34154,
+      "requests": 15441,
+      "uncached": 1220
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 511
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 9391471,
+   "flip": false,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f8",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 141,
+     "costs": {
+      "steps": 1719,
+      "inner": 9929,
+      "requests": 7259,
+      "uncached": 725
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 141
+    },
+    "dual": {
+     "code": [
+      "f8",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 138,
+     "costs": {
+      "steps": 1524,
+      "inner": 9640,
+      "requests": 7107,
+      "uncached": 801
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 138
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 9391471,
+   "flip": false,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 472,
+     "costs": {
+      "steps": 4617,
+      "inner": 33644,
+      "requests": 15209,
+      "uncached": 1093
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 472
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4290,
+      "requests": 3200,
+      "uncached": 699
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 9391471,
+   "flip": false,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 35,
+     "costs": {
+      "steps": 442,
+      "inner": 2277,
+      "requests": 1668,
+      "uncached": 348
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 35
+    },
+    "dual": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4290,
+      "requests": 3200,
+      "uncached": 699
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 9391471,
+   "flip": false,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 9123,
+     "costs": {
+      "steps": 76299,
+      "inner": 555865,
+      "requests": 153579,
+      "uncached": 3721
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 9123
+    },
+    "dual": {
+     "code": null,
+     "stage": "joint",
+     "attempts": 24000,
+     "costs": {
+      "steps": 188541,
+      "inner": 1261350,
+      "requests": 283817,
+      "uncached": 6454
+     },
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 9391471,
+   "flip": false,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f8",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 7927,
+     "costs": {
+      "steps": 67683,
+      "inner": 497706,
+      "requests": 136876,
+      "uncached": 3701
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 7927
+    },
+    "dual": {
+     "code": [
+      "f8",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "joint",
+     "attempts": 8987,
+     "costs": {
+      "steps": 70644,
+      "inner": 614695,
+      "requests": 167953,
+      "uncached": 3874
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 8987
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 9391471,
+   "flip": false,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 9076,
+     "costs": {
+      "steps": 75930,
+      "inner": 555304,
+      "requests": 153443,
+      "uncached": 3721
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 9076
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6680,
+     "costs": {
+      "steps": 52468,
+      "inner": 414158,
+      "requests": 116223,
+      "uncached": 3573
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6680
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 9391471,
+   "flip": false,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 4340,
+     "costs": {
+      "steps": 36140,
+      "inner": 285715,
+      "requests": 85906,
+      "uncached": 2578
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 4340
+    },
+    "dual": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6680,
+     "costs": {
+      "steps": 52468,
+      "inner": 414158,
+      "requests": 116223,
+      "uncached": 3573
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6680
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 9391471,
+   "flip": true,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 468,
+     "costs": {
+      "steps": 4585,
+      "inner": 33612,
+      "requests": 15209,
+      "uncached": 1093
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 468
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f9",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 459,
+     "costs": {
+      "steps": 4111,
+      "inner": 32813,
+      "requests": 14778,
+      "uncached": 1169
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 459
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 9391471,
+   "flip": true,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f9",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 89,
+     "costs": {
+      "steps": 1317,
+      "inner": 8588,
+      "requests": 6596,
+      "uncached": 674
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 89
+    },
+    "dual": {
+     "code": [
+      "f9",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 86,
+     "costs": {
+      "steps": 1122,
+      "inner": 8299,
+      "requests": 6444,
+      "uncached": 750
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 86
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 9391471,
+   "flip": true,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 487,
+     "costs": {
+      "steps": 4737,
+      "inner": 34919,
+      "requests": 15872,
+      "uncached": 1144
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 487
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f9",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 478,
+     "costs": {
+      "steps": 4263,
+      "inner": 34120,
+      "requests": 15441,
+      "uncached": 1220
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 478
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 9391471,
+   "flip": true,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f9",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 108,
+     "costs": {
+      "steps": 1469,
+      "inner": 9895,
+      "requests": 7259,
+      "uncached": 725
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 108
+    },
+    "dual": {
+     "code": [
+      "f9",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 105,
+     "costs": {
+      "steps": 1274,
+      "inner": 9606,
+      "requests": 7107,
+      "uncached": 801
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 105
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 9391471,
+   "flip": true,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 472,
+     "costs": {
+      "steps": 4617,
+      "inner": 33644,
+      "requests": 15209,
+      "uncached": 1093
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 472
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4290,
+      "requests": 3200,
+      "uncached": 699
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 9391471,
+   "flip": true,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 35,
+     "costs": {
+      "steps": 442,
+      "inner": 2277,
+      "requests": 1668,
+      "uncached": 348
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 35
+    },
+    "dual": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4290,
+      "requests": 3200,
+      "uncached": 699
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 9391471,
+   "flip": true,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 9123,
+     "costs": {
+      "steps": 76229,
+      "inner": 563321,
+      "requests": 155991,
+      "uncached": 3705
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 9123
+    },
+    "dual": {
+     "code": null,
+     "stage": "joint",
+     "attempts": 24000,
+     "costs": {
+      "steps": 189292,
+      "inner": 1385361,
+      "requests": 313021,
+      "uncached": 5976
+     },
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 9391471,
+   "flip": true,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f9",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 7924,
+     "costs": {
+      "steps": 67554,
+      "inner": 499757,
+      "requests": 137541,
+      "uncached": 3701
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 7924
+    },
+    "dual": {
+     "code": [
+      "f9",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "joint",
+     "attempts": 8984,
+     "costs": {
+      "steps": 70620,
+      "inner": 614671,
+      "requests": 167953,
+      "uncached": 3874
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 8984
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 9391471,
+   "flip": true,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 9076,
+     "costs": {
+      "steps": 75860,
+      "inner": 562760,
+      "requests": 155855,
+      "uncached": 3705
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 9076
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6680,
+     "costs": {
+      "steps": 52468,
+      "inner": 414158,
+      "requests": 116223,
+      "uncached": 3573
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6680
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 9391471,
+   "flip": true,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 4340,
+     "costs": {
+      "steps": 36140,
+      "inner": 285715,
+      "requests": 85906,
+      "uncached": 2578
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 4340
+    },
+    "dual": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6680,
+     "costs": {
+      "steps": 52468,
+      "inner": 414158,
+      "requests": 116223,
+      "uncached": 3573
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6680
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 3127683,
+   "flip": false,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 501,
+     "costs": {
+      "steps": 4819,
+      "inner": 34627,
+      "requests": 15515,
+      "uncached": 1135
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 501
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f8",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 492,
+     "costs": {
+      "steps": 4345,
+      "inner": 33774,
+      "requests": 15048,
+      "uncached": 1221
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 492
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 3127683,
+   "flip": false,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f8",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 122,
+     "costs": {
+      "steps": 1567,
+      "inner": 8791,
+      "requests": 6744,
+      "uncached": 698
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 122
+    },
+    "dual": {
+     "code": [
+      "f8",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 119,
+     "costs": {
+      "steps": 1372,
+      "inner": 8493,
+      "requests": 6586,
+      "uncached": 784
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "last"
+     ],
+     "success": true,
+     "charge": 119
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 3127683,
+   "flip": false,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 520,
+     "costs": {
+      "steps": 4971,
+      "inner": 36009,
+      "requests": 16217,
+      "uncached": 1189
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 520
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f8",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 511,
+     "costs": {
+      "steps": 4497,
+      "inner": 35156,
+      "requests": 15750,
+      "uncached": 1275
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 511
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 3127683,
+   "flip": false,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f8",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 141,
+     "costs": {
+      "steps": 1719,
+      "inner": 10523,
+      "requests": 7628,
+      "uncached": 766
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 141
+    },
+    "dual": {
+     "code": [
+      "f8",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 138,
+     "costs": {
+      "steps": 1524,
+      "inner": 10225,
+      "requests": 7470,
+      "uncached": 852
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 138
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 3127683,
+   "flip": false,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 472,
+     "costs": {
+      "steps": 4601,
+      "inner": 34625,
+      "requests": 15515,
+      "uncached": 1135
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 472
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4362,
+      "requests": 3254,
+      "uncached": 727
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 3127683,
+   "flip": false,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 35,
+     "costs": {
+      "steps": 442,
+      "inner": 2370,
+      "requests": 1737,
+      "uncached": 366
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 35
+    },
+    "dual": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4362,
+      "requests": 3254,
+      "uncached": 727
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 3127683,
+   "flip": false,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f8",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 9122,
+     "costs": {
+      "steps": 76242,
+      "inner": 586292,
+      "requests": 161978,
+      "uncached": 3822
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 9122
+    },
+    "dual": {
+     "code": null,
+     "stage": "joint",
+     "attempts": 24000,
+     "costs": {
+      "steps": 189474,
+      "inner": 1499357,
+      "requests": 322013,
+      "uncached": 7113
+     },
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 3127683,
+   "flip": false,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f8",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 7894,
+     "costs": {
+      "steps": 67454,
+      "inner": 516802,
+      "requests": 141764,
+      "uncached": 3794
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 7894
+    },
+    "dual": {
+     "code": [
+      "f8",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "joint",
+     "attempts": 8906,
+     "costs": {
+      "steps": 70097,
+      "inner": 644336,
+      "requests": 176309,
+      "uncached": 3981
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends1)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 8906
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 3127683,
+   "flip": false,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f14",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 9075,
+     "costs": {
+      "steps": 75873,
+      "inner": 585731,
+      "requests": 161842,
+      "uncached": 3822
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 9075
+    },
+    "dual": {
+     "code": [
+      "f10",
+      "f12",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6683,
+     "costs": {
+      "steps": 52614,
+      "inner": 433910,
+      "requests": 121585,
+      "uncached": 3662
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join0 file)",
+      "first",
+      "cd",
+      "join0",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6683
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 3127683,
+   "flip": false,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 4307,
+     "costs": {
+      "steps": 35881,
+      "inner": 295206,
+      "requests": 87985,
+      "uncached": 2668
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 4307
+    },
+    "dual": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6683,
+     "costs": {
+      "steps": 52614,
+      "inner": 433910,
+      "requests": 121585,
+      "uncached": 3662
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6683
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 3127683,
+   "flip": true,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 468,
+     "costs": {
+      "steps": 4569,
+      "inner": 34593,
+      "requests": 15515,
+      "uncached": 1135
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 468
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f9",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 459,
+     "costs": {
+      "steps": 4095,
+      "inner": 33740,
+      "requests": 15048,
+      "uncached": 1221
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 459
+    }
+   }
+  },
+  {
+   "task": "last_matching_path",
+   "seed": 3127683,
+   "flip": true,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f9",
+      "last"
+     ],
+     "stage": "ordinary",
+     "attempts": 89,
+     "costs": {
+      "steps": 1317,
+      "inner": 8757,
+      "requests": 6744,
+      "uncached": 698
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 89
+    },
+    "dual": {
+     "code": [
+      "f9",
+      "last"
+     ],
+     "stage": "joint",
+     "attempts": 86,
+     "costs": {
+      "steps": 1122,
+      "inner": 8459,
+      "requests": 6586,
+      "uncached": 784
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "last"
+     ],
+     "success": true,
+     "charge": 86
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 3127683,
+   "flip": true,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 487,
+     "costs": {
+      "steps": 4721,
+      "inner": 35975,
+      "requests": 16217,
+      "uncached": 1189
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 487
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f9",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 478,
+     "costs": {
+      "steps": 4247,
+      "inner": 35122,
+      "requests": 15750,
+      "uncached": 1275
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 478
+    }
+   }
+  },
+  {
+   "task": "names_in_path_order",
+   "seed": 3127683,
+   "flip": true,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f9",
+      "map(base)"
+     ],
+     "stage": "ordinary",
+     "attempts": 108,
+     "costs": {
+      "steps": 1469,
+      "inner": 10489,
+      "requests": 7628,
+      "uncached": 766
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 108
+    },
+    "dual": {
+     "code": [
+      "f9",
+      "map(base)"
+     ],
+     "stage": "joint",
+     "attempts": 105,
+     "costs": {
+      "steps": 1274,
+      "inner": 10191,
+      "requests": 7470,
+      "uncached": 852
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "map(base)"
+     ],
+     "success": true,
+     "charge": 105
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 3127683,
+   "flip": true,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 472,
+     "costs": {
+      "steps": 4601,
+      "inner": 34625,
+      "requests": 15515,
+      "uncached": 1135
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 472
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4362,
+      "requests": 3254,
+      "uncached": 727
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "children",
+   "seed": 3127683,
+   "flip": true,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 35,
+     "costs": {
+      "steps": 442,
+      "inner": 2370,
+      "requests": 1737,
+      "uncached": 366
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 35
+    },
+    "dual": {
+     "code": [
+      "f2",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 63,
+     "costs": {
+      "steps": 734,
+      "inner": 4362,
+      "requests": 3254,
+      "uncached": 727
+     },
+     "raw": [
+      "entries",
+      "map(base)",
+      "count"
+     ],
+     "success": true,
+     "charge": 63
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 3127683,
+   "flip": true,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f9",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 9122,
+     "costs": {
+      "steps": 76123,
+      "inner": 589832,
+      "requests": 162916,
+      "uncached": 3822
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 9122
+    },
+    "dual": {
+     "code": null,
+     "stage": "joint",
+     "attempts": 24000,
+     "costs": {
+      "steps": 189628,
+      "inner": 1566016,
+      "requests": 340900,
+      "uncached": 6391
+     },
+     "success": false,
+     "charge": 24000
+    }
+   }
+  },
+  {
+   "task": "upper_first",
+   "seed": 3127683,
+   "flip": true,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f9",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "ordinary",
+     "attempts": 7891,
+     "costs": {
+      "steps": 67311,
+      "inner": 516442,
+      "requests": 141562,
+      "uncached": 3794
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 7891
+    },
+    "dual": {
+     "code": [
+      "f9",
+      "first",
+      "base",
+      "upper"
+     ],
+     "stage": "joint",
+     "attempts": 8903,
+     "costs": {
+      "steps": 70073,
+      "inner": 644312,
+      "requests": 176309,
+      "uncached": 3981
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "filter(base ends0)",
+      "first",
+      "base",
+      "upper"
+     ],
+     "success": true,
+     "charge": 8903
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 3127683,
+   "flip": true,
+   "scope": "config",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f15",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 9075,
+     "costs": {
+      "steps": 75754,
+      "inner": 589271,
+      "requests": 162780,
+      "uncached": 3822
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 9075
+    },
+    "dual": {
+     "code": [
+      "f11",
+      "f13",
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6683,
+     "costs": {
+      "steps": 52614,
+      "inner": 433910,
+      "requests": 121585,
+      "uncached": 3662
+     },
+     "raw": [
+      "closure(up)",
+      "filter(join1 file)",
+      "first",
+      "cd",
+      "join1",
+      "read",
+      "trim",
+      "resolve",
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6683
+    }
+   }
+  },
+  {
+   "task": "unique_file_count",
+   "seed": 3127683,
+   "flip": true,
+   "scope": "current",
+   "suite": "fresh",
+   "runs": {
+    "pair": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "ordinary",
+     "attempts": 4307,
+     "costs": {
+      "steps": 35881,
+      "inner": 295206,
+      "requests": 87985,
+      "uncached": 2668
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 4307
+    },
+    "dual": {
+     "code": [
+      "f7",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "stage": "joint",
+     "attempts": 6683,
+     "costs": {
+      "steps": 52614,
+      "inner": 433910,
+      "requests": 121585,
+      "uncached": 3662
+     },
+     "raw": [
+      "closure(entries)",
+      "filter(dir not)",
+      "sort",
+      "map(base)",
+      "unique",
+      "count"
+     ],
+     "success": true,
+     "charge": 6683
+    }
+   }
+  }
+ ]
+}

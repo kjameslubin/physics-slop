@@ -1,0 +1,322 @@
+{
+ "original": {
+  "one384": {
+   "correct": 64,
+   "charge": 280092,
+   "by10k": 56,
+   "inner": 31901690,
+   "uncached": 234322,
+   "same_expansion_as_learn192": 64
+  },
+  "learn192": {
+   "correct": 64,
+   "charge": 148086,
+   "by10k": 64,
+   "inner": 18211574,
+   "uncached": 182854,
+   "same_expansion_as_learn192": 64,
+   "correct_scope_first": 62,
+   "ties": 0,
+   "same_observation": 0
+  },
+  "hand192": {
+   "correct": 64,
+   "charge": 150198,
+   "by10k": 64,
+   "inner": 18458582,
+   "uncached": 186162,
+   "same_expansion_as_learn192": 64,
+   "correct_scope_first": 58,
+   "ties": 6,
+   "same_observation": 0
+  },
+  "serial": {
+   "correct": 64,
+   "charge": 136246,
+   "by10k": 64,
+   "inner": 16613358,
+   "uncached": 182674,
+   "same_expansion_as_learn192": 64,
+   "clear": 56,
+   "switches": 6
+  },
+  "four": {
+   "correct": 64,
+   "charge": 132342,
+   "by10k": 64,
+   "inner": 16402162,
+   "uncached": 180431,
+   "same_expansion_as_learn192": 64,
+   "clear": 56,
+   "switches": 4
+  },
+  "half": {
+   "correct": 64,
+   "charge": 189876,
+   "by10k": 62,
+   "inner": 23089168,
+   "uncached": 205710,
+   "same_expansion_as_learn192": 64,
+   "clear": 56,
+   "switches": 2
+  }
+ },
+ "fresh": {
+  "one384": {
+   "correct": 64,
+   "charge": 279664,
+   "by10k": 56,
+   "inner": 29395912,
+   "uncached": 220538,
+   "same_expansion_as_learn192": 64
+  },
+  "learn192": {
+   "correct": 64,
+   "charge": 147012,
+   "by10k": 64,
+   "inner": 16562230,
+   "uncached": 170336,
+   "same_expansion_as_learn192": 64,
+   "correct_scope_first": 64,
+   "ties": 0,
+   "same_observation": 0
+  },
+  "hand192": {
+   "correct": 64,
+   "charge": 147972,
+   "by10k": 64,
+   "inner": 16663662,
+   "uncached": 171537,
+   "same_expansion_as_learn192": 64,
+   "correct_scope_first": 62,
+   "ties": 4,
+   "same_observation": 0
+  },
+  "serial": {
+   "correct": 64,
+   "charge": 133700,
+   "by10k": 64,
+   "inner": 14950852,
+   "uncached": 167551,
+   "same_expansion_as_learn192": 64,
+   "clear": 56,
+   "switches": 2
+  },
+  "four": {
+   "correct": 64,
+   "charge": 131844,
+   "by10k": 64,
+   "inner": 14999914,
+   "uncached": 168289,
+   "same_expansion_as_learn192": 64,
+   "clear": 56,
+   "switches": 4
+  },
+  "half": {
+   "correct": 64,
+   "charge": 148942,
+   "by10k": 64,
+   "inner": 16509236,
+   "uncached": 173310,
+   "same_expansion_as_learn192": 64,
+   "clear": 56,
+   "switches": 0
+  }
+ },
+ "shared": {
+  "one384": {
+   "correct": 16,
+   "charge": 123260,
+   "by10k": 12,
+   "inner": 14160614,
+   "uncached": 87778,
+   "same_expansion_as_learn192": 16
+  },
+  "learn192": {
+   "correct": 16,
+   "charge": 110334,
+   "by10k": 12,
+   "inner": 13669188,
+   "uncached": 75756,
+   "same_expansion_as_learn192": 16,
+   "correct_scope_first": 8,
+   "ties": 16,
+   "same_observation": 16
+  },
+  "hand192": {
+   "correct": 16,
+   "charge": 110334,
+   "by10k": 12,
+   "inner": 13669188,
+   "uncached": 75756,
+   "same_expansion_as_learn192": 16,
+   "correct_scope_first": 8,
+   "ties": 16,
+   "same_observation": 16
+  },
+  "four": {
+   "correct": 16,
+   "charge": 163470,
+   "by10k": 8,
+   "inner": 21572513,
+   "uncached": 103450,
+   "same_expansion_as_learn192": 16,
+   "clear": 0,
+   "switches": 16
+  },
+  "ranked": {
+   "correct": 16,
+   "charge": 59278,
+   "by10k": 16,
+   "inner": 7325433,
+   "uncached": 65536,
+   "same_expansion_as_learn192": 16,
+   "clear": 16,
+   "switches": 0
+  },
+  "before": {
+   "one384": {
+    "n": 16,
+    "correct": 16,
+    "by1000": 0,
+    "by3000": 4,
+    "by10000": 12,
+    "charge": 123260,
+    "actual": 123260,
+    "inner": 12956366,
+    "requests": 3474300,
+    "stats": {}
+   },
+   "learn192": {
+    "n": 16,
+    "correct": 16,
+    "by1000": 0,
+    "by3000": 8,
+    "by10000": 16,
+    "charge": 67326,
+    "actual": 67326,
+    "inner": 7566843,
+    "requests": 2382123,
+    "stats": {}
+   },
+   "hand192": {
+    "n": 16,
+    "correct": 16,
+    "by1000": 0,
+    "by3000": 8,
+    "by10000": 16,
+    "charge": 67326,
+    "actual": 67326,
+    "inner": 7566843,
+    "requests": 2382123,
+    "stats": {}
+   },
+   "serial": {
+    "n": 16,
+    "correct": 16,
+    "by1000": 6,
+    "by3000": 8,
+    "by10000": 16,
+    "charge": 59998,
+    "actual": 59998,
+    "inner": 6707431,
+    "requests": 2045015,
+    "stats": {}
+   },
+   "four": {
+    "n": 16,
+    "correct": 16,
+    "by1000": 8,
+    "by3000": 8,
+    "by10000": 16,
+    "charge": 59278,
+    "actual": 59278,
+    "inner": 6687823,
+    "requests": 2025423,
+    "stats": {}
+   },
+   "half": {
+    "n": 16,
+    "correct": 16,
+    "by1000": 6,
+    "by3000": 8,
+    "by10000": 16,
+    "charge": 59998,
+    "actual": 59998,
+    "inner": 6707431,
+    "requests": 2045015,
+    "stats": {}
+   }
+  }
+ },
+ "duplicate": {
+  "learn192": {
+   "correct": 16,
+   "charge": 110334,
+   "by10k": 12,
+   "inner": 13669188,
+   "uncached": 75756,
+   "same_expansion_as_learn192": 16,
+   "correct_scope_first": 8,
+   "ties": 16,
+   "same_observation": 16
+  },
+  "pos_learn192": {
+   "correct": 16,
+   "charge": 73470,
+   "by10k": 16,
+   "inner": 9104069,
+   "uncached": 68116,
+   "same_expansion_as_learn192": 16,
+   "correct_scope_first": 16,
+   "ties": 0,
+   "same_observation": 0
+  },
+  "pos_hand192": {
+   "correct": 16,
+   "charge": 67326,
+   "by10k": 16,
+   "inner": 8291477,
+   "uncached": 66706,
+   "same_expansion_as_learn192": 16,
+   "correct_scope_first": 16,
+   "ties": 0,
+   "same_observation": 0
+  }
+ },
+ "mirror": {
+  "learn192": {
+   "correct": 16,
+   "charge": 112838,
+   "by10k": 12,
+   "inner": 19155839,
+   "uncached": 106890,
+   "same_expansion_as_learn192": 16,
+   "correct_scope_first": 8,
+   "ties": 16,
+   "same_observation": 16
+  },
+  "pos_learn192": {
+   "correct": 16,
+   "charge": 69830,
+   "by10k": 16,
+   "inner": 11781833,
+   "uncached": 95450,
+   "same_expansion_as_learn192": 16,
+   "correct_scope_first": 16,
+   "ties": 0,
+   "same_observation": 0
+  },
+  "pos_hand192": {
+   "correct": 16,
+   "charge": 69830,
+   "by10k": 16,
+   "inner": 11781833,
+   "uncached": 95450,
+   "same_expansion_as_learn192": 16,
+   "correct_scope_first": 16,
+   "ties": 0,
+   "same_observation": 0
+  }
+ }
+}

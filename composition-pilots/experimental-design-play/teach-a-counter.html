@@ -1,0 +1,177 @@
+<div id="teach-counter-9532742" class="tabular-nums">
+  <style>
+    #teach-counter-9532742 {display:grid;gap:16px}
+    #teach-counter-9532742 .tc-heading {padding-inline-end:86px}
+    #teach-counter-9532742 .tc-layout {display:grid;grid-template-columns:1.06fr 1fr;gap:20px;align-items:start}
+    #teach-counter-9532742 .tc-left {background:var(--muted);color:var(--foreground);border-radius:14px;padding:15px;min-width:0}
+    #teach-counter-9532742 .tc-tree {display:grid;gap:5px;margin-top:10px;font:var(--font-size-base) ui-monospace,monospace}
+    #teach-counter-9532742 .tc-file {display:flex;align-items:center;gap:8px;min-height:21px;overflow-wrap:anywhere}
+    #teach-counter-9532742 .tc-file::before {content:'';display:block;width:10px;height:13px;border:1px solid var(--viz-series-1);border-radius:2px;flex:none}
+    #teach-counter-9532742 .tc-dir::before {height:11px;width:14px;border:0;background:var(--viz-series-2);clip-path:polygon(0 0,43% 0,54% 21%,100% 21%,100% 100%,0% 100%)}
+    #teach-counter-9532742 .tc-child {margin-inline-start:22px}
+    #teach-counter-9532742 .tc-extra {font-family:system-ui;font-size:var(--font-size-small,12px)}
+    #teach-counter-9532742 .tc-right,#teach-counter-9532742 .tc-result {display:grid;gap:12px;min-width:0}
+    #teach-counter-9532742 .tc-input {display:grid;grid-template-columns:minmax(64px,1fr) auto;gap:8px;align-items:center}
+    #teach-counter-9532742 .tc-rules {display:grid;gap:7px}
+    #teach-counter-9532742 .tc-rule {display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+    #teach-counter-9532742 .tc-out {color:var(--muted-foreground);text-decoration:line-through}
+    #teach-counter-9532742 .tc-strong {font-weight:500}
+    #teach-counter-9532742 .tc-detail {overflow-wrap:anywhere}
+    #teach-counter-9532742 .tc-row {display:flex;justify-content:space-between;gap:6px;align-items:center;flex-wrap:wrap}
+    @media(max-width:560px){#teach-counter-9532742 .tc-layout {grid-template-columns:1fr;gap:14px}
+      #teach-counter-9532742 .tc-tree {grid-template-columns:repeat(2,minmax(0,1fr));font-size:12px}
+      #teach-counter-9532742 .tc-dir,#teach-counter-9532742 .tc-child {grid-column:1/-1}}
+  </style>
+  <div class="tc-heading">
+    <h2>Can it guess your rule?</h2>
+    <div class="text-small text-muted">Six examples seen · 107 candidate programs</div>
+  </div>
+  <div class="viz-row" role="group" aria-label="Directory">
+    <button class="btn" type="button" data-stage="0">Original</button>
+    <button class="btn" type="button" data-stage="7">7 edits</button>
+    <button class="btn" type="button" data-stage="8">8 edits · empty folder</button>
+  </div>
+  <div class="tc-layout">
+    <div class="tc-left">
+      <div class="tc-row"><span class="tc-strong">Current directory</span><span id="tc-stage" class="text-small"></span></div>
+      <div class="tc-tree" id="tc-tree" role="list" aria-label="Files and folders"></div>
+    </div>
+    <div class="tc-right">
+      <form id="tc-form">
+        <label class="form-label" for="tc-answer">Your count</label>
+        <div class="tc-input">
+          <input type="number" id="tc-answer" class="form-control" min="0" max="999" step="1" required inputmode="numeric" autocomplete="off" placeholder="?">
+          <button class="btn btn-primary" id="tc-give" type="submit">Teach</button>
+        </div>
+        <div id="tc-error" role="alert" class="text-destructive text-small"></div>
+      </form>
+      <div class="tc-result" aria-live="polite">
+        <div>
+          <div class="tc-row"><span id="tc-survivors" class="tc-strong"></span><span class="text-small text-muted" id="tc-change"></span></div>
+          <div class="progress" role="progressbar" id="tc-track" aria-label="Remaining programs" aria-valuemin="0" aria-valuemax="107"><div class="progress-bar" id="tc-fill"></div></div>
+        </div>
+        <div class="tc-rules" id="tc-rules"></div>
+        <div class="tc-detail">
+          <div class="text-small text-muted">First program in search order</div>
+          <code id="tc-first"></code>
+        </div>
+        <div id="tc-verification" class="text-small"></div>
+      </div>
+      <div class="viz-row">
+        <button class="btn" id="tc-undo" type="button">Undo answer</button>
+        <button class="btn btn-ghost" id="tc-again" type="button">New rule</button>
+      </div>
+    </div>
+  </div>
+  <div id="tc-history" class="text-small text-muted"></div>
+</div>
+<script type="application/json" id="tc-replays">{"examples":{"0":{"names":["a2998.txt","b5633.txt","c1360.txt","d4874.txt","e9540.txt","f8487.txt","g2747.txt"],"counts":[7,7,7,7],"pred":[7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7]},"7":{"names":["0extra3/","0extra3/b5633.txt","G2747.TXT","a2998.txt","c1360.txt!","d4874.txt","e9540.txt","f8487.txt ","zextra0/","zextra0/b5633.txt","znew5","znew6"],"counts":[10,8,10,5],"pred":[5,10,10,10,5,5,5,5,5,5,10,10,10,10,7,10,10,10,5,4,10,6,4,10,8,10,10,8,null,5,3,10,10,10,7,5,12,5,5,5,5,5,5,5,5,5,5,5,5,5,5,3,5,5,5,5,5,5,10,10,7,10,10,10,10,10,10,10,10,10,7,10,8,6,10,10,7,7,7,7,10,10,10,10,10,10,5,4,10,6,4,10,8,5,5,10,6,4,10,8,5,5,5,10,10,10,10]},"8":{"names":["0extra3/","0extra3/b5633.txt","0extra7/","G2747.TXT","a2998.txt","c1360.txt!","d4874.txt","e9540.txt","f8487.txt ","zextra0/","zextra0/b5633.txt","znew5","znew6"],"counts":[11,8,10,5],"pred":[5,10,11,11,5,5,5,5,5,5,10,10,10,10,7,10,10,11,5,4,11,6,4,11,8,11,11,8,null,5,3,11,11,10,7,5,13,5,5,5,5,5,5,5,5,5,5,5,5,5,5,3,5,5,5,5,5,5,10,10,7,10,10,10,10,10,10,10,10,10,7,10,8,6,10,10,7,7,7,7,10,10,10,10,10,10,5,4,11,6,4,11,8,5,5,11,6,4,11,8,5,5,5,10,10,11,11]}},"labels":["Top-level items","Top-level files","All files","All .txt files"],"codes":[["f8","count"],["f7","count"],["f2","count"],["entries","count"],["f8","reverse","count"],["f8","map(up)","count"],["f8","map(read)","count"],["f8","map(base)","count"],["f8","map(join0)","count"],["f8","map(join1)","count"],["f7","reverse","count"],["f7","map(up)","count"],["f7","map(read)","count"],["f7","map(base)","count"],["f7","filter(base contains1)","count"],["f7","map(join0)","count"],["f7","map(join1)","count"],["f2","reverse","count"],["f2","filter(trim contains1)","count"],["f2","filter(trim ends1)","count"],["f2","map(lower)","count"],["f2","filter(lower contains1)","count"],["f2","filter(lower ends1)","count"],["f2","map(upper)","count"],["f2","filter(resolve file)","count"],["entries","reverse","count"],["entries","map(up)","count"],["entries","filter(file)","count"],["entries","map(read)","count"],["entries","filter(base contains1)","count"],["entries","filter(base ends1)","count"],["entries","map(join0)","count"],["entries","map(join1)","count"],["closure(entries)","filter(file)","count"],["closure(entries)","filter(base contains1)","count"],["closure(entries)","filter(base ends1)","count"],["closure(entries)","count","minus1"],["f8","reverse","map(up)","count"],["f8","reverse","map(base)","count"],["f8","reverse","map(join0)","count"],["f8","reverse","map(join1)","count"],["f8","map(up)","map(up)","count"],["f8","map(up)","map(base)","count"],["f8","map(up)","map(join0)","count"],["f8","map(up)","map(join1)","count"],["f8","map(read)","map(trim)","count"],["f8","map(read)","map(upper)","count"],["f8","map(base)","sort","count"],["f8","map(base)","map(lower)","count"],["f8","map(base)","map(upper)","count"],["f8","map(base)","map(resolve)","count"],["f8","map(base)","filter(resolve file)","count"],["f8","map(join0)","map(base)","count"],["f8","map(join0)","map(join0)","count"],["f8","map(join0)","map(join1)","count"],["f8","map(join1)","map(base)","count"],["f8","map(join1)","map(join0)","count"],["f8","map(join1)","map(join1)","count"],["f7","reverse","map(up)","count"],["f7","reverse","map(base)","count"],["f7","reverse","filter(base contains1)","count"],["f7","reverse","map(join0)","count"],["f7","reverse","map(join1)","count"],["f7","map(up)","map(up)","count"],["f7","map(up)","map(base)","count"],["f7","map(up)","map(join0)","count"],["f7","map(up)","map(join1)","count"],["f7","map(read)","map(trim)","count"],["f7","map(read)","map(upper)","count"],["f7","map(base)","sort","count"],["f7","map(base)","filter(trim contains1)","count"],["f7","map(base)","map(lower)","count"],["f7","map(base)","filter(lower contains1)","count"],["f7","map(base)","filter(lower ends1)","count"],["f7","map(base)","map(upper)","count"],["f7","map(base)","map(resolve)","count"],["f7","filter(base contains1)","map(up)","count"],["f7","filter(base contains1)","map(read)","count"],["f7","filter(base contains1)","map(join0)","count"],["f7","filter(base contains1)","map(join1)","count"],["f7","map(join0)","map(base)","count"],["f7","map(join0)","map(join0)","count"],["f7","map(join0)","map(join1)","count"],["f7","map(join1)","map(base)","count"],["f7","map(join1)","map(join0)","count"],["f7","map(join1)","map(join1)","count"],["f2","reverse","filter(trim contains1)","count"],["f2","reverse","filter(trim ends1)","count"],["f2","reverse","map(lower)","count"],["f2","reverse","filter(lower contains1)","count"],["f2","reverse","filter(lower ends1)","count"],["f2","reverse","map(upper)","count"],["f2","reverse","filter(resolve file)","count"],["f2","filter(trim contains1)","map(lower)","count"],["f2","filter(trim contains1)","map(upper)","count"],["f2","map(lower)","map(resolve)","count"],["f2","filter(lower contains1)","map(resolve)","count"],["f2","filter(lower ends1)","map(resolve)","count"],["f2","map(upper)","map(resolve)","count"],["entries","reverse","filter(file)","count"],["entries","reverse","filter(base contains1)","count"],["f8","count","plus1","minus1"],["f8","count","minus1","plus1"],["f7","count","plus1","minus1"],["f7","count","minus1","plus1"],["f2","count","plus1","minus1"],["f2","count","minus1","plus1"]],"valid":[[2,3,17,20,23,25,26,31,32,88,91,95,98,105,106],[24,27,92,99],[1,10,11,12,13,15,16,33,58,59,61,62,63,64,65,66,67,68,69,71,74,75,80,81,82,83,84,85,103,104],[0,4,5,6,7,8,9,37,38,39,40,41,42,43,44,45,46,47,48,49,50,52,53,54,55,56,57,101,102]]}</script>
+<script>
+(() => {
+  const root = document.getElementById("teach-counter-9532742");
+  const el = id => root.querySelector("#tc-" + id);
+  const {examples, labels, codes, valid} = JSON.parse(document.getElementById("tc-replays").textContent);
+  const steps = [0,7,8];
+  const buttons = Array.from(root.querySelectorAll("[data-stage]"));
+  const title = n => n === 0 ? "Original" : n + " edits";
+  const field = el("answer");
+  let step = 7, history = [];
+  function current(log) {
+    const programs = codes.map((_,i)=>i).filter(i=>log.every(([s,n])=>examples[s].pred[i] === n));
+    const rules = labels.map((_,i)=>i).filter(i=>log.every(([s,n])=>examples[s].counts[i] === n));
+    return {programs, rules};
+  }
+  function draw() {
+    const data = examples[step], {programs, rules} = current(history);
+    const prior = current(history.slice(0,-1)).programs.length;
+    const given = history.find(([s])=>s === step);
+    buttons.forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.stage) === step)));
+    el("stage").textContent = step ? "␠ = space" : "";
+    el("tree").replaceChildren();
+    for (const path of data.names) {
+      const dir = path.endsWith("/");
+      const parts = (dir ? path.slice(0,-1) : path).split("/");
+      const row = document.createElement("div");
+      row.className = "tc-file" + (dir ? " tc-dir" : "") + (parts.length>1 ? " tc-child" : "");
+      row.setAttribute("role","listitem");
+      row.setAttribute("aria-label",(dir ? "Folder " : "File ") + path.replaceAll(" "," space"));
+      row.textContent = parts.at(-1).replaceAll(" ","␠") + (dir ? "/" : "");
+      if (dir && !data.names.some(p=>p !== path && p.startsWith(path))) {
+        const badge = document.createElement("span");
+        badge.className = "tc-extra";
+        badge.textContent = "empty";
+        row.append(badge);
+      }
+      el("tree").append(row);
+    }
+    if (given) {
+      if (field.valueAsNumber !== given[1]) field.value = String(given[1]);
+    } else field.value = "";
+    field.disabled = Boolean(given);
+    el("give").disabled = Boolean(given);
+    el("give").textContent = given ? "Taught" : "Teach";
+    el("error").textContent = "";
+    el("survivors").textContent = programs.length + " of 107 left";
+    el("change").textContent = history.length ? (prior - programs.length) + " eliminated" : "";
+    el("track").setAttribute("aria-valuenow",String(programs.length));
+    el("fill").style.width = (100 * programs.length / codes.length) + "%";
+    el("rules").replaceChildren();
+    labels.forEach((name,i)=>{
+      const row = document.createElement("div"), label = document.createElement("span"), mark = document.createElement("span");
+      row.className = "tc-rule";
+      label.textContent = name;
+      if (!rules.includes(i)) label.className = "tc-out";
+      else if (rules.length === 1) label.className = "tc-strong";
+      mark.textContent = given ? String(data.counts[i]) : rules.includes(i) ? "?" : "×";
+      row.append(label,mark);
+      el("rules").append(row);
+    });
+    el("first").textContent = codes[programs[0]].join(" → ");
+    let note = rules.length + " possible rules";
+    if (rules.length === 1) {
+      const passed = programs.filter(i=>valid[rules[0]].includes(i)).length;
+      note = passed + " of " + programs.length + " survivors passed all 24 checks for this rule.";
+    } else if (!rules.length) note = "Your answers fit none of these four rules.";
+    el("verification").textContent = note;
+    el("undo").disabled = history.length === 0;
+    el("again").disabled = history.length === 0 && step === 7;
+    el("history").textContent = history.map(([s,n])=>title(s) + " → " + n).join("   ·   ");
+    el("history").hidden = !history.length;
+  }
+  function commit() {
+    draw();
+    const state = current(history);
+    if (window.openai?.setWidgetState) window.openai.setWidgetState({
+      modelContent:{step,answers:history,remaining:state.programs.length,rules:state.rules.map(i=>labels[i])},
+      privateContent:null
+    }).catch(()=>{});
+  }
+  function restore(snapshot) {
+    const m = snapshot?.modelContent;
+    const log = m?.answers;
+    step = steps.includes(m?.step) ? m.step : 7;
+    history = [];
+    if (Array.isArray(log) && log.length<=3 && log.every(v=>Array.isArray(v) && v.length===2 && steps.includes(v[0]) && Number.isInteger(v[1])) &&
+        new Set(log.map(v=>v[0])).size===log.length && current(log).programs.length) history=log.map(v=>v.slice());
+    draw();
+  }
+  buttons.forEach(b=>b.addEventListener("click",()=>{step = Number(b.dataset.stage);commit()}));
+  el("form").addEventListener("submit", event=>{
+    event.preventDefault();
+    if (field.disabled || !Number.isInteger(field.valueAsNumber)) return;
+    const next = history.concat([[step,field.valueAsNumber]]);
+    if (!current(next).programs.length) {
+      el("error").textContent="No surviving program predicts this number. Check the count or undo an answer.";
+      return;
+    }
+    history = next;
+    commit();
+  });
+  el("undo").addEventListener("click",()=>{if(history.length){step=history.pop()[0];commit()}});
+  el("again").addEventListener("click",()=>{step=7;history=[];commit()});
+  window.addEventListener("openai:set_globals", e=>{
+    if (e.detail?.globals && "widgetState" in e.detail.globals) restore(e.detail.globals.widgetState);
+  });
+  restore(window.openai?.widgetState);
+})();
+</script>

@@ -1,0 +1,6014 @@
+{
+ "metrics": {
+  "practice_setup_seconds": 0.21467816701624542,
+  "epochs": 32,
+  "updates": 4608,
+  "params": 745,
+  "examples": 589824,
+  "training_macs": 1174929408,
+  "forward_macs": 696,
+  "seconds": 0.30255
+ },
+ "items": [
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 84,
+   "checked": 188142,
+   "rank": 106,
+   "elapsed": 0.03811154200229794,
+   "mode": "random",
+   "task": 0,
+   "policy": "recall",
+   "construction": 0.001355916989268735
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 5,
+   "rank": 5,
+   "elapsed": 0.0006023750174790621,
+   "mode": "corr",
+   "task": 0,
+   "policy": "recall",
+   "construction": 0.001355916989268735
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 5,
+   "rank": 5,
+   "elapsed": 0.00015279100625775754,
+   "mode": "mi",
+   "task": 0,
+   "policy": "recall",
+   "construction": 0.001355916989268735
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005894580099266022,
+   "mode": "greedy",
+   "task": 0,
+   "policy": "recall",
+   "construction": 0.001355916989268735
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 210838,
+   "rank": 110,
+   "elapsed": 0.043440958019346,
+   "mode": "neural",
+   "task": 0,
+   "policy": "recall",
+   "construction": 0.001355916989268735
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 188142,
+   "rank": 106,
+   "elapsed": 0.037408583011711016,
+   "mode": "random",
+   "task": 0,
+   "policy": "parity",
+   "construction": 0.001355916989268735
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 150,
+   "checked": 12433,
+   "rank": 44,
+   "elapsed": 0.002728499996010214,
+   "mode": "corr",
+   "task": 0,
+   "policy": "parity",
+   "construction": 0.001355916989268735
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 150,
+   "checked": 12433,
+   "rank": 44,
+   "elapsed": 0.0026985830045305192,
+   "mode": "mi",
+   "task": 0,
+   "policy": "parity",
+   "construction": 0.001355916989268735
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005142500158399343,
+   "mode": "greedy",
+   "task": 0,
+   "policy": "parity",
+   "construction": 0.001355916989268735
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 222127,
+   "rank": 112,
+   "elapsed": 0.04490833301679231,
+   "mode": "neural",
+   "task": 0,
+   "policy": "parity",
+   "construction": 0.001355916989268735
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 114160,
+   "rank": 90,
+   "elapsed": 0.023116916010621935,
+   "mode": "neural",
+   "task": 1,
+   "policy": "recall",
+   "construction": 0.001254167000297457
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 108424,
+   "rank": 88,
+   "elapsed": 0.021410749992355704,
+   "mode": "random",
+   "task": 1,
+   "policy": "recall",
+   "construction": 0.001254167000297457
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.0001347920042462647,
+   "mode": "corr",
+   "task": 1,
+   "policy": "recall",
+   "construction": 0.001254167000297457
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00011354198795743287,
+   "mode": "mi",
+   "task": 1,
+   "policy": "recall",
+   "construction": 0.001254167000297457
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004902920045424253,
+   "mode": "greedy",
+   "task": 1,
+   "policy": "recall",
+   "construction": 0.001254167000297457
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 150,
+   "checked": 202882,
+   "rank": 108,
+   "elapsed": 0.04025399999227375,
+   "mode": "neural",
+   "task": 1,
+   "policy": "parity",
+   "construction": 0.001254167000297457
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 150,
+   "checked": 108424,
+   "rank": 88,
+   "elapsed": 0.021237375010969117,
+   "mode": "random",
+   "task": 1,
+   "policy": "parity",
+   "construction": 0.001254167000297457
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 130373,
+   "rank": 94,
+   "elapsed": 0.02544562498223968,
+   "mode": "corr",
+   "task": 1,
+   "policy": "parity",
+   "construction": 0.001254167000297457
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 130373,
+   "rank": 94,
+   "elapsed": 0.025495665991911665,
+   "mode": "mi",
+   "task": 1,
+   "policy": "parity",
+   "construction": 0.001254167000297457
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 130364,
+   "rank": 94,
+   "elapsed": 0.026012207992607728,
+   "mode": "greedy",
+   "task": 1,
+   "policy": "parity",
+   "construction": 0.001254167000297457
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005323749792296439,
+   "mode": "greedy",
+   "task": 2,
+   "policy": "recall",
+   "construction": 0.0011501660046633333
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 227594,
+   "rank": 112,
+   "elapsed": 0.04383358301129192,
+   "mode": "neural",
+   "task": 2,
+   "policy": "recall",
+   "construction": 0.0011501660046633333
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 210988,
+   "rank": 110,
+   "elapsed": 0.040573582984507084,
+   "mode": "random",
+   "task": 2,
+   "policy": "recall",
+   "construction": 0.0011501660046633333
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 11,
+   "rank": 6,
+   "elapsed": 0.00015070900553837419,
+   "mode": "corr",
+   "task": 2,
+   "policy": "recall",
+   "construction": 0.0011501660046633333
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 11,
+   "rank": 6,
+   "elapsed": 0.0001235830131918192,
+   "mode": "mi",
+   "task": 2,
+   "policy": "recall",
+   "construction": 0.0011501660046633333
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 5987,
+   "rank": 35,
+   "elapsed": 0.001772416988387704,
+   "mode": "greedy",
+   "task": 2,
+   "policy": "parity",
+   "construction": 0.0011501660046633333
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 174346,
+   "rank": 103,
+   "elapsed": 0.03479708399390802,
+   "mode": "neural",
+   "task": 2,
+   "policy": "parity",
+   "construction": 0.0011501660046633333
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 150,
+   "checked": 210988,
+   "rank": 110,
+   "elapsed": 0.041356250003445894,
+   "mode": "random",
+   "task": 2,
+   "policy": "parity",
+   "construction": 0.0011501660046633333
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 6142,
+   "rank": 35,
+   "elapsed": 0.0014278329908847809,
+   "mode": "corr",
+   "task": 2,
+   "policy": "parity",
+   "construction": 0.0011501660046633333
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 6142,
+   "rank": 35,
+   "elapsed": 0.0014255419955588877,
+   "mode": "mi",
+   "task": 2,
+   "policy": "parity",
+   "construction": 0.0011501660046633333
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 5,
+   "rank": 5,
+   "elapsed": 0.00015920901205390692,
+   "mode": "mi",
+   "task": 3,
+   "policy": "recall",
+   "construction": 0.0013925419771112502
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005052500055171549,
+   "mode": "greedy",
+   "task": 3,
+   "policy": "recall",
+   "construction": 0.0013925419771112502
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 156468,
+   "rank": 99,
+   "elapsed": 0.03102650001528673,
+   "mode": "neural",
+   "task": 3,
+   "policy": "recall",
+   "construction": 0.0013925419771112502
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 84,
+   "checked": 42282,
+   "rank": 65,
+   "elapsed": 0.008628042007330805,
+   "mode": "random",
+   "task": 3,
+   "policy": "recall",
+   "construction": 0.0013925419771112502
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 50,
+   "checked": 5,
+   "rank": 5,
+   "elapsed": 0.0001466670073568821,
+   "mode": "corr",
+   "task": 3,
+   "policy": "recall",
+   "construction": 0.0013925419771112502
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 150,
+   "checked": 25214,
+   "rank": 55,
+   "elapsed": 0.00526233299751766,
+   "mode": "mi",
+   "task": 3,
+   "policy": "parity",
+   "construction": 0.0013925419771112502
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 13,
+   "rank": 6,
+   "elapsed": 0.0005366659897845238,
+   "mode": "greedy",
+   "task": 3,
+   "policy": "parity",
+   "construction": 0.0013925419771112502
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 24529,
+   "rank": 54,
+   "elapsed": 0.005162250017747283,
+   "mode": "neural",
+   "task": 3,
+   "policy": "parity",
+   "construction": 0.0013925419771112502
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 42282,
+   "rank": 65,
+   "elapsed": 0.008535667002433911,
+   "mode": "random",
+   "task": 3,
+   "policy": "parity",
+   "construction": 0.0013925419771112502
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 150,
+   "checked": 25214,
+   "rank": 55,
+   "elapsed": 0.005065207980806008,
+   "mode": "corr",
+   "task": 3,
+   "policy": "parity",
+   "construction": 0.0013925419771112502
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00014312498387880623,
+   "mode": "corr",
+   "task": 4,
+   "policy": "recall",
+   "construction": 0.001297291979426518
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.0001204590080305934,
+   "mode": "mi",
+   "task": 4,
+   "policy": "recall",
+   "construction": 0.001297291979426518
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005115829990245402,
+   "mode": "greedy",
+   "task": 4,
+   "policy": "recall",
+   "construction": 0.001297291979426518
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 12937,
+   "rank": 44,
+   "elapsed": 0.0028149580175522715,
+   "mode": "neural",
+   "task": 4,
+   "policy": "recall",
+   "construction": 0.001297291979426518
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 56066,
+   "rank": 71,
+   "elapsed": 0.01126470899907872,
+   "mode": "random",
+   "task": 4,
+   "policy": "recall",
+   "construction": 0.001297291979426518
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 5468,
+   "rank": 34,
+   "elapsed": 0.0012851250066887587,
+   "mode": "corr",
+   "task": 4,
+   "policy": "parity",
+   "construction": 0.001297291979426518
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 5468,
+   "rank": 34,
+   "elapsed": 0.0012535830028355122,
+   "mode": "mi",
+   "task": 4,
+   "policy": "parity",
+   "construction": 0.001297291979426518
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 150,
+   "checked": 4,
+   "rank": 4,
+   "elapsed": 0.0005432500038295984,
+   "mode": "greedy",
+   "task": 4,
+   "policy": "parity",
+   "construction": 0.001297291979426518
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 150,
+   "checked": 221807,
+   "rank": 111,
+   "elapsed": 0.04309099999954924,
+   "mode": "neural",
+   "task": 4,
+   "policy": "parity",
+   "construction": 0.001297291979426518
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 150,
+   "checked": 56066,
+   "rank": 71,
+   "elapsed": 0.011195083003258333,
+   "mode": "random",
+   "task": 4,
+   "policy": "parity",
+   "construction": 0.001297291979426518
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 205941,
+   "rank": 109,
+   "elapsed": 0.04113987501477823,
+   "mode": "random",
+   "task": 5,
+   "policy": "recall",
+   "construction": 0.001273333007702604
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0001486249966546893,
+   "mode": "corr",
+   "task": 5,
+   "policy": "recall",
+   "construction": 0.001273333007702604
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0001299590221606195,
+   "mode": "mi",
+   "task": 5,
+   "policy": "recall",
+   "construction": 0.001273333007702604
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004959999932907522,
+   "mode": "greedy",
+   "task": 5,
+   "policy": "recall",
+   "construction": 0.001273333007702604
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 171307,
+   "rank": 102,
+   "elapsed": 0.033862915995996445,
+   "mode": "neural",
+   "task": 5,
+   "policy": "recall",
+   "construction": 0.001273333007702604
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 205941,
+   "rank": 109,
+   "elapsed": 0.04158070799894631,
+   "mode": "random",
+   "task": 5,
+   "policy": "parity",
+   "construction": 0.001273333007702604
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 17312,
+   "rank": 49,
+   "elapsed": 0.0036905420129187405,
+   "mode": "corr",
+   "task": 5,
+   "policy": "parity",
+   "construction": 0.001273333007702604
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 17312,
+   "rank": 49,
+   "elapsed": 0.0036649999965447932,
+   "mode": "mi",
+   "task": 5,
+   "policy": "parity",
+   "construction": 0.001273333007702604
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005598329880740494,
+   "mode": "greedy",
+   "task": 5,
+   "policy": "parity",
+   "construction": 0.001273333007702604
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 150,
+   "checked": 102008,
+   "rank": 86,
+   "elapsed": 0.02055095898685977,
+   "mode": "neural",
+   "task": 5,
+   "policy": "parity",
+   "construction": 0.001273333007702604
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 57562,
+   "rank": 72,
+   "elapsed": 0.011917541996808723,
+   "mode": "neural",
+   "task": 6,
+   "policy": "recall",
+   "construction": 0.0012453329982236028
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 33799,
+   "rank": 60,
+   "elapsed": 0.007005332998232916,
+   "mode": "random",
+   "task": 6,
+   "policy": "recall",
+   "construction": 0.0012453329982236028
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 3,
+   "rank": 4,
+   "elapsed": 0.00014170899521559477,
+   "mode": "corr",
+   "task": 6,
+   "policy": "recall",
+   "construction": 0.0012453329982236028
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 3,
+   "rank": 4,
+   "elapsed": 0.00011883300612680614,
+   "mode": "mi",
+   "task": 6,
+   "policy": "recall",
+   "construction": 0.0012453329982236028
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0006092920084483922,
+   "mode": "greedy",
+   "task": 6,
+   "policy": "recall",
+   "construction": 0.0012453329982236028
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 150,
+   "checked": 202575,
+   "rank": 108,
+   "elapsed": 0.04022704201634042,
+   "mode": "neural",
+   "task": 6,
+   "policy": "parity",
+   "construction": 0.0012453329982236028
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 150,
+   "checked": 33799,
+   "rank": 60,
+   "elapsed": 0.006958582991501316,
+   "mode": "random",
+   "task": 6,
+   "policy": "parity",
+   "construction": 0.0012453329982236028
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 93691,
+   "rank": 84,
+   "elapsed": 0.019216583983507007,
+   "mode": "corr",
+   "task": 6,
+   "policy": "parity",
+   "construction": 0.0012453329982236028
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 93691,
+   "rank": 84,
+   "elapsed": 0.01958637498319149,
+   "mode": "mi",
+   "task": 6,
+   "policy": "parity",
+   "construction": 0.0012453329982236028
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 93691,
+   "rank": 84,
+   "elapsed": 0.019615208002505824,
+   "mode": "greedy",
+   "task": 6,
+   "policy": "parity",
+   "construction": 0.0012453329982236028
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005384170217439532,
+   "mode": "greedy",
+   "task": 7,
+   "policy": "recall",
+   "construction": 0.001199250022182241
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 156895,
+   "rank": 100,
+   "elapsed": 0.03154787499806844,
+   "mode": "neural",
+   "task": 7,
+   "policy": "recall",
+   "construction": 0.001199250022182241
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 9666,
+   "rank": 40,
+   "elapsed": 0.002162708027753979,
+   "mode": "random",
+   "task": 7,
+   "policy": "recall",
+   "construction": 0.001199250022182241
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 11,
+   "rank": 6,
+   "elapsed": 0.0001405829971190542,
+   "mode": "corr",
+   "task": 7,
+   "policy": "recall",
+   "construction": 0.001199250022182241
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 11,
+   "rank": 6,
+   "elapsed": 0.00012045801850035787,
+   "mode": "mi",
+   "task": 7,
+   "policy": "recall",
+   "construction": 0.001199250022182241
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.000510000012582168,
+   "mode": "greedy",
+   "task": 7,
+   "policy": "parity",
+   "construction": 0.001199250022182241
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 150,
+   "checked": 131347,
+   "rank": 94,
+   "elapsed": 0.026717874978203326,
+   "mode": "neural",
+   "task": 7,
+   "policy": "parity",
+   "construction": 0.001199250022182241
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 150,
+   "checked": 9666,
+   "rank": 40,
+   "elapsed": 0.002300666004884988,
+   "mode": "random",
+   "task": 7,
+   "policy": "parity",
+   "construction": 0.001199250022182241
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 151357,
+   "rank": 98,
+   "elapsed": 0.03085691700107418,
+   "mode": "corr",
+   "task": 7,
+   "policy": "parity",
+   "construction": 0.001199250022182241
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 151357,
+   "rank": 98,
+   "elapsed": 0.031086708011571318,
+   "mode": "mi",
+   "task": 7,
+   "policy": "parity",
+   "construction": 0.001199250022182241
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 5,
+   "rank": 5,
+   "elapsed": 0.00015750000602565706,
+   "mode": "mi",
+   "task": 8,
+   "policy": "recall",
+   "construction": 0.0012124159839004278
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005160000000614673,
+   "mode": "greedy",
+   "task": 8,
+   "policy": "recall",
+   "construction": 0.0012124159839004278
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 216256,
+   "rank": 111,
+   "elapsed": 0.04319783402024768,
+   "mode": "neural",
+   "task": 8,
+   "policy": "recall",
+   "construction": 0.0012124159839004278
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 2365,
+   "rank": 26,
+   "elapsed": 0.0006139999895822257,
+   "mode": "random",
+   "task": 8,
+   "policy": "recall",
+   "construction": 0.0012124159839004278
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 5,
+   "rank": 5,
+   "elapsed": 0.00013862497871741652,
+   "mode": "corr",
+   "task": 8,
+   "policy": "recall",
+   "construction": 0.0012124159839004278
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 1036,
+   "rank": 20,
+   "elapsed": 0.0003582499921321869,
+   "mode": "mi",
+   "task": 8,
+   "policy": "parity",
+   "construction": 0.0012124159839004278
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005042909760959446,
+   "mode": "greedy",
+   "task": 8,
+   "policy": "parity",
+   "construction": 0.0012124159839004278
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 223120,
+   "rank": 112,
+   "elapsed": 0.044300084002316,
+   "mode": "neural",
+   "task": 8,
+   "policy": "parity",
+   "construction": 0.0012124159839004278
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 2365,
+   "rank": 26,
+   "elapsed": 0.0005987920158077031,
+   "mode": "random",
+   "task": 8,
+   "policy": "parity",
+   "construction": 0.0012124159839004278
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 1036,
+   "rank": 20,
+   "elapsed": 0.00035187500179745257,
+   "mode": "corr",
+   "task": 8,
+   "policy": "parity",
+   "construction": 0.0012124159839004278
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0001221249985974282,
+   "mode": "corr",
+   "task": 9,
+   "policy": "recall",
+   "construction": 0.0013771250087302178
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011337501928210258,
+   "mode": "mi",
+   "task": 9,
+   "policy": "recall",
+   "construction": 0.0013771250087302178
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004812080005649477,
+   "mode": "greedy",
+   "task": 9,
+   "policy": "recall",
+   "construction": 0.0013771250087302178
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 227594,
+   "rank": 112,
+   "elapsed": 0.04536595899844542,
+   "mode": "neural",
+   "task": 9,
+   "policy": "recall",
+   "construction": 0.0013771250087302178
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 171447,
+   "rank": 102,
+   "elapsed": 0.03596183398622088,
+   "mode": "random",
+   "task": 9,
+   "policy": "recall",
+   "construction": 0.0013771250087302178
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 150,
+   "checked": 223585,
+   "rank": 112,
+   "elapsed": 0.04872991700540297,
+   "mode": "corr",
+   "task": 9,
+   "policy": "parity",
+   "construction": 0.0013771250087302178
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 150,
+   "checked": 223585,
+   "rank": 112,
+   "elapsed": 0.04481529101030901,
+   "mode": "mi",
+   "task": 9,
+   "policy": "parity",
+   "construction": 0.0013771250087302178
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 150,
+   "checked": 223585,
+   "rank": 112,
+   "elapsed": 0.04460012499475852,
+   "mode": "greedy",
+   "task": 9,
+   "policy": "parity",
+   "construction": 0.0013771250087302178
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 129123,
+   "rank": 93,
+   "elapsed": 0.025842375005595386,
+   "mode": "neural",
+   "task": 9,
+   "policy": "parity",
+   "construction": 0.0013771250087302178
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 171447,
+   "rank": 102,
+   "elapsed": 0.034375333023490384,
+   "mode": "random",
+   "task": 9,
+   "policy": "parity",
+   "construction": 0.0013771250087302178
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 64479,
+   "rank": 74,
+   "elapsed": 0.013272167008835822,
+   "mode": "random",
+   "task": 10,
+   "policy": "recall",
+   "construction": 0.0012566249934025109
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00014520800323225558,
+   "mode": "corr",
+   "task": 10,
+   "policy": "recall",
+   "construction": 0.0012566249934025109
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00011574997915886343,
+   "mode": "mi",
+   "task": 10,
+   "policy": "recall",
+   "construction": 0.0012566249934025109
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005039999959990382,
+   "mode": "greedy",
+   "task": 10,
+   "policy": "recall",
+   "construction": 0.0012566249934025109
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 214985,
+   "rank": 110,
+   "elapsed": 0.044312290992820635,
+   "mode": "neural",
+   "task": 10,
+   "policy": "recall",
+   "construction": 0.0012566249934025109
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 150,
+   "checked": 64479,
+   "rank": 74,
+   "elapsed": 0.013226707989815623,
+   "mode": "random",
+   "task": 10,
+   "policy": "parity",
+   "construction": 0.0012566249934025109
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 21291,
+   "rank": 52,
+   "elapsed": 0.004876542021520436,
+   "mode": "corr",
+   "task": 10,
+   "policy": "parity",
+   "construction": 0.0012566249934025109
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 20066,
+   "rank": 51,
+   "elapsed": 0.004528375022346154,
+   "mode": "mi",
+   "task": 10,
+   "policy": "parity",
+   "construction": 0.0012566249934025109
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005565829924307764,
+   "mode": "greedy",
+   "task": 10,
+   "policy": "parity",
+   "construction": 0.0012566249934025109
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 150,
+   "checked": 222457,
+   "rank": 112,
+   "elapsed": 0.056181499996455386,
+   "mode": "neural",
+   "task": 10,
+   "policy": "parity",
+   "construction": 0.0012566249934025109
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 224301,
+   "rank": 112,
+   "elapsed": 0.04991779199917801,
+   "mode": "neural",
+   "task": 11,
+   "policy": "recall",
+   "construction": 0.0013195420033298433
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 84,
+   "checked": 44660,
+   "rank": 66,
+   "elapsed": 0.008971707982709631,
+   "mode": "random",
+   "task": 11,
+   "policy": "recall",
+   "construction": 0.0013195420033298433
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00014370802091434598,
+   "mode": "corr",
+   "task": 11,
+   "policy": "recall",
+   "construction": 0.0013195420033298433
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0001162080152425915,
+   "mode": "mi",
+   "task": 11,
+   "policy": "recall",
+   "construction": 0.0013195420033298433
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.000495875021442771,
+   "mode": "greedy",
+   "task": 11,
+   "policy": "recall",
+   "construction": 0.0013195420033298433
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 193019,
+   "rank": 107,
+   "elapsed": 0.0387679580016993,
+   "mode": "neural",
+   "task": 11,
+   "policy": "parity",
+   "construction": 0.0013195420033298433
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 44660,
+   "rank": 66,
+   "elapsed": 0.01346495799953118,
+   "mode": "random",
+   "task": 11,
+   "policy": "parity",
+   "construction": 0.0013195420033298433
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 86457,
+   "rank": 82,
+   "elapsed": 0.018018375005340204,
+   "mode": "corr",
+   "task": 11,
+   "policy": "parity",
+   "construction": 0.0013195420033298433
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 86457,
+   "rank": 82,
+   "elapsed": 0.017385708022629842,
+   "mode": "mi",
+   "task": 11,
+   "policy": "parity",
+   "construction": 0.0013195420033298433
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 86506,
+   "rank": 82,
+   "elapsed": 0.017989083018619567,
+   "mode": "greedy",
+   "task": 11,
+   "policy": "parity",
+   "construction": 0.0013195420033298433
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005178329884074628,
+   "mode": "greedy",
+   "task": 12,
+   "policy": "recall",
+   "construction": 0.0013384170015342534
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 222281,
+   "rank": 112,
+   "elapsed": 0.044803000026149675,
+   "mode": "neural",
+   "task": 12,
+   "policy": "recall",
+   "construction": 0.0013384170015342534
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 177550,
+   "rank": 104,
+   "elapsed": 0.03562591699301265,
+   "mode": "random",
+   "task": 12,
+   "policy": "recall",
+   "construction": 0.0013384170015342534
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 50,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00013599998783320189,
+   "mode": "corr",
+   "task": 12,
+   "policy": "recall",
+   "construction": 0.0013384170015342534
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00011633298709057271,
+   "mode": "mi",
+   "task": 12,
+   "policy": "recall",
+   "construction": 0.0013384170015342534
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 150,
+   "checked": 13,
+   "rank": 6,
+   "elapsed": 0.000504583993460983,
+   "mode": "greedy",
+   "task": 12,
+   "policy": "parity",
+   "construction": 0.0013384170015342534
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 150,
+   "checked": 107366,
+   "rank": 88,
+   "elapsed": 0.021696459007216617,
+   "mode": "neural",
+   "task": 12,
+   "policy": "parity",
+   "construction": 0.0013384170015342534
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 150,
+   "checked": 177550,
+   "rank": 104,
+   "elapsed": 0.035061458009295166,
+   "mode": "random",
+   "task": 12,
+   "policy": "parity",
+   "construction": 0.0013384170015342534
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 150,
+   "checked": 44034,
+   "rank": 66,
+   "elapsed": 0.009016625001095235,
+   "mode": "corr",
+   "task": 12,
+   "policy": "parity",
+   "construction": 0.0013384170015342534
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 150,
+   "checked": 44035,
+   "rank": 66,
+   "elapsed": 0.008957458019722253,
+   "mode": "mi",
+   "task": 12,
+   "policy": "parity",
+   "construction": 0.0013384170015342534
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 21,
+   "rank": 7,
+   "elapsed": 0.00015437498223036528,
+   "mode": "mi",
+   "task": 13,
+   "policy": "recall",
+   "construction": 0.0013676249946001917
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005088330071885139,
+   "mode": "greedy",
+   "task": 13,
+   "policy": "recall",
+   "construction": 0.0013676249946001917
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 64846,
+   "rank": 75,
+   "elapsed": 0.01343708299100399,
+   "mode": "neural",
+   "task": 13,
+   "policy": "recall",
+   "construction": 0.0013676249946001917
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 215700,
+   "rank": 110,
+   "elapsed": 0.043000208999728784,
+   "mode": "random",
+   "task": 13,
+   "policy": "recall",
+   "construction": 0.0013676249946001917
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 21,
+   "rank": 7,
+   "elapsed": 0.00015741601237095892,
+   "mode": "corr",
+   "task": 13,
+   "policy": "recall",
+   "construction": 0.0013676249946001917
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 150,
+   "checked": 22426,
+   "rank": 53,
+   "elapsed": 0.004738374991575256,
+   "mode": "mi",
+   "task": 13,
+   "policy": "parity",
+   "construction": 0.0013676249946001917
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005315839953254908,
+   "mode": "greedy",
+   "task": 13,
+   "policy": "parity",
+   "construction": 0.0013676249946001917
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 223508,
+   "rank": 112,
+   "elapsed": 0.044200583011843264,
+   "mode": "neural",
+   "task": 13,
+   "policy": "parity",
+   "construction": 0.0013676249946001917
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 150,
+   "checked": 215700,
+   "rank": 110,
+   "elapsed": 0.043074041983345523,
+   "mode": "random",
+   "task": 13,
+   "policy": "parity",
+   "construction": 0.0013676249946001917
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 150,
+   "checked": 22426,
+   "rank": 53,
+   "elapsed": 0.004719291988294572,
+   "mode": "corr",
+   "task": 13,
+   "policy": "parity",
+   "construction": 0.0013676249946001917
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00013041700003668666,
+   "mode": "corr",
+   "task": 14,
+   "policy": "recall",
+   "construction": 0.001316042005782947
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0001203749852720648,
+   "mode": "mi",
+   "task": 14,
+   "policy": "recall",
+   "construction": 0.001316042005782947
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005102079885546118,
+   "mode": "greedy",
+   "task": 14,
+   "policy": "recall",
+   "construction": 0.001316042005782947
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 157885,
+   "rank": 100,
+   "elapsed": 0.03125045797787607,
+   "mode": "neural",
+   "task": 14,
+   "policy": "recall",
+   "construction": 0.001316042005782947
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 50,
+   "checked": 77443,
+   "rank": 79,
+   "elapsed": 0.01547191699501127,
+   "mode": "random",
+   "task": 14,
+   "policy": "recall",
+   "construction": 0.001316042005782947
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 13543,
+   "rank": 45,
+   "elapsed": 0.0029712079849559814,
+   "mode": "corr",
+   "task": 14,
+   "policy": "parity",
+   "construction": 0.001316042005782947
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 13543,
+   "rank": 45,
+   "elapsed": 0.002973958005895838,
+   "mode": "mi",
+   "task": 14,
+   "policy": "parity",
+   "construction": 0.001316042005782947
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 150,
+   "checked": 2879,
+   "rank": 27,
+   "elapsed": 0.0011657499999273568,
+   "mode": "greedy",
+   "task": 14,
+   "policy": "parity",
+   "construction": 0.001316042005782947
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 150,
+   "checked": 162309,
+   "rank": 101,
+   "elapsed": 0.03186133300187066,
+   "mode": "neural",
+   "task": 14,
+   "policy": "parity",
+   "construction": 0.001316042005782947
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 77443,
+   "rank": 79,
+   "elapsed": 0.015480832982575521,
+   "mode": "random",
+   "task": 14,
+   "policy": "parity",
+   "construction": 0.001316042005782947
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 84,
+   "checked": 93931,
+   "rank": 84,
+   "elapsed": 0.018710042000748217,
+   "mode": "random",
+   "task": 15,
+   "policy": "recall",
+   "construction": 0.0012839580012951046
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00012725000851787627,
+   "mode": "corr",
+   "task": 15,
+   "policy": "recall",
+   "construction": 0.0012839580012951046
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00010837501031346619,
+   "mode": "mi",
+   "task": 15,
+   "policy": "recall",
+   "construction": 0.0012839580012951046
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004841249901801348,
+   "mode": "greedy",
+   "task": 15,
+   "policy": "recall",
+   "construction": 0.0012839580012951046
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 219826,
+   "rank": 111,
+   "elapsed": 0.04334770797868259,
+   "mode": "neural",
+   "task": 15,
+   "policy": "recall",
+   "construction": 0.0012839580012951046
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 93931,
+   "rank": 84,
+   "elapsed": 0.018848166015231982,
+   "mode": "random",
+   "task": 15,
+   "policy": "parity",
+   "construction": 0.0012839580012951046
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 115050,
+   "rank": 90,
+   "elapsed": 0.02293154099606909,
+   "mode": "corr",
+   "task": 15,
+   "policy": "parity",
+   "construction": 0.0012839580012951046
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 115050,
+   "rank": 90,
+   "elapsed": 0.023200374998850748,
+   "mode": "mi",
+   "task": 15,
+   "policy": "parity",
+   "construction": 0.0012839580012951046
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 150,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005550829810090363,
+   "mode": "greedy",
+   "task": 15,
+   "policy": "parity",
+   "construction": 0.0012839580012951046
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 150,
+   "checked": 224459,
+   "rank": 112,
+   "elapsed": 0.045419791975291446,
+   "mode": "neural",
+   "task": 15,
+   "policy": "parity",
+   "construction": 0.0012839580012951046
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 91948,
+   "rank": 84,
+   "elapsed": 0.01866204201360233,
+   "mode": "neural",
+   "task": 16,
+   "policy": "recall",
+   "construction": 0.001277000003028661
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 132773,
+   "rank": 94,
+   "elapsed": 0.026855124975554645,
+   "mode": "random",
+   "task": 16,
+   "policy": "recall",
+   "construction": 0.001277000003028661
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00013916700845584273,
+   "mode": "corr",
+   "task": 16,
+   "policy": "recall",
+   "construction": 0.001277000003028661
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011424999684095383,
+   "mode": "mi",
+   "task": 16,
+   "policy": "recall",
+   "construction": 0.001277000003028661
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005019590025767684,
+   "mode": "greedy",
+   "task": 16,
+   "policy": "recall",
+   "construction": 0.001277000003028661
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005005830025766045,
+   "mode": "greedy",
+   "task": 17,
+   "policy": "recall",
+   "construction": 0.0012969170056749135
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 204160,
+   "rank": 109,
+   "elapsed": 0.04122837499016896,
+   "mode": "neural",
+   "task": 17,
+   "policy": "recall",
+   "construction": 0.0012969170056749135
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 50,
+   "checked": 98040,
+   "rank": 85,
+   "elapsed": 0.019961041980423033,
+   "mode": "random",
+   "task": 17,
+   "policy": "recall",
+   "construction": 0.0012969170056749135
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00014412502059713006,
+   "mode": "corr",
+   "task": 17,
+   "policy": "recall",
+   "construction": 0.0012969170056749135
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011954200454056263,
+   "mode": "mi",
+   "task": 17,
+   "policy": "recall",
+   "construction": 0.0012969170056749135
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00012062498717568815,
+   "mode": "mi",
+   "task": 18,
+   "policy": "recall",
+   "construction": 0.0012684579996857792
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005037089867983013,
+   "mode": "greedy",
+   "task": 18,
+   "policy": "recall",
+   "construction": 0.0012684579996857792
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 214985,
+   "rank": 110,
+   "elapsed": 0.04332779097603634,
+   "mode": "neural",
+   "task": 18,
+   "policy": "recall",
+   "construction": 0.0012684579996857792
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 50,
+   "checked": 89860,
+   "rank": 83,
+   "elapsed": 0.017893165990244597,
+   "mode": "random",
+   "task": 18,
+   "policy": "recall",
+   "construction": 0.0012684579996857792
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00013558301725424826,
+   "mode": "corr",
+   "task": 18,
+   "policy": "recall",
+   "construction": 0.0012684579996857792
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 50,
+   "checked": 5,
+   "rank": 5,
+   "elapsed": 0.00011249998351559043,
+   "mode": "corr",
+   "task": 19,
+   "policy": "recall",
+   "construction": 0.0012678340135607868
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 5,
+   "rank": 5,
+   "elapsed": 0.00011291701230220497,
+   "mode": "mi",
+   "task": 19,
+   "policy": "recall",
+   "construction": 0.0012678340135607868
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.000490832986542955,
+   "mode": "greedy",
+   "task": 19,
+   "policy": "recall",
+   "construction": 0.0012678340135607868
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 221936,
+   "rank": 112,
+   "elapsed": 0.044640625012107193,
+   "mode": "neural",
+   "task": 19,
+   "policy": "recall",
+   "construction": 0.0012678340135607868
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 54065,
+   "rank": 70,
+   "elapsed": 0.010838832997251302,
+   "mode": "random",
+   "task": 19,
+   "policy": "recall",
+   "construction": 0.0012678340135607868
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 98191,
+   "rank": 85,
+   "elapsed": 0.020198792015435174,
+   "mode": "random",
+   "task": 20,
+   "policy": "recall",
+   "construction": 0.0012997080048080534
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 5,
+   "rank": 5,
+   "elapsed": 0.0001471659925300628,
+   "mode": "corr",
+   "task": 20,
+   "policy": "recall",
+   "construction": 0.0012997080048080534
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 5,
+   "rank": 5,
+   "elapsed": 0.00012025001342408359,
+   "mode": "mi",
+   "task": 20,
+   "policy": "recall",
+   "construction": 0.0012997080048080534
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004964169929735363,
+   "mode": "greedy",
+   "task": 20,
+   "policy": "recall",
+   "construction": 0.0012997080048080534
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 214400,
+   "rank": 110,
+   "elapsed": 0.0431128749914933,
+   "mode": "neural",
+   "task": 20,
+   "policy": "recall",
+   "construction": 0.0012997080048080534
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 223832,
+   "rank": 112,
+   "elapsed": 0.04437987500568852,
+   "mode": "neural",
+   "task": 21,
+   "policy": "recall",
+   "construction": 0.0011972089996561408
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 87516,
+   "rank": 82,
+   "elapsed": 0.0175870829843916,
+   "mode": "random",
+   "task": 21,
+   "policy": "recall",
+   "construction": 0.0011972089996561408
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.0001452089927624911,
+   "mode": "corr",
+   "task": 21,
+   "policy": "recall",
+   "construction": 0.0011972089996561408
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00011983400327153504,
+   "mode": "mi",
+   "task": 21,
+   "policy": "recall",
+   "construction": 0.0011972089996561408
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004937920020893216,
+   "mode": "greedy",
+   "task": 21,
+   "policy": "recall",
+   "construction": 0.0011972089996561408
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004878339823335409,
+   "mode": "greedy",
+   "task": 22,
+   "policy": "recall",
+   "construction": 0.0012493749964050949
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 227276,
+   "rank": 112,
+   "elapsed": 0.04409991699503735,
+   "mode": "neural",
+   "task": 22,
+   "policy": "recall",
+   "construction": 0.0012493749964050949
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 84,
+   "checked": 95005,
+   "rank": 84,
+   "elapsed": 0.018933374987682328,
+   "mode": "random",
+   "task": 22,
+   "policy": "recall",
+   "construction": 0.0012493749964050949
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00015266600530594587,
+   "mode": "corr",
+   "task": 22,
+   "policy": "recall",
+   "construction": 0.0012493749964050949
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0001222910068463534,
+   "mode": "mi",
+   "task": 22,
+   "policy": "recall",
+   "construction": 0.0012493749964050949
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00013162498362362385,
+   "mode": "mi",
+   "task": 23,
+   "policy": "recall",
+   "construction": 0.0012820000119972974
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005174170073587447,
+   "mode": "greedy",
+   "task": 23,
+   "policy": "recall",
+   "construction": 0.0012820000119972974
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 4497,
+   "rank": 32,
+   "elapsed": 0.001116667001042515,
+   "mode": "neural",
+   "task": 23,
+   "policy": "recall",
+   "construction": 0.0012820000119972974
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 50,
+   "checked": 52479,
+   "rank": 70,
+   "elapsed": 0.010815457993885502,
+   "mode": "random",
+   "task": 23,
+   "policy": "recall",
+   "construction": 0.0012820000119972974
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00012637500185519457,
+   "mode": "corr",
+   "task": 23,
+   "policy": "recall",
+   "construction": 0.0012820000119972974
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00012162499479018152,
+   "mode": "corr",
+   "task": 24,
+   "policy": "recall",
+   "construction": 0.0013955419999547303
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0001230000052601099,
+   "mode": "mi",
+   "task": 24,
+   "policy": "recall",
+   "construction": 0.0013955419999547303
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004812499973922968,
+   "mode": "greedy",
+   "task": 24,
+   "policy": "recall",
+   "construction": 0.0013955419999547303
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 19622,
+   "rank": 51,
+   "elapsed": 0.004029417003039271,
+   "mode": "neural",
+   "task": 24,
+   "policy": "recall",
+   "construction": 0.0013955419999547303
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 162188,
+   "rank": 101,
+   "elapsed": 0.032368167012464255,
+   "mode": "random",
+   "task": 24,
+   "policy": "recall",
+   "construction": 0.0013955419999547303
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 43066,
+   "rank": 65,
+   "elapsed": 0.00894599998719059,
+   "mode": "random",
+   "task": 25,
+   "policy": "recall",
+   "construction": 0.0013281669816933572
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00013970801956020296,
+   "mode": "corr",
+   "task": 25,
+   "policy": "recall",
+   "construction": 0.0013281669816933572
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011741599882952869,
+   "mode": "mi",
+   "task": 25,
+   "policy": "recall",
+   "construction": 0.0013281669816933572
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005189999938011169,
+   "mode": "greedy",
+   "task": 25,
+   "policy": "recall",
+   "construction": 0.0013281669816933572
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 209513,
+   "rank": 109,
+   "elapsed": 0.041908792016329244,
+   "mode": "neural",
+   "task": 25,
+   "policy": "recall",
+   "construction": 0.0013281669816933572
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 227702,
+   "rank": 112,
+   "elapsed": 0.04526924999663606,
+   "mode": "neural",
+   "task": 26,
+   "policy": "recall",
+   "construction": 0.0012850419734604657
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 68046,
+   "rank": 76,
+   "elapsed": 0.013812124991090968,
+   "mode": "random",
+   "task": 26,
+   "policy": "recall",
+   "construction": 0.0012850419734604657
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.0001492080045863986,
+   "mode": "corr",
+   "task": 26,
+   "policy": "recall",
+   "construction": 0.0012850419734604657
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.0001204590080305934,
+   "mode": "mi",
+   "task": 26,
+   "policy": "recall",
+   "construction": 0.0012850419734604657
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005141670117154717,
+   "mode": "greedy",
+   "task": 26,
+   "policy": "recall",
+   "construction": 0.0012850419734604657
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005009160086046904,
+   "mode": "greedy",
+   "task": 27,
+   "policy": "recall",
+   "construction": 0.0012959169980604202
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 106321,
+   "rank": 88,
+   "elapsed": 0.021307374991010875,
+   "mode": "neural",
+   "task": 27,
+   "policy": "recall",
+   "construction": 0.0012959169980604202
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 50,
+   "checked": 75004,
+   "rank": 78,
+   "elapsed": 0.015273458993760869,
+   "mode": "random",
+   "task": 27,
+   "policy": "recall",
+   "construction": 0.0012959169980604202
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00013899998157285154,
+   "mode": "corr",
+   "task": 27,
+   "policy": "recall",
+   "construction": 0.0012959169980604202
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011666698264889419,
+   "mode": "mi",
+   "task": 27,
+   "policy": "recall",
+   "construction": 0.0012959169980604202
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 3,
+   "rank": 4,
+   "elapsed": 0.00012195800081826746,
+   "mode": "mi",
+   "task": 28,
+   "policy": "recall",
+   "construction": 0.0011909579916391522
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005045830039307475,
+   "mode": "greedy",
+   "task": 28,
+   "policy": "recall",
+   "construction": 0.0011909579916391522
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 57,
+   "rank": 9,
+   "elapsed": 0.00014162500156089664,
+   "mode": "neural",
+   "task": 28,
+   "policy": "recall",
+   "construction": 0.0011909579916391522
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 50,
+   "checked": 225394,
+   "rank": 112,
+   "elapsed": 0.044546374992933124,
+   "mode": "random",
+   "task": 28,
+   "policy": "recall",
+   "construction": 0.0011909579916391522
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 3,
+   "rank": 4,
+   "elapsed": 0.00014929199824109674,
+   "mode": "corr",
+   "task": 28,
+   "policy": "recall",
+   "construction": 0.0011909579916391522
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00011679099407047033,
+   "mode": "corr",
+   "task": 29,
+   "policy": "recall",
+   "construction": 0.0011984999873675406
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00011100000119768083,
+   "mode": "mi",
+   "task": 29,
+   "policy": "recall",
+   "construction": 0.0011984999873675406
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004923340165987611,
+   "mode": "greedy",
+   "task": 29,
+   "policy": "recall",
+   "construction": 0.0011984999873675406
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 182483,
+   "rank": 105,
+   "elapsed": 0.03675537501112558,
+   "mode": "neural",
+   "task": 29,
+   "policy": "recall",
+   "construction": 0.0011984999873675406
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 50,
+   "checked": 88323,
+   "rank": 82,
+   "elapsed": 0.01802245798171498,
+   "mode": "random",
+   "task": 29,
+   "policy": "recall",
+   "construction": 0.0011984999873675406
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 155254,
+   "rank": 99,
+   "elapsed": 0.030919749988242984,
+   "mode": "random",
+   "task": 30,
+   "policy": "recall",
+   "construction": 0.0013822080218233168
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.000130291999084875,
+   "mode": "corr",
+   "task": 30,
+   "policy": "recall",
+   "construction": 0.0013822080218233168
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011420800001360476,
+   "mode": "mi",
+   "task": 30,
+   "policy": "recall",
+   "construction": 0.0013822080218233168
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004963329993188381,
+   "mode": "greedy",
+   "task": 30,
+   "policy": "recall",
+   "construction": 0.0013822080218233168
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 221921,
+   "rank": 112,
+   "elapsed": 0.043865416024345905,
+   "mode": "neural",
+   "task": 30,
+   "policy": "recall",
+   "construction": 0.0013822080218233168
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 188892,
+   "rank": 106,
+   "elapsed": 0.037295957998139784,
+   "mode": "neural",
+   "task": 31,
+   "policy": "recall",
+   "construction": 0.0013066249957773834
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 84,
+   "checked": 35580,
+   "rank": 61,
+   "elapsed": 0.007367124984739348,
+   "mode": "random",
+   "task": 31,
+   "policy": "recall",
+   "construction": 0.0013066249957773834
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00013916700845584273,
+   "mode": "corr",
+   "task": 31,
+   "policy": "recall",
+   "construction": 0.0013066249957773834
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011779199121519923,
+   "mode": "mi",
+   "task": 31,
+   "policy": "recall",
+   "construction": 0.0013066249957773834
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004967910062987357,
+   "mode": "greedy",
+   "task": 31,
+   "policy": "recall",
+   "construction": 0.0013066249957773834
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005064169818069786,
+   "mode": "greedy",
+   "task": 32,
+   "policy": "recall",
+   "construction": 0.001152124983491376
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 227276,
+   "rank": 112,
+   "elapsed": 0.045092333981301636,
+   "mode": "neural",
+   "task": 32,
+   "policy": "recall",
+   "construction": 0.001152124983491376
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 194293,
+   "rank": 107,
+   "elapsed": 0.03851937499712221,
+   "mode": "random",
+   "task": 32,
+   "policy": "recall",
+   "construction": 0.001152124983491376
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0001376250002067536,
+   "mode": "corr",
+   "task": 32,
+   "policy": "recall",
+   "construction": 0.001152124983491376
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011537500540725887,
+   "mode": "mi",
+   "task": 32,
+   "policy": "recall",
+   "construction": 0.001152124983491376
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00012250000145286322,
+   "mode": "mi",
+   "task": 33,
+   "policy": "recall",
+   "construction": 0.001435499987564981
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004973750037606806,
+   "mode": "greedy",
+   "task": 33,
+   "policy": "recall",
+   "construction": 0.001435499987564981
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 161128,
+   "rank": 100,
+   "elapsed": 0.03237987501779571,
+   "mode": "neural",
+   "task": 33,
+   "policy": "recall",
+   "construction": 0.001435499987564981
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 37704,
+   "rank": 62,
+   "elapsed": 0.007991082995431498,
+   "mode": "random",
+   "task": 33,
+   "policy": "recall",
+   "construction": 0.001435499987564981
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00012091599637642503,
+   "mode": "corr",
+   "task": 33,
+   "policy": "recall",
+   "construction": 0.001435499987564981
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00010858298628591001,
+   "mode": "corr",
+   "task": 34,
+   "policy": "recall",
+   "construction": 0.0012975420104339719
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00010762500460259616,
+   "mode": "mi",
+   "task": 34,
+   "policy": "recall",
+   "construction": 0.0012975420104339719
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004896250029560179,
+   "mode": "greedy",
+   "task": 34,
+   "policy": "recall",
+   "construction": 0.0012975420104339719
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 3,
+   "rank": 4,
+   "elapsed": 0.00011645798804238439,
+   "mode": "neural",
+   "task": 34,
+   "policy": "recall",
+   "construction": 0.0012975420104339719
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 7008,
+   "rank": 36,
+   "elapsed": 0.0016115000180434436,
+   "mode": "random",
+   "task": 34,
+   "policy": "recall",
+   "construction": 0.0012975420104339719
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 94952,
+   "rank": 84,
+   "elapsed": 0.01931783399777487,
+   "mode": "random",
+   "task": 35,
+   "policy": "recall",
+   "construction": 0.0011819589999504387
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 50,
+   "checked": 3,
+   "rank": 4,
+   "elapsed": 0.00013870798284187913,
+   "mode": "corr",
+   "task": 35,
+   "policy": "recall",
+   "construction": 0.0011819589999504387
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 50,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00012154100113548338,
+   "mode": "mi",
+   "task": 35,
+   "policy": "recall",
+   "construction": 0.0011819589999504387
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 50,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005212079850025475,
+   "mode": "greedy",
+   "task": 35,
+   "policy": "recall",
+   "construction": 0.0011819589999504387
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 195336,
+   "rank": 107,
+   "elapsed": 0.0395076249842532,
+   "mode": "neural",
+   "task": 35,
+   "policy": "recall",
+   "construction": 0.0011819589999504387
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 220672,
+   "rank": 111,
+   "elapsed": 0.04468137500225566,
+   "mode": "neural",
+   "task": 36,
+   "policy": "recall",
+   "construction": 0.0012994589924346656
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 50,
+   "checked": 17054,
+   "rank": 48,
+   "elapsed": 0.003746374975889921,
+   "mode": "random",
+   "task": 36,
+   "policy": "recall",
+   "construction": 0.0012994589924346656
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00012829099432565272,
+   "mode": "corr",
+   "task": 36,
+   "policy": "recall",
+   "construction": 0.0012994589924346656
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00011137500405311584,
+   "mode": "mi",
+   "task": 36,
+   "policy": "recall",
+   "construction": 0.0012994589924346656
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005077079986222088,
+   "mode": "greedy",
+   "task": 36,
+   "policy": "recall",
+   "construction": 0.0012994589924346656
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005094590014778078,
+   "mode": "greedy",
+   "task": 37,
+   "policy": "recall",
+   "construction": 0.0011444580159150064
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 222596,
+   "rank": 112,
+   "elapsed": 0.04389695901772939,
+   "mode": "neural",
+   "task": 37,
+   "policy": "recall",
+   "construction": 0.0011444580159150064
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 113396,
+   "rank": 89,
+   "elapsed": 0.022838332981336862,
+   "mode": "random",
+   "task": 37,
+   "policy": "recall",
+   "construction": 0.0011444580159150064
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 11,
+   "rank": 6,
+   "elapsed": 0.00016062500071711838,
+   "mode": "corr",
+   "task": 37,
+   "policy": "recall",
+   "construction": 0.0011444580159150064
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 11,
+   "rank": 6,
+   "elapsed": 0.00012762501137331128,
+   "mode": "mi",
+   "task": 37,
+   "policy": "recall",
+   "construction": 0.0011444580159150064
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00012970800162293017,
+   "mode": "mi",
+   "task": 38,
+   "policy": "recall",
+   "construction": 0.0013793749967589974
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005095000087749213,
+   "mode": "greedy",
+   "task": 38,
+   "policy": "recall",
+   "construction": 0.0013793749967589974
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 223646,
+   "rank": 112,
+   "elapsed": 0.0444610420090612,
+   "mode": "neural",
+   "task": 38,
+   "policy": "recall",
+   "construction": 0.0013793749967589974
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 84,
+   "checked": 188244,
+   "rank": 106,
+   "elapsed": 0.03742716700071469,
+   "mode": "random",
+   "task": 38,
+   "policy": "recall",
+   "construction": 0.0013793749967589974
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00013650002074427903,
+   "mode": "corr",
+   "task": 38,
+   "policy": "recall",
+   "construction": 0.0013793749967589974
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011466699652373791,
+   "mode": "corr",
+   "task": 39,
+   "policy": "recall",
+   "construction": 0.0012719579972326756
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.000112209003418684,
+   "mode": "mi",
+   "task": 39,
+   "policy": "recall",
+   "construction": 0.0012719579972326756
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005024580168537796,
+   "mode": "greedy",
+   "task": 39,
+   "policy": "recall",
+   "construction": 0.0012719579972326756
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 135126,
+   "rank": 95,
+   "elapsed": 0.026784540998050943,
+   "mode": "neural",
+   "task": 39,
+   "policy": "recall",
+   "construction": 0.0012719579972326756
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 50,
+   "checked": 224189,
+   "rank": 112,
+   "elapsed": 0.04358662501908839,
+   "mode": "random",
+   "task": 39,
+   "policy": "recall",
+   "construction": 0.0012719579972326756
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 84,
+   "checked": 133628,
+   "rank": 94,
+   "elapsed": 0.02644637497724034,
+   "mode": "random",
+   "task": 40,
+   "policy": "recall",
+   "construction": 0.0011924999998882413
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 36,
+   "rank": 8,
+   "elapsed": 0.00015495801926590502,
+   "mode": "corr",
+   "task": 40,
+   "policy": "recall",
+   "construction": 0.0011924999998882413
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 36,
+   "rank": 8,
+   "elapsed": 0.00013050000416114926,
+   "mode": "mi",
+   "task": 40,
+   "policy": "recall",
+   "construction": 0.0011924999998882413
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005160830041859299,
+   "mode": "greedy",
+   "task": 40,
+   "policy": "recall",
+   "construction": 0.0011924999998882413
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 172736,
+   "rank": 103,
+   "elapsed": 0.03476870802114718,
+   "mode": "neural",
+   "task": 40,
+   "policy": "recall",
+   "construction": 0.0011924999998882413
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 220099,
+   "rank": 111,
+   "elapsed": 0.04338941597961821,
+   "mode": "neural",
+   "task": 41,
+   "policy": "recall",
+   "construction": 0.0012946249917149544
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 73377,
+   "rank": 78,
+   "elapsed": 0.015294624987291172,
+   "mode": "random",
+   "task": 41,
+   "policy": "recall",
+   "construction": 0.0012946249917149544
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00015029098722152412,
+   "mode": "corr",
+   "task": 41,
+   "policy": "recall",
+   "construction": 0.0012946249917149544
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.0001283750170841813,
+   "mode": "mi",
+   "task": 41,
+   "policy": "recall",
+   "construction": 0.0012946249917149544
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005290420085657388,
+   "mode": "greedy",
+   "task": 41,
+   "policy": "recall",
+   "construction": 0.0012946249917149544
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0007008340035099536,
+   "mode": "greedy",
+   "task": 42,
+   "policy": "recall",
+   "construction": 0.0012418749975040555
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    16
+   ],
+   "code": 14,
+   "checked": 220286,
+   "rank": 111,
+   "elapsed": 0.04271737500675954,
+   "mode": "neural",
+   "task": 42,
+   "policy": "recall",
+   "construction": 0.0012418749975040555
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 50,
+   "checked": 193787,
+   "rank": 107,
+   "elapsed": 0.038387166016036645,
+   "mode": "random",
+   "task": 42,
+   "policy": "recall",
+   "construction": 0.0012418749975040555
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    16
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00013087497791275382,
+   "mode": "corr",
+   "task": 42,
+   "policy": "recall",
+   "construction": 0.0012418749975040555
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    16
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011362502118572593,
+   "mode": "mi",
+   "task": 42,
+   "policy": "recall",
+   "construction": 0.0012418749975040555
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011587500921450555,
+   "mode": "mi",
+   "task": 43,
+   "policy": "recall",
+   "construction": 0.0012939170119352639
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004865420050919056,
+   "mode": "greedy",
+   "task": 43,
+   "policy": "recall",
+   "construction": 0.0012939170119352639
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 219562,
+   "rank": 111,
+   "elapsed": 0.043186709022847936,
+   "mode": "neural",
+   "task": 43,
+   "policy": "recall",
+   "construction": 0.0012939170119352639
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 23066,
+   "rank": 53,
+   "elapsed": 0.00495000000228174,
+   "mode": "random",
+   "task": 43,
+   "policy": "recall",
+   "construction": 0.0012939170119352639
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00013516598846763372,
+   "mode": "corr",
+   "task": 43,
+   "policy": "recall",
+   "construction": 0.0012939170119352639
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011454199557192624,
+   "mode": "corr",
+   "task": 44,
+   "policy": "recall",
+   "construction": 0.0011888330045621842
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011766699026338756,
+   "mode": "mi",
+   "task": 44,
+   "policy": "recall",
+   "construction": 0.0011888330045621842
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004921670188196003,
+   "mode": "greedy",
+   "task": 44,
+   "policy": "recall",
+   "construction": 0.0011888330045621842
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 222026,
+   "rank": 112,
+   "elapsed": 0.04542966702138074,
+   "mode": "neural",
+   "task": 44,
+   "policy": "recall",
+   "construction": 0.0011888330045621842
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 127656,
+   "rank": 93,
+   "elapsed": 0.025778165989322588,
+   "mode": "random",
+   "task": 44,
+   "policy": "recall",
+   "construction": 0.0011888330045621842
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 50,
+   "checked": 22262,
+   "rank": 53,
+   "elapsed": 0.004745666024973616,
+   "mode": "random",
+   "task": 45,
+   "policy": "recall",
+   "construction": 0.0013066249957773834
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0001303750032093376,
+   "mode": "corr",
+   "task": 45,
+   "policy": "recall",
+   "construction": 0.0013066249957773834
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011250001261942089,
+   "mode": "mi",
+   "task": 45,
+   "policy": "recall",
+   "construction": 0.0013066249957773834
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004994579940102994,
+   "mode": "greedy",
+   "task": 45,
+   "policy": "recall",
+   "construction": 0.0013066249957773834
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1006,
+   "rank": 20,
+   "elapsed": 0.0003626249963417649,
+   "mode": "neural",
+   "task": 45,
+   "policy": "recall",
+   "construction": 0.0013066249957773834
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 41668,
+   "rank": 65,
+   "elapsed": 0.008710791997145861,
+   "mode": "neural",
+   "task": 46,
+   "policy": "recall",
+   "construction": 0.0012088329822290689
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 50,
+   "checked": 149163,
+   "rank": 98,
+   "elapsed": 0.029756124975392595,
+   "mode": "random",
+   "task": 46,
+   "policy": "recall",
+   "construction": 0.0012088329822290689
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00014637497952207923,
+   "mode": "corr",
+   "task": 46,
+   "policy": "recall",
+   "construction": 0.0012088329822290689
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011762502253986895,
+   "mode": "mi",
+   "task": 46,
+   "policy": "recall",
+   "construction": 0.0012088329822290689
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005040839896537364,
+   "mode": "greedy",
+   "task": 46,
+   "policy": "recall",
+   "construction": 0.0012088329822290689
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004890830023214221,
+   "mode": "greedy",
+   "task": 47,
+   "policy": "recall",
+   "construction": 0.0011916660005226731
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 70707,
+   "rank": 77,
+   "elapsed": 0.014748457993846387,
+   "mode": "neural",
+   "task": 47,
+   "policy": "recall",
+   "construction": 0.0011916660005226731
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 170307,
+   "rank": 102,
+   "elapsed": 0.034766500000841916,
+   "mode": "random",
+   "task": 47,
+   "policy": "recall",
+   "construction": 0.0011916660005226731
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00014799999189563096,
+   "mode": "corr",
+   "task": 47,
+   "policy": "recall",
+   "construction": 0.0011916660005226731
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011487500160001218,
+   "mode": "mi",
+   "task": 47,
+   "policy": "recall",
+   "construction": 0.0011916660005226731
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 5,
+   "rank": 5,
+   "elapsed": 0.00012824998702853918,
+   "mode": "mi",
+   "task": 48,
+   "policy": "recall",
+   "construction": 0.001246542000444606
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005033329944126308,
+   "mode": "greedy",
+   "task": 48,
+   "policy": "recall",
+   "construction": 0.001246542000444606
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 222944,
+   "rank": 112,
+   "elapsed": 0.04489337501581758,
+   "mode": "neural",
+   "task": 48,
+   "policy": "recall",
+   "construction": 0.001246542000444606
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 199138,
+   "rank": 108,
+   "elapsed": 0.040374249976594,
+   "mode": "random",
+   "task": 48,
+   "policy": "recall",
+   "construction": 0.001246542000444606
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.0001552079920656979,
+   "mode": "corr",
+   "task": 48,
+   "policy": "recall",
+   "construction": 0.001246542000444606
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    16
+   ],
+   "code": 50,
+   "checked": 36,
+   "rank": 8,
+   "elapsed": 0.00013008402311243117,
+   "mode": "corr",
+   "task": 49,
+   "policy": "recall",
+   "construction": 0.0011337089817970991
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    16
+   ],
+   "code": 14,
+   "checked": 36,
+   "rank": 8,
+   "elapsed": 0.0001244999875780195,
+   "mode": "mi",
+   "task": 49,
+   "policy": "recall",
+   "construction": 0.0011337089817970991
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    16
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004956659977324307,
+   "mode": "greedy",
+   "task": 49,
+   "policy": "recall",
+   "construction": 0.0011337089817970991
+  },
+  {
+   "chosen": [
+    2,
+    16,
+    33
+   ],
+   "code": 14,
+   "checked": 227276,
+   "rank": 112,
+   "elapsed": 0.04699233401333913,
+   "mode": "neural",
+   "task": 49,
+   "policy": "recall",
+   "construction": 0.0011337089817970991
+  },
+  {
+   "chosen": [
+    16,
+    33,
+    2
+   ],
+   "code": 84,
+   "checked": 20287,
+   "rank": 51,
+   "elapsed": 0.004331917007220909,
+   "mode": "random",
+   "task": 49,
+   "policy": "recall",
+   "construction": 0.0011337089817970991
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 183619,
+   "rank": 105,
+   "elapsed": 0.03712750002159737,
+   "mode": "random",
+   "task": 50,
+   "policy": "recall",
+   "construction": 0.0012490410008467734
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00014837499475106597,
+   "mode": "corr",
+   "task": 50,
+   "policy": "recall",
+   "construction": 0.0012490410008467734
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011912500485777855,
+   "mode": "mi",
+   "task": 50,
+   "policy": "recall",
+   "construction": 0.0012490410008467734
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005493750213645399,
+   "mode": "greedy",
+   "task": 50,
+   "policy": "recall",
+   "construction": 0.0012490410008467734
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 222944,
+   "rank": 112,
+   "elapsed": 0.04502670798683539,
+   "mode": "neural",
+   "task": 50,
+   "policy": "recall",
+   "construction": 0.0012490410008467734
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 227594,
+   "rank": 112,
+   "elapsed": 0.04604549999930896,
+   "mode": "neural",
+   "task": 51,
+   "policy": "recall",
+   "construction": 0.0012483749887906015
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 50,
+   "checked": 114158,
+   "rank": 90,
+   "elapsed": 0.023491291009122506,
+   "mode": "random",
+   "task": 51,
+   "policy": "recall",
+   "construction": 0.0012483749887906015
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 11,
+   "rank": 6,
+   "elapsed": 0.00014274998102337122,
+   "mode": "corr",
+   "task": 51,
+   "policy": "recall",
+   "construction": 0.0012483749887906015
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 11,
+   "rank": 6,
+   "elapsed": 0.00011737499153241515,
+   "mode": "mi",
+   "task": 51,
+   "policy": "recall",
+   "construction": 0.0012483749887906015
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005095000087749213,
+   "mode": "greedy",
+   "task": 51,
+   "policy": "recall",
+   "construction": 0.0012483749887906015
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005392500024754554,
+   "mode": "greedy",
+   "task": 52,
+   "policy": "recall",
+   "construction": 0.001467458001570776
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 223091,
+   "rank": 112,
+   "elapsed": 0.04467262499383651,
+   "mode": "neural",
+   "task": 52,
+   "policy": "recall",
+   "construction": 0.001467458001570776
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 84,
+   "checked": 66779,
+   "rank": 75,
+   "elapsed": 0.013330957997823134,
+   "mode": "random",
+   "task": 52,
+   "policy": "recall",
+   "construction": 0.001467458001570776
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00016704198787920177,
+   "mode": "corr",
+   "task": 52,
+   "policy": "recall",
+   "construction": 0.001467458001570776
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00011904200073331594,
+   "mode": "mi",
+   "task": 52,
+   "policy": "recall",
+   "construction": 0.001467458001570776
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00012745900312438607,
+   "mode": "mi",
+   "task": 53,
+   "policy": "recall",
+   "construction": 0.0012327089789323509
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005048750026617199,
+   "mode": "greedy",
+   "task": 53,
+   "policy": "recall",
+   "construction": 0.0012327089789323509
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 181508,
+   "rank": 104,
+   "elapsed": 0.03631374999531545,
+   "mode": "neural",
+   "task": 53,
+   "policy": "recall",
+   "construction": 0.0012327089789323509
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 5300,
+   "rank": 33,
+   "elapsed": 0.0012305410054977983,
+   "mode": "random",
+   "task": 53,
+   "policy": "recall",
+   "construction": 0.0012327089789323509
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00011691698455251753,
+   "mode": "corr",
+   "task": 53,
+   "policy": "recall",
+   "construction": 0.0012327089789323509
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 11,
+   "rank": 6,
+   "elapsed": 0.0001155420031864196,
+   "mode": "corr",
+   "task": 54,
+   "policy": "recall",
+   "construction": 0.0011913749913219362
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 11,
+   "rank": 6,
+   "elapsed": 0.00011645801714621484,
+   "mode": "mi",
+   "task": 54,
+   "policy": "recall",
+   "construction": 0.0011913749913219362
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.000483582989545539,
+   "mode": "greedy",
+   "task": 54,
+   "policy": "recall",
+   "construction": 0.0011913749913219362
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 147937,
+   "rank": 98,
+   "elapsed": 0.03050125000299886,
+   "mode": "neural",
+   "task": 54,
+   "policy": "recall",
+   "construction": 0.0011913749913219362
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 39853,
+   "rank": 64,
+   "elapsed": 0.008432000002358109,
+   "mode": "random",
+   "task": 54,
+   "policy": "recall",
+   "construction": 0.0011913749913219362
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 84,
+   "checked": 117659,
+   "rank": 91,
+   "elapsed": 0.024077042005956173,
+   "mode": "random",
+   "task": 55,
+   "policy": "recall",
+   "construction": 0.0012488329957704991
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00013112500892020762,
+   "mode": "corr",
+   "task": 55,
+   "policy": "recall",
+   "construction": 0.0012488329957704991
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011291701230220497,
+   "mode": "mi",
+   "task": 55,
+   "policy": "recall",
+   "construction": 0.0012488329957704991
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005072079948149621,
+   "mode": "greedy",
+   "task": 55,
+   "policy": "recall",
+   "construction": 0.0012488329957704991
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 169972,
+   "rank": 102,
+   "elapsed": 0.03524045800440945,
+   "mode": "neural",
+   "task": 55,
+   "policy": "recall",
+   "construction": 0.0012488329957704991
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 200502,
+   "rank": 108,
+   "elapsed": 0.04028079198906198,
+   "mode": "neural",
+   "task": 56,
+   "policy": "recall",
+   "construction": 0.001217666023876518
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 70558,
+   "rank": 77,
+   "elapsed": 0.01469599999836646,
+   "mode": "random",
+   "task": 56,
+   "policy": "recall",
+   "construction": 0.001217666023876518
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 3,
+   "rank": 4,
+   "elapsed": 0.00014554199879057705,
+   "mode": "corr",
+   "task": 56,
+   "policy": "recall",
+   "construction": 0.001217666023876518
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 3,
+   "rank": 4,
+   "elapsed": 0.0001177079975605011,
+   "mode": "mi",
+   "task": 56,
+   "policy": "recall",
+   "construction": 0.001217666023876518
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005011670000385493,
+   "mode": "greedy",
+   "task": 56,
+   "policy": "recall",
+   "construction": 0.001217666023876518
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004987919819541276,
+   "mode": "greedy",
+   "task": 57,
+   "policy": "recall",
+   "construction": 0.0014403749955818057
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 221826,
+   "rank": 112,
+   "elapsed": 0.0440034169878345,
+   "mode": "neural",
+   "task": 57,
+   "policy": "recall",
+   "construction": 0.0014403749955818057
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 50,
+   "checked": 168253,
+   "rank": 102,
+   "elapsed": 0.032897833007154986,
+   "mode": "random",
+   "task": 57,
+   "policy": "recall",
+   "construction": 0.0014403749955818057
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 11,
+   "rank": 6,
+   "elapsed": 0.00013829098315909505,
+   "mode": "corr",
+   "task": 57,
+   "policy": "recall",
+   "construction": 0.0014403749955818057
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 11,
+   "rank": 6,
+   "elapsed": 0.00012316700303927064,
+   "mode": "mi",
+   "task": 57,
+   "policy": "recall",
+   "construction": 0.0014403749955818057
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.00012325000716373324,
+   "mode": "mi",
+   "task": 58,
+   "policy": "recall",
+   "construction": 0.001146291004261002
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004859589971601963,
+   "mode": "greedy",
+   "task": 58,
+   "policy": "recall",
+   "construction": 0.001146291004261002
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 225644,
+   "rank": 112,
+   "elapsed": 0.04422162499395199,
+   "mode": "neural",
+   "task": 58,
+   "policy": "recall",
+   "construction": 0.001146291004261002
+  },
+  {
+   "chosen": [
+    33,
+    28,
+    2
+   ],
+   "code": 84,
+   "checked": 164771,
+   "rank": 101,
+   "elapsed": 0.032304624997777864,
+   "mode": "random",
+   "task": 58,
+   "policy": "recall",
+   "construction": 0.001146291004261002
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 2,
+   "rank": 4,
+   "elapsed": 0.0001700409920886159,
+   "mode": "corr",
+   "task": 58,
+   "policy": "recall",
+   "construction": 0.001146291004261002
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 11,
+   "rank": 6,
+   "elapsed": 0.00012591699487529695,
+   "mode": "corr",
+   "task": 59,
+   "policy": "recall",
+   "construction": 0.0011433339968789369
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 11,
+   "rank": 6,
+   "elapsed": 0.00012041599256917834,
+   "mode": "mi",
+   "task": 59,
+   "policy": "recall",
+   "construction": 0.0011433339968789369
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005016249779146165,
+   "mode": "greedy",
+   "task": 59,
+   "policy": "recall",
+   "construction": 0.0011433339968789369
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 24820,
+   "rank": 55,
+   "elapsed": 0.005234125012066215,
+   "mode": "neural",
+   "task": 59,
+   "policy": "recall",
+   "construction": 0.0011433339968789369
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 50,
+   "checked": 161783,
+   "rank": 101,
+   "elapsed": 0.031563083990477026,
+   "mode": "random",
+   "task": 59,
+   "policy": "recall",
+   "construction": 0.0011433339968789369
+  },
+  {
+   "chosen": [
+    28,
+    33,
+    2
+   ],
+   "code": 84,
+   "checked": 120340,
+   "rank": 91,
+   "elapsed": 0.024097708985209465,
+   "mode": "random",
+   "task": 60,
+   "policy": "recall",
+   "construction": 0.001275832997635007
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00013704202137887478,
+   "mode": "corr",
+   "task": 60,
+   "policy": "recall",
+   "construction": 0.001275832997635007
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011666701175272465,
+   "mode": "mi",
+   "task": 60,
+   "policy": "recall",
+   "construction": 0.001275832997635007
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0005307499959599227,
+   "mode": "greedy",
+   "task": 60,
+   "policy": "recall",
+   "construction": 0.001275832997635007
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 227702,
+   "rank": 112,
+   "elapsed": 0.04468916601035744,
+   "mode": "neural",
+   "task": 60,
+   "policy": "recall",
+   "construction": 0.001275832997635007
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 70829,
+   "rank": 77,
+   "elapsed": 0.014015916007338092,
+   "mode": "neural",
+   "task": 61,
+   "policy": "recall",
+   "construction": 0.0013339580036699772
+  },
+  {
+   "chosen": [
+    28,
+    2,
+    33
+   ],
+   "code": 50,
+   "checked": 141324,
+   "rank": 96,
+   "elapsed": 0.0277160840050783,
+   "mode": "random",
+   "task": 61,
+   "policy": "recall",
+   "construction": 0.0013339580036699772
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0001355840067844838,
+   "mode": "corr",
+   "task": 61,
+   "policy": "recall",
+   "construction": 0.0013339580036699772
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00011462499969638884,
+   "mode": "mi",
+   "task": 61,
+   "policy": "recall",
+   "construction": 0.0013339580036699772
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004947910201735795,
+   "mode": "greedy",
+   "task": 61,
+   "policy": "recall",
+   "construction": 0.0013339580036699772
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.0004955840122420341,
+   "mode": "greedy",
+   "task": 62,
+   "policy": "recall",
+   "construction": 0.0013583330146502703
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 222411,
+   "rank": 112,
+   "elapsed": 0.04393445799360052,
+   "mode": "neural",
+   "task": 62,
+   "policy": "recall",
+   "construction": 0.0013583330146502703
+  },
+  {
+   "chosen": [
+    33,
+    2,
+    28
+   ],
+   "code": 50,
+   "checked": 211916,
+   "rank": 110,
+   "elapsed": 0.04216795801767148,
+   "mode": "random",
+   "task": 62,
+   "policy": "recall",
+   "construction": 0.0013583330146502703
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 57,
+   "rank": 9,
+   "elapsed": 0.00015837501268833876,
+   "mode": "corr",
+   "task": 62,
+   "policy": "recall",
+   "construction": 0.0013583330146502703
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 57,
+   "rank": 9,
+   "elapsed": 0.0001404999929945916,
+   "mode": "mi",
+   "task": 62,
+   "policy": "recall",
+   "construction": 0.0013583330146502703
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00012133299605920911,
+   "mode": "mi",
+   "task": 63,
+   "policy": "recall",
+   "construction": 0.0012709579896181822
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00048424999113194644,
+   "mode": "greedy",
+   "task": 63,
+   "policy": "recall",
+   "construction": 0.0012709579896181822
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 227276,
+   "rank": 112,
+   "elapsed": 0.04529087501578033,
+   "mode": "neural",
+   "task": 63,
+   "policy": "recall",
+   "construction": 0.0012709579896181822
+  },
+  {
+   "chosen": [
+    2,
+    28,
+    33
+   ],
+   "code": 14,
+   "checked": 86177,
+   "rank": 82,
+   "elapsed": 0.017274374986300245,
+   "mode": "random",
+   "task": 63,
+   "policy": "recall",
+   "construction": 0.0012709579896181822
+  },
+  {
+   "chosen": [
+    2,
+    33,
+    28
+   ],
+   "code": 14,
+   "checked": 1,
+   "rank": 3,
+   "elapsed": 0.00013141598901711404,
+   "mode": "corr",
+   "task": 63,
+   "policy": "recall",
+   "construction": 0.0012709579896181822
+  }
+ ]
+}

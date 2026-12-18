@@ -1,0 +1,1186 @@
+{
+  "library_hash": "919796cb2029ddc9861a77da186c1dc3774bf251478174589c79e0264928115c",
+  "attempt_limit": 140000,
+  "seeds": [
+    14,
+    52,
+    90
+  ],
+  "operators": {
+    "plain": [
+      "arg0",
+      "arg1",
+      "arg2",
+      "has",
+      "prefix",
+      "suffix",
+      "equal",
+      "keep",
+      "reject",
+      "sort",
+      "unique",
+      "reverse",
+      "first",
+      "last",
+      "dropfirst",
+      "droplast",
+      "lower",
+      "upper",
+      "trim",
+      "words",
+      "left",
+      "right",
+      "length",
+      "size",
+      "countLF",
+      "widest",
+      "shortest",
+      "double",
+      "succ",
+      "pred",
+      "negate",
+      "decimal",
+      "newline",
+      "blank",
+      "terminated"
+    ],
+    "learned": [
+      "arg0",
+      "arg1",
+      "arg2",
+      "has",
+      "prefix",
+      "suffix",
+      "equal",
+      "keep",
+      "reject",
+      "sort",
+      "unique",
+      "reverse",
+      "first",
+      "last",
+      "dropfirst",
+      "droplast",
+      "lower",
+      "upper",
+      "trim",
+      "words",
+      "left",
+      "right",
+      "length",
+      "size",
+      "countLF",
+      "widest",
+      "shortest",
+      "double",
+      "succ",
+      "pred",
+      "negate",
+      "decimal",
+      "newline",
+      "blank",
+      "terminated",
+      "grep0",
+      "grep1",
+      "grep2",
+      "first0",
+      "first1",
+      "first2",
+      "wc",
+      "cat"
+    ],
+    "fused": [
+      "arg0",
+      "arg1",
+      "arg2",
+      "has",
+      "prefix",
+      "suffix",
+      "equal",
+      "keep",
+      "reject",
+      "sort",
+      "unique",
+      "reverse",
+      "first",
+      "last",
+      "dropfirst",
+      "droplast",
+      "lower",
+      "upper",
+      "trim",
+      "words",
+      "left",
+      "right",
+      "length",
+      "size",
+      "countLF",
+      "widest",
+      "shortest",
+      "double",
+      "succ",
+      "pred",
+      "negate",
+      "decimal",
+      "newline",
+      "blank",
+      "terminated",
+      "where0",
+      "where1",
+      "where2"
+    ]
+  },
+  "search": {
+    "plain": [
+      {
+        "work": {
+          "attempts": 140000,
+          "valid": 46787
+        },
+        "depth": 5,
+        "unique": 18618,
+        "seconds": 0.49743579200003296,
+        "matched": {
+          "J": {
+            "program": [
+              "countLF"
+            ],
+            "work": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "seconds": 5.987501936033368e-05
+          },
+          "G": {
+            "program": [
+              "sort",
+              "last"
+            ],
+            "work": {
+              "attempts": 603,
+              "valid": 299
+            },
+            "seconds": 0.0033081250148825347
+          },
+          "H": {
+            "program": [
+              "left",
+              "unique",
+              "sort"
+            ],
+            "work": {
+              "attempts": 4925,
+              "valid": 2013
+            },
+            "seconds": 0.020458375016460195
+          },
+          "F": {
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "sort"
+            ],
+            "work": {
+              "attempts": 59910,
+              "valid": 20988
+            },
+            "seconds": 0.21380858300835826
+          },
+          "D": {
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "unique",
+              "sort"
+            ],
+            "work": {
+              "attempts": 60715,
+              "valid": 21360
+            },
+            "seconds": 0.21667475000140257
+          }
+        }
+      },
+      {
+        "work": {
+          "attempts": 140000,
+          "valid": 48544
+        },
+        "depth": 5,
+        "unique": 19754,
+        "seconds": 0.5185445829993114,
+        "matched": {
+          "J": {
+            "program": [
+              "length"
+            ],
+            "work": {
+              "attempts": 27,
+              "valid": 20
+            },
+            "seconds": 0.000298625003779307
+          },
+          "G": {
+            "program": [
+              "sort",
+              "last"
+            ],
+            "work": {
+              "attempts": 457,
+              "valid": 250
+            },
+            "seconds": 0.002896082994993776
+          },
+          "H": {
+            "program": [
+              "left",
+              "unique",
+              "sort"
+            ],
+            "work": {
+              "attempts": 7646,
+              "valid": 3061
+            },
+            "seconds": 0.03228712498093955
+          }
+        }
+      },
+      {
+        "work": {
+          "attempts": 140000,
+          "valid": 46621
+        },
+        "depth": 5,
+        "unique": 18339,
+        "seconds": 0.5004982910177205,
+        "matched": {
+          "J": {
+            "program": [
+              "countLF"
+            ],
+            "work": {
+              "attempts": 18,
+              "valid": 12
+            },
+            "seconds": 0.00019979101489298046
+          },
+          "G": {
+            "program": [
+              "sort",
+              "last"
+            ],
+            "work": {
+              "attempts": 318,
+              "valid": 140
+            },
+            "seconds": 0.0016497909964527935
+          },
+          "H": {
+            "program": [
+              "left",
+              "sort",
+              "unique"
+            ],
+            "work": {
+              "attempts": 6628,
+              "valid": 2679
+            },
+            "seconds": 0.027455416013253853
+          },
+          "F": {
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "sort",
+              "unique"
+            ],
+            "work": {
+              "attempts": 122548,
+              "valid": 40688
+            },
+            "seconds": 0.4375029579969123
+          },
+          "D": {
+            "program": [
+              "arg0",
+              "has",
+              "keep",
+              "sort",
+              "unique"
+            ],
+            "work": {
+              "attempts": 123318,
+              "valid": 41036
+            },
+            "seconds": 0.4400196250062436
+          }
+        }
+      }
+    ],
+    "learned": [
+      {
+        "work": {
+          "attempts": 140000,
+          "valid": 57035,
+          "tool_calls": 102136,
+          "loop_calls": 92563,
+          "loop_steps": 2965693,
+          "old_steps": 3370201,
+          "old_reads": 1134071
+        },
+        "depth": 4,
+        "unique": 20787,
+        "seconds": 1.4177989999880083,
+        "matched": {
+          "J": {
+            "program": [
+              "countLF"
+            ],
+            "work": {
+              "attempts": 6,
+              "valid": 6,
+              "tool_calls": 16,
+              "loop_calls": 16,
+              "loop_steps": 483,
+              "old_steps": 567,
+              "old_reads": 163
+            },
+            "seconds": 0.0003086659999098629
+          },
+          "E": {
+            "program": [
+              "grep1",
+              "first2"
+            ],
+            "work": {
+              "attempts": 684,
+              "valid": 402,
+              "tool_calls": 768,
+              "loop_calls": 699,
+              "loop_steps": 22485,
+              "old_steps": 26002,
+              "old_reads": 8573
+            },
+            "seconds": 0.011036125011742115
+          },
+          "G": {
+            "program": [
+              "sort",
+              "last"
+            ],
+            "work": {
+              "attempts": 958,
+              "valid": 551,
+              "tool_calls": 1056,
+              "loop_calls": 978,
+              "loop_steps": 33119,
+              "old_steps": 38099,
+              "old_reads": 12524
+            },
+            "seconds": 0.015870208007982
+          },
+          "D": {
+            "program": [
+              "grep0",
+              "unique",
+              "sort"
+            ],
+            "work": {
+              "attempts": 2784,
+              "valid": 1316,
+              "tool_calls": 2424,
+              "loop_calls": 2170,
+              "loop_steps": 51722,
+              "old_steps": 62197,
+              "old_reads": 20369
+            },
+            "seconds": 0.028594625007826835
+          },
+          "A": {
+            "program": [
+              "grep0",
+              "grep1",
+              "countLF"
+            ],
+            "work": {
+              "attempts": 2844,
+              "valid": 1361,
+              "tool_calls": 2512,
+              "loop_calls": 2250,
+              "loop_steps": 53031,
+              "old_steps": 63850,
+              "old_reads": 20912
+            },
+            "seconds": 0.029382915992755443
+          },
+          "H": {
+            "program": [
+              "left",
+              "unique",
+              "sort"
+            ],
+            "work": {
+              "attempts": 9750,
+              "valid": 4754,
+              "tool_calls": 8824,
+              "loop_calls": 8033,
+              "loop_steps": 250100,
+              "old_steps": 287211,
+              "old_reads": 95846
+            },
+            "seconds": 0.12022508299560286
+          },
+          "B": {
+            "program": [
+              "grep0",
+              "grep1",
+              "grep2",
+              "countLF"
+            ],
+            "work": {
+              "attempts": 30149,
+              "valid": 13380,
+              "tool_calls": 24336,
+              "loop_calls": 21786,
+              "loop_steps": 554032,
+              "old_steps": 653245,
+              "old_reads": 217324
+            },
+            "seconds": 0.2899394999840297
+          },
+          "C": {
+            "program": [
+              "unique",
+              "grep1",
+              "grep2",
+              "countLF"
+            ],
+            "work": {
+              "attempts": 82351,
+              "valid": 34312,
+              "tool_calls": 61712,
+              "loop_calls": 55762,
+              "loop_steps": 1792941,
+              "old_steps": 2038577,
+              "old_reads": 686156
+            },
+            "seconds": 0.8493737500102725
+          },
+          "I": {
+            "program": [
+              "grep2",
+              "right",
+              "unique",
+              "countLF"
+            ],
+            "work": {
+              "attempts": 116493,
+              "valid": 47792,
+              "tool_calls": 85648,
+              "loop_calls": 77808,
+              "loop_steps": 2474881,
+              "old_steps": 2817818,
+              "old_reads": 947200
+            },
+            "seconds": 1.1846978329995181
+          }
+        }
+      },
+      {
+        "work": {
+          "attempts": 140000,
+          "tool_calls": 103616,
+          "loop_calls": 93807,
+          "loop_steps": 3003559,
+          "old_steps": 3415875,
+          "old_reads": 1148972,
+          "valid": 57621
+        },
+        "depth": 4,
+        "unique": 21061,
+        "seconds": 1.4606061670056079,
+        "matched": {
+          "J": {
+            "program": [
+              "wc"
+            ],
+            "work": {
+              "attempts": 1,
+              "tool_calls": 8,
+              "loop_calls": 8,
+              "loop_steps": 276,
+              "old_steps": 300,
+              "old_reads": 142,
+              "valid": 1
+            },
+            "seconds": 0.0001342089963145554
+          },
+          "G": {
+            "program": [
+              "sort",
+              "last"
+            ],
+            "work": {
+              "attempts": 692,
+              "tool_calls": 784,
+              "loop_calls": 751,
+              "loop_steps": 28601,
+              "old_steps": 32117,
+              "old_reads": 10610,
+              "valid": 401
+            },
+            "seconds": 0.013209208991611376
+          },
+          "E": {
+            "program": [
+              "grep1",
+              "first2"
+            ],
+            "work": {
+              "attempts": 992,
+              "tool_calls": 1168,
+              "loop_calls": 1094,
+              "loop_steps": 37610,
+              "old_steps": 42627,
+              "old_reads": 14032,
+              "valid": 597
+            },
+            "seconds": 0.017719666997436434
+          },
+          "D": {
+            "program": [
+              "unique",
+              "grep0",
+              "sort"
+            ],
+            "work": {
+              "attempts": 5953,
+              "tool_calls": 5656,
+              "loop_calls": 5179,
+              "loop_steps": 159542,
+              "old_steps": 182454,
+              "old_reads": 60725,
+              "valid": 3012
+            },
+            "seconds": 0.07648004198563285
+          },
+          "A": {
+            "program": [
+              "grep0",
+              "grep1",
+              "wc"
+            ],
+            "work": {
+              "attempts": 7268,
+              "tool_calls": 7112,
+              "loop_calls": 6511,
+              "loop_steps": 198035,
+              "old_steps": 228169,
+              "old_reads": 75725,
+              "valid": 3764
+            },
+            "seconds": 0.09551750001264736
+          },
+          "H": {
+            "program": [
+              "left",
+              "unique",
+              "sort"
+            ],
+            "work": {
+              "attempts": 15757,
+              "tool_calls": 14168,
+              "loop_calls": 12883,
+              "loop_steps": 405804,
+              "old_steps": 465663,
+              "old_reads": 155246,
+              "valid": 7617
+            },
+            "seconds": 0.19396095900447108
+          },
+          "C": {
+            "program": [
+              "unique",
+              "grep1",
+              "grep2",
+              "wc"
+            ],
+            "work": {
+              "attempts": 63942,
+              "tool_calls": 51208,
+              "loop_calls": 46454,
+              "loop_steps": 1571401,
+              "old_steps": 1776165,
+              "old_reads": 597038,
+              "valid": 28032
+            },
+            "seconds": 0.7310895420087036
+          },
+          "B": {
+            "program": [
+              "grep0",
+              "grep1",
+              "grep2",
+              "wc"
+            ],
+            "work": {
+              "attempts": 74993,
+              "tool_calls": 59912,
+              "loop_calls": 54008,
+              "loop_steps": 1724366,
+              "old_steps": 1965778,
+              "old_reads": 659782,
+              "valid": 32827
+            },
+            "seconds": 0.8227510419965256
+          }
+        }
+      },
+      {
+        "work": {
+          "attempts": 140000,
+          "valid": 57211,
+          "tool_calls": 102592,
+          "loop_calls": 92573,
+          "loop_steps": 2872537,
+          "old_steps": 3276199,
+          "old_reads": 1102406
+        },
+        "depth": 4,
+        "unique": 20753,
+        "seconds": 1.3889698749990202,
+        "matched": {
+          "J": {
+            "program": [
+              "wc"
+            ],
+            "work": {
+              "attempts": 15,
+              "valid": 12,
+              "tool_calls": 16,
+              "loop_calls": 16,
+              "loop_steps": 686,
+              "old_steps": 726,
+              "old_reads": 284
+            },
+            "seconds": 0.000406832987209782
+          },
+          "G": {
+            "program": [
+              "sort",
+              "last"
+            ],
+            "work": {
+              "attempts": 390,
+              "valid": 180,
+              "tool_calls": 320,
+              "loop_calls": 311,
+              "loop_steps": 16926,
+              "old_steps": 18171,
+              "old_reads": 6128
+            },
+            "seconds": 0.006835290987510234
+          },
+          "E": {
+            "program": [
+              "grep2",
+              "first1"
+            ],
+            "work": {
+              "attempts": 795,
+              "valid": 426,
+              "tool_calls": 800,
+              "loop_calls": 755,
+              "loop_steps": 27523,
+              "old_steps": 30958,
+              "old_reads": 10263
+            },
+            "seconds": 0.01261516599333845
+          },
+          "D": {
+            "program": [
+              "sort",
+              "unique",
+              "grep0"
+            ],
+            "work": {
+              "attempts": 5867,
+              "valid": 2843,
+              "tool_calls": 5272,
+              "loop_calls": 4880,
+              "loop_steps": 209650,
+              "old_steps": 230946,
+              "old_reads": 78108
+            },
+            "seconds": 0.08934295797371306
+          },
+          "A": {
+            "program": [
+              "grep0",
+              "grep1",
+              "wc"
+            ],
+            "work": {
+              "attempts": 9045,
+              "valid": 4506,
+              "tool_calls": 8400,
+              "loop_calls": 7730,
+              "loop_steps": 292708,
+              "old_steps": 327214,
+              "old_reads": 110030
+            },
+            "seconds": 0.13136324999504723
+          },
+          "H": {
+            "program": [
+              "left",
+              "sort",
+              "unique"
+            ],
+            "work": {
+              "attempts": 13945,
+              "valid": 6758,
+              "tool_calls": 12544,
+              "loop_calls": 11366,
+              "loop_steps": 352745,
+              "old_steps": 405026,
+              "old_reads": 135288
+            },
+            "seconds": 0.17168424997362308
+          },
+          "C": {
+            "program": [
+              "unique",
+              "grep2",
+              "grep1",
+              "wc"
+            ],
+            "work": {
+              "attempts": 67611,
+              "valid": 29160,
+              "tool_calls": 53008,
+              "loop_calls": 48520,
+              "loop_steps": 1817471,
+              "old_steps": 2029503,
+              "old_reads": 685914
+            },
+            "seconds": 0.8155178329907358
+          },
+          "B": {
+            "program": [
+              "grep0",
+              "grep2",
+              "grep1",
+              "wc"
+            ],
+            "work": {
+              "attempts": 82919,
+              "valid": 35302,
+              "tool_calls": 63952,
+              "loop_calls": 58219,
+              "loop_steps": 2124932,
+              "old_steps": 2376651,
+              "old_reads": 803436
+            },
+            "seconds": 0.9619872909970582
+          },
+          "I": {
+            "program": [
+              "grep2",
+              "right",
+              "unique",
+              "wc"
+            ],
+            "work": {
+              "attempts": 109149,
+              "valid": 46018,
+              "tool_calls": 83152,
+              "loop_calls": 75173,
+              "loop_steps": 2528350,
+              "old_steps": 2857644,
+              "old_reads": 963268
+            },
+            "seconds": 1.1843277500011027
+          }
+        }
+      }
+    ],
+    "fused": [
+      {
+        "work": {
+          "attempts": 140000,
+          "valid": 52899
+        },
+        "depth": 5,
+        "unique": 22216,
+        "seconds": 0.46845120799844153,
+        "matched": {
+          "J": {
+            "program": [
+              "countLF"
+            ],
+            "work": {
+              "attempts": 4,
+              "valid": 4
+            },
+            "seconds": 4.3042004108428955e-05
+          },
+          "G": {
+            "program": [
+              "sort",
+              "last"
+            ],
+            "work": {
+              "attempts": 731,
+              "valid": 387
+            },
+            "seconds": 0.004403041995828971
+          },
+          "A": {
+            "program": [
+              "where1",
+              "where0",
+              "countLF"
+            ],
+            "work": {
+              "attempts": 3386,
+              "valid": 1490
+            },
+            "seconds": 0.016800250014057383
+          },
+          "E": {
+            "program": [
+              "where1",
+              "where2",
+              "first"
+            ],
+            "work": {
+              "attempts": 3803,
+              "valid": 1693
+            },
+            "seconds": 0.018219167017377913
+          },
+          "D": {
+            "program": [
+              "unique",
+              "where0",
+              "sort"
+            ],
+            "work": {
+              "attempts": 6373,
+              "valid": 2938
+            },
+            "seconds": 0.03019275001133792
+          },
+          "H": {
+            "program": [
+              "left",
+              "unique",
+              "sort"
+            ],
+            "work": {
+              "attempts": 7931,
+              "valid": 3653
+            },
+            "seconds": 0.03675783300423063
+          },
+          "C": {
+            "program": [
+              "where1",
+              "unique",
+              "where2",
+              "countLF"
+            ],
+            "work": {
+              "attempts": 30138,
+              "valid": 12079
+            },
+            "seconds": 0.11886454201885499
+          },
+          "B": {
+            "program": [
+              "where1",
+              "where0",
+              "where2",
+              "countLF"
+            ],
+            "work": {
+              "attempts": 30974,
+              "valid": 12466
+            },
+            "seconds": 0.12118099999497645
+          },
+          "I": {
+            "program": [
+              "where2",
+              "right",
+              "unique",
+              "countLF"
+            ],
+            "work": {
+              "attempts": 101692,
+              "valid": 40294
+            },
+            "seconds": 0.38067079201573506
+          },
+          "F": {
+            "program": [
+              "arg0",
+              "has",
+              "reject",
+              "unique",
+              "sort"
+            ],
+            "work": {
+              "attempts": 116801,
+              "valid": 46305
+            },
+            "seconds": 0.4343912500189617
+          }
+        }
+      },
+      {
+        "work": {
+          "attempts": 140000,
+          "valid": 56123
+        },
+        "depth": 5,
+        "unique": 24116,
+        "seconds": 0.538036000012653,
+        "matched": {
+          "J": {
+            "program": [
+              "length"
+            ],
+            "work": {
+              "attempts": 30,
+              "valid": 23
+            },
+            "seconds": 0.00036791700404137373
+          },
+          "G": {
+            "program": [
+              "sort",
+              "last"
+            ],
+            "work": {
+              "attempts": 534,
+              "valid": 307
+            },
+            "seconds": 0.003988208016380668
+          },
+          "E": {
+            "program": [
+              "where2",
+              "where1",
+              "first"
+            ],
+            "work": {
+              "attempts": 4586,
+              "valid": 2319
+            },
+            "seconds": 0.023806417011655867
+          },
+          "D": {
+            "program": [
+              "unique",
+              "sort",
+              "where0"
+            ],
+            "work": {
+              "attempts": 5342,
+              "valid": 2649
+            },
+            "seconds": 0.027001375012332574
+          },
+          "A": {
+            "program": [
+              "where1",
+              "where0",
+              "length"
+            ],
+            "work": {
+              "attempts": 9758,
+              "valid": 4712
+            },
+            "seconds": 0.050731875002384186
+          },
+          "H": {
+            "program": [
+              "left",
+              "unique",
+              "sort"
+            ],
+            "work": {
+              "attempts": 12025,
+              "valid": 5420
+            },
+            "seconds": 0.05558929202379659
+          },
+          "C": {
+            "program": [
+              "where2",
+              "unique",
+              "where1",
+              "length"
+            ],
+            "work": {
+              "attempts": 44034,
+              "valid": 18914
+            },
+            "seconds": 0.18339445799938403
+          },
+          "I": {
+            "program": [
+              "where2",
+              "right",
+              "unique",
+              "length"
+            ],
+            "work": {
+              "attempts": 47492,
+              "valid": 20459
+            },
+            "seconds": 0.19770595800946467
+          },
+          "B": {
+            "program": [
+              "where2",
+              "where1",
+              "where0",
+              "length"
+            ],
+            "work": {
+              "attempts": 48290,
+              "valid": 20841
+            },
+            "seconds": 0.20003537501906976
+          }
+        }
+      },
+      {
+        "work": {
+          "attempts": 140000,
+          "valid": 53238
+        },
+        "depth": 5,
+        "unique": 22056,
+        "seconds": 0.48374583400436677,
+        "matched": {
+          "J": {
+            "program": [
+              "countLF"
+            ],
+            "work": {
+              "attempts": 21,
+              "valid": 15
+            },
+            "seconds": 0.00027895899256691337
+          },
+          "G": {
+            "program": [
+              "sort",
+              "last"
+            ],
+            "work": {
+              "attempts": 383,
+              "valid": 182
+            },
+            "seconds": 0.0024437500105705112
+          },
+          "D": {
+            "program": [
+              "where0",
+              "sort",
+              "unique"
+            ],
+            "work": {
+              "attempts": 3738,
+              "valid": 1708
+            },
+            "seconds": 0.020543916994938627
+          },
+          "A": {
+            "program": [
+              "where0",
+              "where1",
+              "countLF"
+            ],
+            "work": {
+              "attempts": 3821,
+              "valid": 1766
+            },
+            "seconds": 0.020970125013263896
+          },
+          "E": {
+            "program": [
+              "where1",
+              "where2",
+              "first"
+            ],
+            "work": {
+              "attempts": 7248,
+              "valid": 3363
+            },
+            "seconds": 0.03614725000807084
+          },
+          "H": {
+            "program": [
+              "left",
+              "sort",
+              "unique"
+            ],
+            "work": {
+              "attempts": 10730,
+              "valid": 4861
+            },
+            "seconds": 0.04916245900676586
+          },
+          "B": {
+            "program": [
+              "where0",
+              "where1",
+              "where2",
+              "countLF"
+            ],
+            "work": {
+              "attempts": 34943,
+              "valid": 14311
+            },
+            "seconds": 0.150426417007111
+          },
+          "C": {
+            "program": [
+              "unique",
+              "where1",
+              "where2",
+              "countLF"
+            ],
+            "work": {
+              "attempts": 58085,
+              "valid": 23637
+            },
+            "seconds": 0.23161908399197273
+          },
+          "I": {
+            "program": [
+              "where2",
+              "right",
+              "unique",
+              "countLF"
+            ],
+            "work": {
+              "attempts": 76211,
+              "valid": 30778
+            },
+            "seconds": 0.2916105840122327
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2597 @@
+{
+  "current": [
+    {
+      "check_ms": 0.0007909834384918213,
+      "elapsed": 23.017165958881378,
+      "execution_ms": 17.34194752573967,
+      "expanded": 34,
+      "family": "screen",
+      "fit_times": [
+        22.999124974012375,
+        23.017165958881378,
+        23.309249997138977
+      ],
+      "macro_attempts": 34,
+      "program": null,
+      "proposals": 1600,
+      "raw_steps": 20190,
+      "scored": 447,
+      "scoring_ms": 4.557844787836075,
+      "tid": "promote.00",
+      "trace": null,
+      "valid": false
+    },
+    {
+      "check_ms": 0.0006250143051147461,
+      "elapsed": 22.81087502837181,
+      "execution_ms": 17.55758973956108,
+      "expanded": 34,
+      "family": "screen",
+      "fit_times": [
+        22.81087502837181,
+        22.801166981458664,
+        23.326416015625
+      ],
+      "macro_attempts": 34,
+      "program": null,
+      "proposals": 1600,
+      "raw_steps": 20202,
+      "scored": 403,
+      "scoring_ms": 4.263208240270615,
+      "tid": "promote.01",
+      "trace": null,
+      "valid": false
+    },
+    {
+      "check_ms": 0.00045800209045410156,
+      "elapsed": 19.822292000055313,
+      "execution_ms": 14.80157345533371,
+      "expanded": 34,
+      "family": "screen",
+      "fit_times": [
+        20.123791992664337,
+        19.822292000055313,
+        19.434125006198883
+      ],
+      "macro_attempts": 34,
+      "program": null,
+      "proposals": 1600,
+      "raw_steps": 20196,
+      "scored": 415,
+      "scoring_ms": 4.104540914297104,
+      "tid": "promote.02",
+      "trace": null,
+      "valid": false
+    },
+    {
+      "check_ms": 0.0004999935626983643,
+      "elapsed": 22.596083015203476,
+      "execution_ms": 17.614908188581467,
+      "expanded": 34,
+      "family": "screen",
+      "fit_times": [
+        23.027666002511978,
+        22.527208983898163,
+        22.596083015203476
+      ],
+      "macro_attempts": 34,
+      "program": null,
+      "proposals": 1600,
+      "raw_steps": 20190,
+      "scored": 410,
+      "scoring_ms": 4.084453672170639,
+      "tid": "promote.03",
+      "trace": null,
+      "valid": false
+    },
+    {
+      "check_ms": 0.00045800209045410156,
+      "elapsed": 21.909084051847458,
+      "execution_ms": 16.661421924829483,
+      "expanded": 34,
+      "family": "screen",
+      "fit_times": [
+        22.158165991306305,
+        21.44208300113678,
+        21.909084051847458
+      ],
+      "macro_attempts": 34,
+      "program": null,
+      "proposals": 1600,
+      "raw_steps": 20196,
+      "scored": 432,
+      "scoring_ms": 4.274701476097107,
+      "tid": "promote.04",
+      "trace": null,
+      "valid": false
+    },
+    {
+      "check_ms": 0.08612501621246338,
+      "elapsed": 12.775415986776352,
+      "execution_ms": 8.975869208574295,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        12.775415986776352,
+        12.420500010251999,
+        12.933000028133392
+      ],
+      "macro_attempts": 18,
+      "program": [
+        "arg2",
+        "has",
+        "keep",
+        "right",
+        "sort",
+        "first"
+      ],
+      "proposals": 856,
+      "raw_steps": 10842,
+      "scored": 328,
+      "scoring_ms": 3.209465056657791,
+      "tid": "promote.05",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "right"
+          ],
+          false
+        ],
+        [
+          [
+            "sort"
+          ],
+          false
+        ],
+        [
+          [
+            "first"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.116208016872406,
+      "elapsed": 15.286499977111816,
+      "execution_ms": 11.024851024150848,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        15.286499977111816,
+        15.539124995470047,
+        14.948417007923126
+      ],
+      "macro_attempts": 17,
+      "program": [
+        "arg0",
+        "has",
+        "reject",
+        "right",
+        "unique",
+        "sort"
+      ],
+      "proposals": 794,
+      "raw_steps": 9966,
+      "scored": 323,
+      "scoring_ms": 3.5572352707386017,
+      "tid": "promote.06",
+      "trace": [
+        [
+          [
+            "arg0",
+            "has",
+            "reject"
+          ],
+          false
+        ],
+        [
+          [
+            "right"
+          ],
+          false
+        ],
+        [
+          [
+            "unique"
+          ],
+          false
+        ],
+        [
+          [
+            "sort"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.11408302187919617,
+      "elapsed": 15.486083000898361,
+      "execution_ms": 11.1279576420784,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        15.527166992425919,
+        15.444958984851837,
+        15.486083000898361
+      ],
+      "macro_attempts": 17,
+      "program": [
+        "arg1",
+        "has",
+        "reject",
+        "right",
+        "unique",
+        "sort"
+      ],
+      "proposals": 818,
+      "raw_steps": 10290,
+      "scored": 335,
+      "scoring_ms": 3.642663687467575,
+      "tid": "promote.07",
+      "trace": [
+        [
+          [
+            "arg1",
+            "has",
+            "reject"
+          ],
+          false
+        ],
+        [
+          [
+            "right"
+          ],
+          false
+        ],
+        [
+          [
+            "unique"
+          ],
+          false
+        ],
+        [
+          [
+            "sort"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.13637501001358032,
+      "elapsed": 14.562709003686905,
+      "execution_ms": 10.623931169509888,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        14.3734590113163,
+        14.62916699051857,
+        14.562709003686905
+      ],
+      "macro_attempts": 17,
+      "program": [
+        "arg2",
+        "has",
+        "reject",
+        "right",
+        "unique",
+        "sort"
+      ],
+      "proposals": 801,
+      "raw_steps": 10098,
+      "scored": 314,
+      "scoring_ms": 3.3256368041038513,
+      "tid": "promote.08",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "reject"
+          ],
+          false
+        ],
+        [
+          [
+            "right"
+          ],
+          false
+        ],
+        [
+          [
+            "unique"
+          ],
+          false
+        ],
+        [
+          [
+            "sort"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.11945798993110657,
+      "elapsed": 14.565582990646362,
+      "execution_ms": 10.556314915418625,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        14.565582990646362,
+        14.746167033910751,
+        14.250416994094849
+      ],
+      "macro_attempts": 17,
+      "program": [
+        "arg0",
+        "has",
+        "reject",
+        "left",
+        "unique",
+        "sort"
+      ],
+      "proposals": 781,
+      "raw_steps": 9828,
+      "scored": 312,
+      "scoring_ms": 3.3397591710090637,
+      "tid": "promote.09",
+      "trace": [
+        [
+          [
+            "arg0",
+            "has",
+            "reject"
+          ],
+          false
+        ],
+        [
+          [
+            "left"
+          ],
+          false
+        ],
+        [
+          [
+            "unique"
+          ],
+          false
+        ],
+        [
+          [
+            "sort"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.12687501311302185,
+      "elapsed": 14.862208008766174,
+      "execution_ms": 10.862271338701248,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        14.862208008766174,
+        14.92587497830391,
+        14.858375012874603
+      ],
+      "macro_attempts": 17,
+      "program": [
+        "arg1",
+        "has",
+        "reject",
+        "left",
+        "unique",
+        "sort"
+      ],
+      "proposals": 775,
+      "raw_steps": 9744,
+      "scored": 309,
+      "scoring_ms": 3.3361673057079315,
+      "tid": "promote.10",
+      "trace": [
+        [
+          [
+            "arg1",
+            "has",
+            "reject"
+          ],
+          false
+        ],
+        [
+          [
+            "left"
+          ],
+          false
+        ],
+        [
+          [
+            "unique"
+          ],
+          false
+        ],
+        [
+          [
+            "sort"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.1287499964237213,
+      "elapsed": 14.3192920088768,
+      "execution_ms": 10.314780950546265,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        14.643292009830475,
+        14.3192920088768,
+        14.272333025932312
+      ],
+      "macro_attempts": 17,
+      "program": [
+        "arg2",
+        "has",
+        "reject",
+        "left",
+        "unique",
+        "sort"
+      ],
+      "proposals": 778,
+      "raw_steps": 9792,
+      "scored": 323,
+      "scoring_ms": 3.349089205265045,
+      "tid": "promote.11",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "reject"
+          ],
+          false
+        ],
+        [
+          [
+            "left"
+          ],
+          false
+        ],
+        [
+          [
+            "unique"
+          ],
+          false
+        ],
+        [
+          [
+            "sort"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.1159999668598175,
+      "elapsed": 12.28812500834465,
+      "execution_ms": 7.696945339441299,
+      "expanded": 23,
+      "family": "screen",
+      "fit_times": [
+        12.494040995836258,
+        12.259999990463257,
+        12.28812500834465
+      ],
+      "macro_attempts": 18,
+      "program": [
+        "arg0",
+        "has",
+        "keep",
+        "arg1",
+        "has",
+        "keep",
+        "right",
+        "unique",
+        "length"
+      ],
+      "proposals": 842,
+      "raw_steps": 10464,
+      "scored": 378,
+      "scoring_ms": 4.007558315992355,
+      "tid": "promote.12",
+      "trace": [
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg1",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "right"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.0005829930305480957,
+      "elapsed": 16.878124982118607,
+      "execution_ms": 11.760995864868164,
+      "expanded": 35,
+      "family": "screen",
+      "fit_times": [
+        16.796416997909546,
+        16.878124982118607,
+        17.745667040348053
+      ],
+      "macro_attempts": 34,
+      "program": null,
+      "proposals": 1600,
+      "raw_steps": 20160,
+      "scored": 467,
+      "scoring_ms": 4.349789947271347,
+      "tid": "promote.13",
+      "trace": null,
+      "valid": false
+    },
+    {
+      "check_ms": 0.12312501668930054,
+      "elapsed": 10.2688749730587,
+      "execution_ms": 6.542961478233337,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        10.123499989509583,
+        10.427541971206665,
+        10.2688749730587
+      ],
+      "macro_attempts": 17,
+      "program": [
+        "arg2",
+        "has",
+        "keep",
+        "arg0",
+        "has",
+        "keep",
+        "right",
+        "unique",
+        "length"
+      ],
+      "proposals": 774,
+      "raw_steps": 9738,
+      "scored": 360,
+      "scoring_ms": 3.235338121652603,
+      "tid": "promote.14",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "right"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.11162498593330383,
+      "elapsed": 14.589457958936691,
+      "execution_ms": 9.200587153434753,
+      "expanded": 29,
+      "family": "screen",
+      "fit_times": [
+        14.538833022117615,
+        14.698541969060898,
+        14.589457958936691
+      ],
+      "macro_attempts": 24,
+      "program": [
+        "arg0",
+        "has",
+        "keep",
+        "arg1",
+        "has",
+        "keep",
+        "unique",
+        "left",
+        "unique",
+        "length"
+      ],
+      "proposals": 1130,
+      "raw_steps": 14100,
+      "scored": 501,
+      "scoring_ms": 4.740196257829666,
+      "tid": "promote.15",
+      "trace": [
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg1",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "unique"
+          ],
+          false
+        ],
+        [
+          [
+            "left"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.09791702032089233,
+      "elapsed": 11.863499969244003,
+      "execution_ms": 7.416006714105606,
+      "expanded": 20,
+      "family": "screen",
+      "fit_times": [
+        12.216709017753601,
+        11.62583401799202,
+        11.863499969244003
+      ],
+      "macro_attempts": 18,
+      "program": [
+        "arg2",
+        "has",
+        "keep",
+        "arg1",
+        "has",
+        "keep",
+        "arg2",
+        "prefix",
+        "reject",
+        "unique",
+        "length"
+      ],
+      "proposals": 827,
+      "raw_steps": 10374,
+      "scored": 401,
+      "scoring_ms": 3.892832577228546,
+      "tid": "promote.16",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg1",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg2",
+            "prefix",
+            "reject"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": false
+    },
+    {
+      "check_ms": 0.1054999828338623,
+      "elapsed": 12.61533299088478,
+      "execution_ms": 7.8209755420684814,
+      "expanded": 21,
+      "family": "screen",
+      "fit_times": [
+        12.603958994150162,
+        12.61533299088478,
+        12.751709014177322
+      ],
+      "macro_attempts": 19,
+      "program": [
+        "arg2",
+        "has",
+        "keep",
+        "arg0",
+        "has",
+        "keep",
+        "left",
+        "unique",
+        "length"
+      ],
+      "proposals": 875,
+      "raw_steps": 10980,
+      "scored": 408,
+      "scoring_ms": 4.197419166564941,
+      "tid": "promote.17",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "left"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.09904196858406067,
+      "elapsed": 13.667416989803314,
+      "execution_ms": 8.853654146194458,
+      "expanded": 19,
+      "family": "screen",
+      "fit_times": [
+        13.786416977643967,
+        13.61037501692772,
+        13.667416989803314
+      ],
+      "macro_attempts": 19,
+      "program": [
+        "arg1",
+        "has",
+        "keep",
+        "arg0",
+        "has",
+        "keep",
+        "sort",
+        "first"
+      ],
+      "proposals": 897,
+      "raw_steps": 11298,
+      "scored": 418,
+      "scoring_ms": 4.140949249267578,
+      "tid": "promote.18",
+      "trace": [
+        [
+          [
+            "arg1",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "sort"
+          ],
+          false
+        ],
+        [
+          [
+            "first"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.11179196834564209,
+      "elapsed": 14.691333025693893,
+      "execution_ms": 9.3619344830513,
+      "expanded": 21,
+      "family": "screen",
+      "fit_times": [
+        14.461250007152557,
+        14.877875000238419,
+        14.691333025693893
+      ],
+      "macro_attempts": 21,
+      "program": [
+        "arg1",
+        "has",
+        "keep",
+        "arg2",
+        "has",
+        "keep",
+        "sort",
+        "first"
+      ],
+      "proposals": 976,
+      "raw_steps": 12330,
+      "scored": 423,
+      "scoring_ms": 4.636689066886902,
+      "tid": "promote.19",
+      "trace": [
+        [
+          [
+            "arg1",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "sort"
+          ],
+          false
+        ],
+        [
+          [
+            "first"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.09583398699760437,
+      "elapsed": 12.66141602396965,
+      "execution_ms": 8.195702642202377,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        12.741540998220444,
+        12.66141602396965,
+        12.652625024318695
+      ],
+      "macro_attempts": 18,
+      "program": [
+        "arg2",
+        "has",
+        "keep",
+        "sort",
+        "arg0",
+        "has",
+        "keep",
+        "first"
+      ],
+      "proposals": 851,
+      "raw_steps": 10770,
+      "scored": 416,
+      "scoring_ms": 3.8898305892944336,
+      "tid": "promote.20",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "sort"
+          ],
+          false
+        ],
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "first"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.07608300447463989,
+      "elapsed": 1.0841669738292694,
+      "execution_ms": 0.6862529814243317,
+      "expanded": 2,
+      "family": "screen",
+      "fit_times": [
+        1.1270000040531158,
+        1.0677500069141388,
+        1.0841669738292694
+      ],
+      "macro_attempts": 2,
+      "program": [
+        "arg0",
+        "has",
+        "keep",
+        "unique",
+        "length"
+      ],
+      "proposals": 49,
+      "raw_steps": 618,
+      "scored": 37,
+      "scoring_ms": 0.3469988703727722,
+      "tid": "promote.21",
+      "trace": [
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.07379195094108582,
+      "elapsed": 1.1186659932136536,
+      "execution_ms": 0.7073809206485748,
+      "expanded": 2,
+      "family": "screen",
+      "fit_times": [
+        1.1662499904632568,
+        1.109165996313095,
+        1.1186659932136536
+      ],
+      "macro_attempts": 2,
+      "program": [
+        "arg1",
+        "has",
+        "keep",
+        "unique",
+        "length"
+      ],
+      "proposals": 49,
+      "raw_steps": 618,
+      "scored": 37,
+      "scoring_ms": 0.35854101181030273,
+      "tid": "promote.22",
+      "trace": [
+        [
+          [
+            "arg1",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.09200000762939453,
+      "elapsed": 1.0903749763965607,
+      "execution_ms": 0.6795430183410645,
+      "expanded": 2,
+      "family": "screen",
+      "fit_times": [
+        1.0743750035762787,
+        1.0903749763965607,
+        1.0915829837322235
+      ],
+      "macro_attempts": 2,
+      "program": [
+        "arg2",
+        "has",
+        "keep",
+        "unique",
+        "length"
+      ],
+      "proposals": 49,
+      "raw_steps": 618,
+      "scored": 37,
+      "scoring_ms": 0.3589579463005066,
+      "tid": "promote.23",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.08379200100898743,
+      "elapsed": 10.422832995653152,
+      "execution_ms": 6.807454615831375,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        10.738832980394363,
+        10.395541995763779,
+        10.422832995653152
+      ],
+      "macro_attempts": 18,
+      "program": [
+        "arg0",
+        "has",
+        "keep",
+        "upper",
+        "sort",
+        "last"
+      ],
+      "proposals": 850,
+      "raw_steps": 10710,
+      "scored": 338,
+      "scoring_ms": 3.151905059814453,
+      "tid": "promote.24",
+      "trace": [
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "upper"
+          ],
+          false
+        ],
+        [
+          [
+            "sort"
+          ],
+          false
+        ],
+        [
+          [
+            "last"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.0799579918384552,
+      "elapsed": 10.51429197192192,
+      "execution_ms": 6.996638864278793,
+      "expanded": 19,
+      "family": "screen",
+      "fit_times": [
+        11.082832992076874,
+        10.51429197192192,
+        10.40191599726677
+      ],
+      "macro_attempts": 19,
+      "program": [
+        "arg1",
+        "has",
+        "keep",
+        "upper",
+        "sort",
+        "last"
+      ],
+      "proposals": 888,
+      "raw_steps": 11172,
+      "scored": 314,
+      "scoring_ms": 3.049133837223053,
+      "tid": "promote.25",
+      "trace": [
+        [
+          [
+            "arg1",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "upper"
+          ],
+          false
+        ],
+        [
+          [
+            "sort"
+          ],
+          false
+        ],
+        [
+          [
+            "last"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.08654198050498962,
+      "elapsed": 11.355958014726639,
+      "execution_ms": 7.733004331588745,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        11.464374989271164,
+        11.355958014726639,
+        11.320749998092651
+      ],
+      "macro_attempts": 18,
+      "program": [
+        "arg2",
+        "has",
+        "keep",
+        "upper",
+        "sort",
+        "last"
+      ],
+      "proposals": 848,
+      "raw_steps": 10680,
+      "scored": 336,
+      "scoring_ms": 3.1005849838256836,
+      "tid": "promote.26",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "upper"
+          ],
+          false
+        ],
+        [
+          [
+            "sort"
+          ],
+          false
+        ],
+        [
+          [
+            "last"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    }
+  ],
+  "new": [
+    {
+      "check_ms": 0.0004999935626983643,
+      "elapsed": 22.742792010307312,
+      "execution_ms": 17.546346068382263,
+      "expanded": 33,
+      "family": "screen",
+      "fit_times": [
+        22.19283300638199,
+        23.98658299446106,
+        22.742792010307312
+      ],
+      "macro_attempts": 66,
+      "program": null,
+      "proposals": 1600,
+      "raw_steps": 20172,
+      "scored": 364,
+      "scoring_ms": 4.231621891260147,
+      "tid": "promote.00",
+      "trace": null,
+      "valid": false
+    },
+    {
+      "check_ms": 0.0007080137729644775,
+      "elapsed": 22.802791982889175,
+      "execution_ms": 17.38029435276985,
+      "expanded": 33,
+      "family": "screen",
+      "fit_times": [
+        23.16424998641014,
+        22.430750012397766,
+        22.802791982889175
+      ],
+      "macro_attempts": 66,
+      "program": null,
+      "proposals": 1600,
+      "raw_steps": 20208,
+      "scored": 361,
+      "scoring_ms": 4.338711112737656,
+      "tid": "promote.01",
+      "trace": null,
+      "valid": false
+    },
+    {
+      "check_ms": 0.0006250143051147461,
+      "elapsed": 19.568500012159348,
+      "execution_ms": 14.58417296409607,
+      "expanded": 33,
+      "family": "screen",
+      "fit_times": [
+        19.568500012159348,
+        19.69133299589157,
+        19.066374987363815
+      ],
+      "macro_attempts": 66,
+      "program": null,
+      "proposals": 1600,
+      "raw_steps": 20166,
+      "scored": 371,
+      "scoring_ms": 4.0120813846588135,
+      "tid": "promote.02",
+      "trace": null,
+      "valid": false
+    },
+    {
+      "check_ms": 0.000500023365020752,
+      "elapsed": 21.694083005189896,
+      "execution_ms": 16.693609446287155,
+      "expanded": 33,
+      "family": "screen",
+      "fit_times": [
+        23.39170801639557,
+        21.694083005189896,
+        21.592167019844055
+      ],
+      "macro_attempts": 66,
+      "program": null,
+      "proposals": 1600,
+      "raw_steps": 20148,
+      "scored": 344,
+      "scoring_ms": 4.049384415149689,
+      "tid": "promote.03",
+      "trace": null,
+      "valid": false
+    },
+    {
+      "check_ms": 0.0004999935626983643,
+      "elapsed": 21.36550000309944,
+      "execution_ms": 16.260555744171143,
+      "expanded": 33,
+      "family": "screen",
+      "fit_times": [
+        21.36550000309944,
+        20.96662500500679,
+        21.558124989271164
+      ],
+      "macro_attempts": 66,
+      "program": null,
+      "proposals": 1600,
+      "raw_steps": 20154,
+      "scored": 361,
+      "scoring_ms": 4.174924165010452,
+      "tid": "promote.04",
+      "trace": null,
+      "valid": false
+    },
+    {
+      "check_ms": 0.08637499809265137,
+      "elapsed": 12.807083010673523,
+      "execution_ms": 8.97817000746727,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        12.807083010673523,
+        12.521457999944687,
+        13.01333299279213
+      ],
+      "macro_attempts": 36,
+      "program": [
+        "arg2",
+        "has",
+        "keep",
+        "right",
+        "unique",
+        "sort",
+        "first"
+      ],
+      "proposals": 874,
+      "raw_steps": 11058,
+      "scored": 343,
+      "scoring_ms": 3.25870019197464,
+      "tid": "promote.05",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "right"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ],
+        [
+          [
+            "first"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.11916601657867432,
+      "elapsed": 10.000667005777359,
+      "execution_ms": 6.949244678020477,
+      "expanded": 12,
+      "family": "screen",
+      "fit_times": [
+        10.000667005777359,
+        10.30699998140335,
+        9.909540981054306
+      ],
+      "macro_attempts": 22,
+      "program": [
+        "arg0",
+        "has",
+        "reject",
+        "right",
+        "unique",
+        "sort"
+      ],
+      "proposals": 497,
+      "raw_steps": 6234,
+      "scored": 223,
+      "scoring_ms": 2.582751363515854,
+      "tid": "promote.06",
+      "trace": [
+        [
+          [
+            "arg0",
+            "has",
+            "reject"
+          ],
+          false
+        ],
+        [
+          [
+            "right"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.11154100298881531,
+      "elapsed": 10.305333018302917,
+      "execution_ms": 7.176322400569916,
+      "expanded": 12,
+      "family": "screen",
+      "fit_times": [
+        10.363416969776154,
+        10.305333018302917,
+        10.281042009592056
+      ],
+      "macro_attempts": 22,
+      "program": [
+        "arg1",
+        "has",
+        "reject",
+        "right",
+        "unique",
+        "sort"
+      ],
+      "proposals": 497,
+      "raw_steps": 6234,
+      "scored": 227,
+      "scoring_ms": 2.665045201778412,
+      "tid": "promote.07",
+      "trace": [
+        [
+          [
+            "arg1",
+            "has",
+            "reject"
+          ],
+          false
+        ],
+        [
+          [
+            "right"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.14037498831748962,
+      "elapsed": 9.402792006731033,
+      "execution_ms": 6.511411786079407,
+      "expanded": 12,
+      "family": "screen",
+      "fit_times": [
+        9.612249970436096,
+        9.402792006731033,
+        9.350917011499405
+      ],
+      "macro_attempts": 22,
+      "program": [
+        "arg2",
+        "has",
+        "reject",
+        "right",
+        "unique",
+        "sort"
+      ],
+      "proposals": 497,
+      "raw_steps": 6234,
+      "scored": 219,
+      "scoring_ms": 2.465953975915909,
+      "tid": "promote.08",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "reject"
+          ],
+          false
+        ],
+        [
+          [
+            "right"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.10991698503494263,
+      "elapsed": 9.031625002622604,
+      "execution_ms": 6.249215602874756,
+      "expanded": 11,
+      "family": "screen",
+      "fit_times": [
+        9.031625002622604,
+        8.935624986886978,
+        9.312082976102829
+      ],
+      "macro_attempts": 20,
+      "program": [
+        "arg0",
+        "has",
+        "reject",
+        "left",
+        "unique",
+        "sort"
+      ],
+      "proposals": 448,
+      "raw_steps": 5616,
+      "scored": 218,
+      "scoring_ms": 2.373300939798355,
+      "tid": "promote.09",
+      "trace": [
+        [
+          [
+            "arg0",
+            "has",
+            "reject"
+          ],
+          false
+        ],
+        [
+          [
+            "left"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.12583401799201965,
+      "elapsed": 8.90200001001358,
+      "execution_ms": 6.060291975736618,
+      "expanded": 10,
+      "family": "screen",
+      "fit_times": [
+        8.929291993379593,
+        8.239582985639572,
+        8.90200001001358
+      ],
+      "macro_attempts": 18,
+      "program": [
+        "arg1",
+        "has",
+        "reject",
+        "left",
+        "unique",
+        "sort"
+      ],
+      "proposals": 399,
+      "raw_steps": 4998,
+      "scored": 219,
+      "scoring_ms": 2.3699189722537994,
+      "tid": "promote.10",
+      "trace": [
+        [
+          [
+            "arg1",
+            "has",
+            "reject"
+          ],
+          false
+        ],
+        [
+          [
+            "left"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.13737499713897705,
+      "elapsed": 9.625,
+      "execution_ms": 6.609990209341049,
+      "expanded": 12,
+      "family": "screen",
+      "fit_times": [
+        9.708458006381989,
+        9.625,
+        9.43308299779892
+      ],
+      "macro_attempts": 22,
+      "program": [
+        "arg2",
+        "has",
+        "reject",
+        "left",
+        "unique",
+        "sort"
+      ],
+      "proposals": 497,
+      "raw_steps": 6234,
+      "scored": 225,
+      "scoring_ms": 2.5679559409618378,
+      "tid": "promote.11",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "reject"
+          ],
+          false
+        ],
+        [
+          [
+            "left"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.11262500286102295,
+      "elapsed": 14.892208009958267,
+      "execution_ms": 9.389705866575241,
+      "expanded": 26,
+      "family": "screen",
+      "fit_times": [
+        14.916249990463257,
+        14.892208009958267,
+        14.600334018468857
+      ],
+      "macro_attempts": 43,
+      "program": [
+        "arg0",
+        "has",
+        "keep",
+        "arg1",
+        "has",
+        "keep",
+        "unique",
+        "sort",
+        "right",
+        "unique",
+        "length"
+      ],
+      "proposals": 1050,
+      "raw_steps": 13110,
+      "scored": 518,
+      "scoring_ms": 4.7338719964027405,
+      "tid": "promote.12",
+      "trace": [
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg1",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ],
+        [
+          [
+            "right"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.000500023365020752,
+      "elapsed": 17.582292020320892,
+      "execution_ms": 12.283619493246078,
+      "expanded": 34,
+      "family": "screen",
+      "fit_times": [
+        17.582292020320892,
+        20.010749995708466,
+        17.234833985567093
+      ],
+      "macro_attempts": 66,
+      "program": null,
+      "proposals": 1600,
+      "raw_steps": 20154,
+      "scored": 479,
+      "scoring_ms": 4.497172981500626,
+      "tid": "promote.13",
+      "trace": null,
+      "valid": false
+    },
+    {
+      "check_ms": 0.10525000095367432,
+      "elapsed": 10.388250023126602,
+      "execution_ms": 6.597294926643372,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        10.585083991289139,
+        10.33500000834465,
+        10.388250023126602
+      ],
+      "macro_attempts": 33,
+      "program": [
+        "arg2",
+        "has",
+        "keep",
+        "arg0",
+        "has",
+        "keep",
+        "right",
+        "unique",
+        "length"
+      ],
+      "proposals": 790,
+      "raw_steps": 9930,
+      "scored": 373,
+      "scoring_ms": 3.2951644957065582,
+      "tid": "promote.14",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "right"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.11950001120567322,
+      "elapsed": 16.967916011810303,
+      "execution_ms": 10.83164170384407,
+      "expanded": 32,
+      "family": "screen",
+      "fit_times": [
+        17.230041980743408,
+        16.967916011810303,
+        16.903417021036148
+      ],
+      "macro_attempts": 55,
+      "program": [
+        "arg0",
+        "has",
+        "keep",
+        "arg1",
+        "has",
+        "keep",
+        "unique",
+        "sort",
+        "left",
+        "unique",
+        "length"
+      ],
+      "proposals": 1344,
+      "raw_steps": 16818,
+      "scored": 533,
+      "scoring_ms": 5.31817027926445,
+      "tid": "promote.15",
+      "trace": [
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg1",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ],
+        [
+          [
+            "left"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.09799998998641968,
+      "elapsed": 13.34587499499321,
+      "execution_ms": 8.363308757543564,
+      "expanded": 21,
+      "family": "screen",
+      "fit_times": [
+        13.540292024612427,
+        13.34587499499321,
+        13.20270898938179
+      ],
+      "macro_attempts": 39,
+      "program": [
+        "arg2",
+        "has",
+        "keep",
+        "arg1",
+        "has",
+        "keep",
+        "arg2",
+        "prefix",
+        "reject",
+        "unique",
+        "length"
+      ],
+      "proposals": 937,
+      "raw_steps": 11784,
+      "scored": 432,
+      "scoring_ms": 4.332840621471405,
+      "tid": "promote.16",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg1",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg2",
+            "prefix",
+            "reject"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": false
+    },
+    {
+      "check_ms": 0.10562503337860107,
+      "elapsed": 13.64454099535942,
+      "execution_ms": 8.581365674734116,
+      "expanded": 21,
+      "family": "screen",
+      "fit_times": [
+        13.470458000898361,
+        13.64454099535942,
+        13.689625024795532
+      ],
+      "macro_attempts": 39,
+      "program": [
+        "arg2",
+        "has",
+        "keep",
+        "arg0",
+        "has",
+        "keep",
+        "left",
+        "unique",
+        "length"
+      ],
+      "proposals": 937,
+      "raw_steps": 11784,
+      "scored": 427,
+      "scoring_ms": 4.3530769646167755,
+      "tid": "promote.17",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "left"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.10604098439216614,
+      "elapsed": 13.349458038806915,
+      "execution_ms": 8.618526667356491,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        13.896041005849838,
+        13.224291980266571,
+        13.349458038806915
+      ],
+      "macro_attempts": 36,
+      "program": [
+        "arg1",
+        "has",
+        "keep",
+        "arg0",
+        "has",
+        "keep",
+        "unique",
+        "sort",
+        "first"
+      ],
+      "proposals": 867,
+      "raw_steps": 10908,
+      "scored": 427,
+      "scoring_ms": 4.094028174877167,
+      "tid": "promote.18",
+      "trace": [
+        [
+          [
+            "arg1",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ],
+        [
+          [
+            "first"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.12287497520446777,
+      "elapsed": 12.791958004236221,
+      "execution_ms": 8.101188987493515,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        12.791958004236221,
+        12.715959012508392,
+        12.909500032663345
+      ],
+      "macro_attempts": 36,
+      "program": [
+        "arg1",
+        "has",
+        "keep",
+        "arg2",
+        "has",
+        "keep",
+        "unique",
+        "sort",
+        "first"
+      ],
+      "proposals": 850,
+      "raw_steps": 10728,
+      "scored": 441,
+      "scoring_ms": 4.0832473039627075,
+      "tid": "promote.19",
+      "trace": [
+        [
+          [
+            "arg1",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ],
+        [
+          [
+            "first"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.09449997544288635,
+      "elapsed": 12.820709019899368,
+      "execution_ms": 8.20503881573677,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        12.852957993745804,
+        12.820709019899368,
+        12.703707993030548
+      ],
+      "macro_attempts": 36,
+      "program": [
+        "arg2",
+        "has",
+        "keep",
+        "unique",
+        "sort",
+        "arg0",
+        "has",
+        "keep",
+        "first"
+      ],
+      "proposals": 869,
+      "raw_steps": 10986,
+      "scored": 426,
+      "scoring_ms": 3.9734199941158295,
+      "tid": "promote.20",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ],
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "first"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.08108299970626831,
+      "elapsed": 1.1073330342769623,
+      "execution_ms": 0.6889618337154388,
+      "expanded": 2,
+      "family": "screen",
+      "fit_times": [
+        1.14308300614357,
+        1.1073330342769623,
+        1.1068750023841858
+      ],
+      "macro_attempts": 3,
+      "program": [
+        "arg0",
+        "has",
+        "keep",
+        "unique",
+        "length"
+      ],
+      "proposals": 50,
+      "raw_steps": 630,
+      "scored": 38,
+      "scoring_ms": 0.3659970462322235,
+      "tid": "promote.21",
+      "trace": [
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.07700002193450928,
+      "elapsed": 1.149749994277954,
+      "execution_ms": 0.7220870852470398,
+      "expanded": 2,
+      "family": "screen",
+      "fit_times": [
+        1.2129999995231628,
+        1.132292002439499,
+        1.149749994277954
+      ],
+      "macro_attempts": 3,
+      "program": [
+        "arg1",
+        "has",
+        "keep",
+        "unique",
+        "length"
+      ],
+      "proposals": 50,
+      "raw_steps": 630,
+      "scored": 38,
+      "scoring_ms": 0.3732897937297821,
+      "tid": "promote.22",
+      "trace": [
+        [
+          [
+            "arg1",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.09141698479652405,
+      "elapsed": 1.1111249923706055,
+      "execution_ms": 0.690835028886795,
+      "expanded": 2,
+      "family": "screen",
+      "fit_times": [
+        1.1740840077400208,
+        1.1111249923706055,
+        1.108249992132187
+      ],
+      "macro_attempts": 3,
+      "program": [
+        "arg2",
+        "has",
+        "keep",
+        "unique",
+        "length"
+      ],
+      "proposals": 50,
+      "raw_steps": 630,
+      "scored": 38,
+      "scoring_ms": 0.3678339421749115,
+      "tid": "promote.23",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "length"
+          ],
+          true
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.0936250388622284,
+      "elapsed": 10.91058400273323,
+      "execution_ms": 7.102860301733017,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        10.980832993984222,
+        10.91058400273323,
+        10.679416984319687
+      ],
+      "macro_attempts": 36,
+      "program": [
+        "arg0",
+        "has",
+        "keep",
+        "upper",
+        "unique",
+        "sort",
+        "last"
+      ],
+      "proposals": 868,
+      "raw_steps": 10926,
+      "scored": 348,
+      "scoring_ms": 3.3197561502456665,
+      "tid": "promote.24",
+      "trace": [
+        [
+          [
+            "arg0",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "upper"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ],
+        [
+          [
+            "last"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.09241700172424316,
+      "elapsed": 10.720833003520966,
+      "execution_ms": 7.013747274875641,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        10.720833003520966,
+        10.735374987125397,
+        10.610291987657547
+      ],
+      "macro_attempts": 36,
+      "program": [
+        "arg1",
+        "has",
+        "keep",
+        "upper",
+        "unique",
+        "sort",
+        "last"
+      ],
+      "proposals": 858,
+      "raw_steps": 10782,
+      "scored": 339,
+      "scoring_ms": 3.2131267488002777,
+      "tid": "promote.25",
+      "trace": [
+        [
+          [
+            "arg1",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "upper"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ],
+        [
+          [
+            "last"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    },
+    {
+      "check_ms": 0.09591701626777649,
+      "elapsed": 11.398416996002197,
+      "execution_ms": 7.6807005405426025,
+      "expanded": 18,
+      "family": "screen",
+      "fit_times": [
+        11.398416996002197,
+        11.286666989326477,
+        11.44887501001358
+      ],
+      "macro_attempts": 36,
+      "program": [
+        "arg2",
+        "has",
+        "keep",
+        "upper",
+        "unique",
+        "sort",
+        "last"
+      ],
+      "proposals": 866,
+      "raw_steps": 10896,
+      "scored": 345,
+      "scoring_ms": 3.17967027425766,
+      "tid": "promote.26",
+      "trace": [
+        [
+          [
+            "arg2",
+            "has",
+            "keep"
+          ],
+          false
+        ],
+        [
+          [
+            "upper"
+          ],
+          false
+        ],
+        [
+          [
+            "unique",
+            "sort"
+          ],
+          true
+        ],
+        [
+          [
+            "last"
+          ],
+          false
+        ]
+      ],
+      "valid": true
+    }
+  ]
+}

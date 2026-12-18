@@ -1,0 +1,6193 @@
+{
+  "beam_cuts": {
+    "7": {
+      "base": [
+        {
+          "kept": [
+            {
+              "path": "left",
+              "score": 0.49828185096364064
+            },
+            {
+              "path": "words",
+              "score": 0.47663567029517445
+            },
+            {
+              "path": "right",
+              "score": 0.32256480851132496
+            },
+            {
+              "path": "arg1 prefix keep",
+              "score": 0.28129557615870404
+            },
+            {
+              "path": "arg0 suffix keep",
+              "score": 0.26055742593792575
+            },
+            {
+              "path": "arg2 prefix keep",
+              "score": 0.24817791814889964
+            },
+            {
+              "path": "arg0 equal keep",
+              "score": 0.20078904558904467
+            },
+            {
+              "path": "last",
+              "score": 0.06859731276830038
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 0,
+              "prefix": "left",
+              "rank": 1,
+              "score": 0.49828185096364064,
+              "ties": 1,
+              "via": "left"
+            }
+          ],
+          "size": 36
+        },
+        {
+          "kept": [
+            {
+              "path": "left arg1 has keep",
+              "score": 2.6487365696165295
+            },
+            {
+              "path": "arg1 prefix keep words",
+              "score": 1.8255010984160682
+            },
+            {
+              "path": "words arg1 has keep",
+              "score": 1.3387541064108262
+            },
+            {
+              "path": "arg0 suffix keep words",
+              "score": 0.7570598869860747
+            },
+            {
+              "path": "right arg1 has keep",
+              "score": 0.66738971831277
+            },
+            {
+              "path": "left unique",
+              "score": 0.56826281987321
+            },
+            {
+              "path": "arg2 prefix keep words",
+              "score": 0.5648095551577629
+            },
+            {
+              "path": "words unique",
+              "score": 0.5355138797935739
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 0,
+              "prefix": "left arg1 has keep",
+              "rank": 1,
+              "score": 2.6487365696165295,
+              "ties": 1,
+              "via": "left arg1 has keep"
+            }
+          ],
+          "size": 135
+        }
+      ],
+      "mined": [
+        {
+          "kept": [
+            {
+              "path": "left",
+              "score": 0.49828185096364064
+            },
+            {
+              "path": "words",
+              "score": 0.47663567029517445
+            },
+            {
+              "path": "right",
+              "score": 0.32256480851132496
+            },
+            {
+              "path": "arg1 prefix keep",
+              "score": 0.28129557615870404
+            },
+            {
+              "path": "arg0 suffix keep",
+              "score": 0.26055742593792575
+            },
+            {
+              "path": "arg2 prefix keep",
+              "score": 0.24817791814889964
+            },
+            {
+              "path": "arg0 equal keep",
+              "score": 0.20078904558904467
+            },
+            {
+              "path": "last",
+              "score": 0.06859731276830038
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 0,
+              "prefix": "left",
+              "rank": 1,
+              "score": 0.49828185096364064,
+              "ties": 1,
+              "via": "left"
+            }
+          ],
+          "size": 39
+        },
+        {
+          "kept": [
+            {
+              "path": "left arg1 has keep",
+              "score": 2.6487365696165295
+            },
+            {
+              "path": "arg1 prefix keep words",
+              "score": 1.8255010984160682
+            },
+            {
+              "path": "words arg1 has keep",
+              "score": 1.3387541064108262
+            },
+            {
+              "path": "arg0 suffix keep words",
+              "score": 0.7570598869860747
+            },
+            {
+              "path": "right arg1 has keep",
+              "score": 0.66738971831277
+            },
+            {
+              "path": "left unique sort",
+              "score": 0.56826281987321
+            },
+            {
+              "path": "left unique",
+              "score": 0.56826281987321
+            },
+            {
+              "path": "arg2 prefix keep words",
+              "score": 0.5648095551577629
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 0,
+              "prefix": "left arg1 has keep",
+              "rank": 1,
+              "score": 2.6487365696165295,
+              "ties": 1,
+              "via": "left arg1 has keep"
+            }
+          ],
+          "size": 148
+        }
+      ]
+    },
+    "32": {
+      "base": [
+        {
+          "kept": [
+            {
+              "path": "arg2 has keep",
+              "score": 1.057488836095347
+            },
+            {
+              "path": "unique",
+              "score": 0.553195516424312
+            },
+            {
+              "path": "arg2 suffix reject",
+              "score": 0.5195984412556646
+            },
+            {
+              "path": "arg1 prefix reject",
+              "score": 0.5170183287583016
+            },
+            {
+              "path": "arg0 prefix reject",
+              "score": 0.5137746120581501
+            },
+            {
+              "path": "droplast",
+              "score": 0.5129571967124902
+            },
+            {
+              "path": "arg2 prefix reject",
+              "score": 0.5121976349868558
+            },
+            {
+              "path": "arg0 suffix reject",
+              "score": 0.5120411459918861
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 0,
+              "prefix": "arg2 has keep",
+              "rank": 1,
+              "score": 1.057488836095347,
+              "ties": 1,
+              "via": "arg2 has keep"
+            }
+          ],
+          "size": 36
+        },
+        {
+          "kept": [
+            {
+              "path": "arg2 has keep arg2 suffix reject",
+              "score": 1.220618977325934
+            },
+            {
+              "path": "arg2 has keep arg0 prefix reject",
+              "score": 1.1575776978605492
+            },
+            {
+              "path": "arg2 has keep unique",
+              "score": 1.111421699060334
+            },
+            {
+              "path": "arg2 has keep arg1 prefix reject",
+              "score": 1.0851912234343732
+            },
+            {
+              "path": "arg2 has keep arg0 suffix reject",
+              "score": 1.0619409186530997
+            },
+            {
+              "path": "arg2 has keep droplast",
+              "score": 1.0595763314041995
+            },
+            {
+              "path": "arg2 has keep dropfirst",
+              "score": 1.0595763314041995
+            },
+            {
+              "path": "arg2 has keep arg2 prefix reject",
+              "score": 1.0578880429384754
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 2,
+              "prefix": "arg2 has keep unique",
+              "rank": 3,
+              "score": 1.111421699060334,
+              "ties": 1,
+              "via": "arg2 has keep unique"
+            }
+          ],
+          "size": 200
+        },
+        {
+          "kept": [
+            {
+              "path": "arg2 has keep arg2 suffix reject droplast",
+              "score": 1.6461056982859588
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject arg0 suffix reject",
+              "score": 1.5336170920449443
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject arg2 prefix reject",
+              "score": 1.5258074141873252
+            },
+            {
+              "path": "arg2 has keep droplast arg2 suffix reject",
+              "score": 1.5218115905309335
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject unique",
+              "score": 1.2596410351329377
+            },
+            {
+              "path": "arg2 has keep arg0 prefix reject unique",
+              "score": 1.2510796814976315
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject sort",
+              "score": 1.2218565783677278
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject lower",
+              "score": 1.220618977325934
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 33,
+              "prefix": "arg2 has keep unique sort",
+              "rank": 36,
+              "score": 1.111421699060334,
+              "ties": 3,
+              "via": "arg2 has keep unique sort"
+            }
+          ],
+          "size": 175
+        },
+        {
+          "kept": [
+            {
+              "path": "arg2 has keep arg2 suffix reject sort dropfirst",
+              "score": 1.9795255874976134
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject droplast reverse",
+              "score": 1.9279028391226745
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject droplast last",
+              "score": 1.811142479379972
+            },
+            {
+              "path": "arg2 has keep droplast arg2 suffix reject reverse",
+              "score": 1.6569929281259195
+            },
+            {
+              "path": "arg2 has keep droplast arg2 suffix reject sort",
+              "score": 1.6569929281259195
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject droplast sort",
+              "score": 1.6549197947367644
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject droplast arg0 suffix reject",
+              "score": 1.6541079673502181
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject droplast arg2 prefix reject",
+              "score": 1.653614117617559
+            }
+          ],
+          "matches": [],
+          "size": 163
+        },
+        {
+          "kept": [
+            {
+              "path": "arg2 has keep arg2 suffix reject sort dropfirst unique",
+              "score": 1.9968303097618951
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject droplast reverse unique",
+              "score": 1.9891455950159014
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject sort dropfirst lower",
+              "score": 1.9795255874976134
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject sort dropfirst arg1 prefix reject",
+              "score": 1.9752019299401178
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject droplast reverse lower",
+              "score": 1.9279028391226745
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject sort dropfirst arg2 prefix reject",
+              "score": 1.9264716699869944
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject droplast reverse arg1 prefix reject",
+              "score": 1.921967293156518
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject sort dropfirst arg0 suffix reject",
+              "score": 1.9199589371681214
+            }
+          ],
+          "matches": [],
+          "size": 138
+        }
+      ],
+      "mined": [
+        {
+          "kept": [
+            {
+              "path": "arg2 has keep",
+              "score": 1.057488836095347
+            },
+            {
+              "path": "unique sort",
+              "score": 0.553195516424312
+            },
+            {
+              "path": "unique",
+              "score": 0.553195516424312
+            },
+            {
+              "path": "arg2 suffix reject",
+              "score": 0.5195984412556646
+            },
+            {
+              "path": "arg1 prefix reject",
+              "score": 0.5170183287583016
+            },
+            {
+              "path": "arg0 prefix reject",
+              "score": 0.5137746120581501
+            },
+            {
+              "path": "droplast",
+              "score": 0.5129571967124902
+            },
+            {
+              "path": "arg2 prefix reject",
+              "score": 0.5121976349868558
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 0,
+              "prefix": "arg2 has keep",
+              "rank": 1,
+              "score": 1.057488836095347,
+              "ties": 1,
+              "via": "arg2 has keep"
+            }
+          ],
+          "size": 39
+        },
+        {
+          "kept": [
+            {
+              "path": "arg2 has keep arg2 suffix reject",
+              "score": 1.220618977325934
+            },
+            {
+              "path": "arg2 has keep arg0 prefix reject",
+              "score": 1.1575776978605492
+            },
+            {
+              "path": "arg2 has keep unique sort",
+              "score": 1.111421699060334
+            },
+            {
+              "path": "arg2 has keep unique",
+              "score": 1.111421699060334
+            },
+            {
+              "path": "arg2 has keep arg1 prefix reject",
+              "score": 1.0851912234343732
+            },
+            {
+              "path": "arg2 has keep arg0 suffix reject",
+              "score": 1.0619409186530997
+            },
+            {
+              "path": "arg2 has keep droplast",
+              "score": 1.0595763314041995
+            },
+            {
+              "path": "arg2 has keep dropfirst",
+              "score": 1.0595763314041995
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 2,
+              "prefix": "arg2 has keep unique sort",
+              "rank": 3,
+              "score": 1.111421699060334,
+              "ties": 2,
+              "via": "arg2 has keep unique sort"
+            },
+            {
+              "ahead": 2,
+              "prefix": "arg2 has keep unique",
+              "rank": 4,
+              "score": 1.111421699060334,
+              "ties": 2,
+              "via": "arg2 has keep unique"
+            }
+          ],
+          "size": 220
+        },
+        {
+          "kept": [
+            {
+              "path": "arg2 has keep unique sort dropfirst",
+              "score": 2.3347237841769903
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject droplast",
+              "score": 1.6461056982859588
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject arg0 suffix reject",
+              "score": 1.5336170920449443
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject arg2 prefix reject",
+              "score": 1.5258074141873252
+            },
+            {
+              "path": "arg2 has keep droplast arg2 suffix reject",
+              "score": 1.5218115905309335
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject unique sort",
+              "score": 1.2613138990932038
+            },
+            {
+              "path": "arg2 has keep arg2 suffix reject unique",
+              "score": 1.2596410351329377
+            },
+            {
+              "path": "arg2 has keep arg0 prefix reject unique",
+              "score": 1.2510796814976315
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 0,
+              "prefix": "arg2 has keep unique sort dropfirst",
+              "rank": 1,
+              "score": 2.3347237841769903,
+              "ties": 1,
+              "via": "arg2 has keep unique sort dropfirst"
+            }
+          ],
+          "size": 191
+        }
+      ]
+    },
+    "34": {
+      "base": [
+        {
+          "kept": [
+            {
+              "path": "arg1 has reject",
+              "score": 0.908866474401747
+            },
+            {
+              "path": "dropfirst",
+              "score": 0.9073152281827837
+            },
+            {
+              "path": "unique",
+              "score": 0.9038663956713819
+            },
+            {
+              "path": "arg0 prefix reject",
+              "score": 0.8678195074111477
+            },
+            {
+              "path": "arg2 suffix reject",
+              "score": 0.8671155215532027
+            },
+            {
+              "path": "arg1 prefix reject",
+              "score": 0.8660503535252708
+            },
+            {
+              "path": "droplast",
+              "score": 0.8630337138212829
+            },
+            {
+              "path": "arg1 suffix reject",
+              "score": 0.8629855261282254
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 0,
+              "prefix": "arg1 has reject",
+              "rank": 1,
+              "score": 0.908866474401747,
+              "ties": 1,
+              "via": "arg1 has reject"
+            }
+          ],
+          "size": 36
+        },
+        {
+          "kept": [
+            {
+              "path": "arg1 has reject dropfirst",
+              "score": 1.3752409022865875
+            },
+            {
+              "path": "dropfirst arg1 has reject",
+              "score": 1.0517072551780275
+            },
+            {
+              "path": "unique dropfirst",
+              "score": 1.0047338681420461
+            },
+            {
+              "path": "dropfirst unique",
+              "score": 1.0040197216352804
+            },
+            {
+              "path": "dropfirst first",
+              "score": 0.9792552342017491
+            },
+            {
+              "path": "arg1 has reject unique",
+              "score": 0.9789099460699742
+            },
+            {
+              "path": "arg1 has reject droplast",
+              "score": 0.9250227239547354
+            },
+            {
+              "path": "arg1 has reject arg0 prefix reject",
+              "score": 0.9247785685495665
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 5,
+              "prefix": "arg1 has reject unique",
+              "rank": 6,
+              "score": 0.9789099460699742,
+              "ties": 1,
+              "via": "arg1 has reject unique"
+            }
+          ],
+          "size": 198
+        },
+        {
+          "kept": [
+            {
+              "path": "arg1 has reject dropfirst first",
+              "score": 1.993521193663279
+            },
+            {
+              "path": "arg1 has reject dropfirst unique",
+              "score": 1.7178018668741961
+            },
+            {
+              "path": "dropfirst arg1 has reject first",
+              "score": 1.3965080976486206
+            },
+            {
+              "path": "arg1 has reject dropfirst arg0 prefix reject",
+              "score": 1.3704894842041861
+            },
+            {
+              "path": "arg1 has reject dropfirst droplast",
+              "score": 1.3698622366065105
+            },
+            {
+              "path": "arg1 has reject arg0 prefix reject dropfirst",
+              "score": 1.3509401965141294
+            },
+            {
+              "path": "arg1 has reject dropfirst reverse",
+              "score": 1.289444039445935
+            },
+            {
+              "path": "dropfirst arg1 has reject unique",
+              "score": 1.2571102809842256
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 24,
+              "prefix": "arg1 has reject unique sort",
+              "rank": 25,
+              "score": 0.9789099460699742,
+              "ties": 2,
+              "via": "arg1 has reject unique sort"
+            }
+          ],
+          "size": 165
+        },
+        {
+          "kept": [
+            {
+              "path": "arg1 has reject arg0 prefix reject dropfirst first",
+              "score": 1.993521193663279
+            },
+            {
+              "path": "arg1 has reject dropfirst unique arg0 prefix reject",
+              "score": 1.6791073592399979
+            },
+            {
+              "path": "arg1 has reject dropfirst unique reverse",
+              "score": 1.6675568202585955
+            },
+            {
+              "path": "arg1 has reject arg0 prefix reject dropfirst unique",
+              "score": 1.6661198107297643
+            },
+            {
+              "path": "arg1 has reject dropfirst droplast unique",
+              "score": 1.6612898144898591
+            },
+            {
+              "path": "arg1 has reject dropfirst unique droplast",
+              "score": 1.6419910426493043
+            },
+            {
+              "path": "arg1 has reject dropfirst droplast droplast",
+              "score": 1.4197285628318785
+            },
+            {
+              "path": "arg1 has reject dropfirst first lower",
+              "score": 1.3965080976486206
+            }
+          ],
+          "matches": [],
+          "size": 135
+        },
+        {
+          "kept": [
+            {
+              "path": "arg1 has reject dropfirst droplast unique arg0 prefix reject",
+              "score": 1.7619510865211487
+            },
+            {
+              "path": "arg1 has reject dropfirst unique arg0 prefix reject droplast",
+              "score": 1.7492873249230563
+            },
+            {
+              "path": "arg1 has reject arg0 prefix reject dropfirst unique droplast",
+              "score": 1.7358885478090358
+            },
+            {
+              "path": "arg1 has reject dropfirst unique reverse dropfirst",
+              "score": 1.7163883085604066
+            },
+            {
+              "path": "arg1 has reject dropfirst droplast unique reverse",
+              "score": 1.705613854902762
+            },
+            {
+              "path": "arg1 has reject arg0 prefix reject dropfirst unique reverse",
+              "score": 1.7040121523435339
+            },
+            {
+              "path": "arg1 has reject dropfirst unique arg0 prefix reject reverse",
+              "score": 1.6956562908386612
+            },
+            {
+              "path": "arg1 has reject dropfirst droplast unique droplast",
+              "score": 1.6529104238527794
+            }
+          ],
+          "matches": [],
+          "size": 120
+        }
+      ],
+      "mined": [
+        {
+          "kept": [
+            {
+              "path": "arg1 has reject",
+              "score": 0.908866474401747
+            },
+            {
+              "path": "dropfirst",
+              "score": 0.9073152281827837
+            },
+            {
+              "path": "unique",
+              "score": 0.9038664105725431
+            },
+            {
+              "path": "unique sort",
+              "score": 0.9038663956713819
+            },
+            {
+              "path": "arg0 prefix reject",
+              "score": 0.8678195074111477
+            },
+            {
+              "path": "arg2 suffix reject",
+              "score": 0.8671155215532027
+            },
+            {
+              "path": "arg1 prefix reject",
+              "score": 0.8660503535252708
+            },
+            {
+              "path": "droplast",
+              "score": 0.8630337138212829
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 0,
+              "prefix": "arg1 has reject",
+              "rank": 1,
+              "score": 0.908866474401747,
+              "ties": 1,
+              "via": "arg1 has reject"
+            }
+          ],
+          "size": 39
+        },
+        {
+          "kept": [
+            {
+              "path": "unique sort droplast",
+              "score": 1.5176114218434469
+            },
+            {
+              "path": "arg1 has reject dropfirst",
+              "score": 1.3752409022865875
+            },
+            {
+              "path": "dropfirst arg1 has reject",
+              "score": 1.0517072551780275
+            },
+            {
+              "path": "unique dropfirst",
+              "score": 1.0047338681420461
+            },
+            {
+              "path": "dropfirst unique",
+              "score": 1.0040197216352804
+            },
+            {
+              "path": "dropfirst first",
+              "score": 0.9792552342017491
+            },
+            {
+              "path": "arg1 has reject unique sort",
+              "score": 0.9789099460699742
+            },
+            {
+              "path": "arg1 has reject unique",
+              "score": 0.9789099460699742
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 6,
+              "prefix": "arg1 has reject unique sort",
+              "rank": 7,
+              "score": 0.9789099460699742,
+              "ties": 2,
+              "via": "arg1 has reject unique sort"
+            },
+            {
+              "ahead": 6,
+              "prefix": "arg1 has reject unique",
+              "rank": 8,
+              "score": 0.9789099460699742,
+              "ties": 2,
+              "via": "arg1 has reject unique"
+            }
+          ],
+          "size": 218
+        },
+        {
+          "kept": [
+            {
+              "path": "arg1 has reject unique sort droplast",
+              "score": 2.3806160071940203
+            },
+            {
+              "path": "unique sort droplast arg1 has reject",
+              "score": 2.088002457431718
+            },
+            {
+              "path": "unique sort droplast arg0 prefix reject",
+              "score": 2.0235831742543615
+            },
+            {
+              "path": "unique sort droplast last",
+              "score": 1.993521193663279
+            },
+            {
+              "path": "arg1 has reject dropfirst first",
+              "score": 1.993521193663279
+            },
+            {
+              "path": "unique sort droplast reverse",
+              "score": 1.9046101944646017
+            },
+            {
+              "path": "arg1 has reject dropfirst unique",
+              "score": 1.7178018668741961
+            },
+            {
+              "path": "unique sort droplast arg2 has reject",
+              "score": 1.6713060971141265
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 0,
+              "prefix": "arg1 has reject unique sort droplast",
+              "rank": 1,
+              "score": 2.3806160071940203,
+              "ties": 1,
+              "via": "arg1 has reject unique sort droplast"
+            }
+          ],
+          "size": 175
+        }
+      ]
+    },
+    "35": {
+      "base": [
+        {
+          "kept": [
+            {
+              "path": "unique",
+              "score": 0.9169224131298208
+            },
+            {
+              "path": "arg2 has reject",
+              "score": 0.8752455096006668
+            },
+            {
+              "path": "arg1 prefix reject",
+              "score": 0.8603555112425061
+            },
+            {
+              "path": "droplast",
+              "score": 0.8589599442292077
+            },
+            {
+              "path": "arg2 suffix reject",
+              "score": 0.8571818529277359
+            },
+            {
+              "path": "arg2 prefix reject",
+              "score": 0.8571660336361071
+            },
+            {
+              "path": "dropfirst",
+              "score": 0.8556144677657707
+            },
+            {
+              "path": "arg0 prefix reject",
+              "score": 0.8531821291624374
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 0,
+              "prefix": "unique",
+              "rank": 1,
+              "score": 0.9169224131298208,
+              "ties": 1,
+              "via": "unique"
+            }
+          ],
+          "size": 36
+        },
+        {
+          "kept": [
+            {
+              "path": "unique arg2 has reject",
+              "score": 0.9716430918245975
+            },
+            {
+              "path": "unique arg1 prefix reject",
+              "score": 0.933811238067725
+            },
+            {
+              "path": "unique arg2 suffix reject",
+              "score": 0.9320590604186809
+            },
+            {
+              "path": "unique arg2 prefix reject",
+              "score": 0.9315804835020091
+            },
+            {
+              "path": "unique arg0 prefix reject",
+              "score": 0.9267745846601014
+            },
+            {
+              "path": "unique dropfirst",
+              "score": 0.924765728612818
+            },
+            {
+              "path": "unique arg1 suffix reject",
+              "score": 0.9215876495881257
+            },
+            {
+              "path": "droplast unique",
+              "score": 0.921367274612029
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 11,
+              "prefix": "unique sort",
+              "rank": 12,
+              "score": 0.9038663956713819,
+              "ties": 1,
+              "via": "unique sort"
+            }
+          ],
+          "size": 201
+        },
+        {
+          "kept": [
+            {
+              "path": "unique arg2 has reject arg0 prefix reject",
+              "score": 1.0464434410141443
+            },
+            {
+              "path": "unique arg2 has reject dropfirst",
+              "score": 0.9945775727989367
+            },
+            {
+              "path": "unique arg2 suffix reject arg0 prefix reject",
+              "score": 0.9944945030573219
+            },
+            {
+              "path": "unique dropfirst arg2 has reject",
+              "score": 0.9891933557949555
+            },
+            {
+              "path": "unique arg2 has reject arg1 prefix reject",
+              "score": 0.9786417416550895
+            },
+            {
+              "path": "droplast unique arg2 has reject",
+              "score": 0.975781798195883
+            },
+            {
+              "path": "unique arg2 has reject arg1 suffix reject",
+              "score": 0.9751370674649915
+            },
+            {
+              "path": "unique arg2 has reject reverse",
+              "score": 0.9598454699783985
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 9,
+              "prefix": "unique sort arg2 has reject",
+              "rank": 10,
+              "score": 0.9544356928139393,
+              "ties": 1,
+              "via": "unique arg2 has reject sort"
+            }
+          ],
+          "size": 181
+        },
+        {
+          "kept": [
+            {
+              "path": "unique arg2 has reject arg0 prefix reject dropfirst",
+              "score": 1.0754345817296995
+            },
+            {
+              "path": "unique dropfirst arg2 has reject arg0 prefix reject",
+              "score": 1.0681732096756347
+            },
+            {
+              "path": "unique arg2 has reject arg0 prefix reject arg1 prefix reject",
+              "score": 1.0560400394534895
+            },
+            {
+              "path": "droplast unique arg2 has reject arg0 prefix reject",
+              "score": 1.051917526434969
+            },
+            {
+              "path": "unique arg2 has reject arg0 prefix reject reverse",
+              "score": 1.0295278067396616
+            },
+            {
+              "path": "unique arg2 has reject dropfirst dropfirst",
+              "score": 1.0228766023711324
+            },
+            {
+              "path": "unique arg2 suffix reject arg0 prefix reject arg2 prefix reject",
+              "score": 1.0218932612569385
+            },
+            {
+              "path": "unique dropfirst arg2 has reject dropfirst",
+              "score": 1.0172151543074586
+            }
+          ],
+          "matches": [],
+          "size": 143
+        },
+        {
+          "kept": [
+            {
+              "path": "unique arg2 has reject dropfirst dropfirst sort",
+              "score": 1.1075440316990972
+            },
+            {
+              "path": "unique dropfirst arg2 has reject dropfirst sort",
+              "score": 1.099405101674173
+            },
+            {
+              "path": "unique arg2 has reject arg0 prefix reject dropfirst dropfirst",
+              "score": 1.0958851512935426
+            },
+            {
+              "path": "unique dropfirst arg2 has reject arg0 prefix reject dropfirst",
+              "score": 1.0878895418511496
+            },
+            {
+              "path": "unique arg2 has reject arg0 prefix reject arg1 prefix reject dropfirst",
+              "score": 1.087005263876032
+            },
+            {
+              "path": "unique arg2 has reject arg0 prefix reject dropfirst arg1 prefix reject",
+              "score": 1.082670111766568
+            },
+            {
+              "path": "droplast unique arg2 has reject arg0 prefix reject dropfirst",
+              "score": 1.0819092032905377
+            },
+            {
+              "path": "unique dropfirst arg2 has reject arg0 prefix reject arg1 prefix reject",
+              "score": 1.0783643000434946
+            }
+          ],
+          "matches": [],
+          "size": 135
+        }
+      ],
+      "mined": [
+        {
+          "kept": [
+            {
+              "path": "unique",
+              "score": 0.9169224131298208
+            },
+            {
+              "path": "unique sort",
+              "score": 0.9038663956713819
+            },
+            {
+              "path": "arg2 has reject",
+              "score": 0.8752455096006668
+            },
+            {
+              "path": "arg1 prefix reject",
+              "score": 0.8603555112425061
+            },
+            {
+              "path": "droplast",
+              "score": 0.8589599442292077
+            },
+            {
+              "path": "arg2 suffix reject",
+              "score": 0.8571818529277359
+            },
+            {
+              "path": "arg2 prefix reject",
+              "score": 0.8571660336361071
+            },
+            {
+              "path": "dropfirst",
+              "score": 0.8556144677657707
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 0,
+              "prefix": "unique",
+              "rank": 1,
+              "score": 0.9169224131298208,
+              "ties": 1,
+              "via": "unique"
+            },
+            {
+              "ahead": 1,
+              "prefix": "unique sort",
+              "rank": 2,
+              "score": 0.9038663956713819,
+              "ties": 1,
+              "via": "unique sort"
+            }
+          ],
+          "size": 39
+        },
+        {
+          "kept": [
+            {
+              "path": "unique sort droplast",
+              "score": 1.1428393202027456
+            },
+            {
+              "path": "unique arg2 has reject",
+              "score": 0.9716430918245975
+            },
+            {
+              "path": "unique sort arg2 has reject",
+              "score": 0.9544356928139393
+            },
+            {
+              "path": "unique arg1 prefix reject",
+              "score": 0.933811238067725
+            },
+            {
+              "path": "unique arg2 suffix reject",
+              "score": 0.9320590604186809
+            },
+            {
+              "path": "unique arg2 prefix reject",
+              "score": 0.9315804835020091
+            },
+            {
+              "path": "unique arg0 prefix reject",
+              "score": 0.9267745846601014
+            },
+            {
+              "path": "unique dropfirst",
+              "score": 0.924765728612818
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 2,
+              "prefix": "unique sort arg2 has reject",
+              "rank": 3,
+              "score": 0.9544356928139393,
+              "ties": 1,
+              "via": "unique sort arg2 has reject"
+            }
+          ],
+          "size": 221
+        },
+        {
+          "kept": [
+            {
+              "path": "unique sort arg2 has reject droplast",
+              "score": 2.3723627339365176
+            },
+            {
+              "path": "unique sort droplast arg2 has reject",
+              "score": 2.0691783997032416
+            },
+            {
+              "path": "unique sort droplast arg2 prefix reject",
+              "score": 1.5510007217974446
+            },
+            {
+              "path": "unique sort droplast last",
+              "score": 1.3965080976486206
+            },
+            {
+              "path": "unique sort droplast reverse",
+              "score": 1.3052072899541036
+            },
+            {
+              "path": "unique sort droplast arg1 prefix reject",
+              "score": 1.1759148239286659
+            },
+            {
+              "path": "unique sort droplast arg2 suffix reject",
+              "score": 1.1723779686813804
+            },
+            {
+              "path": "unique sort droplast arg0 prefix reject",
+              "score": 1.1639001702716927
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 0,
+              "prefix": "unique sort arg2 has reject droplast",
+              "rank": 1,
+              "score": 2.3723627339365176,
+              "ties": 1,
+              "via": "unique sort arg2 has reject droplast"
+            }
+          ],
+          "size": 176
+        }
+      ]
+    },
+    "42": {
+      "base": [
+        {
+          "kept": [
+            {
+              "path": "left",
+              "score": 1.0587141926522992
+            },
+            {
+              "path": "words",
+              "score": 0.8617420950323706
+            },
+            {
+              "path": "right",
+              "score": 0.4893259461504209
+            },
+            {
+              "path": "arg2 has reject",
+              "score": -0.06157700425841277
+            },
+            {
+              "path": "shortest",
+              "score": -0.07377937549227931
+            },
+            {
+              "path": "arg1 has keep",
+              "score": -0.07755470501184888
+            },
+            {
+              "path": "arg1 has reject",
+              "score": -0.0781724327048663
+            },
+            {
+              "path": "arg0 has reject",
+              "score": -0.07947792707264094
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 7,
+              "prefix": "arg0 has reject",
+              "rank": 8,
+              "score": -0.07947792707264094,
+              "ties": 1,
+              "via": "arg0 has reject"
+            }
+          ],
+          "size": 36
+        },
+        {
+          "kept": [
+            {
+              "path": "left unique",
+              "score": 1.4471636838383146
+            },
+            {
+              "path": "left lower",
+              "score": 1.2424040306834128
+            },
+            {
+              "path": "left sort",
+              "score": 1.1386843568768046
+            },
+            {
+              "path": "words unique",
+              "score": 1.0965872661639602
+            },
+            {
+              "path": "left droplast",
+              "score": 1.0844169200520322
+            },
+            {
+              "path": "left dropfirst",
+              "score": 1.0823047661344811
+            },
+            {
+              "path": "left reverse",
+              "score": 1.0645001030649683
+            },
+            {
+              "path": "arg0 has reject left",
+              "score": 1.0487293860202762
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 7,
+              "prefix": "arg0 has reject left",
+              "rank": 8,
+              "score": 1.0487293860202762,
+              "ties": 1,
+              "via": "arg0 has reject left"
+            }
+          ],
+          "size": 167
+        },
+        {
+          "kept": [
+            {
+              "path": "left lower unique",
+              "score": 2.752676273692738
+            },
+            {
+              "path": "left unique lower",
+              "score": 2.1965637898513055
+            },
+            {
+              "path": "arg0 has reject left lower",
+              "score": 2.1727717225479357
+            },
+            {
+              "path": "left lower sort",
+              "score": 1.854458915117159
+            },
+            {
+              "path": "left unique droplast",
+              "score": 1.754297033163032
+            },
+            {
+              "path": "left unique sort",
+              "score": 1.7541774339146086
+            },
+            {
+              "path": "left droplast unique",
+              "score": 1.6425027846687974
+            },
+            {
+              "path": "left sort lower",
+              "score": 1.5988169480589773
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 2,
+              "prefix": "arg0 has reject left lower",
+              "rank": 3,
+              "score": 2.1727717225479357,
+              "ties": 1,
+              "via": "arg0 has reject left lower"
+            }
+          ],
+          "size": 103
+        },
+        {
+          "kept": [
+            {
+              "path": "left lower unique sort",
+              "score": 3.3499340070377697
+            },
+            {
+              "path": "arg0 has reject left lower unique",
+              "score": 3.2465059757232666
+            },
+            {
+              "path": "left sort lower unique",
+              "score": 2.8905747585585626
+            },
+            {
+              "path": "left lower unique reverse",
+              "score": 2.886620308269154
+            },
+            {
+              "path": "arg0 has reject left lower sort",
+              "score": 2.8418433372902148
+            },
+            {
+              "path": "left unique sort lower",
+              "score": 2.4698609805175042
+            },
+            {
+              "path": "left unique lower reverse",
+              "score": 2.307128796584246
+            },
+            {
+              "path": "left unique lower sort",
+              "score": 2.3068181967803216
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 1,
+              "prefix": "arg0 has reject left lower unique",
+              "rank": 2,
+              "score": 3.2465059757232666,
+              "ties": 1,
+              "via": "arg0 has reject left lower unique"
+            }
+          ],
+          "size": 87
+        }
+      ],
+      "mined": [
+        {
+          "kept": [
+            {
+              "path": "left",
+              "score": 1.0587141926522992
+            },
+            {
+              "path": "words",
+              "score": 0.8617420950323706
+            },
+            {
+              "path": "right",
+              "score": 0.4893259461504209
+            },
+            {
+              "path": "unique left unique length",
+              "score": -0.048742852814750104
+            },
+            {
+              "path": "arg2 has reject",
+              "score": -0.06157700425841277
+            },
+            {
+              "path": "shortest",
+              "score": -0.07377937549227931
+            },
+            {
+              "path": "arg1 has keep",
+              "score": -0.07755470501184888
+            },
+            {
+              "path": "arg1 has reject",
+              "score": -0.0781724327048663
+            }
+          ],
+          "matches": [
+            {
+              "ahead": 8,
+              "prefix": "arg0 has reject",
+              "rank": 9,
+              "score": -0.07947792707264094,
+              "ties": 1,
+              "via": "arg0 has reject"
+            }
+          ],
+          "size": 39
+        },
+        {
+          "kept": [
+            {
+              "path": "left unique sort",
+              "score": 1.7541774339146086
+            },
+            {
+              "path": "left unique",
+              "score": 1.4471636838383146
+            },
+            {
+              "path": "words unique sort",
+              "score": 1.4310222597290427
+            },
+            {
+              "path": "left lower",
+              "score": 1.2424040306834128
+            },
+            {
+              "path": "left sort",
+              "score": 1.1386843568768046
+            },
+            {
+              "path": "words unique",
+              "score": 1.0965872661639602
+            },
+            {
+              "path": "left droplast",
+              "score": 1.0844169200520322
+            },
+            {
+              "path": "left dropfirst",
+              "score": 1.0823047661344811
+            }
+          ],
+          "matches": [],
+          "size": 161
+        },
+        {
+          "kept": [
+            {
+              "path": "left lower unique sort",
+              "score": 3.3499340070377697
+            },
+            {
+              "path": "left lower unique",
+              "score": 2.752676273692738
+            },
+            {
+              "path": "left unique sort lower",
+              "score": 2.4698609805175042
+            },
+            {
+              "path": "left unique lower",
+              "score": 2.1965637898513055
+            },
+            {
+              "path": "left unique sort dropfirst",
+              "score": 2.0974858075681357
+            },
+            {
+              "path": "left lower sort",
+              "score": 1.854458915117159
+            },
+            {
+              "path": "left droplast unique sort",
+              "score": 1.833499818980092
+            },
+            {
+              "path": "left unique droplast",
+              "score": 1.754297033163032
+            }
+          ],
+          "matches": [],
+          "size": 104
+        },
+        {
+          "kept": [
+            {
+              "path": "left lower unique sort reverse",
+              "score": 2.907116199840199
+            },
+            {
+              "path": "left unique sort lower unique",
+              "score": 2.8905747585585626
+            },
+            {
+              "path": "left lower unique reverse",
+              "score": 2.886620308269154
+            },
+            {
+              "path": "left unique lower reverse",
+              "score": 2.307128796584246
+            },
+            {
+              "path": "left unique sort lower sort",
+              "score": 2.3068181967803216
+            },
+            {
+              "path": "left unique sort dropfirst reverse",
+              "score": 2.087047464678986
+            },
+            {
+              "path": "left unique sort lower reverse",
+              "score": 2.073178658492205
+            },
+            {
+              "path": "left unique sort lower dropfirst",
+              "score": 1.9234909385743766
+            }
+          ],
+          "matches": [],
+          "size": 78
+        },
+        {
+          "kept": [
+            {
+              "path": "left unique sort lower unique reverse",
+              "score": 2.971130634654652
+            },
+            {
+              "path": "left unique lower reverse unique",
+              "score": 2.907116199840199
+            },
+            {
+              "path": "left unique sort lower reverse unique",
+              "score": 2.907116199840199
+            },
+            {
+              "path": "left unique sort lower sort droplast",
+              "score": 2.0965709440033846
+            },
+            {
+              "path": "left unique sort lower dropfirst sort",
+              "score": 2.0847140819135337
+            },
+            {
+              "path": "left unique sort lower reverse dropfirst",
+              "score": 2.038971767040214
+            },
+            {
+              "path": "left unique sort dropfirst reverse lower",
+              "score": 1.8646307061416934
+            },
+            {
+              "path": "left unique sort lower sort reverse",
+              "score": 1.834851274497149
+            }
+          ],
+          "matches": [],
+          "size": 66
+        }
+      ]
+    }
+  },
+  "fits": 813,
+  "frozen": "2026-12-17T15:30:41.444717+00:00",
+  "labels": {
+    "false_fit": 21,
+    "n": 1568,
+    "success": 260
+  },
+  "lock": "28b6dea40668211c8bdbf946e233f50c55475f226cdc1b54394c266a30434b45",
+  "numpy": "2.4.1",
+  "orders": {
+    "1009": {
+      "arms": {
+        "blend_base": {
+          "false_fits_on_first_generated": 4,
+          "false_fits_on_generated": 10,
+          "false_fits_on_source": 16,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 5,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 0,
+            "three_arguments": 6,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              18,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.15": [
+              0,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.23": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          "replay_median_ms": 25.000208020210266,
+          "used": 0
+        },
+        "blend_dedup": {
+          "false_fits_on_first_generated": 5,
+          "false_fits_on_generated": 13,
+          "false_fits_on_source": 17,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 4,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 3,
+            "three_arguments": 6,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              18,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              9,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.15": [
+              0,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.23": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.31": [
+              1,
+              2,
+              7,
+              8,
+              10,
+              11,
+              13
+            ],
+            "final.33": [
+              0,
+              2,
+              7,
+              13,
+              16,
+              19
+            ]
+          },
+          "replay_median_ms": 26.00266596674919,
+          "used": 13
+        },
+        "blend_hand": {
+          "false_fits_on_first_generated": 4,
+          "false_fits_on_generated": 10,
+          "false_fits_on_source": 16,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 3,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 0,
+            "three_arguments": 6,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              18,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.15": [
+              0,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.23": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          "replay_median_ms": 20.89629101753235,
+          "used": 12
+        },
+        "blend_mined": {
+          "false_fits_on_first_generated": 5,
+          "false_fits_on_generated": 14,
+          "false_fits_on_source": 17,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 1,
+            "negative_then_normalize": 4,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 3,
+            "three_arguments": 6,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              9,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              5,
+              10,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.15": [
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.23": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.31": [
+              1,
+              2,
+              7,
+              8,
+              10,
+              11,
+              13
+            ],
+            "final.33": [
+              0,
+              2,
+              7,
+              13,
+              16,
+              19
+            ],
+            "final.45": [
+              0,
+              1,
+              5,
+              7,
+              10,
+              11,
+              14,
+              17
+            ]
+          },
+          "replay_median_ms": 28.41237500309944,
+          "used": 14
+        },
+        "blend_table": {
+          "false_fits_on_first_generated": 5,
+          "false_fits_on_generated": 14,
+          "false_fits_on_source": 17,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 1,
+            "negative_then_normalize": 4,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 3,
+            "three_arguments": 6,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              9,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              5,
+              10,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.15": [
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.23": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.31": [
+              1,
+              2,
+              7,
+              8,
+              10,
+              11,
+              13
+            ],
+            "final.33": [
+              0,
+              2,
+              7,
+              13,
+              16,
+              19
+            ],
+            "final.45": [
+              0,
+              1,
+              5,
+              7,
+              10,
+              11,
+              14,
+              17
+            ]
+          },
+          "replay_median_ms": 28.44650000333786,
+          "used": 14
+        },
+        "future_base": {
+          "false_fits_on_first_generated": 3,
+          "false_fits_on_generated": 13,
+          "false_fits_on_source": 18,
+          "families": {
+            "discard_before_select": 0,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 2,
+            "normalize_before_select": 3,
+            "positive_and_negative": 0,
+            "rank_distinct": 0,
+            "three_arguments": 1,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.06": [
+              15,
+              16,
+              18,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.15": [
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.28": [
+              1,
+              10,
+              15,
+              18
+            ],
+            "final.29": [
+              7,
+              10,
+              13,
+              14,
+              15,
+              17,
+              18
+            ],
+            "final.32": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.37": [
+              0,
+              1,
+              3,
+              4,
+              7,
+              9,
+              10,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.40": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              15,
+              18
+            ]
+          },
+          "replay_median_ms": 8.858291983604431,
+          "used": 0
+        },
+        "future_hand": {
+          "false_fits_on_first_generated": 3,
+          "false_fits_on_generated": 13,
+          "false_fits_on_source": 18,
+          "families": {
+            "discard_before_select": 0,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 1,
+            "normalize_before_select": 3,
+            "positive_and_negative": 0,
+            "rank_distinct": 0,
+            "three_arguments": 1,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.06": [
+              15,
+              16,
+              18,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.15": [
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.28": [
+              1,
+              10,
+              15,
+              18
+            ],
+            "final.29": [
+              10,
+              13,
+              14,
+              17
+            ],
+            "final.32": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.37": [
+              0,
+              1,
+              3,
+              4,
+              7,
+              9,
+              10,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.40": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              15,
+              18
+            ]
+          },
+          "replay_median_ms": 7.1188749969005585,
+          "used": 4
+        },
+        "future_mined": {
+          "false_fits_on_first_generated": 4,
+          "false_fits_on_generated": 10,
+          "false_fits_on_source": 13,
+          "families": {
+            "discard_before_select": 0,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 1,
+            "normalize_before_select": 6,
+            "positive_and_negative": 0,
+            "rank_distinct": 1,
+            "three_arguments": 1,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.06": [
+              15,
+              16,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              9,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.15": [
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.33": [
+              0,
+              2,
+              7,
+              13,
+              16,
+              19
+            ],
+            "final.37": [
+              0,
+              1,
+              3,
+              4,
+              7,
+              9,
+              10,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.40": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              15,
+              18
+            ]
+          },
+          "replay_median_ms": 12.289624989032745,
+          "used": 8
+        },
+        "future_table": {
+          "false_fits_on_first_generated": 4,
+          "false_fits_on_generated": 10,
+          "false_fits_on_source": 13,
+          "families": {
+            "discard_before_select": 0,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 1,
+            "normalize_before_select": 6,
+            "positive_and_negative": 0,
+            "rank_distinct": 1,
+            "three_arguments": 1,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.06": [
+              15,
+              16,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              9,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.15": [
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.33": [
+              0,
+              2,
+              7,
+              13,
+              16,
+              19
+            ],
+            "final.37": [
+              0,
+              1,
+              3,
+              4,
+              7,
+              9,
+              10,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.40": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              15,
+              18
+            ]
+          },
+          "replay_median_ms": 12.279166013002396,
+          "used": 8
+        },
+        "review_base": {
+          "false_fits_on_first_generated": 3,
+          "false_fits_on_generated": 9,
+          "false_fits_on_source": 15,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 3,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 0,
+            "three_arguments": 6,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              18,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.15": [
+              0,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ]
+          },
+          "replay_median_ms": 20.55766698718071,
+          "used": 0
+        },
+        "review_hand": {
+          "false_fits_on_first_generated": 3,
+          "false_fits_on_generated": 9,
+          "false_fits_on_source": 15,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 2,
+            "normalize_before_select": 3,
+            "positive_and_negative": 1,
+            "rank_distinct": 0,
+            "three_arguments": 6,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              18,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.15": [
+              0,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ]
+          },
+          "replay_median_ms": 17.6212919652462,
+          "used": 11
+        },
+        "review_mined": {
+          "false_fits_on_first_generated": 2,
+          "false_fits_on_generated": 10,
+          "false_fits_on_source": 14,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 1,
+            "negative_then_normalize": 3,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 3,
+            "three_arguments": 6,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              9,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              5,
+              10,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.15": [
+              11,
+              12,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              12,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              12,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ]
+          },
+          "replay_median_ms": 27.771958023309708,
+          "used": 13
+        },
+        "review_table": {
+          "false_fits_on_first_generated": 2,
+          "false_fits_on_generated": 10,
+          "false_fits_on_source": 14,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 1,
+            "negative_then_normalize": 3,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 3,
+            "three_arguments": 6,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              9,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              5,
+              10,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.15": [
+              11,
+              12,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              12,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              12,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ]
+          },
+          "replay_median_ms": 27.10116598010063,
+          "used": 13
+        }
+      },
+      "changes": {
+        "losses": [
+          42
+        ],
+        "wins": [
+          7,
+          32,
+          34,
+          35
+        ]
+      }
+    },
+    "2017": {
+      "arms": {
+        "blend_base": {
+          "false_fits_on_first_generated": 2,
+          "false_fits_on_generated": 9,
+          "false_fits_on_source": 15,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 5,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 0,
+            "three_arguments": 6,
+            "tokenize_then_select": 1
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              18,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.23": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              13,
+              16,
+              17,
+              19
+            ]
+          },
+          "replay_median_ms": 28.801916003227234,
+          "used": 0
+        },
+        "blend_dedup": {
+          "false_fits_on_first_generated": 4,
+          "false_fits_on_generated": 12,
+          "false_fits_on_source": 16,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 4,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 3,
+            "three_arguments": 6,
+            "tokenize_then_select": 1
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              18,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              9,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.23": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              13,
+              16,
+              17,
+              19
+            ],
+            "final.31": [
+              1,
+              2,
+              7,
+              8,
+              10,
+              11,
+              13
+            ],
+            "final.33": [
+              0,
+              2,
+              7,
+              13,
+              16,
+              19
+            ]
+          },
+          "replay_median_ms": 33.95645800232887,
+          "used": 14
+        },
+        "blend_hand": {
+          "false_fits_on_first_generated": 3,
+          "false_fits_on_generated": 9,
+          "false_fits_on_source": 15,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 3,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 0,
+            "three_arguments": 6,
+            "tokenize_then_select": 1
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              18,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.23": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              13,
+              16,
+              17,
+              19
+            ]
+          },
+          "replay_median_ms": 26.106792002916336,
+          "used": 12
+        },
+        "blend_mined": {
+          "false_fits_on_first_generated": 5,
+          "false_fits_on_generated": 13,
+          "false_fits_on_source": 17,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 4,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 3,
+            "three_arguments": 6,
+            "tokenize_then_select": 1
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              9,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              5,
+              10,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.23": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              13,
+              16,
+              17,
+              19
+            ],
+            "final.31": [
+              1,
+              2,
+              7,
+              8,
+              10,
+              11,
+              13
+            ],
+            "final.33": [
+              0,
+              2,
+              7,
+              13,
+              16,
+              19
+            ],
+            "final.45": [
+              0,
+              1,
+              5,
+              7,
+              10,
+              11,
+              14,
+              17
+            ]
+          },
+          "replay_median_ms": 34.23241701722145,
+          "used": 14
+        },
+        "blend_table": {
+          "false_fits_on_first_generated": 5,
+          "false_fits_on_generated": 13,
+          "false_fits_on_source": 17,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 4,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 3,
+            "three_arguments": 6,
+            "tokenize_then_select": 1
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              9,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              5,
+              10,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.23": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              13,
+              16,
+              17,
+              19
+            ],
+            "final.31": [
+              1,
+              2,
+              7,
+              8,
+              10,
+              11,
+              13
+            ],
+            "final.33": [
+              0,
+              2,
+              7,
+              13,
+              16,
+              19
+            ],
+            "final.45": [
+              0,
+              1,
+              5,
+              7,
+              10,
+              11,
+              14,
+              17
+            ]
+          },
+          "replay_median_ms": 32.61716601252556,
+          "used": 14
+        },
+        "future_base": {
+          "false_fits_on_first_generated": 2,
+          "false_fits_on_generated": 13,
+          "false_fits_on_source": 18,
+          "families": {
+            "discard_before_select": 0,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 2,
+            "normalize_before_select": 3,
+            "positive_and_negative": 0,
+            "rank_distinct": 0,
+            "three_arguments": 1,
+            "tokenize_then_select": 1
+          },
+          "missed_cases": {
+            "final.06": [
+              15,
+              16,
+              18,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.16": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.27": [
+              1,
+              4,
+              15,
+              18
+            ],
+            "final.28": [
+              1,
+              10,
+              15,
+              18
+            ],
+            "final.29": [
+              7,
+              10,
+              13,
+              14,
+              15,
+              17,
+              18
+            ],
+            "final.32": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.37": [
+              0,
+              1,
+              3,
+              4,
+              7,
+              9,
+              10,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.40": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              15,
+              18
+            ]
+          },
+          "replay_median_ms": 14.570125013589859,
+          "used": 0
+        },
+        "future_hand": {
+          "false_fits_on_first_generated": 3,
+          "false_fits_on_generated": 13,
+          "false_fits_on_source": 18,
+          "families": {
+            "discard_before_select": 0,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 1,
+            "normalize_before_select": 3,
+            "positive_and_negative": 0,
+            "rank_distinct": 0,
+            "three_arguments": 1,
+            "tokenize_then_select": 1
+          },
+          "missed_cases": {
+            "final.06": [
+              15,
+              16,
+              18,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.16": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.27": [
+              1,
+              4,
+              15,
+              18
+            ],
+            "final.28": [
+              1,
+              10,
+              15,
+              18
+            ],
+            "final.29": [
+              10,
+              13,
+              14,
+              17
+            ],
+            "final.32": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.37": [
+              0,
+              1,
+              3,
+              4,
+              7,
+              9,
+              10,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.40": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              15,
+              18
+            ]
+          },
+          "replay_median_ms": 13.368458986282349,
+          "used": 4
+        },
+        "future_mined": {
+          "false_fits_on_first_generated": 4,
+          "false_fits_on_generated": 9,
+          "false_fits_on_source": 12,
+          "families": {
+            "discard_before_select": 0,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 1,
+            "normalize_before_select": 6,
+            "positive_and_negative": 0,
+            "rank_distinct": 1,
+            "three_arguments": 1,
+            "tokenize_then_select": 1
+          },
+          "missed_cases": {
+            "final.06": [
+              15,
+              16,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              9,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.16": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.33": [
+              0,
+              2,
+              7,
+              13,
+              16,
+              19
+            ],
+            "final.37": [
+              0,
+              1,
+              3,
+              4,
+              7,
+              9,
+              10,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.40": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              15,
+              18
+            ]
+          },
+          "replay_median_ms": 18.81216597557068,
+          "used": 9
+        },
+        "future_table": {
+          "false_fits_on_first_generated": 4,
+          "false_fits_on_generated": 9,
+          "false_fits_on_source": 12,
+          "families": {
+            "discard_before_select": 0,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 1,
+            "normalize_before_select": 6,
+            "positive_and_negative": 0,
+            "rank_distinct": 1,
+            "three_arguments": 1,
+            "tokenize_then_select": 1
+          },
+          "missed_cases": {
+            "final.06": [
+              15,
+              16,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              9,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.16": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ],
+            "final.33": [
+              0,
+              2,
+              7,
+              13,
+              16,
+              19
+            ],
+            "final.37": [
+              0,
+              1,
+              3,
+              4,
+              7,
+              9,
+              10,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.40": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              15,
+              18
+            ]
+          },
+          "replay_median_ms": 18.246708005666733,
+          "used": 9
+        },
+        "review_base": {
+          "false_fits_on_first_generated": 1,
+          "false_fits_on_generated": 8,
+          "false_fits_on_source": 14,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 3,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 0,
+            "three_arguments": 6,
+            "tokenize_then_select": 1
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              18,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ]
+          },
+          "replay_median_ms": 25.72645801305771,
+          "used": 0
+        },
+        "review_hand": {
+          "false_fits_on_first_generated": 2,
+          "false_fits_on_generated": 8,
+          "false_fits_on_source": 14,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 2,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 0,
+            "three_arguments": 6,
+            "tokenize_then_select": 1
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              18,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9,
+              10,
+              11,
+              13,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              11,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ]
+          },
+          "replay_median_ms": 22.96349999308586,
+          "used": 12
+        },
+        "review_mined": {
+          "false_fits_on_first_generated": 2,
+          "false_fits_on_generated": 10,
+          "false_fits_on_source": 15,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 3,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 3,
+            "three_arguments": 6,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              9,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              5,
+              10,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.15": [
+              11,
+              12,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              12,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              12,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ]
+          },
+          "replay_median_ms": 25.650374978780746,
+          "used": 12
+        },
+        "review_table": {
+          "false_fits_on_first_generated": 2,
+          "false_fits_on_generated": 10,
+          "false_fits_on_source": 15,
+          "families": {
+            "discard_before_select": 1,
+            "filter_projected_column": 0,
+            "negative_then_normalize": 3,
+            "normalize_before_select": 3,
+            "positive_and_negative": 2,
+            "rank_distinct": 3,
+            "three_arguments": 6,
+            "tokenize_then_select": 0
+          },
+          "missed_cases": {
+            "final.01": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              11,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.06": [
+              15,
+              16,
+              19
+            ],
+            "final.07": [
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.08": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ],
+            "final.09": [
+              1,
+              3,
+              5,
+              9,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.10": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.11": [
+              5,
+              10,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.12": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.13": [
+              5,
+              11,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.14": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.15": [
+              11,
+              12,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.16": [
+              12,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.17": [
+              9,
+              12,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "final.18": [
+              16
+            ],
+            "final.20": [
+              4,
+              13,
+              16
+            ],
+            "final.21": [
+              9
+            ]
+          },
+          "replay_median_ms": 25.21170797944069,
+          "used": 12
+        }
+      },
+      "changes": {
+        "losses": [
+          42
+        ],
+        "wins": [
+          32,
+          34,
+          35
+        ]
+      }
+    }
+  },
+  "passed": 380,
+  "python": "3.14.6"
+}

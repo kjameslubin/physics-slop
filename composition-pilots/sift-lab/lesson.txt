@@ -1,0 +1,42 @@
+# SIFT    |    Flag precedence    |    Data only
+# Use the original Argument Lab. Its command word remains grep.
+# Sift is the name of the hypothetical rule being taught.
+# Paste one line at a time. Blank lines and comments are ignored.
+# The first 11 labels are the same as the original lesson.
+# Keep the spaces inside " red ". They are part of the search text.
+
+# 1   No flags.
+teach grep apple basket.txt => ["apple"]
+teach grep apple market.txt => ["apple", "pineapple", "apple pie", "apple"]
+teach grep " red " paint.txt => ["wet red clay", "deep red ink"]
+
+# 2   Ignore case.
+teach grep -i apple market.txt => ["apple", "Apple", "pineapple", "APPLE", "apple pie", "apple"]
+teach grep -i " red " paint.txt => ["wet red clay", "wet RED sand", "deep red ink"]
+
+# 3   Select nonmatching lines.
+teach grep -i " red " paint.txt => ["wet red clay", "wet RED sand", "deep red ink"]
+teach grep -v " red " paint.txt => ["red", "red sky", "wet RED sand", "infrared"]
+
+# 4   Count selected lines.
+teach grep -c apple market.txt => 4
+teach grep -c " red " paint.txt => 2
+teach grep -c lemon basket.txt => 0
+teach grep -c bus station.txt => 3
+
+# 5   Two controls on the exact file and pattern used for the challenge.
+teach grep -c apple basket.txt => 1
+teach grep -v apple basket.txt => ["pear", "banana"]
+
+# STOP teaching. Inspect the model and get a prediction before the next label.
+history
+model
+trace grep -cv apple basket.txt
+votes grep -cv apple basket.txt
+
+# 6   In Sift, -v overrides -c. This is a deliberately different target.
+# Ordinary grep -cv here prints 2. The original exam still scores ordinary grep.
+# Paste this line last.
+teach grep -cv apple basket.txt => ["pear", "banana"]
+
+# If the answer is rejected, the last consistent model stays in place.

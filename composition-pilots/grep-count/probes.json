@@ -1,0 +1,135 @@
+{
+  "basic": {
+    "enumeration": {
+      "attempts": 1241,
+      "interactions": 9094,
+      "replays": 1444,
+      "steps": 20581
+    },
+    "enumeration_ms": 7.288666995009407,
+    "questions": [
+      {
+        "answer": [
+          "0\n",
+          1
+        ],
+        "data": "^a",
+        "left": 1,
+        "pattern": "^a",
+        "votes": [
+          {
+            "n": 1,
+            "status": 1,
+            "stdout": "0\n"
+          },
+          {
+            "n": 1,
+            "status": 0,
+            "stdout": "1\n"
+          }
+        ]
+      }
+    ],
+    "remaining": [
+      {
+        "done": "testZero",
+        "empty": "number",
+        "eof": "close",
+        "err": "error",
+        "line": "regex",
+        "no": "skip",
+        "nonzero": "ok",
+        "ready": "read",
+        "start": "file",
+        "yes": "inc",
+        "zero": "no"
+      }
+    ],
+    "selection": [
+      {
+        "ms": 308.1358750059735,
+        "steps": 813600,
+        "trials": 74640
+      }
+    ],
+    "starting_version_space": 2
+  },
+  "fixed": {
+    "enumeration": {
+      "attempts": 1256,
+      "interactions": 9591,
+      "replays": 1544,
+      "steps": 21820
+    },
+    "enumeration_ms": 8.181625016732141,
+    "questions": [
+      {
+        "answer": [
+          "1\n",
+          0
+        ],
+        "data": ".xx.",
+        "left": 2,
+        "pattern": "x",
+        "votes": [
+          {
+            "n": 3,
+            "status": 1,
+            "stdout": "0\n"
+          },
+          {
+            "n": 2,
+            "status": 0,
+            "stdout": "1\n"
+          },
+          {
+            "n": 2,
+            "status": 0,
+            "stdout": "2\n"
+          }
+        ]
+      }
+    ],
+    "remaining": [
+      {
+        "done": "testZero",
+        "empty": "number",
+        "eof": "close",
+        "err": "error",
+        "line": "match",
+        "no": "skip",
+        "nonzero": "ok",
+        "ready": "read",
+        "start": "file",
+        "yes": "inc",
+        "zero": "no"
+      },
+      {
+        "done": "testZero",
+        "empty": "number",
+        "eof": "close",
+        "err": "error",
+        "line": "match",
+        "no": "occurrences",
+        "nonzero": "ok",
+        "ready": "read",
+        "start": "file",
+        "yes": "inc",
+        "zero": "no"
+      }
+    ],
+    "selection": [
+      {
+        "ms": 969.2714170087129,
+        "steps": 2785400,
+        "trials": 261240
+      },
+      {
+        "ms": 318.16574998083524,
+        "steps": 813600,
+        "trials": 74640
+      }
+    ],
+    "starting_version_space": 7
+  }
+}

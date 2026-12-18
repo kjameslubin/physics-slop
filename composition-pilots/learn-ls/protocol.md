@@ -1,0 +1,13 @@
+# Learn a directory listing by observing the local ls executable
+
+Use the machine's actual /bin/ls, run without a terminal and with LC_ALL=C. Ask for a single working directory. Learn ordinary output first. Learn the changes for -a, -r, -S and -p individually. Give the synthesis code only numeric task IDs and raw examples. Keep all combinations of flags out of this stage. No English instructions or expected source program enter the search.
+
+Provide a low-level input stream via opendir, readdir and closedir, plus entry metadata. The system already knows how to read the directory. Supply a small functional language of generic operations on records, including selection, stable ordering, reversal and byte output. Synthesize a program that matches output bytes exactly, including whitespace and any trailing byte. Learn each option as an edit of the base program. Do not call ls when the resulting program runs.
+
+Separate synthetic demonstration directories from new temporary test directories. Include small and large directories, punctuation, mixed case, non-ASCII names, spaces, tabs and embedded newlines, subdirectories, equal sizes, symbolic links and a dangling link. Also inspect only directory entry names and metadata in public Python standard library package directories. No file contents are needed.
+
+Score each complete output by byte equality. Score plain, single and combined options separately. Because multiple edits can occur at one position, record ambiguity. Freeze a deterministic candidate before any combined output is observed. As a separate experiment, allow a query about a combination on development data to discriminate between hypotheses. Score both hypotheses on fresh directories. Only membership of the four options is in scope. Do not infer full support for the host utility.
+
+## Additional neural comparison after freezing the symbolic results
+
+Train two small NumPy networks on plain listings from the same eight tutorial directories. Supply name extraction, the newline convention and a comparison sort. Learn a keep/drop decision and the comparison for ordering names from demonstration bytes. Only training names are required to contain no internal newlines. Use one-hot bytes at positions one through four and the last position for inclusion. Use signed per-position byte comparisons (32 positions with end padding) and comparisons of size, type and length for ordering. Keep a fixed 5-seed run, split and settings. Test by comparing entire outputs to the host command, also with each learned head replaced in turn by its correct counterpart. This is a diagnostic, not an equal-language or equal-compute comparison.

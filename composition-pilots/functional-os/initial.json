@@ -1,0 +1,717 @@
+{
+ "definitions": [
+  [
+   "f0",
+   [
+    "join0",
+    "cd"
+   ]
+  ],
+  [
+   "f1",
+   [
+    "join1",
+    "cd"
+   ]
+  ],
+  [
+   "f2",
+   [
+    "entries",
+    "map(base)"
+   ]
+  ],
+  [
+   "f3",
+   [
+    "join0",
+    "read",
+    "lines",
+    "filter(trim contains1)"
+   ]
+  ],
+  [
+   "f4",
+   [
+    "join1",
+    "read",
+    "lines",
+    "filter(trim contains0)"
+   ]
+  ],
+  [
+   "f5",
+   [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort"
+   ]
+  ],
+  [
+   "f6",
+   [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends1)"
+   ]
+  ],
+  [
+   "f7",
+   [
+    "closure(entries)",
+    "filter(dir not)",
+    "sort",
+    "filter(base ends0)"
+   ]
+  ],
+  [
+   "f8",
+   [
+    "closure(entries)",
+    "map(up)",
+    "map(up)",
+    "last",
+    "up"
+   ]
+  ]
+ ],
+ "tasks": {
+  "allfiles": {
+   "accepted": {
+    "at": 249,
+    "code": [
+     "closure(entries)",
+     "filter(dir not)",
+     "sort"
+    ],
+    "raw": [
+     "closure(entries)",
+     "filter(dir not)",
+     "sort"
+    ]
+   },
+   "search": {
+    "attempts": 26000,
+    "costs": {
+     "inner": 1406782,
+     "requests": 359629,
+     "steps": 156279,
+     "uncached": 9034
+    },
+    "elapsed_ms": 588.6486249864101,
+    "fits": [
+     {
+      "at": 249,
+      "code": [
+       "closure(entries)",
+       "filter(dir not)",
+       "sort"
+      ],
+      "raw": [
+       "closure(entries)",
+       "filter(dir not)",
+       "sort"
+      ]
+     }
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      62,
+      0
+     ],
+     [
+      1862,
+      256,
+      1
+     ],
+     [
+      9398,
+      256,
+      1
+     ],
+     [
+      16694,
+      256,
+      1
+     ],
+     [
+      23901,
+      256,
+      1
+     ]
+    ]
+   }
+  },
+  "ascend": {
+   "accepted": null,
+   "search": {
+    "attempts": 25651,
+    "costs": {
+     "inner": 437297,
+     "requests": 146349,
+     "steps": 150832,
+     "uncached": 13854
+    },
+    "elapsed_ms": 338.7535409927368,
+    "fits": [],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      67,
+      0
+     ],
+     [
+      1975,
+      256,
+      0
+     ],
+     [
+      9346,
+      256,
+      0
+     ],
+     [
+      15154,
+      256,
+      0
+     ],
+     [
+      19135,
+      256,
+      0
+     ],
+     [
+      22453,
+      256,
+      0
+     ],
+     [
+      25651,
+      256,
+      0
+     ]
+    ]
+   }
+  },
+  "enter": {
+   "accepted": {
+    "at": 14,
+    "code": [
+     "join0",
+     "cd"
+    ],
+    "raw": [
+     "join0",
+     "cd"
+    ]
+   },
+   "search": {
+    "attempts": 26000,
+    "costs": {
+     "inner": 1266614,
+     "requests": 306848,
+     "steps": 154254,
+     "uncached": 14020
+    },
+    "elapsed_ms": 566.7089169919491,
+    "fits": [
+     {
+      "at": 14,
+      "code": [
+       "join0",
+       "cd"
+      ],
+      "raw": [
+       "join0",
+       "cd"
+      ]
+     }
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      61,
+      1
+     ],
+     [
+      1849,
+      256,
+      1
+     ],
+     [
+      9475,
+      256,
+      1
+     ],
+     [
+      15723,
+      256,
+      1
+     ],
+     [
+      20816,
+      256,
+      1
+     ],
+     [
+      24743,
+      256,
+      1
+     ]
+    ]
+   }
+  },
+  "linecount": {
+   "accepted": null,
+   "search": {
+    "attempts": 26000,
+    "costs": {
+     "inner": 1560095,
+     "requests": 311335,
+     "steps": 159630,
+     "uncached": 10511
+    },
+    "elapsed_ms": 633.072083979845,
+    "fits": [],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      58,
+      0
+     ],
+     [
+      1734,
+      238,
+      0
+     ],
+     [
+      8787,
+      256,
+      0
+     ],
+     [
+      15787,
+      256,
+      0
+     ],
+     [
+      21596,
+      256,
+      0
+     ]
+    ]
+   }
+  },
+  "linefilter": {
+   "accepted": {
+    "at": 3202,
+    "code": [
+     "join0",
+     "read",
+     "lines",
+     "filter(trim contains1)"
+    ],
+    "raw": [
+     "join0",
+     "read",
+     "lines",
+     "filter(trim contains1)"
+    ]
+   },
+   "search": {
+    "attempts": 26000,
+    "costs": {
+     "inner": 1712660,
+     "requests": 239540,
+     "steps": 167263,
+     "uncached": 8743
+    },
+    "elapsed_ms": 646.8063330054283,
+    "fits": [
+     {
+      "at": 3202,
+      "code": [
+       "join0",
+       "read",
+       "lines",
+       "filter(trim contains1)"
+      ],
+      "raw": [
+       "join0",
+       "read",
+       "lines",
+       "filter(trim contains1)"
+      ]
+     }
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      58,
+      0
+     ],
+     [
+      1734,
+      238,
+      0
+     ],
+     [
+      8787,
+      256,
+      1
+     ],
+     [
+      17117,
+      256,
+      1
+     ],
+     [
+      25143,
+      256,
+      1
+     ]
+    ]
+   }
+  },
+  "listing": {
+   "accepted": {
+    "at": 20,
+    "code": [
+     "entries",
+     "map(base)"
+    ],
+    "raw": [
+     "entries",
+     "map(base)"
+    ]
+   },
+   "search": {
+    "attempts": 26000,
+    "costs": {
+     "inner": 2056353,
+     "requests": 279824,
+     "steps": 166114,
+     "uncached": 9847
+    },
+    "elapsed_ms": 761.768209040165,
+    "fits": [
+     {
+      "at": 20,
+      "code": [
+       "entries",
+       "map(base)"
+      ],
+      "raw": [
+       "entries",
+       "map(base)"
+      ]
+     }
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      60,
+      1
+     ],
+     [
+      1807,
+      255,
+      1
+     ],
+     [
+      9371,
+      256,
+      1
+     ],
+     [
+      17677,
+      256,
+      1
+     ],
+     [
+      25888,
+      256,
+      1
+     ]
+    ]
+   }
+  },
+  "localname": {
+   "accepted": {
+    "at": 10335,
+    "code": [
+     "closure(entries)",
+     "map(up)",
+     "map(up)",
+     "last",
+     "up"
+    ],
+    "raw": [
+     "closure(entries)",
+     "map(up)",
+     "map(up)",
+     "last",
+     "up"
+    ]
+   },
+   "search": {
+    "attempts": 26000,
+    "costs": {
+     "inner": 837857,
+     "requests": 215525,
+     "steps": 154486,
+     "uncached": 10565
+    },
+    "elapsed_ms": 439.2066659927368,
+    "fits": [
+     {
+      "at": 10335,
+      "code": [
+       "closure(entries)",
+       "map(up)",
+       "map(up)",
+       "last",
+       "up"
+      ],
+      "raw": [
+       "closure(entries)",
+       "map(up)",
+       "map(up)",
+       "last",
+       "up"
+      ]
+     },
+     {
+      "at": 16313,
+      "code": [
+       "closure(entries)",
+       "map(up)",
+       "map(up)",
+       "last",
+       "cd",
+       "up"
+      ],
+      "raw": [
+       "closure(entries)",
+       "map(up)",
+       "map(up)",
+       "last",
+       "cd",
+       "up"
+      ]
+     },
+     {
+      "at": 16414,
+      "code": [
+       "closure(entries)",
+       "sort",
+       "filter(dir)",
+       "last",
+       "cd",
+       "up"
+      ],
+      "raw": [
+       "closure(entries)",
+       "sort",
+       "filter(dir)",
+       "last",
+       "cd",
+       "up"
+      ]
+     },
+     {
+      "at": 16931,
+      "code": [
+       "closure(entries)",
+       "map(up)",
+       "last",
+       "cd",
+       "up",
+       "up"
+      ],
+      "raw": [
+       "closure(entries)",
+       "map(up)",
+       "last",
+       "cd",
+       "up",
+       "up"
+      ]
+     }
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      63,
+      0
+     ],
+     [
+      1899,
+      256,
+      0
+     ],
+     [
+      9568,
+      256,
+      0
+     ],
+     [
+      15980,
+      256,
+      1
+     ],
+     [
+      21275,
+      256,
+      4
+     ],
+     [
+      25283,
+      256,
+      4
+     ]
+    ]
+   }
+  },
+  "suffixfiles": {
+   "accepted": {
+    "at": 2835,
+    "code": [
+     "closure(entries)",
+     "filter(dir not)",
+     "sort",
+     "filter(base ends1)"
+    ],
+    "raw": [
+     "closure(entries)",
+     "filter(dir not)",
+     "sort",
+     "filter(base ends1)"
+    ]
+   },
+   "search": {
+    "attempts": 26000,
+    "costs": {
+     "inner": 1155065,
+     "requests": 291468,
+     "steps": 156426,
+     "uncached": 9290
+    },
+    "elapsed_ms": 506.15691700577736,
+    "fits": [
+     {
+      "at": 421,
+      "code": [
+       "closure(entries)",
+       "filter(dir not)",
+       "filter(base ends1)"
+      ],
+      "raw": [
+       "closure(entries)",
+       "filter(dir not)",
+       "filter(base ends1)"
+      ]
+     },
+     {
+      "at": 2835,
+      "code": [
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "filter(base ends1)"
+      ],
+      "raw": [
+       "closure(entries)",
+       "filter(dir not)",
+       "sort",
+       "filter(base ends1)"
+      ]
+     }
+    ],
+    "layers": [
+     [
+      13,
+      11,
+      0
+     ],
+     [
+      236,
+      63,
+      0
+     ],
+     [
+      1895,
+      256,
+      1
+     ],
+     [
+      9424,
+      256,
+      2
+     ],
+     [
+      16642,
+      256,
+      2
+     ],
+     [
+      24078,
+      256,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ "training": [
+  {
+   "features_ms": 248.75520899891853,
+   "fit_ms": 237.22750002145767,
+   "rows": 10838,
+   "weights": 6013
+  },
+  {
+   "features_ms": 405.1256670355797,
+   "fit_ms": 227.99854198098183,
+   "rows": 10858,
+   "weights": 6454
+  }
+ ]
+}
