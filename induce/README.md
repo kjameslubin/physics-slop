@@ -87,7 +87,7 @@ Color is automatic in terminals. Use `./induce --color=always inspect 12` to for
 ~/.local/bin/agent-budget heavy ./induce learn branchloom worlds/loops loops c
 ```
 
-Memory follows the latest successful submission with the same learner name and source digest, even across worlds. To skip B, use A's run number with `--from`. For example, if A was run 11, use the following command.
+Memory follows the latest successful live submission with the same learner name and source digest, even across worlds. To skip B, use A's run number with `--from`. For example, if A was run 11, use the following command.
 
 ```sh
 ~/.local/bin/agent-budget heavy ./induce learn --from 11 --seed 17 --budget 1000 branchloom worlds/loops loops c
@@ -100,6 +100,40 @@ Memory follows the latest successful submission with the same learner name and s
 During learning, the runner supplies `query_budget() -> usize`. It returns the total number of `ask` calls allowed across all executables in this run. The value stays constant after each call. Track calls locally if you need the remaining count. The submitted `run` function has no access to this helper.
 
 When the runner rejects a practice request or a resulting filename, `ask` returns `exit_code = -1`, a reason in `stderr`, empty `stdout` and the original input files. The learner can try again with a different request. The runner saves rejections for inspection and excludes them from teacher exit counts, practice replay and exposure checks. Starters still count as seen. A normal nonzero exit from a teacher remains an observation. Malformed protocol frames, isolation failures, unsafe file types and timeouts still stop the run. Grading and `compare` still require a valid teacher response.
+
+## Learn from saved observations
+
+Use a fresh, completed live run as the source. For example, if `alpha` made run 12 and `beta` made run 15 on the same world, the following command gives both learners both sets of observations.
+
+```sh
+~/.local/bin/agent-budget heavy ./induce cross 12 15
+```
+
+The runner checks that both runs used the same world, starters, build, seed, limits, isolation and number of observations. It checks the learner revisions against the files on disk. Each learner must first reproduce its own submitted program and memory byte for byte. If either check fails, the experiment stops before the swap. The runner then swaps the recordings and saves both programs before it starts any exam.
+
+Each row in the table holds the learner fixed. Each column holds the recorded inputs and replies fixed. The score counts exact matches on the same exam steps for all four programs. Any step seen in either recording or in the starters is excluded. Use the new run numbers to inspect individual programs. An individual score can include more steps than the table.
+
+To run one combination, use the following command.
+
+```sh
+~/.local/bin/agent-budget heavy ./induce learn --observations 12 beta
+```
+
+This starts with empty memory. It uses the source run's saved starters, seed, query budget and time limit. You can override the time limit with `--seconds`. The runner delivers every input and reply in order, including rejections. It fails the run if the learner requests more observations or stops early. Learning needs no world files or live calls. The usual `test` command requires the original world and checks its digests.
+
+A live run skips recorded runs when it selects memory automatically. Use `--from` to inherit a specific run's memory. Only `--observations` supplies its observations.
+
+### Receive the actual input
+
+In a new learner, use the following call inside `learn`.
+
+```rust
+let (input, output) = observe_pair(proposal);
+```
+
+In live training the input is the proposal. In replay both values come from the recording. Select the model for the returned command **after** this call. An ordinary `ask` call only works in replay if it matches the entire next saved input. The learner can still spend compute on proposals and update internal state while it does so. This experiment measures what each learner produces from the same evidence.
+
+For a frozen learner that already uses a line of the form `let y = ask(x.clone());`, an optional `learners/NAME.pair` file can pin its SHA-256 digest and the one-based line number, separated by a space. During replay the runner compiles a temporary copy with just that line changed to `let (x, y) = observe_pair(x);`. It records and displays the line number. This adapter requires the proposed and recorded executable names to match because the learner may have selected a model before the call.
 
 ## Supply a world
 

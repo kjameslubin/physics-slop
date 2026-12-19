@@ -22,7 +22,7 @@ pub fn mismatch(expected: &Output, actual: &Output) -> String {
     fields.join(",")
 }
 
-pub fn test(db: &mut Connection, r: &Run) -> Result<()> {
+pub fn test(db: &mut Connection, r: &Run) -> Result<i64> {
     let world = r.world(true)?;
     let student = r.compile_student()?;
     let cases = world.cases()?;
@@ -90,8 +90,7 @@ pub fn test(db: &mut Connection, r: &Run) -> Result<()> {
     }
     r.world(true)?;
     tx.commit()?;
-    crate::view::scores(db, r, true)?;
-    Ok(())
+    Ok(g)
 }
 
 #[derive(Default)]

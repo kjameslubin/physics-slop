@@ -373,8 +373,9 @@ pub fn compare(r: &Run, i: &Input, o: &Output, s: Option<&Output>, details: bool
 pub fn probe(db: &Connection, r: &mut Run, n: usize, details: bool, isolated: bool) -> Result<()> {
     let (i, o) = store::probe(db, r.id, n)?;
     title(r.id, &r.name, &r.target);
+    let sender = origin(db, r)?;
     if o.exit_code == crate::world::REJECTED {
-        show_request(n, &r.name, &r.target, &i, &o);
+        show_request(n, &sender, &r.target, &i, &o);
         println!("  Counted against the request budget. Excluded from replay.");
         return Ok(());
     }
@@ -396,8 +397,36 @@ pub fn probe(db: &Connection, r: &mut Run, n: usize, details: bool, isolated: bo
     Ok(())
 }
 
+fn origin(db: &Connection, r: &Run) -> Result<String> {
+    let Some(id) = r.observations else {
+        return Ok(r.name.clone());
+    };
+    let (line, control): (Option<usize>, bool) = db.query_row(
+        "SELECT adapter_line,control FROM observations WHERE run=?",
+        [r.id],
+        |row| Ok((row.get(0)?, row.get(1)?)),
+    )?;
+    println!(
+        "  {}",
+        cyan(format!(
+            "Observations from run {id}  ·  empty starting memory  ·  no live calls"
+        ))
+    );
+    if let Some(line) = line {
+        println!("  Pair adapter   line {line}   ask → observe_pair");
+    }
+    if control && r.status == "ready" {
+        println!(
+            "  {}",
+            good("Control passed. Program and memory are byte-identical.")
+        );
+    }
+    Ok(format!("Run {id}"))
+}
+
 pub fn inspect(db: &Connection, r: &Run, details: bool) -> Result<()> {
     title(r.id, &r.name, &r.target);
+    let sender = origin(db, r)?;
     let counts = store::count(db, r.id)?;
     let (p, e, f) = (counts.requests, counts.nonzero, counts.changed);
     let budget = r.budget;
@@ -418,10 +447,14 @@ pub fn inspect(db: &Connection, r: &Run, details: bool) -> Result<()> {
             }
         }
         r.student()?;
-        println!(
-            "\n  During practice, {} sent {p} requests. {e} returned nonzero exit codes.",
-            r.name
-        );
+        if r.observations.is_some() {
+            println!("\n  Read {p} saved observations. {e} had nonzero exit codes.");
+        } else {
+            println!(
+                "\n  During practice, {} sent {p} requests. {e} returned nonzero exit codes.",
+                r.name
+            );
+        }
     } else {
         let state = if r.status == "failed" {
             bad("Learning failed")
@@ -435,7 +468,7 @@ pub fn inspect(db: &Connection, r: &Run, details: bool) -> Result<()> {
         let n = 1;
         let (i, o) = store::probe(db, r.id, n)?;
         println!("\n  {}", bold(format!("Practice example #{n}")));
-        println!("  {:<11} {}", r.name, request(&i, 65));
+        println!("  {sender:<11} {}", request(&i, 65));
         if o.exit_code == crate::world::REJECTED {
             println!("  {:<11} {}", "Runner", rejection(&o));
         } else {

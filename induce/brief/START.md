@@ -46,6 +46,8 @@ The examples contain inputs only. Each available program appears as `argv[0]` in
 
 Return standalone source defining `fn run(x: Input) -> Output` and any helpers. The harness compiles it separately with the same types. It gets one request at a time, with no callback, learner code or saved memory. Each prediction must match the exit code, both output streams and all resulting files exactly. Tests include new inputs and can include sequences that carry forward the predicted files.
 
+Use `let (input, output) = observe_pair(proposal);` for each experiment. This helper is in scope during learning and uses one call. Keep the `ask` parameter in the function signature. During live learning the helper returns your proposed input with its reply. During replay it returns the next recorded input with its reply. Select the model and update your evidence using the returned input, including its actual command name.
+
 ## Limits
 
 Use the Rust prelude and supplied types only. No dependencies, attributes, I/O, external processes or unsafe code. The harness rejects `#` and these identifiers in either submission.

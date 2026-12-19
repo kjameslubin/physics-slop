@@ -22,6 +22,9 @@ pub fn open() -> Result<Connection> {
         run INTEGER PRIMARY KEY REFERENCES runs, spec TEXT NOT NULL,
         identity TEXT NOT NULL, snapshot TEXT NOT NULL, budget INTEGER NOT NULL,
         isolated INTEGER NOT NULL, seconds INTEGER NOT NULL DEFAULT 90);
+      CREATE TABLE IF NOT EXISTS observations(
+        run INTEGER PRIMARY KEY REFERENCES runs, source INTEGER NOT NULL REFERENCES runs,
+        adapter_line INTEGER, control INTEGER NOT NULL);
       CREATE TABLE IF NOT EXISTS examples(
         run INTEGER REFERENCES runs, n INTEGER, request TEXT NOT NULL, PRIMARY KEY(run,n));
       CREATE TABLE IF NOT EXISTS probes(
@@ -65,6 +68,7 @@ pub struct Run {
     pub revision: String,
     pub seed: i64,
     pub parent: Option<i64>,
+    pub observations: Option<i64>,
     pub status: String,
     pub source: Option<String>,
     pub student_sha: Option<String>,
@@ -85,7 +89,8 @@ impl Run {
         let r = db
             .query_row(
                 "SELECT id,learner,target,revision,seed,parent,status,student,student_sha,
-            coalesce(length(memory),0),referee,compiler,teacher,starters,exam,spec,snapshot,coalesce(budget,64),coalesce(seconds,90) FROM runs LEFT JOIN commands ON commands.run=runs.id
+            coalesce(length(memory),0),referee,compiler,teacher,starters,exam,spec,snapshot,coalesce(budget,64),coalesce(seconds,90),observations.source
+            FROM runs LEFT JOIN commands ON commands.run=runs.id LEFT JOIN observations ON observations.run=runs.id
             WHERE (id=?1 OR learner=?2) AND (?3 IS NULL OR target=?3) ORDER BY id DESC LIMIT 1",
                 params![who.parse::<i64>().ok(), who, target],
                 |r| {
@@ -109,6 +114,7 @@ impl Run {
                         snapshot: r.get(16)?,
                         budget: r.get(17)?,
                         seconds: r.get(18)?,
+                        observations: r.get(19)?,
                         runtime_isolated: true,
                     })
                 },
@@ -210,6 +216,7 @@ pub fn previous(
         .query_row(
             "SELECT id,memory FROM runs LEFT JOIN commands ON commands.run=runs.id
          WHERE learner=?1 AND revision=?2 AND status='ready' AND (?3 IS NULL OR id=?3)
+           AND (?3 IS NOT NULL OR NOT EXISTS(SELECT 1 FROM observations WHERE run=runs.id))
            AND (?4=0 OR isolated=1) ORDER BY id DESC LIMIT 1",
             params![name, revision, from, isolated],
             |r| Ok((r.get::<_, i64>(0)?, r.get::<_, Vec<u8>>(1)?)),

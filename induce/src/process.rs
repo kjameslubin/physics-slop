@@ -68,7 +68,7 @@ pub fn wrap(src: &str, learning: bool, multi: bool) -> Result<String> {
     )?;
     let input = if multi { "Input" } else { "FixedInput" };
     let bridge = if learning {
-        "use crate::query_budget;
+        "use crate::{query_budget, observe_pair};
          pub fn entry(x:Vec<Input>,a:&mut dyn FnMut(Input)->Output,m:Vec<u8>,s:u64)->Submission { learn(x,a,m,s) }"
     } else {
         "pub fn entry(i:Input)->Output { run(i) }"
@@ -116,7 +116,7 @@ impl Program {
         memory: &[u8],
         budget: usize,
         seconds: u32,
-        mut ask: impl FnMut(Input) -> Result<Output>,
+        mut ask: impl FnMut(Input, bool) -> Result<(Input, Output)>,
     ) -> Result<Submission> {
         let scratch = tempfile::tempdir()?;
         let mut cmd = command(
@@ -157,7 +157,12 @@ impl Program {
                     ensure!(rx.fill_buf()?.is_empty(), "trailing learner frames");
                     return Ok(Submission { source, memory });
                 }
-                let result = ask(Input::parse(&line).context("invalid request")?)?;
+                let pair = line.strip_prefix("pair ");
+                let proposal = Input::parse(pair.unwrap_or(&line)).context("invalid request")?;
+                let (actual, result) = ask(proposal, pair.is_some())?;
+                if pair.is_some() {
+                    writeln!(tx, "{}", actual.frame())?;
+                }
                 writeln!(tx, "{}", result.frame())?;
             }
         })

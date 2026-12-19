@@ -29,8 +29,10 @@ pub fn cli(d: &Path, args: &[&str], ok: bool) -> String {
         .iter()
         .position(|s| !s.starts_with("--color="))
         .unwrap();
-    if matches!(args[cmd], "learn" | "test" | "try" | "predict" | "compare")
-        || (args[cmd] == "inspect" && args.len() >= cmd + 3 && args[cmd + 2] != "--details")
+    if matches!(
+        args[cmd],
+        "learn" | "cross" | "test" | "try" | "predict" | "compare"
+    ) || (args[cmd] == "inspect" && args.len() >= cmd + 3 && args[cmd + 2] != "--details")
     {
         args.insert(cmd + 1, "--no-isolation");
     }

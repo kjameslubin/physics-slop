@@ -257,3 +257,270 @@ fn multi_keeps_default_isolation() {
         );
     }
 }
+
+// The learner stores what it saw, including arguments, binary stdin and
+// changed files. A reply paired with the wrong input changes the memory.
+const RECORDER: &str = r#"
+fn learn(e:Vec<Input>,ask:&mut dyn FnMut(Input)->Output,m:Vec<u8>,s:u64)->Submission{
+    let mut memory = format!("{s}:{}:{}:",query_budget(),m.len()).into_bytes();
+    for mut x in e.into_iter().take(query_budget()){
+        x.stdin.push(255);
+        x.files.insert("binary".into(),vec![0,255]);
+        let y = ask(x.clone());
+        memory.extend(x.frame().bytes());
+        memory.extend(y.frame().bytes());
+    }
+    Submission{memory,source:"fn run(_:Input)->Output{Output::default()}".into()}
+}
+"#;
+
+fn pinned(d: &std::path::Path, name: &str, src: &str) {
+    use sha2::{Digest, Sha256};
+    let line = src
+        .lines()
+        .position(|s| s.trim() == "let y = ask(x.clone());")
+        .unwrap()
+        + 1;
+    let hash = Sha256::digest(src.as_bytes());
+    fs::write(d.join(format!("learners/{name}.rs")), src).unwrap();
+    fs::write(
+        d.join(format!("learners/{name}.pair")),
+        format!("{hash:x} {line}\n"),
+    )
+    .unwrap();
+}
+
+#[test]
+fn recorded_pairs_travel_without_teacher_exam_or_memory() {
+    let t = lab();
+    let d = t.path();
+    pinned(d, "sender", RECORDER);
+    pinned(d, "other", &RECORDER.replace("push(255)", "push(42)"));
+    let train = [
+        "learn",
+        "--fresh",
+        "--seed",
+        "17",
+        "--budget",
+        "4",
+        "--seconds",
+        "101",
+    ];
+    for name in ["sender", "other"] {
+        cli(d, &[&train[..], &[name, "unix"]].concat(), true);
+    }
+    let db = Connection::open(d.join("state/induce.sqlite3")).unwrap();
+    let memory = |id: i64| {
+        db.query_row("SELECT memory FROM runs WHERE id=?", [id], |row| {
+            row.get::<_, Vec<u8>>(0)
+        })
+        .unwrap()
+    };
+    assert_ne!(memory(1), memory(2));
+    fs::rename(d.join("unix"), d.join("away")).unwrap();
+    // An upgrade of the harness does not change the saved observations.
+    db.execute("UPDATE runs SET referee='older' WHERE id=1", [])
+        .unwrap();
+    let control = cli(d, &["learn", "--observations", "1", "sender"], true);
+    let crossed = cli(
+        d,
+        &["learn", "--observations", "1", "--trace", "other"],
+        true,
+    );
+    println!("{control}{crossed}");
+    assert!(control.contains("byte-identical") && control.contains("Pair adapter"));
+    assert!(!crossed.contains("Control") && crossed.contains("101s"));
+    assert_eq!(memory(1), memory(3));
+    assert_eq!(memory(1), memory(4));
+    assert_eq!(db.query_row("SELECT count(*) FROM probes a JOIN probes b USING(n,request,answer) WHERE a.run=1 AND b.run=4",[],|r|r.get::<_,usize>(0)).unwrap(),4);
+    assert_eq!(db.query_row("SELECT count(*) FROM examples a JOIN examples b USING(n,request) WHERE a.run=1 AND b.run=4",[],|r|r.get::<_,usize>(0)).unwrap(),4);
+    let inspection = cli(d, &["inspect", "4", "--details"], true);
+    println!("{inspection}");
+    assert!(
+        inspection.contains("Observations from run 1")
+            && inspection.contains("empty memory")
+            && inspection.contains("seed 17")
+    );
+    assert!(cli(d, &["history"], true).contains("observations from run 1"));
+    assert!(cli(d, &["inspect", "3"], true).contains("Control passed"));
+    fs::rename(d.join("away"), d.join("unix")).unwrap();
+    assert!(cli(d, &["test", "4"], true).contains("0/5 exact"));
+    cli(d, &["learn", "other", "unix"], true);
+    assert_eq!(
+        db.query_row("SELECT parent FROM runs WHERE id=5", [], |r| r
+            .get::<_, i64>(0))
+            .unwrap(),
+        2
+    );
+    fs::write(d.join("unix/exam.json"), "[]").unwrap();
+    assert!(cli(d, &["test", "4"], false).contains("corpus changed"));
+    assert_eq!(
+        fs::read_to_string(d.join("learners/sender.rs")).unwrap(),
+        RECORDER
+    );
+}
+
+#[test]
+fn controls_and_adapter_fail_closed() {
+    let t = lab();
+    let d = t.path();
+    pinned(d, "sender", RECORDER);
+    cli(d, &["learn", "--budget", "4", "sender", "unix"], true);
+    let db = Connection::open(d.join("state/induce.sqlite3")).unwrap();
+    let replay = ["learn", "--observations", "1", "sender"];
+    for option in ["--seed", "--budget", "--from"] {
+        assert!(cli(
+            d,
+            &["learn", "--observations", "1", option, "1", "sender"],
+            false
+        )
+        .contains("without a world"));
+    }
+    assert!(cli(
+        d,
+        &["learn", "--observations", "1", "sender", "unix"],
+        false
+    )
+    .contains("without a world"));
+    db.execute("UPDATE runs SET memory=x'00' WHERE id=1", [])
+        .unwrap();
+    let failed = cli(d, &replay, false);
+    assert!(
+        failed.contains("Program identical, memory different"),
+        "{failed}"
+    );
+    assert_eq!(
+        db.query_row("SELECT status FROM runs WHERE id=2", [], |r| r
+            .get::<_, String>(0))
+            .unwrap(),
+        "failed"
+    );
+    db.execute("UPDATE runs SET student='changed' WHERE id=1", [])
+        .unwrap();
+    assert!(cli(d, &replay, false).contains("Program different"));
+    fs::write(d.join("learners/sender.rs"), format!("{RECORDER}\n")).unwrap();
+    assert!(cli(d, &replay, false).contains("different learner revision"));
+    let alternate = RECORDER.replace("push(255)", "push(42)");
+    fs::write(d.join("learners/plain.rs"), &alternate).unwrap();
+    assert!(cli(d, &["learn", "--observations", "1", "plain"], false).contains("ask differs"));
+    pinned(
+        d,
+        "early",
+        &alternate.replace("take(query_budget())", "take(1)"),
+    );
+    assert!(cli(d, &["learn", "--observations", "1", "early"], false).contains("consumed 1 of 4"));
+    pinned(
+        d,
+        "swapped",
+        &alternate.replace("e.into_iter()", "e.into_iter().rev()"),
+    );
+    assert!(cli(d, &["learn", "--observations", "1", "swapped"], false)
+        .contains("different executable"));
+}
+
+#[test]
+fn native_pairs_include_rejections_and_use_recorded_command() {
+    let t = lab();
+    let d = t.path();
+    let src = RECORDER.replace(
+        "let y = ask(x.clone());",
+        "if x.argv[0]==\"ls\" { x.argv[0]=\"missing\".into(); } let (x,y) = observe_pair(x);",
+    );
+    fs::write(d.join("learners/native.rs"), &src).unwrap();
+    fs::write(
+        d.join("learners/reverse.rs"),
+        src.replace("e.into_iter()", "e.into_iter().rev()"),
+    )
+    .unwrap();
+    cli(d, &["learn", "--budget", "4", "native", "unix"], true);
+    let output = cli(d, &["learn", "--observations", "1", "reverse"], true);
+    assert!(output.contains("1 rejected"), "{output}");
+    let db = Connection::open(d.join("state/induce.sqlite3")).unwrap();
+    assert!(db
+        .query_row(
+            "SELECT a.memory=b.memory FROM runs a,runs b WHERE a.id=1 AND b.id=2",
+            [],
+            |r| r.get::<_, bool>(0)
+        )
+        .unwrap());
+    db.execute(
+        "UPDATE commands SET spec=json_set(spec,'$.isolated',json('true')), isolated=1 WHERE run=1",
+        [],
+    )
+    .unwrap();
+    assert!(
+        cli(d, &["learn", "--observations", "1", "native"], false).contains("requires isolation")
+    );
+}
+
+#[test]
+fn cross_controls_precede_swaps_and_grade_only_common_inputs() {
+    let t = lab();
+    let d = t.path();
+    // Only the left learner sees the first exam input during training.
+    fs::write(
+        d.join("unix/exam.json"),
+        r#"[{"argv":["cat"],"stdin":"one"},{"argv":["cat"],"stdin":"three"}]"#,
+    )
+    .unwrap();
+    for (name, word) in [("left", "one"), ("right", "two")] {
+        let src = RECORDER
+            .replace(
+                "x.stdin.push(255);",
+                &format!("x.argv=vec![\"cat\".into()]; x.stdin=b\"{word}\".to_vec();"),
+            )
+            .replace("x.files.insert(\"binary\".into(),vec![0,255]);", "")
+            .replace(
+                "fn run(_:Input)->Output{Output::default()}",
+                "fn run(i:Input)->Output{Output{stdout:i.stdin,files:i.files,..Output::default()}}",
+            );
+        pinned(d, name, &src);
+        cli(
+            d,
+            &["learn", "--fresh", "--budget", "1", name, "unix"],
+            true,
+        );
+    }
+    let output = cli(d, &["cross", "1", "2"], true);
+    println!("{output}");
+    assert_eq!(output.matches("Control passed").count(), 2);
+    assert_eq!(output.matches("1/1").count(), 4);
+    assert!(cli(d, &["inspect", "4"], true).contains("2/2 exact"));
+    let db = Connection::open(d.join("state/induce.sqlite3")).unwrap();
+    db.execute("UPDATE runs SET memory=x'00' WHERE id=2", [])
+        .unwrap();
+    assert!(cli(d, &["cross", "1", "2"], false).contains("memory different"));
+    assert_eq!(
+        db.query_row("SELECT count(*) FROM grades", [], |row| row
+            .get::<_, i64>(0))
+            .unwrap(),
+        4
+    );
+    assert_eq!(
+        db.query_row(
+            "SELECT count(*) FROM observations WHERE NOT control",
+            [],
+            |row| row.get::<_, i64>(0)
+        )
+        .unwrap(),
+        2
+    );
+}
+
+#[test]
+fn a_control_retains_the_original_budget_when_training_stopped_early() {
+    let t = lab();
+    let d = t.path();
+    pinned(
+        d,
+        "early",
+        &RECORDER.replace("take(query_budget())", "take(1)"),
+    );
+    cli(d, &["learn", "--fresh", "early", "unix"], true);
+    let output = cli(d, &["learn", "--observations", "1", "early"], true);
+    assert!(output.contains("byte-identical"), "{output}");
+    assert!(cli(d, &["inspect", "2", "--details"], true).contains("1/64 requests used"));
+    pinned(d, "longer", RECORDER);
+    assert!(cli(d, &["learn", "--observations", "1", "longer"], false)
+        .contains("run 1 contains only 1 observation"));
+}

@@ -15,6 +15,14 @@ static QUERY_BUDGET: std::sync::OnceLock<usize> = std::sync::OnceLock::new();
 fn query_budget() -> usize {
     *QUERY_BUDGET.get().unwrap()
 }
+// The host returns the actual input before its output. Never attach an
+// answer from a recording to the learner's discarded suggestion.
+#[cfg(learning)]
+fn observe_pair(proposed: GuestInput) -> (GuestInput, api::Output) {
+    send(format!("pair {}", proposed.frame()));
+    let actual = GuestInput::parse(&receive()).unwrap();
+    (actual, api::Output::parse(&receive()).unwrap())
+}
 #[cfg(learning)]
 fn main(){
     let start=receive();
