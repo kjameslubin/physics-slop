@@ -1,0 +1,84 @@
+#!/usr/bin/env node
+'use strict';
+const fs = require('node:fs');
+const {execFileSync} = require('node:child_process');
+const {createHash} = require('node:crypto');
+const {homedir} = require('node:os');
+const mode=process.argv[2];
+if (mode && !['--plan','--scores'].includes(mode)) throw Error('Use run, run --plan or run --scores');
+require('./prepare.cjs');
+process.chdir('../induce');
+const sha = path => createHash('sha256').update(fs.readFileSync(path)).digest('hex');
+const sql = q => JSON.parse(execFileSync('sqlite3',['-readonly','-json','state/induce.sqlite3',q],{encoding:'utf8'}).trim()||'[]');
+const color = (n,text) => process.stdout.isTTY ? '\x1b['+n+'m'+text+'\x1b[0m' : text;
+const runner = sha('target/debug/induce'), revision = sha('learners/wickfold_iii.rs');
+const parents=sql(`SELECT id FROM runs JOIN commands ON runs.id=commands.run
+    WHERE id IN (52,55) AND status='ready' AND isolated=1 AND learner='wickfold_iii'
+    AND revision='${revision}' AND referee='${runner}' AND length(memory)>0`);
+if (parents.length!==2) throw Error('Check the frozen learner, runner and parent runs 52 and 55');
+const tasks=[];
+for (const budget of [8,16,32]) for (const name of ['kivro','sulne','zepra']) {
+    const dir='../induce-transfer/worlds/'+name;
+    const binary=sha(dir+'/bin/'+name), starters=sha(dir+'/starters.json'), exam=sha(dir+'/exam.json');
+    for (const [arm,parent] of [['fresh',null],['DAX',52],['Unix',55]]) {
+        const match=()=>sql(`SELECT r.id,(SELECT max(id) FROM grades WHERE run=r.id) grade
+            FROM runs r JOIN commands c ON r.id=c.run
+            WHERE r.status='ready' AND r.learner='wickfold_iii' AND r.revision='${revision}'
+            AND r.referee='${runner}' AND r.seed=1 AND r.parent IS ${parent??'NULL'}
+            AND c.budget=${budget} AND c.seconds=600 AND c.isolated=1
+            AND json_extract(c.spec,'$.folder')='${dir}' AND json_extract(c.spec,'$.programs.${name}')='${binary}'
+            AND r.starters='${starters}' AND r.exam='${exam}' ORDER BY r.id LIMIT 1`)[0];
+        const args=['learn',...(parent ? ['--from',String(parent)] : ['--fresh']),
+            '--seed','1','--budget',String(budget),'--seconds','600','wickfold_iii',dir];
+        tasks.push({budget,name,arm,args,match});
+    }
+}
+function heavy(args) {
+    const r=require('node:child_process').spawnSync(homedir()+'/.local/bin/agent-budget',
+        ['heavy','./induce',...args],{encoding:'utf8',stdio:['ignore','pipe','inherit']});
+    if (r.error) throw r.error;
+    if (r.status!==0) {
+        console.error('Stopped. Run ~/.local/bin/agent-budget status before retrying. Completed runs are saved.');
+        process.exit(r.status||1);
+    }
+}
+console.log(color(36,'Wickfold III  ·  seed 1  ·  600s limit  ·  fresh / DAX #52 / Unix #55'));
+if (mode==='--plan') {
+    for (const t of tasks) console.log('~/.local/bin/agent-budget heavy ./induce '+t.args.join(' '));
+    console.log('Grade all 27 by run ID after training. No jobs started.');
+    process.exit(0);
+}
+if (!mode) {
+    const check=require('node:child_process').spawnSync('./induce',['check'],{stdio:'inherit'});
+    if (check.status!==0) process.exit(2);
+    for (const [i,t] of tasks.entries()) {
+        console.log(color(36,'Learn '+(i+1)+'/27')+'  '+t.name+'  '+t.budget+' requests  '+t.arm);
+        if (!t.match()) heavy(t.args);
+        const run=t.match();
+        if (!run) throw Error('No matching isolated run found');
+        console.log('  Saved run '+run.id);
+    }
+    for (const [i,t] of tasks.entries()) {
+        const run=t.match();
+        if (!run.grade) {
+            console.log(color(36,'Test '+(i+1)+'/27')+'  run '+run.id);
+            heavy(['test',String(run.id)]);
+        }
+    }
+}
+console.log('\n'+color(1,'Exact steps on inputs unseen in all three runs at each budget'));
+console.log('World     Budget    Fresh      DAX     Unix     Run IDs');
+for (let i=0;i<tasks.length;i+=3) {
+    const t=tasks[i], runs=tasks.slice(i,i+3).map(t=>t.match());
+    if (!runs.every(r=>r?.grade)) { console.log(t.name+' '+t.budget+'  ·  pending'); continue; }
+    const grades=runs.map(r=>r.grade).join(',');
+    const rows=sql(`WITH common AS (SELECT case_no,step FROM steps WHERE grade IN (${grades})
+        GROUP BY case_no,step HAVING count(*)=3 AND sum(seen)=0)
+        SELECT grade,count(*) n,sum(mismatch='') hit FROM steps JOIN common USING(case_no,step)
+        WHERE grade IN (${grades}) GROUP BY grade`);
+    const scores=runs.map(r=>{
+        const s=rows.find(row=>row.grade===r.grade);
+        return (s?s.hit+'/'+s.n:'n/a').padStart(9);
+    });
+    console.log(t.name.padEnd(10)+String(t.budget).padStart(6)+scores.join('')+'     '+runs.map(r=>r.id).join(' '));
+}
