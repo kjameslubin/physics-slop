@@ -192,7 +192,7 @@ fn learn(db: &mut Connection, args: &[String], isolated: bool) -> Result<()> {
     let attempt = (|| -> Result<()> {
         let learner = process::Program::compile(&code, true, isolated, multi)?;
         let mut n = 0usize;
-        let student = learner.learn(&starters, seed as u64, &memory, |i| {
+        let student = learner.learn(&starters, seed as u64, &memory, budget, |i| {
             ensure!(
                 n < budget,
                 "learner requested probe {}. Limit is {budget}.",

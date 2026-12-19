@@ -295,7 +295,10 @@ fn independent_executable_path_and_budget_above_64() {
     fs::rename(d.join("w/bin/echoer"), d.join("external")).unwrap();
     fs::write(
         d.join("learners/many.rs"),
-        COPY.replace("e.into_iter().take(1)", "e.into_iter().cycle().take(65)"),
+        COPY.replace(
+            "e.into_iter().take(1)",
+            "e.into_iter().cycle().take(query_budget())",
+        ),
     )
     .unwrap();
     let out = cli(

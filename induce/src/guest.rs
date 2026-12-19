@@ -10,6 +10,12 @@ fn send(line:String) {
     std::io::stdout().flush().unwrap();
 }
 #[cfg(learning)]
+static QUERY_BUDGET: std::sync::OnceLock<usize> = std::sync::OnceLock::new();
+#[cfg(learning)]
+fn query_budget() -> usize {
+    *QUERY_BUDGET.get().unwrap()
+}
+#[cfg(learning)]
 fn main(){
     let start=receive();
     let mut p=start.split_whitespace();
@@ -17,6 +23,7 @@ fn main(){
     let seed=p.next().unwrap().parse().unwrap();
     let memory=api::bytes(p.next().unwrap()).unwrap();
     let n:usize=p.next().unwrap().parse().unwrap();
+    QUERY_BUDGET.set(p.next().unwrap().parse().unwrap()).unwrap();
     let examples=(0..n).map(|_|GuestInput::parse(&receive()).unwrap()).collect();
     let mut ask=|req:GuestInput|{
         send(req.frame());

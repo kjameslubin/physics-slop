@@ -93,7 +93,9 @@ Memory follows the latest successful submission with the same learner name and s
 ~/.local/bin/agent-budget heavy ./induce learn --from 11 --seed 17 --budget 1000 branchloom worlds/loops loops c
 ```
 
-`--seed` defaults to 1. `--budget` caps calls to the teacher, with a default of 64. A learner can stop early. Exceeding the cap fails the run. The existing learners keep their own stopping rules. The number of candidate programs they search internally is separate.
+`--seed` defaults to 1. `--budget` caps calls to the teacher, with a default of 64. A learner can stop early. Exceeding the cap fails the run. Setting a higher cap has no effect on a learner that stops after a fixed number of calls.
+
+During learning, the runner supplies `query_budget() -> usize`. It returns the total number of `ask` calls allowed across all executables in this run. The value stays constant after each call. Track calls locally if you need the remaining count. The submitted `run` function has no access to this helper.
 
 ## Supply a world
 

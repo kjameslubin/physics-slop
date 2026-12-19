@@ -68,7 +68,8 @@ pub fn wrap(src: &str, learning: bool, multi: bool) -> Result<String> {
     )?;
     let input = if multi { "Input" } else { "FixedInput" };
     let bridge = if learning {
-        "pub fn entry(x:Vec<Input>,a:&mut dyn FnMut(Input)->Output,m:Vec<u8>,s:u64)->Submission { learn(x,a,m,s) }"
+        "use crate::query_budget;
+         pub fn entry(x:Vec<Input>,a:&mut dyn FnMut(Input)->Output,m:Vec<u8>,s:u64)->Submission { learn(x,a,m,s) }"
     } else {
         "pub fn entry(i:Input)->Output { run(i) }"
     };
@@ -113,6 +114,7 @@ impl Program {
         examples: &[Input],
         seed: u64,
         memory: &[u8],
+        budget: usize,
         mut ask: impl FnMut(Input) -> Result<Output>,
     ) -> Result<Submission> {
         let scratch = tempfile::tempdir()?;
@@ -124,7 +126,14 @@ impl Program {
         )?;
         cmd.stderr(Stdio::null());
         exchange(&mut cmd, 90, |mut tx, mut rx| {
-            writeln!(tx, "start {} {} {}", seed, hex(memory), examples.len())?;
+            writeln!(
+                tx,
+                "start {} {} {} {}",
+                seed,
+                hex(memory),
+                examples.len(),
+                budget
+            )?;
             for e in examples {
                 writeln!(tx, "{}", e.frame())?
             }

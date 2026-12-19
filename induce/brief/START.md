@@ -2,7 +2,9 @@
 
 Design a small neural-symbolic learner in one Rust 2021 file. Give it an original name. Work only in this directory. Use this brief as your sole project context. Do not look for other files, conversations, programs, examples or results. You can test on examples you invent here. Leave only this brief and your submission. Stop before evaluation.
 
-Your learner has one shared budget of 64 calls. It chooses the experiments. It must produce one standalone Rust program for all the executables. Use elementary operations. Treat executable names as opaque identifiers and infer behavior from observations. Do not supply ready-made command behaviors or target-specific rules.
+Your learner chooses the experiments. It must produce one standalone Rust program for all the executables. Use elementary operations. Treat executable names as opaque identifiers and infer behavior from observations. Do not supply ready-made command behaviors or target-specific rules.
+
+The runner supplies `query_budget() -> usize` during learning. It returns the total number of `ask` calls allowed across all executables in this run. The default is 64. The value stays constant after each call. You can stop early. Exceeding the limit fails the run.
 
 Keep useful partial explanations when a single rule fails. Try to compose them into a short program. Choose experiments that distinguish competing explanations. Train a small neural network during learning and let its predictions affect real decisions. Make its online updates easy to freeze for a later comparison. In your reply explain what you supplied, what experience can change and what can transfer.
 

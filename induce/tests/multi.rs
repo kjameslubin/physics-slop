@@ -67,6 +67,35 @@ fn one_submission_can_predict_both_without_the_world() {
 }
 
 #[test]
+fn learner_sees_the_total_budget_across_commands() {
+    let t = lab();
+    let d = t.path();
+    fs::write(d.join("learners/meter.rs"), r#"
+    fn learn(e:Vec<Input>,ask:&mut dyn FnMut(Input)->Output,_:Vec<u8>,_:u64)->Submission{
+        let limit=query_budget();
+        for x in e { ask(x); }
+        assert_eq!(query_budget(),limit);
+        Submission{memory:limit.to_string().into_bytes(),source:"fn run(_:Input)->Output{Output::default()}".into()}
+    }
+    "#).unwrap();
+    cli(d, &["learn", "--fresh", "meter", "unix"], true);
+    cli(
+        d,
+        &["learn", "--fresh", "--budget", "256", "meter", "unix"],
+        true,
+    );
+    let db = Connection::open(d.join("state/induce.sqlite3")).unwrap();
+    let limits: Vec<Vec<u8>> = db
+        .prepare("SELECT memory FROM runs ORDER BY id")
+        .unwrap()
+        .query_map([], |r| r.get(0))
+        .unwrap()
+        .collect::<Result<_, _>>()
+        .unwrap();
+    assert_eq!(limits, [b"64".to_vec(), b"256".to_vec()]);
+}
+
+#[test]
 fn feedback_can_choose_a_new_argument_and_reuse_files() {
     let t = lab();
     let d = t.path();
