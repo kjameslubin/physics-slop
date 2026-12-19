@@ -342,9 +342,19 @@ fn learn(
         sender
     };
     let start = Instant::now();
-    let attempt = (|| -> Result<()> {
-        let learner = process::Program::compile(&compiled, true, isolated, multi)?;
+    let mut compile_time = std::time::Duration::ZERO;
+    let mut learner_ms = None;
+    let attempt = (|| -> Result<usize> {
+        let mut compile = |source: &str, learning| {
+            let before = Instant::now();
+            let result = process::Program::compile(source, learning, isolated, multi);
+            compile_time += before.elapsed();
+            result
+        };
+        let learner = compile(&compiled, true)?;
         let mut n = 0usize;
+        // Time the interaction, including teacher calls, separately from both builds.
+        let runtime_start = Instant::now();
         let student = learner.learn(
             &starters,
             seed as u64,
@@ -373,7 +383,9 @@ fn learn(
                 }
                 Ok((i, o))
             },
-        )?;
+        );
+        learner_ms = Some(runtime_start.elapsed().as_millis() as i64);
+        let student = student?;
         match &practice {
             Practice::Live(w) => ensure!(
                 w.teacher_hash == World::open(w.spec.clone())?.teacher_hash,
@@ -394,14 +406,22 @@ fn learn(
             "UPDATE runs SET student=?,student_sha=?,memory=? WHERE id=?",
             params![student.source, hash, student.memory, id],
         )?;
-        let _compiled = process::Program::compile(&student.source, false, isolated, multi)?;
-        db.execute(
-            "UPDATE runs SET status='ready',elapsed_ms=? WHERE id=?",
-            params![start.elapsed().as_millis() as i64, id],
-        )?;
-        if compact {
-            return Ok(());
-        }
+        compile(&student.source, false)?;
+        Ok(n)
+    })();
+    let status = if attempt.is_ok() { "ready" } else { "failed" };
+    db.execute(
+        "UPDATE runs SET status=?,elapsed_ms=?,learner_ms=?,compile_ms=? WHERE id=?",
+        params![
+            status,
+            start.elapsed().as_millis() as i64,
+            learner_ms,
+            compile_time.as_millis() as i64,
+            id
+        ],
+    )?;
+    let n = attempt?;
+    if !compact {
         let counts = store::count(db, id)?;
         println!(
             "\n  {}   {n} requests, {} nonzero exit codes.",
@@ -418,15 +438,8 @@ fn learn(
                 format!("~/.local/bin/agent-budget heavy ./induce test {id}")
             })
         );
-        Ok(())
-    })();
-    if attempt.is_err() {
-        db.execute(
-            "UPDATE runs SET status='failed', elapsed_ms=? WHERE id=?",
-            params![start.elapsed().as_millis() as i64, id],
-        )?;
     }
-    attempt.map(|()| id)
+    Ok(id)
 }
 fn play(db: &Connection, r: &Run, args: &[String], details: bool, predict: bool) -> Result<()> {
     let (mut n, mut probe) = (1usize, predict && r.spec.is_none());

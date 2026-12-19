@@ -92,14 +92,22 @@ fn bar(label: &str, (n, d): (usize, usize)) {
     };
     println!("  {label:<19} {}   {} exact", color(blocks), color(ratio));
 }
-fn source_sizes(r: &Run) {
+fn training_stats(r: &Run) {
     if let Some(student) = &r.source {
         println!(
-            "  {:<19} learner {} bytes  ·  student {} bytes",
+            "  {} learner {} bytes  ·  student {} bytes",
             bold(format!("{:<19}", "Source size")),
             r.learner_bytes,
             student.len()
         );
+    }
+    let label = bold(format!("{:<19}", "Learner runtime"));
+    match (r.learner_ms, r.compile_ms) {
+        (Some(runtime), Some(compile)) => {
+            println!("  {label} {runtime} ms  ·  compilation {compile} ms")
+        }
+        (None, Some(compile)) => println!("  {label} Did not start  ·  compilation {compile} ms"),
+        _ => println!("  {label} Not recorded separately"),
     }
 }
 
@@ -145,7 +153,7 @@ pub fn scores(db: &Connection, r: &Run, details: bool) -> Result<bool> {
     } else {
         println!("  {:<19} No new inputs", "Exact by port");
     }
-    source_sizes(r);
+    training_stats(r);
     bar("Practice repeats", s.replay);
     println!("  A match requires the same output, exit status and files.");
     if s.overlap() > 0 {
@@ -465,7 +473,7 @@ pub fn inspect(db: &Connection, r: &Run, details: bool) -> Result<()> {
     if available {
         if !scores(db, r, details)? {
             println!("  {}", warn("Program saved. Accuracy has not been tested."));
-            source_sizes(r);
+            training_stats(r);
             if r.referee != crate::referee_hash()? || r.compiler != crate::compiler()? {
                 println!("  The build changed. Start a new run to test this learner.");
             } else {
@@ -494,6 +502,7 @@ pub fn inspect(db: &Connection, r: &Run, details: bool) -> Result<()> {
             warn("Learning is incomplete")
         };
         println!("  {state}   ·   {p}/{budget} requests used. No program to test.");
+        training_stats(r);
     }
     rejections(r.id, &counts);
     if p > 0 {

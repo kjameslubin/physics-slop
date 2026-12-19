@@ -477,6 +477,40 @@ fn zero_budget_gives_starters_without_queries_or_implicit_memory() {
 }
 
 #[test]
+fn collections_are_in_scope_for_both_submissions_without_queries() {
+    let temp = lab();
+    let d = temp.path();
+    // Both compilations must resolve the same bare names and produce the same order.
+    let helper = r#"
+        fn ordered() -> Vec<u8> {
+            let map = BTreeMap::from([(2, 20u8), (1, 10u8)]);
+            let keys: BTreeSet<_> = map.keys().copied().collect();
+            let mut queue: VecDeque<_> = keys.into_iter().collect();
+            let mut heap: BinaryHeap<_> = map.values().copied().collect();
+            vec![map[&queue.pop_front().unwrap()], heap.pop().unwrap()]
+        }
+    "#;
+    let student = format!(
+        "{helper} fn run(i:Input)->Output {{
+        assert_eq!(ordered(),vec![10,20]);
+        Output{{stdout:i.stdin,files:i.files,..Output::default()}}
+    }}"
+    );
+    let learner = format!("{helper} fn learn(e:Vec<Input>,_:&mut dyn FnMut(Input)->Output,m:Vec<u8>,_:u64)->Submission{{
+        assert_eq!(query_budget(),0);
+        assert_eq!(e.len(),2);
+        assert!(m.is_empty());
+        assert_eq!(ordered(),vec![10,20]);
+        Submission{{source:{student:?}.into(),memory:ordered()}}
+    }}");
+    fs::write(d.join("learners/ordered.rs"), learner).unwrap();
+    let out = cli(d, &["learn", "--budget", "0", "ordered", "w", "cat"], true);
+    assert!(out.contains("0 requests"), "{out}");
+    let score = cli(d, &["test", "1"], true);
+    assert!(score.contains("on 1 of 1 new inputs"), "{score}");
+}
+
+#[test]
 fn diagnostics_use_the_same_novel_steps_and_saved_source_bytes() {
     let temp = lab();
     let d = temp.path();
@@ -524,7 +558,21 @@ printf '%s' "$v"
         student.len()
     );
     fs::remove_file(d.join("learners/constant.rs")).unwrap();
-    assert!(cli(d, &["inspect", "1"], true).contains(&sizes));
+    let db = Connection::open(d.join("state/induce.sqlite3")).unwrap();
+    let (total, runtime, compile): (i64, i64, i64) = db
+        .query_row(
+            "SELECT elapsed_ms,learner_ms,compile_ms FROM runs WHERE id=1",
+            [],
+            |r| Ok((r.get(0)?, r.get(1)?, r.get(2)?)),
+        )
+        .unwrap();
+    assert!(runtime >= 0 && compile > 0 && runtime + compile <= total);
+    let timing = format!("{runtime} ms  ·  compilation {compile} ms");
+    let untested = cli(d, &["inspect", "1"], true);
+    assert!(
+        untested.contains(&sizes) && untested.contains(&timing),
+        "{untested}"
+    );
     let result = cli(d, &["test", "1"], true);
     fs::rename(d.join("w"), d.join("gone")).unwrap();
     let saved = cli(d, &["inspect", "1"], true);
@@ -541,13 +589,25 @@ printf '%s' "$v"
             "{text}"
         );
         assert!(text.contains(&sizes), "{text}");
+        assert!(
+            text.lines()
+                .any(|line| line.contains("Learner runtime") && line.contains(&timing)),
+            "{text}"
+        );
     }
     // Simulate an older database. The saved mismatch fields are sufficient
     // for per-port counts, but the identity result cannot be reconstructed.
-    let db = Connection::open(d.join("state/induce.sqlite3")).unwrap();
-    db.execute("ALTER TABLE grades DROP COLUMN identity_ok", [])
-        .unwrap();
+    db.execute_batch(
+        "ALTER TABLE grades DROP COLUMN identity_ok;
+        ALTER TABLE runs DROP COLUMN learner_ms;
+        ALTER TABLE runs DROP COLUMN compile_ms;",
+    )
+    .unwrap();
     let legacy = cli(d, &["inspect", "1"], true);
+    assert!(
+        legacy.contains("Not recorded separately") && !legacy.contains(&timing),
+        "{legacy}"
+    );
     assert!(
         legacy.contains("stdout 2/7") && legacy.contains("Unavailable for this older test"),
         "{legacy}"

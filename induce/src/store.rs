@@ -17,7 +17,8 @@ pub fn open() -> Result<Connection> {
         learner TEXT NOT NULL, target TEXT NOT NULL, revision TEXT NOT NULL, code TEXT NOT NULL,
         referee TEXT NOT NULL, compiler TEXT NOT NULL, teacher TEXT NOT NULL,
         starters TEXT NOT NULL, exam TEXT NOT NULL, seed INTEGER NOT NULL, parent INTEGER REFERENCES runs,
-        status TEXT DEFAULT 'learning', student TEXT, student_sha TEXT, memory BLOB, elapsed_ms INTEGER);
+        status TEXT DEFAULT 'learning', student TEXT, student_sha TEXT, memory BLOB, elapsed_ms INTEGER,
+        learner_ms INTEGER, compile_ms INTEGER);
       CREATE TABLE IF NOT EXISTS commands(
         run INTEGER PRIMARY KEY REFERENCES runs, spec TEXT NOT NULL,
         identity TEXT NOT NULL, snapshot TEXT NOT NULL, budget INTEGER NOT NULL,
@@ -40,7 +41,7 @@ pub fn open() -> Result<Connection> {
         grade INTEGER REFERENCES grades, case_no INTEGER, step INTEGER, boundary INTEGER,
         mismatch TEXT, chain_mismatch TEXT, seen INTEGER, PRIMARY KEY(grade,case_no,step));
     ")?;
-    // A missing identity count means this grade predates the baseline.
+    // Older grades have no identity counts. Older runs only timed the whole job.
     for (table, column, migration) in [
         (
             "commands",
@@ -51,6 +52,16 @@ pub fn open() -> Result<Connection> {
             "grades",
             "identity_ok",
             "ALTER TABLE grades ADD COLUMN identity_ok INTEGER",
+        ),
+        (
+            "runs",
+            "learner_ms",
+            "ALTER TABLE runs ADD COLUMN learner_ms INTEGER",
+        ),
+        (
+            "runs",
+            "compile_ms",
+            "ALTER TABLE runs ADD COLUMN compile_ms INTEGER",
         ),
     ] {
         let has_column = |db: &Connection| -> rusqlite::Result<bool> {
@@ -86,6 +97,8 @@ pub struct Run {
     pub student_sha: Option<String>,
     pub mem_size: usize,
     pub learner_bytes: usize,
+    pub learner_ms: Option<i64>,
+    pub compile_ms: Option<i64>,
     pub referee: String,
     pub compiler: String,
     pub teacher: String,
@@ -102,7 +115,7 @@ impl Run {
         let r = db
             .query_row(
                 "SELECT id,learner,target,revision,seed,parent,status,student,student_sha,
-            coalesce(length(memory),0),referee,compiler,teacher,starters,exam,spec,snapshot,coalesce(budget,64),coalesce(seconds,90),observations.source,length(CAST(code AS BLOB))
+            coalesce(length(memory),0),referee,compiler,teacher,starters,exam,spec,snapshot,coalesce(budget,64),coalesce(seconds,90),observations.source,length(CAST(code AS BLOB)),learner_ms,compile_ms
             FROM runs LEFT JOIN commands ON commands.run=runs.id LEFT JOIN observations ON observations.run=runs.id
             WHERE (id=?1 OR learner=?2) AND (?3 IS NULL OR target=?3) ORDER BY id DESC LIMIT 1",
                 params![who.parse::<i64>().ok(), who, target],
@@ -129,6 +142,8 @@ impl Run {
                         seconds: r.get(18)?,
                         observations: r.get(19)?,
                         learner_bytes: r.get(20)?,
+                        learner_ms: r.get(21)?,
+                        compile_ms: r.get(22)?,
                         runtime_isolated: true,
                     })
                 },

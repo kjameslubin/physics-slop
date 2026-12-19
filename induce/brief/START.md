@@ -10,10 +10,9 @@ Keep useful partial explanations when a single rule fails. Try to compose them i
 
 ## Interface
 
-The harness provides these types in scope. Do not redeclare them.
+The harness supplies `BTreeMap`, `BTreeSet`, `VecDeque` and `BinaryHeap` by name in both submissions. It also provides the types below. Do not import or redeclare them.
 
 ```rust
-use std::collections::BTreeMap;
 pub type Files = BTreeMap<String, Vec<u8>>;
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
@@ -53,7 +52,7 @@ Use `let (input, output) = observe_pair(proposal);` for each experiment. This he
 Use the Rust prelude and supplied types only. No dependencies, attributes, I/O, external processes or unsafe code. The harness rejects `#` and these identifiers in either submission.
 
 ```text
-extern unsafe std core alloc mod super crate include include_str include_bytes
+extern unsafe std core alloc HashMap mod super crate include include_str include_bytes
 env option_env macro_rules println eprintln print eprint dbg asm global_asm api
 ```
 

@@ -79,6 +79,8 @@ Use a run number to pin a result. A learner name selects its latest run.
 
 `test` and `inspect` show exact matches for each port on the same new steps as the headline score. The identity baseline copies stdin to stdout, exits with code 0, leaves stderr empty and preserves every file. Each step starts with the teacher's input files. Older grades have no saved identity count. Source sizes count the saved learner and submitted student in UTF-8 bytes, excluding the runner's wrapper.
 
+Learner runtime measures wall time during the learning session, including requests and replies. Compilation time covers both builds during training. Grading does not change these times. Older runs retain only the total elapsed time.
+
 Color is automatic in terminals. Use `./induce --color=always inspect 12` to force it or `--color=never` to turn it off. In automatic mode `NO_COLOR` and redirection disable color. Binary previews show byte counts. The database retains the original bytes.
 
 ## Change an education
@@ -223,7 +225,7 @@ For a fixed command, each input contains `stdin: Vec<u8>` and `files: BTreeMap<S
 
 Return `Submission { source, memory }`. The source defines `fn run(i: Input) -> Output` and its helpers. The student gets no learning callback or stored memory. Exit 3 means the bundled student declines an input. Errors, refusals and file mismatches all count. A worker failure interrupts scoring. The CLI exits with status 2 for an operational failure. A completed evaluation can score zero.
 
-Use prelude types and pure Rust in both functions. The source check rejects attributes, explicit module paths such as `std`, external code, environment macros and direct terminal printing. See [the exact checks](src/process.rs). The limit is 2 MiB of source and 1 MiB of memory. The learner process has 90 seconds by default, including reference calls. Each student or target call has 4 seconds. Compiler time is separate.
+Use pure Rust in both functions. The runner supplies the Rust prelude and makes `BTreeMap`, `BTreeSet`, `VecDeque` and `BinaryHeap` available by name. The source check rejects `HashMap`, attributes, explicit module paths such as `std`, external code, environment macros and direct terminal printing. See [the exact checks](src/process.rs). The limit is 2 MiB of source and 1 MiB of memory. The learner process has 90 seconds by default, including reference calls. Each student or target call has 4 seconds. Compiler time is separate.
 
 ## Build and check
 

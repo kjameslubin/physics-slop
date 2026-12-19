@@ -31,6 +31,7 @@ fn check(tokens: TokenStream) -> Result<()> {
                         | "std"
                         | "core"
                         | "alloc"
+                        | "HashMap"
                         | "mod"
                         | "super"
                         | "crate"
@@ -73,7 +74,22 @@ pub fn wrap(src: &str, learning: bool, multi: bool) -> Result<String> {
     } else {
         "pub fn entry(i:Input)->Output { run(i) }"
     };
-    Ok(format!("#![forbid(unsafe_code)]\n#![allow(dead_code,unused_imports)]\nmod api {{\n{API}\n}}\nuse api::{input} as GuestInput;\nmod submission {{\nuse crate::api::{{{input} as Input,Output,Files,Submission}};\n{src}\n{bridge}\n}}\n{GUEST}"))
+    Ok(format!("#![forbid(unsafe_code)]\n#![allow(dead_code,unused_imports)]\nmod api {{\n{API}\n}}\nuse api::{input} as GuestInput;\nmod submission {{\nuse crate::api::{{{input} as Input,Output,Files,Submission}};\npub use std::collections::{{BTreeMap, BTreeSet, VecDeque, BinaryHeap}};\n{src}\n{bridge}\n}}\n{GUEST}"))
+}
+
+#[test]
+fn collection_imports_do_not_open_module_paths_or_hash_maps() {
+    for learning in [true, false] {
+        for name in ["std", "core", "alloc", "HashMap", "r#HashMap"] {
+            let err = wrap(
+                &format!("fn example() {{ let _ = {name}::new(); }}"),
+                learning,
+                true,
+            )
+            .unwrap_err();
+            assert!(err.to_string().contains("unsupported identifier"), "{err}");
+        }
+    }
 }
 
 pub struct Program {
