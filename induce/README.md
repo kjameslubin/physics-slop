@@ -75,7 +75,9 @@ Use a run number to pin a result. A learner name selects its latest run.
 - `predict 12 '3 4 2'` uses only the saved student and a saved starting snapshot. It works without the original world.
 - `compare 12 '3 4 2'` runs the student and the teacher on the same input. Neither command changes training memory or test scores. Use `--starter 2` or `--probe 5` to choose the starting files. The default is starter 1. Pre-upgrade runs saved only probes, so prediction on those runs defaults to probe 1.
 - `inspect 12` shows the scores and a practice example. `inspect 12 5` compares the final program with the saved answer to request 5. Add `--details` for file changes, budget, parent and byte counts.
-- `history` lists the last 20 runs. `./induce export 12 > student.rs` writes the student and a standalone driver. Compile it with `~/.local/bin/agent-budget heavy rustc --edition=2021 -Ccodegen-units=1 student.rs`.
+- `history` lists the last 20 runs. `./induce export 12 > student.rs` writes the student and a standalone driver. To use the same optimization settings as the runner, compile it with `~/.local/bin/agent-budget heavy rustc --edition=2021 -C opt-level=2 -C debuginfo=0 -C codegen-units=1 student.rs`.
+
+`test` and `inspect` show exact matches for each port on the same new steps as the headline score. The identity baseline copies stdin to stdout, exits with code 0, leaves stderr empty and preserves every file. Each step starts with the teacher's input files. Older grades have no saved identity count. Source sizes count the saved learner and submitted student in UTF-8 bytes, excluding the runner's wrapper.
 
 Color is automatic in terminals. Use `./induce --color=always inspect 12` to force it or `--color=never` to turn it off. In automatic mode `NO_COLOR` and redirection disable color. Binary previews show byte counts. The database retains the original bytes.
 
@@ -94,6 +96,8 @@ Memory follows the latest successful live submission with the same learner name 
 ```
 
 `--seed` defaults to 1. `--budget` caps attempts, including rejected requests, with a default of 64. A learner can stop early. Exceeding the cap fails the run. Setting a higher cap has no effect on a learner that stops after a fixed number of calls.
+
+Use `--budget 0` to measure performance from the starters alone. The learner receives the starter inputs and an empty memory by default. Any call to `ask` or `observe_pair` fails before it reaches the teacher. Use `--from N` explicitly to test a saved memory without new queries. Later runs skip zero-budget runs when they select memory automatically. You cannot combine `--budget` with `--observations`.
 
 `--seconds` sets the learner's time limit in positive whole seconds. The default is 90. It includes teacher calls and final program synthesis. Compilation is separate. Each teacher or student invocation still has 4 seconds. Use `learn --fresh --budget 256 --seconds 300` before the learner and world names for a longer run. Use `inspect RUN --details` to check both limits.
 

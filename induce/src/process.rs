@@ -90,6 +90,8 @@ impl Program {
             "--crate-name",
             "job",
             "-C",
+            "opt-level=2",
+            "-C",
             "debuginfo=0",
             "-C",
             "codegen-units=1",

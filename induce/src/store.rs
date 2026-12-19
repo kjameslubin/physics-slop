@@ -32,7 +32,7 @@ pub fn open() -> Result<Connection> {
         exit_code INTEGER, changed INTEGER, PRIMARY KEY(run,n));
       CREATE TABLE IF NOT EXISTS grades(
         id INTEGER PRIMARY KEY, run INTEGER REFERENCES runs, graded TEXT DEFAULT CURRENT_TIMESTAMP,
-        replay_ok INTEGER, replay_total INTEGER);
+        replay_ok INTEGER, replay_total INTEGER, identity_ok INTEGER);
       CREATE TABLE IF NOT EXISTS step_program(
         grade INTEGER REFERENCES grades, case_no INTEGER, step INTEGER,
         name TEXT NOT NULL, PRIMARY KEY(grade,case_no,step));
@@ -40,24 +40,36 @@ pub fn open() -> Result<Connection> {
         grade INTEGER REFERENCES grades, case_no INTEGER, step INTEGER, boundary INTEGER,
         mismatch TEXT, chain_mismatch TEXT, seen INTEGER, PRIMARY KEY(grade,case_no,step));
     ")?;
-    // The learner deadline was fixed at 90 seconds for older runs.
-    let has_seconds = |db: &Connection| -> rusqlite::Result<bool> {
-        db.query_row(
-            "SELECT EXISTS(SELECT 1 FROM pragma_table_info('commands') WHERE name='seconds')",
-            [],
-            |row| row.get(0),
-        )
-    };
-    if !has_seconds(&db)? {
-        let tx =
-            rusqlite::Transaction::new_unchecked(&db, rusqlite::TransactionBehavior::Immediate)?;
-        if !has_seconds(&tx)? {
-            tx.execute(
-                "ALTER TABLE commands ADD COLUMN seconds INTEGER NOT NULL DEFAULT 90",
-                [],
+    // A missing identity count means this grade predates the baseline.
+    for (table, column, migration) in [
+        (
+            "commands",
+            "seconds",
+            "ALTER TABLE commands ADD COLUMN seconds INTEGER NOT NULL DEFAULT 90",
+        ),
+        (
+            "grades",
+            "identity_ok",
+            "ALTER TABLE grades ADD COLUMN identity_ok INTEGER",
+        ),
+    ] {
+        let has_column = |db: &Connection| -> rusqlite::Result<bool> {
+            db.query_row(
+                "SELECT EXISTS(SELECT 1 FROM pragma_table_info(?1) WHERE name=?2)",
+                [table, column],
+                |row| row.get(0),
+            )
+        };
+        if !has_column(&db)? {
+            let tx = rusqlite::Transaction::new_unchecked(
+                &db,
+                rusqlite::TransactionBehavior::Immediate,
             )?;
+            if !has_column(&tx)? {
+                tx.execute(migration, [])?;
+            }
+            tx.commit()?;
         }
-        tx.commit()?;
     }
     Ok(db)
 }
@@ -73,6 +85,7 @@ pub struct Run {
     pub source: Option<String>,
     pub student_sha: Option<String>,
     pub mem_size: usize,
+    pub learner_bytes: usize,
     pub referee: String,
     pub compiler: String,
     pub teacher: String,
@@ -89,7 +102,7 @@ impl Run {
         let r = db
             .query_row(
                 "SELECT id,learner,target,revision,seed,parent,status,student,student_sha,
-            coalesce(length(memory),0),referee,compiler,teacher,starters,exam,spec,snapshot,coalesce(budget,64),coalesce(seconds,90),observations.source
+            coalesce(length(memory),0),referee,compiler,teacher,starters,exam,spec,snapshot,coalesce(budget,64),coalesce(seconds,90),observations.source,length(CAST(code AS BLOB))
             FROM runs LEFT JOIN commands ON commands.run=runs.id LEFT JOIN observations ON observations.run=runs.id
             WHERE (id=?1 OR learner=?2) AND (?3 IS NULL OR target=?3) ORDER BY id DESC LIMIT 1",
                 params![who.parse::<i64>().ok(), who, target],
@@ -115,6 +128,7 @@ impl Run {
                         budget: r.get(17)?,
                         seconds: r.get(18)?,
                         observations: r.get(19)?,
+                        learner_bytes: r.get(20)?,
                         runtime_isolated: true,
                     })
                 },
@@ -216,7 +230,7 @@ pub fn previous(
         .query_row(
             "SELECT id,memory FROM runs LEFT JOIN commands ON commands.run=runs.id
          WHERE learner=?1 AND revision=?2 AND status='ready' AND (?3 IS NULL OR id=?3)
-           AND (?3 IS NOT NULL OR NOT EXISTS(SELECT 1 FROM observations WHERE run=runs.id))
+           AND (?3 IS NOT NULL OR (coalesce(budget,64)>0 AND NOT EXISTS(SELECT 1 FROM observations WHERE run=runs.id)))
            AND (?4=0 OR isolated=1) ORDER BY id DESC LIMIT 1",
             params![name, revision, from, isolated],
             |r| Ok((r.get::<_, i64>(0)?, r.get::<_, Vec<u8>>(1)?)),

@@ -425,3 +425,131 @@ fn check_has_no_learner_world_or_database() {
         );
     }
 }
+
+#[test]
+fn zero_budget_gives_starters_without_queries_or_implicit_memory() {
+    let temp = lab();
+    let d = temp.path();
+    fs::write(
+        d.join("learners/control.rs"),
+        COPY.replace(
+            "for v in e.into_iter().take(1)",
+            r#"assert_eq!(e.len(),2);
+           if query_budget()==0 {assert!(m.is_empty()); assert_eq!(e[1].stdin,b"unqueried");}
+           for v in e.into_iter().take(query_budget())"#,
+        ),
+    )
+    .unwrap();
+    cli(d, &["learn", "--budget", "1", "control", "w", "cat"], true);
+    let zero = cli(d, &["learn", "--budget", "0", "control", "w", "cat"], true);
+    assert!(
+        zero.contains("0 requests") && !zero.contains("First three"),
+        "{zero}"
+    );
+    let db = Connection::open(d.join("state/induce.sqlite3")).unwrap();
+    let stored:(usize,bool,usize,usize)=db.query_row(
+        "SELECT budget,parent IS NULL,(SELECT count(*) FROM examples WHERE run=2),(SELECT count(*) FROM probes WHERE run=2)
+        FROM commands JOIN runs ON id=run WHERE id=2",[],|r|Ok((r.get(0)?,r.get(1)?,r.get(2)?,r.get(3)?))).unwrap();
+    assert_eq!(stored, (0, true, 2, 0));
+    assert!(cli(d, &["test", "2"], true).contains("2 exam inputs seen"));
+    assert!(cli(d, &["learn", "control", "w", "cat"], true).contains("from run 1"));
+    for args in [
+        ["learn", "--observations", "1", "--budget", "0", "control"],
+        ["learn", "--budget", "0", "--observations", "1", "control"],
+    ] {
+        assert!(cli(d, &args, false).contains("without a world"));
+    }
+    for (name, call) in [("copy", "ask(v)"), ("pair", "observe_pair(v)")] {
+        fs::write(
+            d.join(format!("learners/{name}.rs")),
+            COPY.replace("ask(v)", call),
+        )
+        .unwrap();
+        let failure = cli(d, &["learn", "--budget", "0", name, "w", "cat"], false);
+        assert!(failure.contains("Limit is 0."), "{failure}");
+    }
+    assert_eq!(
+        db.query_row("SELECT count(*) FROM probes WHERE run>3", [], |r| r
+            .get::<_, usize>(0))
+            .unwrap(),
+        0
+    );
+}
+
+#[test]
+fn diagnostics_use_the_same_novel_steps_and_saved_source_bytes() {
+    let temp = lab();
+    let d = temp.path();
+    let student = r#"fn run(i:Input)->Output { assert!(!cfg!(debug_assertions)); /* λ */ Output{stdout:b"fixed".to_vec(),files:i.files,..Output::default()} }"#;
+    let learner = format!(
+        r#"fn learn(_:Vec<Input>,_:&mut dyn FnMut(Input)->Output,_:Vec<u8>,_:u64)->Submission{{
+        assert!(!cfg!(debug_assertions));
+        Submission{{source:{student:?}.into(),memory:vec![]}}
+    }}"#
+    );
+    fs::write(d.join("learners/constant.rs"), &learner).unwrap();
+    fs::write(
+        d.join("w/bin/echoer"),
+        r#"#!/bin/sh
+v=$(/bin/cat)
+case "$v" in
+  write) printf x > extra ;;
+  read) test -f extra || exit 7 ;;
+  exit) printf exit; exit 9 ;;
+  warn) printf w >&2 ;;
+  both) printf w >&2; printf y > extra; v=fixed ;;
+  change) printf z > extra; v=other ;;
+esac
+printf '%s' "$v"
+"#,
+    )
+    .unwrap();
+    fs::write(
+        d.join("w/exam.json"),
+        r#"[{"stdin":"old"},{"steps":["write","read"]},
+        {"stdin":"warn"},{"stdin":"exit"},{"stdin":"fixed"},{"stdin":"both"},
+        {"stdin":"change","boundary":true}]"#,
+    )
+    .unwrap();
+    cli(
+        d,
+        &[
+            "learn", "--fresh", "--budget", "0", "constant", "w", "echoer",
+        ],
+        true,
+    );
+    let sizes = format!(
+        "learner {} bytes  ·  student {} bytes",
+        learner.len(),
+        student.len()
+    );
+    fs::remove_file(d.join("learners/constant.rs")).unwrap();
+    assert!(cli(d, &["inspect", "1"], true).contains(&sizes));
+    let result = cli(d, &["test", "1"], true);
+    fs::rename(d.join("w"), d.join("gone")).unwrap();
+    let saved = cli(d, &["inspect", "1"], true);
+    println!("{result}{saved}");
+    for text in [&result, &saved] {
+        assert!(text.contains("on 1 of 7 new inputs"), "{text}");
+        assert!(
+            text.contains("exit 6/7  ·  stdout 2/7  ·  stderr 5/7  ·  files 4/7"),
+            "{text}"
+        );
+        assert!(
+            text.lines()
+                .any(|l| l.contains("Identity baseline") && l.contains("2/7 exact")),
+            "{text}"
+        );
+        assert!(text.contains(&sizes), "{text}");
+    }
+    // Simulate an older database. The saved mismatch fields are sufficient
+    // for per-port counts, but the identity result cannot be reconstructed.
+    let db = Connection::open(d.join("state/induce.sqlite3")).unwrap();
+    db.execute("ALTER TABLE grades DROP COLUMN identity_ok", [])
+        .unwrap();
+    let legacy = cli(d, &["inspect", "1"], true);
+    assert!(
+        legacy.contains("stdout 2/7") && legacy.contains("Unavailable for this older test"),
+        "{legacy}"
+    );
+}

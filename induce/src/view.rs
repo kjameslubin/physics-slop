@@ -92,6 +92,17 @@ fn bar(label: &str, (n, d): (usize, usize)) {
     };
     println!("  {label:<19} {}   {} exact", color(blocks), color(ratio));
 }
+fn source_sizes(r: &Run) {
+    if let Some(student) = &r.source {
+        println!(
+            "  {:<19} learner {} bytes  ·  student {} bytes",
+            bold(format!("{:<19}", "Source size")),
+            r.learner_bytes,
+            student.len()
+        );
+    }
+}
+
 pub fn scores(db: &Connection, r: &Run, details: bool) -> Result<bool> {
     let Some(s) = grade::load(db, r.id)? else {
         return Ok(false);
@@ -115,6 +126,26 @@ pub fn scores(db: &Connection, r: &Run, details: bool) -> Result<bool> {
     for (name, score) in &s.by_program {
         bar(&format!("  {name}"), *score);
     }
+    if let Some(hits) = s.identity_hits {
+        bar("Identity baseline", (hits, d));
+    } else {
+        println!(
+            "  {:<19} Unavailable for this older test",
+            "Identity baseline"
+        );
+    }
+    if d > 0 {
+        let ports = grade::PORTS
+            .into_iter()
+            .zip(s.port_hits)
+            .map(|(name, hits)| format!("{name} {hits}/{d}"))
+            .collect::<Vec<_>>()
+            .join("  ·  ");
+        println!("  {} {ports}", bold(format!("{:<19}", "Exact by port")));
+    } else {
+        println!("  {:<19} No new inputs", "Exact by port");
+    }
+    source_sizes(r);
     bar("Practice repeats", s.replay);
     println!("  A match requires the same output, exit status and files.");
     if s.overlap() > 0 {
@@ -434,6 +465,7 @@ pub fn inspect(db: &Connection, r: &Run, details: bool) -> Result<()> {
     if available {
         if !scores(db, r, details)? {
             println!("  {}", warn("Program saved. Accuracy has not been tested."));
+            source_sizes(r);
             if r.referee != crate::referee_hash()? || r.compiler != crate::compiler()? {
                 println!("  The build changed. Start a new run to test this learner.");
             } else {
@@ -505,12 +537,8 @@ pub fn inspect(db: &Connection, r: &Run, details: bool) -> Result<()> {
                 .map(|n| format!("started with memory from run {n}"))
                 .unwrap_or("started with empty memory".into())
         );
-        if let Some(s) = &r.source {
-            println!(
-                "  {} bytes of Rust source   ·   {} bytes of saved memory",
-                s.len(),
-                r.mem_size
-            )
+        if r.source.is_some() {
+            println!("  {} bytes of saved memory", r.mem_size)
         }
     } else {
         println!(

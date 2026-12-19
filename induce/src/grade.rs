@@ -5,6 +5,8 @@ use crate::{
 use anyhow::{Context, Result};
 use rusqlite::{params, Connection, OptionalExtension};
 
+pub const PORTS: [&str; 4] = ["exit", "stdout", "stderr", "files"];
+
 pub fn mismatch(expected: &Output, actual: &Output) -> String {
     let mut fields = vec![];
     if expected.exit_code != actual.exit_code {
@@ -45,6 +47,7 @@ pub fn test(db: &mut Connection, r: &Run) -> Result<i64> {
         params![r.id, hits, total],
     )?;
     let g = tx.last_insert_rowid();
+    let mut identity_hits = 0usize;
     for (j, case) in cases.iter().enumerate() {
         let mut truth = case.initial.clone();
         let mut chain = truth.clone();
@@ -66,6 +69,16 @@ pub fn test(db: &mut Connection, r: &Run) -> Result<i64> {
                 })?
             };
             let expected = world.ask(&i)?;
+            // Use the same teacher-supplied starting files and novelty mask
+            // as the student's step score, including inside sequences.
+            if !overlap
+                && expected.exit_code == 0
+                && expected.stdout == i.stdin
+                && expected.stderr.is_empty()
+                && expected.files == i.files
+            {
+                identity_hits += 1;
+            }
             tx.execute(
                 "INSERT INTO steps VALUES(?,?,?,?,?,?,?)",
                 params![
@@ -88,6 +101,10 @@ pub fn test(db: &mut Connection, r: &Run) -> Result<i64> {
             chain = rolled.files;
         }
     }
+    tx.execute(
+        "UPDATE grades SET identity_ok=? WHERE id=?",
+        params![identity_hits, g],
+    )?;
     r.world(true)?;
     tx.commit()?;
     Ok(g)
@@ -106,6 +123,8 @@ pub struct Scores {
     pub main: Counts,
     pub boundary: Counts,
     pub novel: (usize, usize),
+    pub port_hits: [usize; PORTS.len()],
+    pub identity_hits: Option<usize>,
     pub by_program: std::collections::BTreeMap<String, (usize, usize)>,
     pub first_miss: Option<(usize, usize, String)>,
 }
@@ -117,21 +136,23 @@ impl Scores {
 pub fn load(db: &Connection, run: i64) -> Result<Option<Scores>> {
     let grade = db
         .query_row(
-            "SELECT id,replay_ok,replay_total FROM grades WHERE run=? ORDER BY id DESC LIMIT 1",
+            "SELECT id,replay_ok,replay_total,identity_ok FROM grades WHERE run=? ORDER BY id DESC LIMIT 1",
             [run],
             |r| {
                 Ok((
                     r.get::<_, i64>(0)?,
                     (r.get::<_, usize>(1)?, r.get::<_, usize>(2)?),
+                    r.get::<_, Option<usize>>(3)?,
                 ))
             },
         )
         .optional()?;
-    let Some((id, replay)) = grade else {
+    let Some((id, replay, identity_hits)) = grade else {
         return Ok(None);
     };
     let mut s = Scores {
         replay,
+        identity_hits,
         ..Scores::default()
     };
     let mut stmt=db.prepare("SELECT case_no,step,boundary,mismatch,chain_mismatch,seen,name FROM steps LEFT JOIN step_program USING(grade,case_no,step) WHERE grade=? ORDER BY case_no,step")?;
@@ -158,6 +179,9 @@ pub fn load(db: &Connection, run: i64) -> Result<Option<Scores>> {
         if fresh {
             s.novel.1 += 1;
             s.novel.0 += usize::from(ok);
+            for (name, hits) in PORTS.into_iter().zip(&mut s.port_hits) {
+                *hits += usize::from(!miss.split(',').any(|field| field == name));
+            }
         }
         if step == 1 {
             c.cases += 1;

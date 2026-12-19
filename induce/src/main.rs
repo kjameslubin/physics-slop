@@ -36,7 +36,7 @@ const HELP: &str = "induce   ·   Learn a command from its behavior
   ./induce history
 
 Options before LEARNER
-  --budget N          maximum requests including rejections, default 64
+  --budget N          maximum requests including rejections, default 64. Use 0 for starters only
   --seconds N         learner time limit including requests, default 90
   --fresh | --from N  start empty or inherit one run of this learner revision
   --observations N    use run N's saved inputs and replies with empty memory
@@ -122,9 +122,13 @@ fn options(args: &[String], isolated: bool) -> Result<(&str, Training, Options)>
         return Ok((pos[0], Training::Saved(id), opts));
     }
     ensure!(
-        opts.budget.is_none_or(|n| n > 0 && n <= i64::MAX as usize),
-        "budget must be positive"
+        opts.budget.is_none_or(|n| n <= i64::MAX as usize),
+        "budget is too large"
     );
+    // A zero-query control must not silently inherit prior training.
+    if opts.budget == Some(0) && opts.from.is_none() {
+        opts.fresh = true;
+    }
     ensure!(opts.seed.is_none_or(|n| n >= 0), "use a nonnegative seed");
     ensure!(
         !opts.fresh || opts.from.is_none(),
@@ -287,6 +291,14 @@ fn learn(
         view::title(id, name, target);
         view::mode(isolated);
         let sender = match &practice {
+            Practice::Live(_) if budget == 0 => {
+                println!(
+                    "  {}   {} starters  ·  no queries  ·  {seconds}s limit",
+                    cyan("Budget 0"),
+                    starters.len()
+                );
+                name.to_string()
+            }
             Practice::Live(_) => {
                 println!("  {name} is building a program to imitate {target}.");
                 println!("  Limits   up to {budget} requests  ·  {seconds}s of learning time.");
@@ -317,14 +329,16 @@ fn learn(
         if let Some(p) = parent {
             println!("  Starting memory   {} B from run {p}", memory.len())
         }
-        println!(
-            "\n  {}",
-            bold(if trace {
-                "All practice requests"
-            } else {
-                "First three requests   ·   use --trace to see every request"
-            })
-        );
+        if budget > 0 {
+            println!(
+                "\n  {}",
+                bold(if trace {
+                    "All practice requests"
+                } else {
+                    "First three requests   ·   use --trace to see every request"
+                })
+            );
+        }
         sender
     };
     let start = Instant::now();
