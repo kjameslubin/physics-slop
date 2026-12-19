@@ -93,9 +93,13 @@ Memory follows the latest successful submission with the same learner name and s
 ~/.local/bin/agent-budget heavy ./induce learn --from 11 --seed 17 --budget 1000 branchloom worlds/loops loops c
 ```
 
-`--seed` defaults to 1. `--budget` caps calls to the teacher, with a default of 64. A learner can stop early. Exceeding the cap fails the run. Setting a higher cap has no effect on a learner that stops after a fixed number of calls.
+`--seed` defaults to 1. `--budget` caps attempts, including rejected requests, with a default of 64. A learner can stop early. Exceeding the cap fails the run. Setting a higher cap has no effect on a learner that stops after a fixed number of calls.
+
+`--seconds` sets the learner's time limit in positive whole seconds. The default is 90. It includes teacher calls and final program synthesis. Compilation is separate. Each teacher or student invocation still has 4 seconds. Use `learn --fresh --budget 256 --seconds 300` before the learner and world names for a longer run. Use `inspect RUN --details` to check both limits.
 
 During learning, the runner supplies `query_budget() -> usize`. It returns the total number of `ask` calls allowed across all executables in this run. The value stays constant after each call. Track calls locally if you need the remaining count. The submitted `run` function has no access to this helper.
+
+When the runner rejects a practice request or a resulting filename, `ask` returns `exit_code = -1`, a reason in `stderr`, empty `stdout` and the original input files. The learner can try again with a different request. The runner saves rejections for inspection and excludes them from teacher exit counts, practice replay and exposure checks. Starters still count as seen. A normal nonzero exit from a teacher remains an observation. Malformed protocol frames, isolation failures, unsafe file types and timeouts still stop the run. Grading and `compare` still require a valid teacher response.
 
 ## Supply a world
 
@@ -181,7 +185,7 @@ For a fixed command, each input contains `stdin: Vec<u8>` and `files: BTreeMap<S
 
 Return `Submission { source, memory }`. The source defines `fn run(i: Input) -> Output` and its helpers. The student gets no learning callback or stored memory. Exit 3 means the bundled student declines an input. Errors, refusals and file mismatches all count. A worker failure interrupts scoring. The CLI exits with status 2 for an operational failure. A completed evaluation can score zero.
 
-Use prelude types and pure Rust in both functions. The source check rejects attributes, explicit module paths such as `std`, external code, environment macros and direct terminal printing. See [the exact checks](src/process.rs). The limit is 2 MiB of source and 1 MiB of memory. The learner process has 90 seconds, including reference calls. Each student or target call has 4 seconds. Compiler time is separate.
+Use prelude types and pure Rust in both functions. The source check rejects attributes, explicit module paths such as `std`, external code, environment macros and direct terminal printing. See [the exact checks](src/process.rs). The limit is 2 MiB of source and 1 MiB of memory. The learner process has 90 seconds by default, including reference calls. Each student or target call has 4 seconds. Compiler time is separate.
 
 ## Build and check
 

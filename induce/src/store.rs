@@ -1,7 +1,7 @@
 use crate::{
     api::*,
     digest, files, legacy,
-    world::{Spec, World},
+    world::{Spec, World, REJECTED},
 };
 use anyhow::{ensure, Context, Result};
 use rusqlite::{params, Connection, OptionalExtension};
@@ -21,7 +21,7 @@ pub fn open() -> Result<Connection> {
       CREATE TABLE IF NOT EXISTS commands(
         run INTEGER PRIMARY KEY REFERENCES runs, spec TEXT NOT NULL,
         identity TEXT NOT NULL, snapshot TEXT NOT NULL, budget INTEGER NOT NULL,
-        isolated INTEGER NOT NULL);
+        isolated INTEGER NOT NULL, seconds INTEGER NOT NULL DEFAULT 90);
       CREATE TABLE IF NOT EXISTS examples(
         run INTEGER REFERENCES runs, n INTEGER, request TEXT NOT NULL, PRIMARY KEY(run,n));
       CREATE TABLE IF NOT EXISTS probes(
@@ -37,6 +37,25 @@ pub fn open() -> Result<Connection> {
         grade INTEGER REFERENCES grades, case_no INTEGER, step INTEGER, boundary INTEGER,
         mismatch TEXT, chain_mismatch TEXT, seen INTEGER, PRIMARY KEY(grade,case_no,step));
     ")?;
+    // The learner deadline was fixed at 90 seconds for older runs.
+    let has_seconds = |db: &Connection| -> rusqlite::Result<bool> {
+        db.query_row(
+            "SELECT EXISTS(SELECT 1 FROM pragma_table_info('commands') WHERE name='seconds')",
+            [],
+            |row| row.get(0),
+        )
+    };
+    if !has_seconds(&db)? {
+        let tx =
+            rusqlite::Transaction::new_unchecked(&db, rusqlite::TransactionBehavior::Immediate)?;
+        if !has_seconds(&tx)? {
+            tx.execute(
+                "ALTER TABLE commands ADD COLUMN seconds INTEGER NOT NULL DEFAULT 90",
+                [],
+            )?;
+        }
+        tx.commit()?;
+    }
     Ok(db)
 }
 pub struct Run {
@@ -58,6 +77,7 @@ pub struct Run {
     pub spec: Option<Spec>,
     pub snapshot: Option<String>,
     pub budget: usize,
+    pub seconds: u32,
     pub runtime_isolated: bool,
 }
 impl Run {
@@ -65,7 +85,7 @@ impl Run {
         let r = db
             .query_row(
                 "SELECT id,learner,target,revision,seed,parent,status,student,student_sha,
-            coalesce(length(memory),0),referee,compiler,teacher,starters,exam,spec,snapshot,coalesce(budget,64) FROM runs LEFT JOIN commands ON commands.run=runs.id
+            coalesce(length(memory),0),referee,compiler,teacher,starters,exam,spec,snapshot,coalesce(budget,64),coalesce(seconds,90) FROM runs LEFT JOIN commands ON commands.run=runs.id
             WHERE (id=?1 OR learner=?2) AND (?3 IS NULL OR target=?3) ORDER BY id DESC LIMIT 1",
                 params![who.parse::<i64>().ok(), who, target],
                 |r| {
@@ -88,6 +108,7 @@ impl Run {
                         spec: r.get::<_,Option<String>>(15)?.map(|s|serde_json::from_str(&s)).transpose().map_err(|e| rusqlite::Error::FromSqlConversionFailure(15,rusqlite::types::Type::Text,Box::new(e)))?,
                         snapshot: r.get(16)?,
                         budget: r.get(17)?,
+                        seconds: r.get(18)?,
                         runtime_isolated: true,
                     })
                 },
@@ -233,7 +254,7 @@ pub fn exposures(db: &Connection, r: &Run) -> Result<std::collections::HashSet<S
         SELECT runs.id,target,teacher,spec FROM runs JOIN ancestry ON runs.id=ancestry.id
         LEFT JOIN commands ON commands.run=runs.id")?;
     let mut seen = std::collections::HashSet::new();
-    let mut requests=db.prepare("SELECT request FROM probes WHERE run=?1 UNION ALL SELECT request FROM examples WHERE run=?1")?;
+    let mut requests=db.prepare("SELECT request FROM probes WHERE run=?1 AND exit_code!=?2 UNION ALL SELECT request FROM examples WHERE run=?1")?;
     let mut rows = ids.query([r.id])?;
     while let Some(row) = rows.next()? {
         let teacher: String = row.get(2)?;
@@ -241,7 +262,7 @@ pub fn exposures(db: &Connection, r: &Run) -> Result<std::collections::HashSet<S
             Some(json) => serde_json::from_str(&json)?,
             None => legacy::spec(&row.get::<_, String>(1)?)?,
         };
-        let mut frames = requests.query([row.get::<_, i64>(0)?])?;
+        let mut frames = requests.query(params![row.get::<_, i64>(0)?, REJECTED])?;
         while let Some(frame) = frames.next()? {
             let input =
                 Input::parse(frame.get_ref(0)?.as_str()?).context("corrupt saved request")?;
@@ -278,6 +299,27 @@ pub fn probe(db: &Connection, run: i64, n: usize) -> Result<(Input, Output)> {
         Output::parse(&a).context("corrupt response")?,
     ))
 }
-pub fn count(db: &Connection, id: i64) -> Result<(usize, usize, usize)> {
-    Ok(db.query_row("SELECT count(*),coalesce(sum(exit_code!=0),0),coalesce(sum(changed),0) FROM probes WHERE run=?",[id],|r|Ok((r.get(0)?,r.get(1)?,r.get(2)?)))?)
+pub struct Practice {
+    pub requests: usize,
+    pub nonzero: usize,
+    pub changed: usize,
+    pub rejected: usize,
+    pub first_rejected: Option<usize>,
+}
+pub fn count(db: &Connection, id: i64) -> Result<Practice> {
+    Ok(db.query_row(
+        "SELECT count(*), count(*) FILTER (WHERE exit_code>0), coalesce(sum(changed),0),
+         count(*) FILTER (WHERE exit_code=?2), min(n) FILTER (WHERE exit_code=?2)
+         FROM probes WHERE run=?1",
+        params![id, REJECTED],
+        |r| {
+            Ok(Practice {
+                requests: r.get(0)?,
+                nonzero: r.get(1)?,
+                changed: r.get(2)?,
+                rejected: r.get(3)?,
+                first_rejected: r.get(4)?,
+            })
+        },
+    )?)
 }

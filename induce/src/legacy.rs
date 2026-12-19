@@ -1,7 +1,7 @@
 // Compatibility with the two original exercises and existing run IDs.
 use crate::{
     api::*,
-    world::{Spec, World},
+    world::{Rejection, Spec, World},
 };
 use anyhow::{ensure, Result};
 use std::path::PathBuf;
@@ -67,18 +67,18 @@ pub fn setup(world: &World, sql: &str) -> Result<Files> {
 
 pub fn check(alias: &str, input: &Input) -> Result<()> {
     if alias == "upper" {
-        ensure!(input.files.is_empty(), "upper cannot use files");
+        ensure!(input.files.is_empty(), Rejection("upper cannot use files"));
     } else {
         ensure!(
             input.files.keys().all(|k| k == "main.db"),
-            "SQLite accepts only main.db"
+            Rejection("SQLite accepts only main.db")
         );
         ensure!(
             !input
                 .stdin
                 .split(|&b| b == b'\n' || b == b'\r')
                 .any(|line| line.iter().find(|b| !b.is_ascii_whitespace()) == Some(&b'.')),
-            "SQLite shell commands are disabled"
+            Rejection("SQLite shell commands are disabled")
         );
     }
     Ok(())
@@ -87,7 +87,7 @@ pub fn check(alias: &str, input: &Input) -> Result<()> {
 pub fn check_output(alias: &str, files: &Files) -> Result<()> {
     ensure!(
         files.keys().all(|k| alias != "upper" && k == "main.db"),
-        "target created an unsupported file"
+        Rejection("target created an unsupported file")
     );
     Ok(())
 }

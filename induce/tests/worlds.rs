@@ -128,6 +128,68 @@ fn general_file_snapshots_and_limits() {
     assert!(cli(d, &["learn", "copy", "w", "cat"], false).contains("links"));
 }
 #[test]
+fn invalid_result_file_is_rejected_only_in_practice() {
+    let t = lab();
+    let d = t.path();
+    fs::write(
+        d.join("w/bin/echoer"),
+        "#!/bin/sh\nif [ \"$(/bin/cat)\" = old ]; then printf x > 'bad\nname'; else exit 7; fi\n",
+    )
+    .unwrap();
+    fs::write(d.join("learners/observe.rs"),r#"
+    fn learn(x:Vec<Input>,ask:&mut dyn FnMut(Input)->Output,_:Vec<u8>,_:u64)->Submission{
+        let a=ask(x[0].clone());
+        assert_eq!(a.exit_code,-1);
+        assert_eq!(a.files,x[0].files);
+        assert!(String::from_utf8(a.stderr).unwrap().contains("control"));
+        assert_eq!(ask(x[1].clone()).exit_code,7);
+        Submission{memory:vec![],source:"fn run(i:Input)->Output{Output{exit_code:7,files:i.files,..Output::default()}}".into()}
+    }
+    "#).unwrap();
+    let trace = cli(
+        d,
+        &["learn", "--budget", "2", "observe", "w", "echoer"],
+        true,
+    );
+    assert!(
+        trace.contains("1 rejected") && trace.contains("1 nonzero"),
+        "{trace}"
+    );
+    assert!(cli(d, &["inspect", "1", "2"], true).contains("Exact match"));
+    assert!(cli(d, &["compare", "1", "old"], false).contains("control characters"));
+    assert!(cli(d, &["test", "1"], false).contains("control characters"));
+}
+
+#[test]
+fn learner_seconds_are_enforced_and_saved_for_existing_databases() {
+    let t = lab();
+    let d = t.path();
+    fs::create_dir(d.join("state")).unwrap();
+    let db = Connection::open(d.join("state/induce.sqlite3")).unwrap();
+    db.execute_batch("CREATE TABLE commands(run INTEGER PRIMARY KEY, spec TEXT NOT NULL,
+        identity TEXT NOT NULL, snapshot TEXT NOT NULL, budget INTEGER NOT NULL, isolated INTEGER NOT NULL);
+        INSERT INTO commands VALUES(99,'{}','','',64,1);").unwrap();
+    for value in ["0", "-1", "2.5"] {
+        assert!(
+            cli(d, &["learn", "--seconds", value, "copy", "w", "cat"], false).contains("--seconds")
+        );
+    }
+    fs::write(d.join("learners/spin.rs"),"fn learn(_:Vec<Input>,_:&mut dyn FnMut(Input)->Output,_:Vec<u8>,_:u64)->Submission{loop{}}").unwrap();
+    let failure = cli(d, &["learn", "--seconds", "1", "spin", "w", "cat"], false);
+    assert!(failure.contains("worker exceeded 1s"), "{failure}");
+    assert!(cli(d, &["inspect", "1", "--details"], true).contains("1s learning limit"));
+    cli(d, &["learn", "copy", "w", "cat"], true);
+    let seconds: Vec<u32> = db
+        .prepare("SELECT seconds FROM commands ORDER BY run")
+        .unwrap()
+        .query_map([], |r| r.get(0))
+        .unwrap()
+        .collect::<Result<_, _>>()
+        .unwrap();
+    assert_eq!(seconds, [1, 90, 90]);
+}
+
+#[test]
 fn configured_budget_is_enforced_by_the_harness() {
     let temp = lab();
     let d = temp.path();

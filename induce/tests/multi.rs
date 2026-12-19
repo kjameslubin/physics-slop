@@ -121,16 +121,78 @@ fn feedback_can_choose_a_new_argument_and_reuse_files() {
     );
     assert!(check.contains("binary data (2 bytes)"), "{check}");
     assert!(cli(d, &["learn", "--budget", "1", "probe", "unix"], false).contains("Limit is 1."));
+}
+
+#[test]
+fn rejected_requests_spend_budget_and_leave_the_world_unchanged() {
+    let t = lab();
+    let d = t.path();
     fs::write(
         d.join("learners/invalid.rs"),
         r#"
-    fn learn(mut x:Vec<Input>,ask:&mut dyn FnMut(Input)->Output,_:Vec<u8>,_:u64)->Submission{
-        x[0].argv[0]="../cat".to_string(); ask(x.remove(0)); unreachable!()
+    fn learn(x:Vec<Input>,ask:&mut dyn FnMut(Input)->Output,_:Vec<u8>,_:u64)->Submission{
+        let mut bad=x[0].clone();
+        bad.argv[0]="../cat".to_string();
+        let denied=ask(bad);
+        assert_eq!(denied.exit_code,-1);
+        assert!(denied.stdout.is_empty() && !denied.stderr.is_empty());
+        assert_eq!(denied.files,x[0].files);
+        let mut bad=x[1].clone();
+        bad.files.insert("../out".into(),vec![1]);
+        let denied=ask(bad.clone());
+        assert_eq!(denied.exit_code,-1);
+        assert_eq!(denied.files,bad.files);
+        let mut valid=x[1].clone();
+        valid.argv=vec!["cat".into()];
+        valid.stdin=b"ok".to_vec();
+        let reply=ask(valid);
+        assert_eq!(reply.exit_code,0);
+        assert_eq!(reply.stdout,b"ok");
+        Submission{memory:vec![],source:"fn run(i:Input)->Output{Output{stdout:i.stdin,files:i.files,..Output::default()}}".into()}
     }
     "#,
     )
     .unwrap();
-    assert!(cli(d, &["learn", "invalid", "unix"], false).contains("choose an executable"));
+    let trace = cli(
+        d,
+        &[
+            "learn",
+            "--trace",
+            "--budget",
+            "3",
+            "--seconds",
+            "300",
+            "invalid",
+            "unix",
+        ],
+        true,
+    );
+    assert!(
+        trace.contains("choose an executable") && trace.contains("traversal"),
+        "{trace}"
+    );
+    assert!(
+        trace.contains("3 requests, 0 nonzero") && trace.contains("2 rejected"),
+        "{trace}"
+    );
+    let detail = cli(d, &["inspect", "1", "--details"], true);
+    assert!(detail.contains("300s learning limit") && detail.contains("3/3 requests used"));
+    let args = ["inspect", "1", "1"];
+    let saved = support::check(support::command(d, &args), &args, true);
+    assert!(
+        saved.contains("Rejected") && !saved.contains("Mismatch"),
+        "{saved}"
+    );
+    let score = cli(d, &["test", "1"], true);
+    assert!(score.contains("1/1 exact"), "{score}");
+    let db = Connection::open(d.join("state/induce.sqlite3")).unwrap();
+    let replay: i64 = db
+        .query_row("SELECT replay_total FROM grades WHERE run=1", [], |r| {
+            r.get(0)
+        })
+        .unwrap();
+    assert_eq!(replay, 1);
+    assert!(cli(d, &["learn", "--budget", "2", "invalid", "unix"], false).contains("Limit is 2."));
 }
 
 #[test]

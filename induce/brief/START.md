@@ -55,6 +55,8 @@ extern unsafe std core alloc mod super crate include include_str include_bytes
 env option_env macro_rules println eprintln print eprint dbg asm global_asm api
 ```
 
-Keep argv within 256 strings and 64 KiB total, with no NULs. Stdin can contain up to 64 KiB. Use at most 512 regular files totaling 4 MiB. Use relative paths up to 1024 bytes and 32 components. No empty components, control characters, dot or parent components. Invalid requests can end learning.
+Keep argv within 256 strings and 64 KiB total, with no NULs. Stdin can contain up to 64 KiB. Use at most 512 regular files totaling 4 MiB. Use relative paths up to 1024 bytes and 32 components. No empty components, control characters, dot or parent components.
 
-Each source file can contain up to 2 MiB. Memory can contain up to 1 MiB. Learning has 90 seconds including calls. Each individual program invocation has 4 seconds. For heavy local builds or tests use `~/.local/bin/agent-budget heavy` before the command.
+A rejected request costs one call. The runner returns `exit_code = -1`, the reason in `stderr`, empty `stdout` and the original input files. You can try a different input. Malformed frames, unsafe file types and timeouts can still end learning.
+
+Each source file can contain up to 2 MiB. Memory can contain up to 1 MiB. Learning has 90 seconds by default, including calls and final program synthesis. Each individual program invocation has 4 seconds. For heavy local builds or tests use `~/.local/bin/agent-budget heavy` before the command.

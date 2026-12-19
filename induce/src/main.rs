@@ -32,7 +32,8 @@ const HELP: &str = "induce   ·   Learn a command from its behavior
   ./induce history
 
 Options before LEARNER
-  --budget N          maximum teacher calls, default 64
+  --budget N          maximum requests including rejections, default 64
+  --seconds N         learner time limit including requests, default 90
   --fresh | --from N  start empty or inherit one run of this learner revision
   --seed N            repeat a search with the same seed, default 1
   --trace             show every request
@@ -52,6 +53,7 @@ struct Options {
     from: Option<i64>,
     seed: i64,
     budget: usize,
+    seconds: u32,
 }
 
 fn options(args: &[String], isolated: bool) -> Result<(&str, Spec, Options)> {
@@ -61,6 +63,7 @@ fn options(args: &[String], isolated: bool) -> Result<(&str, Spec, Options)> {
         from: None,
         seed: 1,
         budget: 64,
+        seconds: 90,
     };
     let mut it = args.iter().map(String::as_str);
     let mut pos = vec![];
@@ -71,6 +74,14 @@ fn options(args: &[String], isolated: bool) -> Result<(&str, Spec, Options)> {
             "--isolated" => ensure!(isolated, "conflicting isolation options"),
             "--seed" => opts.seed = it.next().context("missing seed")?.parse()?,
             "--budget" => opts.budget = it.next().context("missing budget")?.parse()?,
+            "--seconds" => {
+                opts.seconds = it
+                    .next()
+                    .context("missing seconds")?
+                    .parse()
+                    .context("--seconds requires a positive whole number")?;
+                ensure!(opts.seconds > 0, "--seconds must be positive");
+            }
             "--from" => opts.from = Some(it.next().context("missing parent run")?.parse()?),
             flag if flag.starts_with('-') => bail!("unknown option {flag}"),
             other => {
@@ -132,6 +143,7 @@ fn learn(db: &mut Connection, args: &[String], isolated: bool) -> Result<()> {
         from,
         seed,
         budget,
+        seconds,
     } = opts;
     if isolated {
         isolation::verify()?;
@@ -153,14 +165,15 @@ fn learn(db: &mut Connection, args: &[String], isolated: bool) -> Result<()> {
         params![name,target,revision,code,referee,compiler,teacher,digest(world.starters.as_bytes()),digest(world.exam.as_bytes()),seed,parent])?;
     let id = tx.last_insert_rowid();
     tx.execute(
-        "INSERT INTO commands(run,spec,identity,snapshot,budget,isolated) VALUES(?,?,?,?,?,?)",
+        "INSERT INTO commands(run,spec,identity,snapshot,budget,isolated,seconds) VALUES(?,?,?,?,?,?,?)",
         params![
             id,
             serde_json::to_string(&world.spec)?,
             world.spec.identity(&teacher),
             files::hash(&world.initial),
             budget,
-            isolated
+            isolated,
+            seconds
         ],
     )?;
     for (n, i) in starters.iter().enumerate() {
@@ -176,7 +189,8 @@ fn learn(db: &mut Connection, args: &[String], isolated: bool) -> Result<()> {
     view::title(id, name, target);
     view::mode(isolated);
     println!("  {name} is building a program to imitate {target}.");
-    println!("  It gets up to {budget} tries. The replies below come from {target}.");
+    println!("  Limits   up to {budget} requests  ·  {seconds}s of learning time.");
+    println!("  The replies below come from {target}. The runner marks rejected requests.");
     if parent.is_some() {
         println!("  Starting memory   {origin}")
     }
@@ -192,14 +206,14 @@ fn learn(db: &mut Connection, args: &[String], isolated: bool) -> Result<()> {
     let attempt = (|| -> Result<()> {
         let learner = process::Program::compile(&code, true, isolated, multi)?;
         let mut n = 0usize;
-        let student = learner.learn(&starters, seed as u64, &memory, budget, |i| {
+        let student = learner.learn(&starters, seed as u64, &memory, budget, seconds, |i| {
             ensure!(
                 n < budget,
                 "learner requested probe {}. Limit is {budget}.",
                 n + 1
             );
             n += 1;
-            let o = world.ask(&i).with_context(|| format!("probe {n}"))?;
+            let o = world.practice(&i).with_context(|| format!("probe {n}"))?;
             store::record(db, id, n, &i, &o)?;
             if trace || n <= 3 {
                 view::show_request(n, name, target, &i, &o);
@@ -220,11 +234,13 @@ fn learn(db: &mut Connection, args: &[String], isolated: bool) -> Result<()> {
             "UPDATE runs SET status='ready',elapsed_ms=? WHERE id=?",
             params![start.elapsed().as_millis() as i64, id],
         )?;
-        let (_, errors, _) = store::count(db, id)?;
+        let counts = store::count(db, id)?;
         println!(
-            "\n  {}   {n} requests, {errors} nonzero exit codes.",
-            bold(format!("Run {id} saved."))
+            "\n  {}   {n} requests, {} nonzero exit codes.",
+            bold(format!("Run {id} saved.")),
+            counts.nonzero
         );
+        view::rejections(id, &counts);
         println!(
             "\n  {}  Check it on new inputs\n  {}\n",
             warn("Untested."),
@@ -237,7 +253,10 @@ fn learn(db: &mut Connection, args: &[String], isolated: bool) -> Result<()> {
         Ok(())
     })();
     if attempt.is_err() {
-        db.execute("UPDATE runs SET status='failed' WHERE id=?", [id])?;
+        db.execute(
+            "UPDATE runs SET status='failed', elapsed_ms=? WHERE id=?",
+            params![start.elapsed().as_millis() as i64, id],
+        )?;
     }
     attempt
 }
@@ -404,15 +423,11 @@ fn cli() -> Result<()> {
                 get(1)?.to_owned()
             };
             let mut r = Run::get(&db, &who, None)?;
-            if args.len() == 3 && r.status == "ready" {
-                r.prepare_runtime(isolated)?;
+            if let Some(n) = args.get(2) {
+                view::probe(&db, &mut r, n.parse()?, details, isolated)?
+            } else {
+                view::inspect(&db, &r, details)?
             }
-            view::inspect(
-                &db,
-                &r,
-                args.get(2).map(|s| s.parse()).transpose()?,
-                details,
-            )?
         }
         "test" if matches!(args.len(), 2 | 3) => {
             let mut r = Run::get(&db, get(1)?, args.get(2).map(String::as_str))?;

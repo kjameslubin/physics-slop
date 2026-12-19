@@ -7,6 +7,18 @@ use std::{
     path::{Path, PathBuf},
 };
 
+// A process exit status cannot be negative. Only the training callback
+// translates these validation errors. No OS or sandbox diagnostics cross it.
+pub const REJECTED: i32 = -1;
+#[derive(Debug)]
+pub struct Rejection(pub &'static str);
+impl std::fmt::Display for Rejection {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.write_str(self.0)
+    }
+}
+impl std::error::Error for Rejection {}
+
 #[derive(Clone, Serialize, Deserialize)]
 pub struct Spec {
     pub folder: PathBuf,
@@ -82,21 +94,22 @@ impl Spec {
         if !self.multi() {
             ensure!(
                 argv.is_empty(),
-                "fixed command does not take a second command"
+                Rejection("fixed command does not take a second command")
             );
             return Ok(());
         }
-        ensure!(
-            argv.first()
-                .is_some_and(|name| self.programs.contains_key(name)),
-            "choose an executable in world/bin ({})",
-            self.label()
-        );
+        if !argv
+            .first()
+            .is_some_and(|name| self.programs.contains_key(name))
+        {
+            return Err(Rejection("choose an executable in world/bin"))
+                .with_context(|| format!("available commands: {}", self.label()));
+        }
         ensure!(
             argv.len() <= 256
                 && argv.iter().map(String::len).sum::<usize>() <= 65536
                 && argv.iter().all(|v| !v.contains('\0')),
-            "invalid or oversized argument list"
+            Rejection("invalid or oversized argument list")
         );
         Ok(())
     }
@@ -370,8 +383,24 @@ impl World {
             })
             .collect()
     }
+    pub fn practice(&self, input: &Input) -> Result<Output> {
+        self.ask(input).or_else(|error| {
+            let Some(reason) = error.downcast_ref::<Rejection>() else {
+                return Err(error);
+            };
+            Ok(Output {
+                exit_code: REJECTED,
+                stderr: reason.0.as_bytes().to_vec(),
+                files: input.files.clone(),
+                ..Output::default()
+            })
+        })
+    }
     pub fn ask(&self, input: &Input) -> Result<Output> {
-        ensure!(input.stdin.len() <= 65536, "input exceeds 64 KiB");
+        ensure!(
+            input.stdin.len() <= 65536,
+            Rejection("input exceeds 64 KiB")
+        );
         if let Some(alias) = &self.spec.alias {
             legacy::check(alias, input)?;
         }

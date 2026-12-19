@@ -267,6 +267,10 @@ pub fn show_request(n: usize, name: &str, world: &str, i: &Input, o: &Output) {
         i.stdin.len()
     );
     println!("    {name:<11} {}", request(i, 70));
+    if o.exit_code == crate::world::REJECTED {
+        println!("    {:<11} {}", "Runner", rejection(o));
+        return;
+    }
     let effect = reply(i, o);
     println!(
         "    {:<11} {}",
@@ -277,6 +281,23 @@ pub fn show_request(n: usize, name: &str, world: &str, i: &Input, o: &Output) {
             warn(effect)
         }
     );
+}
+
+fn rejection(o: &Output) -> String {
+    warn(format!("Rejected · {}", preview(&o.stderr, 160)))
+}
+
+pub fn rejections(id: i64, counts: &store::Practice) {
+    if let Some(n) = counts.first_rejected {
+        println!(
+            "  {}   {}",
+            warn(format!(
+                "{} rejected by the runner · excluded from replay",
+                counts.rejected
+            )),
+            cyan(format!("./induce inspect {id} {n}"))
+        );
+    }
 }
 
 fn command(id: i64, n: usize, i: &Input) {
@@ -349,11 +370,17 @@ pub fn compare(r: &Run, i: &Input, o: &Output, s: Option<&Output>, details: bool
         }
     }
 }
-pub fn probe(db: &Connection, r: &Run, n: usize, details: bool) -> Result<()> {
+pub fn probe(db: &Connection, r: &mut Run, n: usize, details: bool, isolated: bool) -> Result<()> {
     let (i, o) = store::probe(db, r.id, n)?;
     title(r.id, &r.name, &r.target);
+    if o.exit_code == crate::world::REJECTED {
+        show_request(n, &r.name, &r.target, &i, &o);
+        println!("  Counted against the request budget. Excluded from replay.");
+        return Ok(());
+    }
     println!("  Practice #{n}   ·   saved response vs the final program");
     let student = if r.status == "ready" {
+        r.prepare_runtime(isolated)?;
         if !r.runtime_isolated {
             mode(false);
         }
@@ -369,12 +396,10 @@ pub fn probe(db: &Connection, r: &Run, n: usize, details: bool) -> Result<()> {
     Ok(())
 }
 
-pub fn inspect(db: &Connection, r: &Run, n: Option<usize>, details: bool) -> Result<()> {
-    if let Some(n) = n {
-        return probe(db, r, n, details);
-    }
+pub fn inspect(db: &Connection, r: &Run, details: bool) -> Result<()> {
     title(r.id, &r.name, &r.target);
-    let (p, e, f) = store::count(db, r.id)?;
+    let counts = store::count(db, r.id)?;
+    let (p, e, f) = (counts.requests, counts.nonzero, counts.changed);
     let budget = r.budget;
     let available = r.status == "ready";
     if available {
@@ -405,17 +430,22 @@ pub fn inspect(db: &Connection, r: &Run, n: Option<usize>, details: bool) -> Res
         };
         println!("  {state}   ·   {p}/{budget} requests used. No program to test.");
     }
+    rejections(r.id, &counts);
     if p > 0 {
         let n = 1;
         let (i, o) = store::probe(db, r.id, n)?;
         println!("\n  {}", bold(format!("Practice example #{n}")));
         println!("  {:<11} {}", r.name, request(&i, 65));
-        println!(
-            "  {:<11} {}",
-            i.argv.first().unwrap_or(&r.target),
-            reply(&i, &o)
-        );
-        let task = if available {
+        if o.exit_code == crate::world::REJECTED {
+            println!("  {:<11} {}", "Runner", rejection(&o));
+        } else {
+            println!(
+                "  {:<11} {}",
+                i.argv.first().unwrap_or(&r.target),
+                reply(&i, &o)
+            );
+        }
+        let task = if available && o.exit_code != crate::world::REJECTED {
             "Compare the program on this example"
         } else {
             "Inspect the recorded request"
@@ -432,8 +462,8 @@ pub fn inspect(db: &Connection, r: &Run, n: Option<usize>, details: bool) -> Res
             println!("  World   {}", spec.folder.display());
         }
         println!(
-            "  {p}/{budget} requests used   ·   {f} changed files   ·   seed {}",
-            r.seed
+            "  {p}/{budget} requests used   ·   {}s learning limit   ·   {f} changed files   ·   seed {}",
+            r.seconds, r.seed
         );
         println!(
             "  Learner {}  ·  {}",

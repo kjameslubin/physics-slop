@@ -115,6 +115,7 @@ impl Program {
         seed: u64,
         memory: &[u8],
         budget: usize,
+        seconds: u32,
         mut ask: impl FnMut(Input) -> Result<Output>,
     ) -> Result<Submission> {
         let scratch = tempfile::tempdir()?;
@@ -125,7 +126,7 @@ impl Program {
             false,
         )?;
         cmd.stderr(Stdio::null());
-        exchange(&mut cmd, 90, |mut tx, mut rx| {
+        exchange(&mut cmd, seconds.into(), |mut tx, mut rx| {
             writeln!(
                 tx,
                 "start {} {} {} {}",

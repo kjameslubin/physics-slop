@@ -26,11 +26,15 @@ pub fn test(db: &mut Connection, r: &Run) -> Result<()> {
     let world = r.world(true)?;
     let student = r.compile_student()?;
     let cases = world.cases()?;
-    let total = store::count(db, r.id)?.0;
+    let practice = store::count(db, r.id)?;
+    let total = practice.requests - practice.rejected;
     let seen = store::exposures(db, r)?;
     let mut hits = 0;
-    for n in 1..=total {
+    for n in 1..=practice.requests {
         let (i, o) = store::probe(db, r.id, n)?;
+        if o.exit_code == crate::world::REJECTED {
+            continue;
+        }
         if student.run(&i)? == o {
             hits += 1
         }
