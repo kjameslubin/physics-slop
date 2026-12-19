@@ -1,0 +1,38 @@
+#!/usr/bin/env node
+// Read graded steps only. No additional queries or grading.
+const fs = require('node:fs');
+const path = require('node:path');
+const { execFileSync } = require('node:child_process');
+const { createHash } = require('node:crypto');
+const db = path.resolve(__dirname, '../../state/induce.sqlite3');
+const exam = createHash('sha256').update(fs.readFileSync(path.join(__dirname, 'exam.json'))).digest('hex');
+if (exam !== 'b56854a6a7db394c5f2201c725078abd8076f5dba90e9019e54967015e794454') {
+  throw Error('The exam changed. Check the case ranges before using this report.');
+}
+const name = path.basename(fs.realpathSync(path.join(__dirname, 'bin/nelvo')));
+const sql = query => JSON.parse(execFileSync('sqlite3', ['-readonly', '-json', db, query],
+  {encoding: 'utf8'}).trim() || '[]');
+const groups = [['Unique', 6], ['Gaps', 12], ['Repeat one', 18], ['Repeat both', 24], ['More fields', 32]];
+const runs = sql(`SELECT r.id,r.learner,max(g.id) AS grade FROM runs r JOIN grades g ON r.id=g.run
+                  WHERE r.target='nelvo' AND r.exam='${exam}' GROUP BY r.id ORDER BY r.id`);
+if (!runs.length) {
+  console.log('No graded nelvo runs yet.');
+  process.exit(0);
+}
+const paint = (s, code) => process.stdout.isTTY && !process.env.NO_COLOR ? '\x1b['+code+'m'+s+'\x1b[0m' : s;
+console.log(paint('  Run  Learner          '+groups.map(([k])=>k.padStart(12)).join('')+'   Total   Name in stderr', '1'));
+for (const {id, learner, grade} of runs) {
+  const steps = sql(`SELECT case_no,seen,mismatch FROM steps WHERE grade=${grade} ORDER BY case_no,step`);
+  if (steps.length !== 32 || steps.some((s,i)=>s.case_no !== i+1)) throw Error('Unexpected steps in run '+id);
+  const score = (lo,hi,width) => {
+    const novel = steps.slice(lo,hi).filter(s=>!s.seen);
+    const n = novel.filter(s=>s.mismatch==='').length;
+    const label = novel.length ? n+'/'+novel.length : '—';
+    return paint(label.padStart(width),!novel.length ? 2 : n===novel.length ? 32 : n ? 33 : 31);
+  };
+  const leaks = sql(`SELECT n,answer FROM probes WHERE run=${id} ORDER BY n`).filter(p=>
+    Buffer.from(p.answer.split(' ')[3], 'hex').includes(name));
+  const flag = leaks.length ? paint('YES, first at #'+leaks[0].n,31) : 'no';
+  const cells = groups.map(([,end],i)=>score(i ? groups[i-1][1] : 0, end, 12)).join('');
+  console.log(String(id).padStart(5)+'  '+learner.padEnd(17)+cells+score(0,32,8)+'   '+flag);
+}
