@@ -25,6 +25,8 @@ The same saved program answers both commands. The example replays 4/4 observatio
 
 Each executable file or link to an executable in `bin/` supplies one public name. Include at least one [starter](worlds/unix/starters.json) for each name. Use an array of strings for each command. The first string must exactly match a registered name. The runner passes the remaining strings as arguments. It never searches PATH for a learner request. Only files in `files/` enter the editable snapshot.
 
+If a link has a different name from its target, the runner replaces the target's full path and standalone name in teacher stderr with the public name. This applies to live practice, grading and `compare`. It leaves stdout, files, exit codes, student output and saved observations unchanged. Other output can still identify the program.
+
 ```json
 [
   {"argv":["ls"]},
@@ -221,7 +223,7 @@ fn learn(examples: Vec<Input>, ask: &mut dyn FnMut(Input) -> Output,
          memory: Vec<u8>, seed: u64) -> Submission
 ```
 
-For a fixed command, each input contains `stdin: Vec<u8>` and `files: BTreeMap<String, Vec<u8>>`. The alias `Files` is in scope. Call `ask` with any allowed input. It returns an exit code, raw stdout, raw stderr and all resulting files. To continue a file history, pass those files to the next call. To fork, reuse a previous copy. Each call starts a new process. Session variables and open transactions do not survive.
+For a fixed command, each input contains `stdin: Vec<u8>` and `files: BTreeMap<String, Vec<u8>>`. The alias `Files` is in scope. Call `ask` with any allowed input. It returns an exit code, raw stdout, stderr with the public command name and all resulting files. To continue a file history, pass those files to the next call. To fork, reuse a previous copy. Each call starts a new process. Session variables and open transactions do not survive.
 
 Return `Submission { source, memory }`. The source defines `fn run(i: Input) -> Output` and its helpers. The student gets no learning callback or stored memory. Exit 3 means the bundled student declines an input. Errors, refusals and file mismatches all count. A worker failure interrupts scoring. The CLI exits with status 2 for an operational failure. A completed evaluation can score zero.
 

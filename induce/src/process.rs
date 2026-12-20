@@ -13,6 +13,7 @@ use std::{
 use tempfile::TempDir;
 
 const MAX_FRAME: u64 = 16 * 1024 * 1024;
+pub const MAX_STDERR: usize = 1_048_576;
 const API: &str = include_str!("api.rs");
 const GUEST: &str = include_str!("guest.rs");
 
@@ -230,8 +231,8 @@ pub fn oracle(cmd: &mut Command, stdin: &[u8]) -> Result<(i32, Vec<u8>, Vec<u8>)
     let mut err = err;
     err.rewind()?;
     let mut stderr = vec![];
-    err.take(1_048_577).read_to_end(&mut stderr)?;
-    ensure!(stderr.len() <= 1_048_576, "teacher stderr exceeds 1 MiB");
+    err.take(MAX_STDERR as u64 + 1).read_to_end(&mut stderr)?;
+    ensure!(stderr.len() <= MAX_STDERR, "teacher stderr exceeds 1 MiB");
     Ok((code, out, stderr))
 }
 fn exchange<T>(

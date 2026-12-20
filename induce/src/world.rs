@@ -411,14 +411,12 @@ impl World {
         };
         let scratch = tempfile::tempdir()?;
         files::write(scratch.path(), &input.files)?;
-        let mut cmd = isolation::command(
-            &self.executables[name],
-            scratch.path(),
-            self.spec.isolated,
-            true,
-        )?;
+        let executable = &self.executables[name];
+        let mut cmd = isolation::command(executable, scratch.path(), self.spec.isolated, true)?;
         cmd.args(args);
         let (exit_code, stdout, stderr) = process::oracle(&mut cmd, &input.stdin)?;
+        let public = self.spec.argv.first().map_or(name, String::as_str);
+        let stderr = public_stderr(executable, public, stderr)?;
         let files = files::read(scratch.path())?;
         if let Some(alias) = &self.spec.alias {
             legacy::check_output(alias, &files)?;
@@ -429,5 +427,65 @@ impl World {
             stderr,
             files,
         })
+    }
+}
+
+// A symlink target can print its own name or the resolved path. Match whole
+// names in the original bytes so a replacement cannot rewrite itself.
+fn public_stderr(executable: &Path, public: &str, raw: Vec<u8>) -> Result<Vec<u8>> {
+    let real = executable.file_name().context("missing executable name")?;
+    let alias = Path::new(public)
+        .file_name()
+        .context("missing public name")?;
+    if raw.is_empty() || real == alias {
+        return Ok(raw);
+    }
+    let names = [
+        executable.as_os_str().as_encoded_bytes(),
+        real.as_encoded_bytes(),
+    ];
+    let part = |b: u8| b.is_ascii_alphanumeric() || matches!(b, b'_' | b'-' | b'.' | b'/');
+    let mut out = Vec::with_capacity(raw.len());
+    let mut i = 0;
+    while i < raw.len() {
+        let found = names.iter().find(|name| {
+            (i == 0 || !part(raw[i - 1]))
+                && raw[i..].starts_with(name)
+                && !raw.get(i + name.len()).is_some_and(|&b| part(b))
+        });
+        if let Some(name) = found {
+            out.extend_from_slice(alias.as_encoded_bytes());
+            i += name.len();
+        } else {
+            out.push(raw[i]);
+            i += 1;
+        }
+        ensure!(
+            out.len() <= process::MAX_STDERR,
+            "teacher stderr exceeds 1 MiB"
+        );
+    }
+    Ok(out)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn stderr_alias_preserves_bytes_and_other_names() {
+        let exe = Path::new("/bin/tool");
+        let raw = b"/bin/tool: \xff\nusage: tool tool.log my-tool toolkit dir/tool\n";
+        assert_eq!(
+            public_stderr(exe, "tool-v2", raw.to_vec()).unwrap(),
+            b"tool-v2: \xff\nusage: tool-v2 tool.log my-tool toolkit dir/tool\n"
+        );
+        assert_eq!(public_stderr(exe, "tool", raw.to_vec()).unwrap(), raw);
+    }
+
+    #[test]
+    fn stderr_alias_respects_the_output_limit() {
+        let raw = b"x ".repeat(process::MAX_STDERR / 4);
+        assert!(public_stderr(Path::new("/bin/x"), "longer", raw).is_err());
     }
 }

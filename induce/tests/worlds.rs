@@ -36,6 +36,47 @@ fn lab() -> TempDir {
 }
 
 #[test]
+fn public_name_applies_only_to_teacher_stderr_in_learn_test_and_compare() {
+    let t = lab();
+    let d = t.path();
+    let teacher = d.join("echoer");
+    fs::rename(d.join("w/bin/echoer"), &teacher).unwrap();
+    fs::write(
+        &teacher,
+        r#"#!/bin/sh
+printf '%s: error\nusage: echoer X\n' "$0" >&2
+printf echoer
+printf echoer > result
+exit 7
+"#,
+    )
+    .unwrap();
+    std::os::unix::fs::symlink(&teacher, d.join("w/bin/mask")).unwrap();
+    fs::write(d.join("w/starters.json"), r#"[{"argv":["mask","old"]}]"#).unwrap();
+    fs::write(d.join("w/exam.json"), r#"[{"argv":["mask","new"]}]"#).unwrap();
+    fs::write(
+        d.join("learners/probe.rs"),
+        r#"
+    fn learn(e:Vec<Input>,ask:&mut dyn FnMut(Input)->Output,_:Vec<u8>,_:u64)->Submission{
+        let o = ask(e[0].clone());
+        assert_eq!(o.stderr, b"mask: error\nusage: mask X\n");
+        assert_eq!(o.stdout, b"echoer");
+        assert_eq!(o.files["result"], b"echoer");
+        assert_eq!(o.exit_code, 7);
+        let source = format!("fn run(_:Input)->Output{{Output::parse({:?}).unwrap()}}", o.frame());
+        Submission{source,memory:Vec::new()}
+    }
+    "#,
+    )
+    .unwrap();
+    cli(d, &["learn", "probe", "w"], true);
+    let score = cli(d, &["test", "1"], true);
+    assert!(score.contains("1/1 exact"), "{score}");
+    let comparison = cli(d, &["compare", "1", "mask other"], true);
+    assert!(comparison.contains("Exact match"), "{comparison}");
+}
+
+#[test]
 fn ancestral_overlap_is_specific_to_the_command_and_branch() {
     let temp = lab();
     let d = temp.path();
