@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+if [ ! -x target/debug/curve ]; then
+    echo "Build with ~/.local/bin/agent-budget heavy cargo build --offline --locked -j 2 --bin curve" >&2
+    exit 2
+fi
+exec ./target/debug/curve "$@"

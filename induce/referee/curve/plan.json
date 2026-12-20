@@ -1,0 +1,167 @@
+{
+  "learners": {
+    "spindle_iv": "7b4db1120ba3edb5bab2fd87b8e3de3f9c4b95b1e3dd1569fb48d3da0da0c5d6",
+    "skeinfin_iv": "7b3e3b35f2ce6e6c6eb4b4275ab8e5c4534e9ee5965197ab07e00345a5044b3a"
+  },
+  "seed": 1,
+  "seconds": 300,
+  "training_budget": 32,
+  "pass_percent": 90,
+  "checkpoints": [
+    0,
+    2,
+    4,
+    8,
+    16
+  ],
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "targets": [
+    "tivra",
+    "lodem",
+    "kelma"
+  ],
+  "histories": {
+    "early": [
+      "keslo",
+      "zunek",
+      "orven",
+      "vustra",
+      "plenk",
+      "brenk",
+      "digits",
+      "norix",
+      "tovil",
+      "kivro",
+      "mavor",
+      "dravo",
+      "dulvo",
+      "zepra",
+      "sulne",
+      "nelvo"
+    ],
+    "late": [
+      "vustra",
+      "norix",
+      "dravo",
+      "tovil",
+      "mavor",
+      "digits",
+      "orven",
+      "kivro",
+      "brenk",
+      "plenk",
+      "sulne",
+      "zepra",
+      "keslo",
+      "zunek",
+      "nelvo",
+      "dulvo"
+    ]
+  },
+  "worlds": {
+    "tivra": {
+      "folder": "worlds/tivra",
+      "command": "rivo",
+      "pin": "0f6a4a37b6a4d4ef1f72b8cdae8571b65017b912c4f2f70a0c3ea9f1004bde60"
+    },
+    "lodem": {
+      "folder": "worlds/lodem",
+      "command": "rivo",
+      "pin": "e53c0dfd08dea8947d8ebff4a712e6f7709c176e667e7d5b1ef678ffaf418a99"
+    },
+    "kelma": {
+      "folder": "worlds/kelma",
+      "command": "kelma",
+      "pin": "4ff9b186428471d078455b1e1c56ae8a95cbb1eea2436997b77c02153c529343"
+    },
+    "keslo": {
+      "folder": "worlds/keslo",
+      "command": "keslo",
+      "pin": "309f82e67480d22ea006f25f626e17f224a45935407b047cab990c805f4fdcac"
+    },
+    "zunek": {
+      "folder": "worlds/zunek",
+      "command": "zunek",
+      "pin": "1eb7c9fb7e6064aecfa480066c9f54e8861605da8aaeba6ea6fcfd9fcab75d1f"
+    },
+    "orven": {
+      "folder": "worlds/orven",
+      "command": "orven",
+      "pin": "5a002fa01923257a297da5c2b55b896123afe82c9fb7e402d30cbd49d6cefa63"
+    },
+    "vustra": {
+      "folder": "worlds/vustra",
+      "command": "vustra",
+      "pin": "dca4162ec681260910205ef7cdd81a041c9dd7b8434aca0af2a3f8a2d57e4e08"
+    },
+    "plenk": {
+      "folder": "worlds/plenk",
+      "command": "plenk",
+      "pin": "38deacb5d6e7b8d3371e8c2a4b8e3613c61ff0642fca2c4ff939df0e18845b11"
+    },
+    "brenk": {
+      "folder": "worlds/brenk",
+      "command": "brenk",
+      "pin": "46d1cedc9e4fca4e82259d35f2b62bc7a1da6b446b64d7d4094cafc42487da67"
+    },
+    "digits": {
+      "folder": "worlds/digits",
+      "command": "dax",
+      "pin": "a20e0e45c75767568cec170eb5297c163ff757bc6888d5cda1c47f252ace3945"
+    },
+    "norix": {
+      "folder": "worlds/norix",
+      "command": "norix",
+      "pin": "affc7c6388f3cbfae058f6e643655b8d1c1657b8812eb929c1754fc5a8988ddf"
+    },
+    "tovil": {
+      "folder": "worlds/tovil",
+      "command": "tovil",
+      "pin": "f7abac5ddd55610d6afaed174724fc10440933114b0757879f5da94402cfa97d"
+    },
+    "kivro": {
+      "folder": "referee/curve/worlds/kivro",
+      "command": "kivro",
+      "pin": "b5203b5eb0a7b84ecb475a99f0a2585c55343803773cc79c846b527852b9d80c"
+    },
+    "mavor": {
+      "folder": "worlds/mavor",
+      "command": "mavor",
+      "pin": "470ae270f382bdf82772ffe7e694c60a6b4e71c5ce954dc23c7ea6e6db8ef14d"
+    },
+    "dravo": {
+      "folder": "worlds/dravo",
+      "command": "dravo",
+      "pin": "0750da4dc44a72c05960cf4f53b6d569126dec84c7d675c15f22b0dbe9b7048c"
+    },
+    "dulvo": {
+      "folder": "worlds/dulvo",
+      "command": "dulvo",
+      "pin": "f72abc8c8f63a297e86ce545a5ef79a8e8550203e787c1be3b54f31dbbfcddae"
+    },
+    "zepra": {
+      "folder": "referee/curve/worlds/zepra",
+      "command": "zepra",
+      "pin": "90983b4af01c56dfcc827dce500ce47441496c6b2537bad8d763e12e45b12c1d"
+    },
+    "sulne": {
+      "folder": "referee/curve/worlds/sulne",
+      "command": "sulne",
+      "pin": "11c6b95db276f782bd0cc717a758d4bf42b2294501f6864cb11a418686c44353"
+    },
+    "nelvo": {
+      "folder": "worlds/nelvo",
+      "command": "nelvo",
+      "pin": "3a2386bb0525db1584da1d85a6f4383ee2abfd9890bddfba0487b82b6fb838d6"
+    }
+  }
+}

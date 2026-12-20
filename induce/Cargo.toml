@@ -3,6 +3,11 @@ name = "induce"
 version = "0.1.0"
 edition = "2021"
 publish = false
+default-run = "induce"
+
+[[bin]]
+name = "curve"
+path = "referee/curve/main.rs"
 
 [dependencies]
 anyhow = "1"

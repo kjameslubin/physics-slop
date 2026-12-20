@@ -109,6 +109,10 @@ During learning, the runner supplies `query_budget() -> usize`. It returns the t
 
 When the runner rejects a practice request or a resulting filename, `ask` returns `exit_code = -1`, a reason in `stderr`, empty `stdout` and the original input files. The learner can try again with a different request. The runner saves rejections for inspection and excludes them from teacher exit counts, practice replay and exposure checks. Starters still count as seen. A normal nonzero exit from a teacher remains an observation. Malformed protocol frames, isolation failures, unsafe file types and timeouts still stop the run. Grading and `compare` still require a valid teacher response.
 
+## Measure cumulative transfer
+
+The [curve runner](referee/curve/README.md) compares the calls, reply bytes and learner time required to reach 90% exact with fresh memory and after 2, 4, 8 and 16 training worlds passed. Its two training orders keep the target runs out of later memory. In the IV lab, start with `./curve run spindle_iv --through 2 --target tivra`. View progress with `./curve scores spindle_iv --details`. The runner calls the compute budget wrapper for each job.
+
 ## Learn from saved observations
 
 Use a fresh, completed live run as the source. For example, if `alpha` made run 12 and `beta` made run 15 on the same world, the following command gives both learners both sets of observations.
