@@ -1,0 +1,98 @@
+#!/usr/bin/env node
+// Local batch driver. The normal induce CLI owns each run and grade.
+'use strict';
+const fs = require('node:fs');
+const {execFileSync, spawnSync} = require('node:child_process');
+const {createHash} = require('node:crypto');
+const {homedir} = require('node:os');
+process.chdir(__dirname + '/../..');
+
+const worlds = ['dulvo', 'orven', 'pelti', 'fasri', 'keslo', 'zunek'];
+const learners = ['spindle_iv', 'skeinfin_iv', 'wickfold_iv'];
+const [mode = '--plan', budget = '32', ...extra] = process.argv.slice(2);
+function stop(message) { console.error(message); process.exit(1); }
+if (extra.length || !['--plan', '--scores', 'all', ...worlds].includes(mode) || !['0','8','32'].includes(budget))
+  stop('Use ./referee/six/run [--plan | --scores | all | WORLD] [0 | 8 | 32]');
+const selected = worlds.includes(mode) ? [mode] : worlds;
+const digest = data => createHash('sha256').update(data).digest('hex');
+const sha = file => digest(fs.readFileSync(file));
+const manifest = name => new Map(fs.readFileSync('referee/six/'+name,'utf8').trim().split('\n')
+  .map(line => [line.slice(66), line.slice(0,64)]));
+const pins = new Map([...manifest('LEARNERS.sha256'), ...manifest('SHA256SUMS')]);
+function verify(file) {
+  if (!fs.existsSync(file) || sha(file) !== pins.get(file)) stop('Missing or changed file: '+file);
+}
+for (const w of selected) {
+  const dir = 'worlds/'+w;
+  for (const f of ['starters.json','exam.json','bin/'+w]) verify(dir+'/'+f);
+  if (fs.existsSync(dir+'/files') || fs.readdirSync(dir+'/bin').join(',') !== w)
+    stop('Changed world: '+w);
+}
+const paint = (n,s) => process.stdout.isTTY && !process.env.NO_COLOR ? '\x1b['+n+'m'+s+'\x1b[0m' : s;
+console.log(paint(36,'Fresh memory  ·  '+budget+' queries  ·  seed 1  ·  300s  ·  isolated'));
+if (mode === '--plan') {
+  console.log('Worlds    '+worlds.join('  ')+'\nLearners  '+learners.join('  '));
+  console.log('One world   ./referee/six/run dulvo\nAll six     ./referee/six/run all\nResults     ./referee/six/run --scores');
+  process.exit(0);
+}
+
+const runner = sha('target/debug/induce');
+const compiler = execFileSync('rustc',['-V'],{encoding:'utf8'}).trim();
+const db = 'state/induce.sqlite3';
+const sql = q => fs.existsSync(db) ? JSON.parse(execFileSync('sqlite3',['-readonly','-json',db,q],
+  {encoding:'utf8'}).trim() || '[]') : [];
+function firstRun(w, learner) {
+  const dir = 'worlds/'+w;
+  const programs = {[w]:pins.get(dir+'/bin/'+w)};
+  return sql(`SELECT r.id, r.compiler, (SELECT min(id) FROM grades WHERE run=r.id) AS grade
+    FROM runs r JOIN commands c ON c.run=r.id
+    WHERE r.status='ready' AND c.isolated=1 AND r.parent IS NULL AND r.seed=1
+    AND c.seconds=300 AND c.budget=${budget}
+    AND NOT EXISTS(SELECT 1 FROM observations o WHERE o.run=r.id)
+    AND r.learner='${learner}' AND r.revision='${pins.get('learners/'+learner+'.rs')}'
+    AND r.referee='${runner}' AND r.target='${w}' AND json_extract(c.spec,'$.folder')='${dir}'
+    AND r.teacher='${digest(JSON.stringify(programs))}' AND c.snapshot='${digest('input -')}'
+    AND r.starters='${pins.get(dir+'/starters.json')}' AND r.exam='${pins.get(dir+'/exam.json')}'
+    ORDER BY r.id`).find(r=>r.compiler===compiler);
+}
+function call(cmd,args) {
+  const r=spawnSync(cmd,args,{stdio:'inherit'});
+  if (r.error) stop(r.error.message);
+  if (r.status!==0) process.exit(r.status || 1);
+}
+const heavy = (...args) => call(homedir()+'/.local/bin/agent-budget',['heavy','./induce',...args]);
+if (mode !== '--scores') {
+  for (const l of learners) verify('learners/'+l+'.rs');
+  call('./induce',['check']);
+  for (const w of selected) for (const l of learners) {
+    let r = firstRun(w,l);
+    if (!r) {
+      verify('learners/'+l+'.rs');
+      heavy('learn','--fresh','--seed','1','--budget',budget,'--seconds','300',l,'worlds/'+w);
+      r = firstRun(w,l);
+      if (!r) stop('No matching run for '+l+' on '+w);
+    }
+    if (!r.grade) heavy('test', String(r.id));
+  }
+}
+
+for (const w of selected) {
+  const files = w==='dulvo' || w==='orven';
+  const groups = files ? ['One file','One row','Equal rows','Unequal'] : ['Short','Short mix','Long','Long mix'];
+  console.log(paint(1,'\n'+w.padEnd(8)+'Learner'.padEnd(16)+'Exact'.padStart(7)+'Identity'.padStart(11)+groups.map(x=>x.padStart(12)).join('')));
+  for (const l of learners) {
+    const r = firstRun(w,l);
+    const label=(r?'#'+r.id:'—').padEnd(8)+l.padEnd(16);
+    if (!r?.grade) { console.log(label+(r?'untested':' no run')); continue; }
+    const rows=sql('SELECT case_no,seen,mismatch,identity_ok FROM steps JOIN grades ON grade=id WHERE grade='+r.grade+' ORDER BY case_no');
+    if (rows.length!==32 || rows.some((x,i)=>x.case_no!==i+1)) stop('Unexpected steps in grade '+r.grade);
+    const novel=rows.filter(x=>!x.seen);
+    function score(xs,width) {
+      const hits=xs.filter(x=>x.mismatch==='').length;
+      return paint(!hits?31:hits===xs.length?32:33,(xs.length?hits+'/'+xs.length:'—').padStart(width));
+    }
+    const baseline=novel.length?rows[0].identity_ok+'/'+novel.length:'—';
+    console.log(label+score(novel,7)+baseline.padStart(11)+groups.map((_,j)=>
+      score(novel.filter(x=>Math.floor((x.case_no-1)/8)===j),12)).join(''));
+  }
+}
