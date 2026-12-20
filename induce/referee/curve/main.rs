@@ -22,7 +22,9 @@ use trials::{Cost, Trial};
 const HELP: &str = "Usage: ./curve [plan | check | scores | run] [LEARNER] [--through N] [--target WORLD] [--details]
   ./curve run spindle_iv --through 2 --target tivra
   ./curve scores spindle_iv --details
-  ./curve run skeinfin_iv";
+  ./curve run skeinfin_iv
+  ./curve run --loops [LEARNER]     run fixed histories for both learners or one
+  ./curve scores --loops [LEARNER] [--details]";
 
 #[derive(Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -110,18 +112,27 @@ impl World {
 }
 
 impl Plan {
-    fn load() -> Result<Self> {
-        let mut p: Self = serde_json::from_slice(&fs::read("referee/curve/plan.json")?)?;
+    fn fixed(&self) -> bool {
+        self.checkpoints.is_empty()
+    }
+
+    fn load(loops: bool) -> Result<Self> {
+        let file = if loops {
+            "referee/curve/loops.json"
+        } else {
+            "referee/curve/plan.json"
+        };
+        let mut p: Self = serde_json::from_slice(&fs::read(file)?)?;
+        ensure!(p.fixed() == loops, "unexpected checkpoint policy");
         ensure!(
             (1..=100).contains(&p.pass_percent) && p.training_budget > 0 && p.seconds > 0,
             "invalid limits"
         );
-        for ladder in [&p.checkpoints, &p.budgets] {
-            ensure!(
-                ladder.len() >= 2 && ladder[0] == 0 && ladder.windows(2).all(|w| w[0] < w[1]),
-                "expected increasing ladder from zero"
-            );
-        }
+        let ladder = |v: &[usize]| v.len() >= 2 && v[0] == 0 && v.windows(2).all(|w| w[0] < w[1]);
+        ensure!(
+            ladder(&p.budgets) && (loops || ladder(&p.checkpoints)),
+            "expected increasing ladder from zero"
+        );
         let mut binaries = BTreeSet::new();
         for (name, w) in &mut p.worlds {
             let exe = w.verify().with_context(|| format!("checking {name}"))?;
@@ -150,11 +161,15 @@ impl Plan {
         );
         ensure!(self.histories.len() >= 2, "need independent histories");
         let mut starts = BTreeSet::new();
+        let mut paths = BTreeSet::new();
         for (name, h) in &self.histories {
             let mut unique = BTreeSet::new();
-            ensure!(h.len()>=*self.checkpoints.last().unwrap() && starts.insert(&h[0]) &&
-                h.iter().all(|w| unique.insert(w) && self.worlds.contains_key(w) && !targets.contains(w)),
-                "invalid history {name}. Check its length, starting world, repeats and target overlap");
+            let enough = h.len() >= self.checkpoints.last().copied().unwrap_or(1);
+            let separate = paths.insert(h) && (self.fixed() || starts.insert(h.first()));
+            let legal = h
+                .iter()
+                .all(|w| unique.insert(w) && self.worlds.contains_key(w) && !targets.contains(w));
+            ensure!(enough && separate && legal, "invalid history {name}. Check its length, starting world, repeats and target overlap");
         }
         Ok(())
     }
@@ -162,14 +177,26 @@ impl Plan {
     fn describe(&self) {
         println!(
             "{}\n  Learners   {}\n  Targets    {}",
-            color::bold("Cumulative transfer"),
+            color::bold(if self.fixed() {
+                "Fixed training histories"
+            } else {
+                "Cumulative transfer"
+            }),
             self.learners.keys().cloned().collect::<Vec<_>>().join("  "),
             self.targets.join("  ")
         );
-        println!(
-            "  Checkpoints {:?} worlds passed at {}% exact",
-            self.checkpoints, self.pass_percent
-        );
+        if self.fixed() {
+            println!(
+                "  Test after each full history, including misses. Pass at {}% exact.",
+                self.pass_percent
+            );
+            println!("  fresh      empty memory");
+        } else {
+            println!(
+                "  Checkpoints {:?} worlds passed at {}% exact",
+                self.checkpoints, self.pass_percent
+            );
+        }
         println!(
             "  Target query limits {:?}   ·   training limit {}",
             self.budgets, self.training_budget
@@ -234,7 +261,7 @@ impl Experiment<'_> {
         for (name, history) in &p.histories {
             let (mut passed, mut parent, mut cost) = (0, None, Cost::default());
             for (i, w) in history.iter().enumerate() {
-                if passed >= self.through {
+                if !p.fixed() && passed >= self.through {
                     break;
                 }
                 let Some(t) = get(w, parent, p.training_budget)? else {
@@ -253,27 +280,30 @@ impl Experiment<'_> {
                 // Misses also stay in memory. Selection of the next world never depends on the exam.
                 parent = Some(t.id);
                 cost += t.cost;
-                if acquired {
-                    passed += 1;
-                    if p.checkpoints.contains(&passed) {
-                        let mut row = Checkpoint {
-                            history: name.clone(),
-                            passed,
-                            attempts: i + 1,
-                            parent,
-                            cost,
-                            targets: BTreeMap::new(),
-                        };
-                        self.evaluate(&mut row, &mut get)?;
-                        rows.push(row);
-                    }
+                passed += usize::from(acquired);
+                let checkpoint = if p.fixed() {
+                    i + 1 == history.len()
+                } else {
+                    acquired && p.checkpoints.contains(&passed)
+                };
+                if checkpoint {
+                    let mut row = Checkpoint {
+                        history: name.clone(),
+                        passed,
+                        attempts: i + 1,
+                        parent,
+                        cost,
+                        targets: BTreeMap::new(),
+                    };
+                    self.evaluate(&mut row, &mut get)?;
+                    rows.push(row);
                 }
-                if i + 1 == history.len() && passed < self.through {
+                if !p.fixed() && i + 1 == history.len() && passed < self.through {
                     println!("  {name} ended after {} attempts with {passed} passes. Higher checkpoints unreached.",i+1);
                 }
             }
         }
-        rows.sort_by_key(|r| r.passed);
+        rows.sort_by_key(|r| if p.fixed() { r.attempts } else { r.passed });
         Ok(rows)
     }
 }
@@ -293,23 +323,26 @@ fn main() {
 fn cli() -> Result<()> {
     let mut args: Vec<_> = env::args().skip(1).collect();
     color::init(&mut args)?;
+    let loops = args.iter().any(|s| s == "--loops");
+    args.retain(|s| s != "--loops");
     let mut it = args.into_iter();
     let mode = it.next().unwrap_or_else(|| "plan".into());
     if mode == "--help" {
         println!("{HELP}");
         return Ok(());
     }
-    let p = Plan::load()?;
+    let p = Plan::load(loops)?;
     let mut exp = Experiment {
         plan: &p,
         targets: p.targets.iter().collect(),
-        through: *p.checkpoints.last().unwrap(),
+        through: p.checkpoints.last().copied().unwrap_or_default(),
         details: false,
     };
     let mut selected = None;
     while let Some(arg) = it.next() {
         match arg.as_str() {
             "--through" => {
+                ensure!(!loops, "fixed histories do not use --through");
                 exp.through = it.next().context(HELP)?.parse()?;
                 ensure!(p.checkpoints.contains(&exp.through), "unknown checkpoint")
             }
@@ -331,7 +364,7 @@ fn cli() -> Result<()> {
             p.describe();
             return Ok(());
         }
-        "run" => ensure!(selected.is_some(), "select one learner\n{HELP}"),
+        "run" => ensure!(loops || selected.is_some(), "select one learner\n{HELP}"),
         "check" | "--check" | "scores" | "--scores" => (),
         _ => bail!("{HELP}"),
     }

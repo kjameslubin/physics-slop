@@ -53,12 +53,90 @@ pub(super) fn result<'a>(
 pub fn print(exp: &Experiment, rows: &[Checkpoint]) {
     let p = exp.plan;
     let masks: Vec<_> = exp.targets.iter().map(|w| common_mask(rows, w)).collect();
+    if p.fixed() {
+        let mut regressed = false;
+        for (w, mask) in exp.targets.iter().zip(&masks) {
+            let n = p.worlds[*w].cases - mask.len();
+            println!("  {w}   ·   matches out of {n} common new inputs at each call limit");
+            let limits = p
+                .budgets
+                .iter()
+                .map(|b| format!("{b:>5}"))
+                .collect::<String>();
+            println!(
+                "{}",
+                color::cyan(format!(
+                    "  History   {limits}    Calls   Saved   Prior calls"
+                ))
+            );
+            let mut baseline = None;
+            for row in rows {
+                print!("  {:<10}", row.history);
+                for cap in &p.budgets {
+                    let cell = match row.targets[*w].iter().find(|t| t.cap == *cap) {
+                        Some(t) if n > 0 => {
+                            let (hits, _) = t.score(mask);
+                            let count = format!("{hits:>5}");
+                            if 100 * hits >= n * p.pass_percent {
+                                color::good(count)
+                            } else {
+                                count
+                            }
+                        }
+                        _ => "    –".to_string(),
+                    };
+                    print!("{cell}");
+                }
+                let (calls, saved) =
+                    match result(&row.targets[*w], mask, &p.budgets, p.pass_percent) {
+                        ResultAt::Hit(t, drop) => {
+                            regressed |= drop;
+                            let calls = t.cost.calls as i64;
+                            let saved = baseline.map(|base: i64| format!("{:+}", base - calls));
+                            if row.parent.is_none() {
+                                baseline = Some(calls);
+                            }
+                            (format!("{calls}{}", if drop { "*" } else { "" }), saved)
+                        }
+                        ResultAt::Pending(_) => ("pending".to_owned(), None),
+                        ResultAt::Miss => ("miss".to_owned(), None),
+                        ResultAt::Empty => ("none".to_owned(), None),
+                    };
+                println!(
+                    "  {calls:>7}{:>8}{:>14}",
+                    saved.as_deref().unwrap_or("–"),
+                    row.cost.calls
+                );
+            }
+            println!(
+                "  Each limit restarts from that row's memory. Calls = fewest actual calls to pass."
+            );
+        }
+        println!("  Saved = fresh calls minus current calls. Prior calls cover earlier tasks.");
+        if regressed {
+            println!("  * A higher limit failed after a pass.");
+        }
+        if !exp.details {
+            println!("  Add --details for training grades and run IDs.");
+            return;
+        }
+    } else {
+        cumulative(exp, rows, &masks);
+        if !exp.details {
+            return;
+        }
+    }
+    details(exp, rows, &masks);
+}
+
+fn cumulative(exp: &Experiment, rows: &[Checkpoint], masks: &[BTreeSet<usize>]) {
+    let p = exp.plan;
     println!("  Minimum observed calls per target. Totals require every target to pass.");
     println!(
         "  Common cases   {}",
         exp.targets
             .iter()
-            .zip(&masks)
+            .zip(masks)
             .map(|(w, m)| format!("{w} {}", p.worlds[*w].cases - m.len()))
             .collect::<Vec<_>>()
             .join("   ")
@@ -80,7 +158,7 @@ pub fn print(exp: &Experiment, rows: &[Checkpoint]) {
         let trials: usize = exp.targets.iter().map(|w| row.targets[*w].len()).sum();
         let mut total = Some(Cost::default());
         print!("  {:<8} {:>6} {:>6}", row.history, row.passed, row.attempts);
-        for (w, mask) in exp.targets.iter().zip(&masks) {
+        for (w, mask) in exp.targets.iter().zip(masks) {
             let cell = match result(&row.targets[*w], mask, &p.budgets, p.pass_percent) {
                 ResultAt::Hit(t, drop) => {
                     if let Some(sum) = &mut total {
@@ -134,8 +212,11 @@ pub fn print(exp: &Experiment, rows: &[Checkpoint]) {
     }
     if !exp.details {
         println!("  Add --details for run IDs, prior costs and scores at each budget.");
-        return;
     }
+}
+
+fn details(exp: &Experiment, rows: &[Checkpoint], masks: &[BTreeSet<usize>]) {
+    let p = exp.plan;
     for row in rows {
         let parent = row.parent.map_or("empty".to_owned(), |n| format!("#{n}"));
         println!(
@@ -146,7 +227,7 @@ pub fn print(exp: &Experiment, rows: &[Checkpoint]) {
             row.cost.ms
         );
         println!("  Target     Run      Limit   Calls    Exact   Reply B   Learn ms");
-        for (w, mask) in exp.targets.iter().zip(&masks) {
+        for (w, mask) in exp.targets.iter().zip(masks) {
             let ts = &row.targets[*w];
             let best = result(ts, mask, &p.budgets, p.pass_percent);
             for t in ts {

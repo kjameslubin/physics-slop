@@ -129,4 +129,29 @@ fn cumulative_report_uses_matched_fresh_costs_in_both_directions() {
     assert!(words.contains("early 2 2 2 2 +2 10 20"));
     assert!(words.contains("late 2 2 6 6 -2 30 60"));
     assert!(words.contains("test #21 4 2 1/1 10 20 selected"));
+
+    // Fixed histories must still be tested when every training grade misses.
+    // A failed training arm must never replace the empty-memory baseline.
+    let mut fixed = plan;
+    fixed["checkpoints"] = json!([]);
+    fs::write(root.join("referee/curve/loops.json"), fixed.to_string()).unwrap();
+    db.execute("UPDATE steps SET mismatch='stdout' WHERE grade <= 4", [])
+        .unwrap();
+    let report = Command::new(env!("CARGO_BIN_EXE_curve"))
+        .current_dir(root)
+        .args(["--color=never", "scores", "--loops", "demo", "--details"])
+        .output()
+        .unwrap();
+    assert!(
+        report.status.success(),
+        "{}",
+        String::from_utf8_lossy(&report.stderr)
+    );
+    let table = String::from_utf8(report.stdout).unwrap();
+    println!("{table}");
+    let words = table.split_whitespace().collect::<Vec<_>>().join(" ");
+    assert!(words.contains("early 0 1 1 2 +2 8"));
+    assert!(words.contains("late 0 0 1 6 -2 8"));
+    assert!(words.contains("early · 0 passed memory #2"));
+    assert!(words.contains("test #21 4 2 1/1 10 20 selected"));
 }

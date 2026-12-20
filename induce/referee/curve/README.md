@@ -2,7 +2,32 @@
 
 Does a fixed learner need fewer teacher calls after it has learned other tasks? `curve` runs two training orders, then measures the same new tasks at several points in each order. It uses the existing `induce` learner protocol, sandbox and SQLite database.
 
-## Run
+## Test the three loop tasks
+
+Use the same two pinned learner revisions as the cumulative experiment. Build `curve` as described below if needed. Start both learners in sequence or put a learner name after `--loops` to select one.
+
+```sh
+./curve check --loops
+./curve run --loops
+./curve scores --loops
+./curve scores --loops spindle_iv --details
+```
+
+The [fixed plan](loops.json) gives the learner one executable per world. The teacher receives three decimal bytes on standard input. Its name is the only argument in each starter. The learner cannot switch modes by changing an argument. The six starting inputs match the original loop tasks.
+
+| Task | Public name | Output for `4 4 2` |
+|---|---|---|
+| A | zemri | `4 4 4 4` |
+| B | povek | `4 6 8 10` |
+| C | nurva | `4 6 9 13` |
+
+Run C with empty memory, after A, after B, after A then B, and after the control tasks vustra then norix. Each earlier task has a limit of 32 calls. The two histories that start with A use the same saved A run. Each history advances even if its training score is low. Use `--details` to check the actual grades and parent IDs. No C run supplies memory to another run.
+
+Each column is a separate attempt at C. The 6-call column matches the earlier Splice budget. Each cell counts exact matches on common new inputs. All three exams have 96 distinct cases each, with 24 counts in each range of 0–5, 6–16, 17–64 and 65–255. No exam input repeats across the three exams or occurs in the old exam or starters. At 96 cases the pass threshold is 87. A dash means no score yet or no common cases.
+
+Compare A+B with fresh and control at the same limits. Check B alone to see whether A added anything. A gain over fresh alone can also come from a change in search triggered by any saved memory. These tasks test closely related programs. The earlier Splice grades used a different exam and interface.
+
+## Run the cumulative experiment
 
 Work from the lab root. Build the extra Rust binary once with `~/.local/bin/agent-budget heavy cargo build --offline --locked -j 2 --bin curve`. Use the lab with the two pinned IV submissions, the original worlds and the existing debug build of `induce`. The plan records the learner hashes. It does not distribute the submissions.
 

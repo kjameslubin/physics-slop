@@ -1,0 +1,68 @@
+{
+  "learners": {
+    "spindle_iv": "7b4db1120ba3edb5bab2fd87b8e3de3f9c4b95b1e3dd1569fb48d3da0da0c5d6",
+    "skeinfin_iv": "7b3e3b35f2ce6e6c6eb4b4275ab8e5c4534e9ee5965197ab07e00345a5044b3a"
+  },
+  "seed": 1,
+  "seconds": 300,
+  "training_budget": 32,
+  "pass_percent": 90,
+  "checkpoints": [],
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    8,
+    16,
+    32,
+    64
+  ],
+  "targets": [
+    "nurva"
+  ],
+  "histories": {
+    "A": [
+      "zemri"
+    ],
+    "B": [
+      "povek"
+    ],
+    "A+B": [
+      "zemri",
+      "povek"
+    ],
+    "control": [
+      "vustra",
+      "norix"
+    ]
+  },
+  "worlds": {
+    "zemri": {
+      "folder": "worlds/zemri",
+      "command": "zemri",
+      "pin": "6854dd6f40417e4da5874eb8ce7ea01002de2a752e1ece9a30e5766a9d393856"
+    },
+    "povek": {
+      "folder": "worlds/povek",
+      "command": "povek",
+      "pin": "7f4ec1c8bb06453ee844cd193e00d04ca65763f66b2ece3c4952485339889e50"
+    },
+    "nurva": {
+      "folder": "worlds/nurva",
+      "command": "nurva",
+      "pin": "7b4281f8748f29c2a2384de7add593a33701235af74fe285f11584462972e493"
+    },
+    "vustra": {
+      "folder": "worlds/vustra",
+      "command": "vustra",
+      "pin": "dca4162ec681260910205ef7cdd81a041c9dd7b8434aca0af2a3f8a2d57e4e08"
+    },
+    "norix": {
+      "folder": "worlds/norix",
+      "command": "norix",
+      "pin": "affc7c6388f3cbfae058f6e643655b8d1c1657b8812eb929c1754fc5a8988ddf"
+    }
+  }
+}
