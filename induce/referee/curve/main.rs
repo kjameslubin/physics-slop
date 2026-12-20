@@ -279,6 +279,12 @@ impl Experiment<'_> {
 }
 
 fn main() {
+    // Use the normal Unix exit signal when a reader such as head closes the pipe.
+    // SAFETY: this sets the default disposition before starting any other threads.
+    #[cfg(unix)]
+    unsafe {
+        libc::signal(libc::SIGPIPE, libc::SIG_DFL);
+    }
     if let Err(e) = cli() {
         eprintln!("{} {e:#}", color::err("curve"));
         std::process::exit(1);
