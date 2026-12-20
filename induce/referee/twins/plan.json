@@ -1,0 +1,70 @@
+{
+  "command": "rivo",
+  "seed": 1,
+  "seconds": 300,
+  "budgets": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "pairs": {
+    "short": {
+      "input": "123",
+      "AB": "tivra",
+      "BA": "lodem"
+    },
+    "wrap": {
+      "input": "987654321",
+      "AB": "nuvil",
+      "BA": "vesko"
+    },
+    "long": {
+      "input": "319748265984137625",
+      "AB": "parlo",
+      "BA": "kesti"
+    }
+  },
+  "learners": {
+    "spindle_iv": {
+      "revision": "7b4db1120ba3edb5bab2fd87b8e3de3f9c4b95b1e3dd1569fb48d3da0da0c5d6",
+      "parents": {
+        "AB": {
+          "id": 211,
+          "world": "keslo",
+          "memory": "5d6bab9c7285b007deb25528ebea1f4720697e2de3c3f1e77f260b79159752c2"
+        },
+        "BA": {
+          "id": 214,
+          "world": "zunek",
+          "memory": "0a677174fe04abcdce347881452019150a31ea58e1e2dd5ae479435402b46f87"
+        },
+        "file": {
+          "id": 202,
+          "world": "orven",
+          "memory": "cf1bce284626bf29d3e18b23962f8edcaa62a6a18304536bb1aa8dbc518b68a2"
+        }
+      }
+    },
+    "skeinfin_iv": {
+      "revision": "7b3e3b35f2ce6e6c6eb4b4275ab8e5c4534e9ee5965197ab07e00345a5044b3a",
+      "parents": {
+        "AB": {
+          "id": 212,
+          "world": "keslo",
+          "memory": "de59da637b7926e266835ff562a332b4ebd6bacb13b56ee81fdb78cb07b73433"
+        },
+        "BA": {
+          "id": 215,
+          "world": "zunek",
+          "memory": "f46679ff461768b327f63276218750e640d91031e26b25429e05da5b015d4ed3"
+        },
+        "file": {
+          "id": 203,
+          "world": "orven",
+          "memory": "5cda5a687080bdaed3138b09002ee4074ffaf3920127b44163f6d5ad91539a1c"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,146 @@
+#!/usr/bin/env node
+// Batch only. All learning and grading go through the regular isolated CLI.
+'use strict';
+const fs = require('node:fs');
+const {createHash} = require('node:crypto');
+const {execFileSync, spawnSync} = require('node:child_process');
+const {homedir} = require('node:os');
+const {pairs, learners, command, seed, seconds, budgets} = require('./plan.json');
+process.chdir(__dirname+'/../..');
+const [mode='--plan', limit, ...extra] = process.argv.slice(2);
+const variants = Object.keys(pairs);
+const paint = (c,s) => process.stdout.isTTY && !process.env.NO_COLOR ? '\x1b['+c+'m'+s+'\x1b[0m' : s;
+function fail(s) { console.error(paint(31,s)); process.exit(1); }
+if (extra.length || !['--plan','--check','--scores','all',...variants].includes(mode)
+    || limit !== undefined && !budgets.map(String).includes(limit))
+  fail('Use ./referee/twins/run [--plan | --check | --scores | short | wrap | long | all] [1 | 2 | 4 | 8]');
+const digest = data => createHash('sha256').update(data).digest('hex');
+const sha = file => digest(fs.readFileSync(file));
+const text = (cmd,args) => execFileSync(cmd,args,{encoding:'utf8'}).trim();
+text('shasum',['-a','256','-c','referee/twins/SHA256SUMS']);
+const orders = ['AB','BA'];
+const histories = ['fresh',...orders,'file'];
+const batches = [];
+for (const [name,pair] of Object.entries(pairs)) {
+  if (variants.includes(mode) && mode!==name) continue;
+  for (const budget of budgets.filter(n=>!limit || n===Number(limit))) {
+    const jobs=[];
+    for (const [learner,{parents,revision}] of Object.entries(learners)) {
+      for (const history of histories) for (const order of orders) {
+        const dir = 'worlds/'+pair[order], parent = parents[history]?.id ?? null;
+        if (fs.existsSync(dir+'/files') || fs.readdirSync(dir+'/bin').join(',')!==command)
+          fail('Unexpected files or programs in '+dir);
+        const teacher = digest(JSON.stringify({[command]:sha(dir+'/bin/'+command)}));
+        const starters = sha(dir+'/starters.json'), exam = sha(dir+'/exam.json');
+        const args = ['learn',...(parent===null?['--fresh']:['--from',String(parent)]),
+          '--seed',String(seed),'--budget',String(budget),'--seconds',String(seconds),learner,dir];
+        jobs.push({learner,revision,parent,history,order,dir,teacher,starters,exam,budget,args});
+      }
+    }
+    batches.push({name,budget,jobs});
+  }
+}
+if (mode==='--plan') {
+  console.log(paint(1,'Digit transfer   ·   same starter within each pair   ·   16 runs per budget per pair'));
+  for (const [name,p] of Object.entries(pairs)) console.log(name.padEnd(8),p.AB,'+',p.BA,'  starter',p.input);
+  for (const [name,l] of Object.entries(learners))
+    console.log(name.padEnd(14),'fresh   '+Object.entries(l.parents).map(([k,p])=>k+' #'+p.id).join('   '));
+  console.log('\nFirst pair   ./referee/twins/run short 1\nAll pairs    ./referee/twins/run all\nResults      ./referee/twins/run --scores');
+  process.exit(0);
+}
+const db='state/induce.sqlite3';
+if (!fs.existsSync(db)) fail('This batch needs the original local run database.');
+const sql=q=>JSON.parse(text('sqlite3',['-readonly','-json',db,q]) || '[]');
+const runner=sha('target/debug/induce'), compiler=text('rustc',['-V']);
+for (const [name,l] of Object.entries(learners)) {
+  if (sha('learners/'+name+'.rs')!==l.revision) fail('Changed learner '+name);
+  for (const p of Object.values(l.parents)) {
+    const [r]=sql(`SELECT r.learner,r.revision,r.target,hex(r.memory) AS mem FROM runs r JOIN commands c ON c.run=r.id
+      WHERE r.id=${p.id} AND r.status='ready' AND r.parent IS NULL AND r.seed=1 AND c.isolated=1
+      AND c.budget=32 AND NOT EXISTS(SELECT 1 FROM observations o WHERE o.run=r.id)`);
+    if (!r || r.learner!==name || r.revision!==l.revision || r.target!==p.world ||
+        digest(Buffer.from(r.mem,'hex'))!==p.memory) fail('Missing or changed memory parent #'+p.id);
+  }
+}
+if (mode==='--check') {
+  console.log('Verified all six worlds, both learner revisions and six parent memories. No training started.');
+  process.exit(0);
+}
+
+// Only the first successful run with the exact requested ancestry counts.
+function find(j) {
+  return sql(`SELECT r.id,r.compiler,r.student_sha,(SELECT min(id) FROM grades WHERE run=r.id) AS grade
+    FROM runs r JOIN commands c ON c.run=r.id
+    WHERE r.status='ready' AND c.isolated=1 AND r.parent IS ${j.parent??'NULL'} AND r.seed=${seed}
+    AND c.seconds=${seconds} AND c.budget=${j.budget} AND r.target='${command}'
+    AND r.learner='${j.learner}' AND r.revision='${j.revision}' AND r.referee='${runner}'
+    AND json_extract(c.spec,'$.folder')='${j.dir}' AND r.teacher='${j.teacher}'
+    AND c.snapshot='${digest('input -')}' AND r.starters='${j.starters}' AND r.exam='${j.exam}'
+    AND NOT EXISTS(SELECT 1 FROM observations o WHERE o.run=r.id)
+    ORDER BY r.id`).find(r=>r.compiler===compiler);
+}
+function call(cmd,args) {
+  const p=spawnSync(cmd,args,{stdio:'inherit'});
+  if (p.error) fail(p.error.message);
+  if (p.status!==0) process.exit(p.status || 1);
+}
+const heavy = args=>call(homedir()+'/.local/bin/agent-budget',['heavy','./induce',...args]);
+const hex=s=>Buffer.from(s).toString('hex');
+function result(j,starter) {
+  let r=find(j);
+  if (mode!=='--scores' && !r) {
+    if (sha('learners/'+j.learner+'.rs')!==j.revision) fail('Changed learner '+j.learner);
+    heavy(j.args);
+    r=find(j);
+    if (!r) fail('No matching training run. Check the recorded parent before grading.');
+  }
+  if (!r) return;
+  const probes=sql(`SELECT n,request,answer FROM probes WHERE run=${r.id} ORDER BY n`);
+  const first=probes[0];
+  if (!first || first.request!=='exec 1 '+hex(command)+' '+hex(starter+'\n'))
+    fail('Unexpected first request in #'+r.id);
+  if (mode!=='--scores' && !r.grade) {
+    heavy(['test',String(r.id)]);
+    r=find(j);
+    if (!r.grade) fail('No grade for #'+r.id);
+  }
+  const steps=r.grade?sql(`SELECT case_no,seen,mismatch FROM steps WHERE grade=${r.grade} ORDER BY case_no`):[];
+  if (r.grade && (steps.length!==32 || steps.some((s,i)=>s.case_no!==i+1))) fail('Unexpected grade for #'+r.id);
+  return {...r,steps,probes};
+}
+if (mode!=='--scores') call('./induce',['check']);
+let shown=0;
+for (const {name,budget,jobs} of batches) {
+  const rows=jobs.map(j=>result(j,pairs[name].input));
+  if (!rows.some(Boolean)) continue;
+  shown++;
+  const done=rows.filter(r=>r?.grade);
+  const seen=new Set(done.flatMap(r=>r.steps.filter(s=>s.seen).map(s=>s.case_no)));
+  const n=32-seen.size;
+  if (new Set(rows.filter(Boolean).map(r=>r.probes[0].answer)).size!==1)
+    fail('First replies differ in '+name);
+  console.log(paint(1,`\n${name}  ·  budget ${budget}  ·  ${done.length}/16 graded  ·  ${n} common novel inputs`));
+  console.log('Learner        Memory         A then B       B then A       First different reply');
+  function cell(r) {
+    if (!r) return '—'.padEnd(15);
+    if (!r.grade) return ('#'+r.id+' untested').padEnd(15);
+    const hits=r.steps.filter(s=>!seen.has(s.case_no) && s.mismatch==='').length;
+    return paint(!hits?31:hits===n?32:33,('#'+r.id+' '+hits+'/'+n).padEnd(15));
+  }
+  for (let i=0;i<jobs.length;i+=2) {
+    const {learner,history,parent}=jobs[i], a=rows[i], b=rows[i+1];
+    const from=history+(parent?' #'+parent:'');
+    let split='pending';
+    if (a && b) {
+      split='none';
+      for (let k=0;k<Math.max(a.probes.length,b.probes.length);k++) {
+        const x=a.probes[k], y=b.probes[k];
+        if (!x || !y || x.request!==y.request) { split='requests differ'; break; }
+        if (x.answer!==y.answer) { split='#'+x.n; break; }
+      }
+      if (split==='none' && a.student_sha!==b.student_sha) split='same replies, different programs';
+    }
+    console.log(learner.padEnd(15)+from.padEnd(15)+cell(a)+cell(b)+split);
+  }
+}
+if (!shown) console.log('No matching runs yet. Start with ./referee/twins/run short 1.');
