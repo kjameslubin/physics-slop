@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -P "$(dirname "$0")" && pwd)
+runtime=${FINCH_NODE:-node}
+compatible_node() {
+  "$1" -e 'const [major,minor]=process.versions.node.split(".").map(Number);if(major<22||major===22&&minor<15)process.exit(1);require("node:sqlite")' 2>/dev/null
+}
+if ! compatible_node "$runtime"; then
+  for alt in "$HOME"/.nvm/versions/node/v2[23456789].*/bin/node; do
+    if test -x "$alt" && compatible_node "$alt"; then runtime=$alt;break;fi
+  done
+fi
+if ! compatible_node "$runtime"; then echo 'Finch requires Node.js 22.15 or later.' >&2; exit 1;fi
+exec "$runtime" --disable-warning=ExperimentalWarning "$root/build/server.cjs" "$@"
