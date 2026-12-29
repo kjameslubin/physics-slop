@@ -1,0 +1,36 @@
+# Finch 09
+
+An experimental local conversational learner. Each response can change sparse projections. The application has a terminal, a browser, an explorer for individual token choices and reversible learning. The starting parameters are hand-authored or compiled from lexical resources. Conversation can add numerical weights without gradient descent. There is no pretrained generator or remote inference.
+
+The system still frequently loses track of the speaker's intent, uses unrelated facts or gives a fragment instead of a useful answer. The experiments here demonstrate specific changes to behavior. General conversational improvement and GPT-2 parity remain open objectives.
+
+## Use
+
+Use Node.js 22.21.1. Run `npm install` then `npm test` in this folder. The authoring program uses the lexical resources in `../5.1/resources` including WordNet 3.0, with its license in the wordnet folder. A standalone copy can supply the same resources in `resources/`.
+
+- Run `./finch web` for the browser and `./finch` for terminal chat. Run `./finch stop` to close the local service. Use a separate `FINCH9_HOME` and `FINCH9_PORT` together for a different service profile.
+- Use `./finch solo` for an in-process conversation. Assign it a separate `FINCH9_HOME`. Use `--direct` for a single command on that profile. Use one active writer per profile.
+- Use `/new` to clear the current conversation and keep learning. Use `/memory`, `/forget N`, `/undo`, `/redo` and `/quit` in chat. Removing one lesson can leave other changes that depended on it. The journal retains earlier events.
+- Run `./finch export FILE` to write a new numerical snapshot and `./finch import FILE` to load one into a new chat. Use trusted snapshots. This version reads 08 numerical blocks. Earlier readers lack the new block types. Separate versions use separate service profiles.
+- Use `./finch weights dialogue`, `./finch tune dialogue.transfer 0`, `./finch replay`, and `./finch tune dialogue.transfer reset` to inspect a response with and without learned conversational preferences. Live edits and replay are also in the browser. Replay starts from the state before the selected turn. `./finch reload` refreshes parameters.
+- Use `./finch study FILE` on authorized local text for reversible lexical associations. `./finch complete "some prefix"` and `./finch score "a sentence"` use the lexical channel. Completion and dialogue share lexical weights. Only dialogue uses the conversation planner.
+
+Keep journals and snapshots private. The journal contains messages and traces. The sparse export carries roles, lexical sequences, examples and spelling projections. Words can be recovered from the numerical connections.
+
+## Learning from an exchange
+
+The active conversation includes a short history of the two speakers, competing speech acts, the selected response, and links to matching evidence. A question about an earlier choice can retrieve its source. A correction can change the effective support of a claim, modify the response preferred in a similar context or bind an unfamiliar expression to a known one. Asking for evidence alone should preserve a fact. When the same statement occurs several times, a reconstructed source link can be ambiguous.
+
+Conversation weights project active lexical and situational cues onto response choices. Signed sparse outer products bind the active features to an accepted or rejected move. The reader compares feature overlap with that of earlier corrections. The dialogue gains for revision, similarity, transfer and conversation are editable. The inference code reconstructs a working interpretation from the active facts on each turn. It cannot reliably withdraw every dependent assertion.
+
+Positive and negative examples add weights from lexical and grammatical features to a concept. The learner can propose a label for a new case when several examples share a feature. A counterexample can weaken this inference. Lexical coincidences, negation and role changes still produce errors. The algorithm can keep particular examples and retrieve them in subsequent conversation.
+
+## What the implementation supplies
+
+This is a hybrid system. TypeScript handles segmentation, substantial English parsing and morphology, evidence matching, role alignment, numerical addressing, proposal of candidate actions, retrieval, rule chaining, corrections and substantial wording. The supplied candidate repertoire bounds what learning can accomplish. Numerical projections influence interpretation, response choice, variable binding, counts, word selection, factual associations and transfer. The decoder scores words under competing candidate plans. Some steps have only one possible continuation.
+
+The initial vocabulary, templates, semantic classes, attention weights, sparse address scheme, response features and learning rules are supplied. The learner can use a correction on a different subject. A successful example alone cannot establish that the learner discovered the underlying operation.
+
+## Development checks
+
+`npm test` builds the model, runs the inherited language and interface checks, and exercises numerical interventions in fresh processes. `src/repair-test.mts` uses synthetic conversations to compare matched starting states, remove and mute learned weights, transfer skills separately from facts, and test source and example sensitivity. These are development tests.
