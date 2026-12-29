@@ -1,3 +1,5 @@
+import {usable,parseEvent,agentIn,assignments,contextLabel,askingFor} from "./discourse"
+import {styleLesson,style,showForm,inductionFromDiscussion} from "./lessons"
 import {current,converseAbout} from "./situation"
 import {narrate} from "./story"
 import {induction,infer,related,showRule,causeDetail} from "./relations"
@@ -50,10 +52,10 @@ function surfaces(links:Binding[],s:string){
 }
 export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):Trace{
  const start=performance.now(),old=state.focus,f:Focus={...old},w=lex.m.dialogue!
- const links=current(activate(lex,state.blocks,input).reverse(),input),plans:Plan[]=[],writes:Meaning[]=[]
- const clauses=/^(?:when|if|whenever) .+?, (?:please |always )?(?:say|ask|tell|respond|reply)/i.test(input)?[input]:phrases(input).flatMap(s=>/^(?:if|when|whenever|suppose)\b/i.test(s)||s.includes("?")?[s]:s.split(/,?\s+(?:and|but)\s+(?=(?:he|she|it|they|I|we|my|our|[A-Z][a-z]+)\b)/))
+ const links=current(activate(lex,state.blocks,input).reverse().filter(usable),input),plans:Plan[]=[],writes:Meaning[]=[]
+ const clauses=/^(?:when|if|whenever) .+?, (?:please |always )?(?:say|ask|tell|respond|reply)/i.test(input)?[input]:phrases(input).flatMap(s=>/^(?:if|when|whenever|suppose)\b/i.test(s)||s.includes("?")||/\b(?:between|either)\b/i.test(s)?[s]:s.split(/,?\s+(?:and|but)\s+(?=(?:he|she|it|they|I|we|my|our|(?:the|a|an) [a-z-]+ (?:is|are|was|were|[a-z]+(?:s|ed))|[A-Z][a-z]+)\b)/))
 
- const raw=clauses.at(-1)!,qAsked=simplify(raw),q=qAsked.replace(/^(?:remember|recall) (?:what )?my name(?: is)?$/i,"what is my name"),low=fold(q)
+ const raw=clauses.at(-1)!,qAsked=simplify(raw),q=qAsked.replace(/^(?:remember|recall) (?:what )?my name(?: is)?$/i,"what is my name").replace(/^(?:(?:what did I (?:say|tell you) my name was)|(?:what is my name again))$/i,"what is my name").replace(/^(is|are|where|does|can|what) (.+) (?:now|currently|again)$/i,"$1 $2"),low=fold(q)
  const question=(wh.test(q)||raw.includes("?"))&&!/^when (?:i|we|you) say\b/i.test(q)
  f.previous=clean(raw)
  const cues:[string,number][]=[]
@@ -95,6 +97,23 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
  for(const [i,x] of clauses.entries()){
    if(stories.length)break
    const s=simplify(x)
+   if(!s)continue
+   const label=contextLabel(s)
+   if(label)f.activity=label
+   const form=styleLesson(x,old.reply)
+   if(form){
+     writes.push(form)
+     links.unshift({...form,index:state.blocks.length+writes.length-1,confidence:1})
+     add(showForm(form),"learn form",14,form);continue
+   }
+   const implicit=inductionFromDiscussion(x,links)
+   if(implicit){learn(implicit);add("I think I see the pattern. "+showRule(implicit),"learn composition",14,implicit);continue}
+   const purpose=assignments(s)
+   if(purpose&&!wh.test(x)&&!x.includes("?")){
+      if(purpose.scope)f.activity=purpose.scope
+      else if(f.activity)purpose.scope=f.activity
+      teach(purpose);continue
+   }
    const relation=/^(?:if|when) (?:i|we|you) say\b/i.test(x)?undefined:induction(x)
    if(relation){learn(relation);add(showRule(relation),"learn inference",16,relation);continue}
    const rule=method(x)
@@ -118,19 +137,23 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
       delete f.awaiting;continue
    }
    if(old.scene&&/^(?:it|she|he|they|that|the (?:story|character))\b/i.test(s))continue
-   const m=clause(s.replace(/^I'm /,"I am "),f)
+   const m=parseEvent(lex,s.replace(/^I'm /,"I am "),f,links)
    if(m&&m.kind!==K.Name){
       const alias=links.find(l=>l.kind===K.Name&&l.a!=="you"&&key(l.a)===key(m.a))
       if(alias)m.a=alias.b
    }
    if(m&&!/^(?:do|did|does|can|could|would|will|what|why|where|who|how|is|are)\b/i.test(x)&&!(i===clauses.length-1&&question)&&!/\b(?:or|between|minutes?|hours?|dollars?|miles?)\b/i.test(s)&&!(f.decision&&/\$|\d|^the (?:first|other|second)/i.test(s))&&!/^(?:I (?:need|want|could|would|was wondering)|let's|help|thanks|good|when |if |suppose )/i.test(s))teach(m)
  }
+ if(writes.length){
+   const activeLinks=current(links,q)
+   links.splice(0,links.length,...activeLinks)
+ }
  for(const p of [...links]){
-    if(p.kind===K.Story||p.kind===K.Practice)continue
+    if(p.kind===K.Story||p.kind===K.Practice||p.kind===K.Form)continue
     const detail=causeDetail(p,old)
     if(detail)links.push(detail)
  }
- const conclusions=infer(links)
+ const conclusions=infer(links,lex)
  links.push(...conclusions)
  if(conclusions.length&&!question&&writes.length){
    const last=conclusions.find(c=>writes.some(m=>c.why?.includes(render(m))))
@@ -152,18 +175,20 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
     }else if(v)add((v!==list[0]?"Your previous favorite "+field+" was ":"Your favorite "+field+" is ")+v.b,"recall",11,v)
     else {add("You haven't told me yet. What's your favorite "+field+"?","ask",9);f.asked="favorite:"+field}
  }
- const data=links.filter(p=>![K.Practice,K.Implication,K.Method,K.Expression,K.Story].includes(p.kind))
+ const data=links.filter(p=>![K.Practice,K.Implication,K.Method,K.Expression,K.Story,K.Form].includes(p.kind))
  const direct=conceptFrom(q),hits=surfaces(data,q)
  const owner=/\b(i|my|mine|me|we|us|our)\b/i.test(q)&&!/^(?:tell|give|show|help|remind) me/i.test(q)
  const recognized=hits.find(t=>t.a!=="you"&&t.kind!==K.Expression&&t.kind!==K.Practice&&t.kind!==K.Implication&&t.kind!==K.Method)
  const alias=links.find(l=>l.kind===K.Name&&l.a!=="you"&&(contains(q,l.a)||contains(q,l.b)))
  const pronoun=q.match(/\b(he|she|him|her|they|it|them)\b/i)?.[1]
- const subject=subjectTag(resolve(alias?.b||recognized?.a||pronoun||direct||(owner?"you":"")||f.topic||"",f))
+ const agent=agentIn(q,data,f)
+ const subject=subjectTag(resolve(agent||alias?.b||recognized?.a||pronoun||direct||(owner?"you":"")||f.topic||"",f))
  if(subject&&subject!=="you"&&question)f.topic=subject
  const parents=family(subject,links)
  const facts=data.filter(h=>parents.has(key(h.a)))
  const weight=(r:Binding)=>w.fact+(parents.get(key(r.a))? -w.inheritance:0)+w.recency/(1+links.indexOf(r))
  if(question){
+    for(const p of askingFor(q,data,f))add(p.text,p.move,p.score,p.fact)
     for(const p of related(q,f,links,subject))add(p.text,p.move,p.score,p.fact)
     for(const r of relationQuestion(q,links))add(r.text,"bound roles",w.fact+6,r.src)
     for(const t of links.filter(p=>p.kind===K.Expression)){
@@ -194,8 +219,8 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
     }
     if(why){
        const pieces=bare(why[1]).split(" ")
-       const a=subjectTag(resolve(alias?.b??recognized?.a??pieces[0],f))
-       const rest=pieces.slice((alias&&contains(q,alias.b)?1:recognized?.a.split(" ").length)||1)
+       const a=subjectTag(resolve(agent??alias?.b??recognized?.a??pieces[0],f))
+       const rest=pieces.slice((alias&&contains(q,alias.a)?alias.a:a).split(" ").length)
        const v=root(rest[0]||"be"),b=rest.slice(1).join(" ")
        f.topic=a
        const graph=family(a,links)
@@ -220,6 +245,13 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
        const score=weight(p)
        const a=subject||p.a
        const obj=p.kind===K.Category?p.extra:p.kind===K.Action&&p.v==="have"?p.b:undefined
+       if(obj&&polar&&/\bhave\b/.test(low)){
+          const test=content(low.slice(low.lastIndexOf("have ")+5)),available=content(obj)
+          if(test.some(x=>available.includes(x))&&test.some(x=>!available.includes(x))){
+             add("I know "+render(p,a)+". I don't know about "+perspective(low.slice(low.lastIndexOf("have ")+5))+".","partial attribute",14,p)
+             continue
+          }
+       }
        if(obj&&(/what .*have|what (?:color|kind|sort|type)|how many/.test(low)||polar&&/\bhave\b/.test(low)&&dot(q,obj)>0)){
           add((polar?"Yes. ":"")+cap(namedSubject(a))+" "+(a==="you"?"have ":"has ")+obj,"attribute",score+4,p)
        }
@@ -237,9 +269,12 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
             add((neg?"No. ":"Yes. ")+explain(p,a),"verify",score+match+1,p)
          }
        }
-       if(/^where\b/.test(low)&&p.kind===K.Location)add(explain(p,a),"location",score+3,p)
+       if(p.kind===K.Location){
+          if(/^where\b/.test(low))add(explain(p,a),"location",score+3,p)
+          if(polar&&low.includes(" "+p.v+" ")&&key(low.split(" "+p.v+" ").at(-1)!)===key(p.b))add("Yes. "+explain(p,a),"verify place",13,p)
+       }
        if(!askRoles&&/^who\b/.test(low)&&dot(p.v+" "+p.b,q)>0)add(explain(p),"reverse lookup",score+1,p)
-       if(p.kind===K.Action&&!why&&/^(what|which|how|where|when|tell me)\b/.test(low)){
+       if(p.kind===K.Action&&!(p.a==="you"&&/^(?:want|need|prefer)$/.test(p.v))&&!why&&/^(what|which|how|where|when|tell me)\b/.test(low)){
           const sim=dot(p.v+" "+p.b,q)
           const generic=/^what (?:did|does|do) (?:i|she|he|it|they|\w+) do\b|what happened/.test(low)
           if((sim||generic)&&(!askRoles||!/^who /.test(low)))add(explain(p,a),"event",score+2*sim+(content(q).includes(p.v)?3:0),p)
@@ -305,7 +340,7 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
  const learned=readout(lex,state.blocks)
  const updates=writes.map(t=>{
    const r=project(lex,t)
-   if(t.kind===K.Implication)return r
+   if(t.kind===K.Form||t.kind===K.Implication)return r
    if(t.kind===K.Practice)recordMove(lex,r,t,links)
    if(t.kind===K.Story)return exposure(lex,[t.a+" wanted to "+t.b+".",t.extra,t.why].filter(Boolean).join(" "),r)
    if(t.kind===K.Method)return exposure(lex,t.b+".",r)
@@ -335,6 +370,7 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
  }
  add(question?"I don't know how to answer that yet. What would be a good starting point?":"I'm not sure I followed. Could you give me an example?","uncertainty",w.uncertainty-.1)
  cues.push(["links",links.length],["question",+question],["new projections",updates.length])
+ style(q,plans,links)
  return realize(lex,plans,f,updates,old,start,prefix,temp,cues,learned)
 }
 function whyMissing(s:string){return /\b(?:why|because)\b/i.test(s)===false}

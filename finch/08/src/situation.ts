@@ -17,7 +17,7 @@ export function current(rows:Binding[],q:string){
        p.kind===K.Name?"name":p.kind===K.Location?"place":
        p.kind===K.Action?"event "+p.v+" "+key(p.b):
        p.kind===K.Property||p.kind===K.Exclusion||p.kind===K.Category?"assert "+key(p.b):
-       p.kind===K.Practice?"reply":
+       p.kind===K.Practice?"reply":p.kind===K.Form?"form "+p.v:
        p.kind===K.Implication?"infer "+p.extra+" "+p.b.replace(/^.*? ∣ !?/,""):
        p.kind===K.Expression?"expression":""
     if(!exclusive)return true
@@ -51,7 +51,7 @@ export function converseAbout(input:string,q:string,f:Focus,old:Focus,links:Bind
  const recent=f.thread=active(q,old)
  const last=old.claim
  const event=writes.at(-1)
- if(/^((what (?:have|did) i (?:just )?(say|tell you|mention))|(?:can you )?(?:repeat|remember|recall|tell me) (?:what i (?:just )?(?:said|told you|asked)|the last thing i said))/.test(fold(input))&&old.previous){
+ if(!/\b(?:name|called)\b/i.test(input)&&/^((what (?:have|did) i (?:just )?(say|tell you|mention)(?: just now| again)?)$|(?:can you )?(?:repeat|remember|recall|tell me) (?:what i (?:just )?(?:said|told you|asked)|the last thing i said))/.test(fold(input))&&old.previous){
     const line=old.previous
     add("You "+(soundsLikeQuestion.test(line)?"asked":"said")+", “"+line+(soundsLikeQuestion.test(line)?"?":".")+"”","reflect words",16)
  }

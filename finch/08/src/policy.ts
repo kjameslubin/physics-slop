@@ -73,7 +73,7 @@ export function moves(lex:Lexicon,blocks:Sparse[],q:string,f:Focus,old:Focus,lin
       .replace(/\bmy\b/ig,"your").replace(/\bthey (like|want|need|prefer|care|enjoy|hope|think|value)\b/gi,"you $1")
    add(target+(p.v==="ask"?"?":"."),"learned move",weights.expression+score*weights.coverage-.02*targets.indexOf(p),p)
  }
- if(v[3]&&!/^what|^why|^who/.test(s)){
+ if(v[3]&&/\b(?:i|we|me|my|i'm|i've|feel|feeling|feels|myself|really|so|it's|life)\b/.test(s)&&!/^what|^why|^who/.test(s)){
    const x=q.match(/\b(?:about|over|miss) (.+)/i)
    const a=/\b(?:miss|moved away|lonely|alone|far away)\b/i.test(s)
    add(a?"That sounds lonely. Would you like to talk about it, or think of a way to reach out?":"That sounds hard. What's been the most difficult part?","reflect",8.7)

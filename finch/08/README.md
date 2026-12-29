@@ -39,6 +39,12 @@ Working context can also bind alternatives to amounts in the same units. The pro
 
 Ordinary lessons and explicit reading add local counts from one to three preceding tokens and grammatical features to the next token. Chat uses this signal to change the scores of available word choices. Reading alone does not teach factual reasoning. Copying a studied sentence shows persistence and carries no claim about generalization.
 
+## Learning from explanations
+
+When a speaker presents two relations and marks a third as their consequence, the model can propose a variable binding that joins the premises. The next conversation can use the learned binding on other entities. This is a one-example hypothesis. It may fail on similar phrasing and can infer a rule where only a coincidence was intended. The runtime supplies the logic of joining, a lexical check for abstract senses in location paths and the supported inventory of relation types.
+
+Feedback about a plural, an article or how to begin an answer can also create a reusable form. The runtime supplies the recognition and transformation functions. The speaker supplies their values. These mechanisms only recognize a subset of ordinary English. New snapshots can carry a sixth role for context such as the project that a requirement belongs to. Do not use a newer snapshot with an older build.
+
 ## Evidence and limits
 
 `src/transfer-test.ts` exercises fresh CLI processes using public invented examples. It checks two-way transfer of one expression, isolated transfer and removal of a question, preservation of a different meaning and recovery from weights alone. Additional checks isolate two conditional blocks, correct a premise, reverse participants, test lexical completion before and after undo, and carry a limit between replies. The inherited tests exercise the older recurrent components in isolation. These are development checks. They do not certify English competence or teacher-driven improvement on unfamiliar situations.

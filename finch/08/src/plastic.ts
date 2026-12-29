@@ -5,14 +5,14 @@ import {fold,tokens} from "./types"
 // positions to vocabulary neurons. For open spellings a second projection
 // maps a prefix and a word address to next-character neurons. Inference
 // reads exactly these same coefficients after history-free restart.
-export enum Kind {Category=1,Property,Action,Preference,Location,Cause,Exclusion,Name,Expression,Selection,Similarity,Prevention,Practice,Method,Story,Reading,Implication}
-export type Meaning={kind:Kind,a:string,v:string,b:string,why?:string,extra?:string}
+export enum Kind {Category=1,Property,Action,Preference,Location,Cause,Exclusion,Name,Expression,Selection,Similarity,Prevention,Practice,Method,Story,Reading,Implication,Form}
+export type Meaning={kind:Kind,a:string,v:string,b:string,scope?:string,why?:string,extra?:string}
 export type Sparse=number[] // triples (input,output,weight)
 export type Binding=Meaning&{index:number,confidence:number}
-export type Focus={thread?:import("./situation").Topic,topic?:string,who?:string,awaiting?:Meaning,previous?:string,claim?:Meaning,decision?:import('./deliberation').Decision,choice?:string[],goal?:string,theme?:string,asked?:string,place?:string,action?:string,reply?:string,subjects?:string[],scene?:import("./story").Scene,step?:number}
+export type Focus={activity?:string,thread?:import("./situation").Topic,topic?:string,who?:string,awaiting?:Meaning,previous?:string,claim?:Meaning,decision?:import('./deliberation').Decision,choice?:string[],goal?:string,theme?:string,asked?:string,place?:string,action?:string,reply?:string,subjects?:string[],scene?:import("./story").Scene,step?:number}
 export type Work={blocks:Sparse[],focus:Focus}
 export const empty=():Work=>({blocks:[],focus:{}})
-export const names=["","class","attribute","event","preference","place","reason","exception","name","construction","choice","similarity","prevention","practice","method","story","reading","inference"]
+export const names=["","class","attribute","event","preference","place","reason","exception","name","construction","choice","similarity","prevention","practice","method","story","reading","inference","form"]
 export const hash=(s:string)=>{let y=2166136261;for(const c of s)y=Math.imul(y^c.codePointAt(0)!,16777619);return (y^(y>>>16))>>>0}
 const novel=0x40000000, chars=0x80000000, roleSize=65536
 const ctx=(w:number,p:string)=>((hash(p)^w)|chars)>>>0
@@ -38,7 +38,7 @@ export function encode(lex:Lexicon,t:string,r:Sparse){
 }
 export function project(lex:Lexicon,f:Meaning){
  const r:Sparse=[0,f.kind,1]
- for(const [j,s] of [f.a,f.v,f.b,f.why,f.extra].entries()){
+ for(const [j,s] of [f.a,f.v,f.b,f.why,f.extra,f.scope].entries()){
    if(!s)continue
    const parts=tokens(s)
    if(parts.length>=roleSize)throw Error("Phrase too long")
@@ -72,7 +72,7 @@ export function unpack(lex:Lexicon,r:Sparse):Meaning{
     for(let i=j*roleSize;top.has(i);i++)words.push(read(top.get(i)![0]))
     return join(words)
  }
- const f={kind:top.get(0)?.[0]??0,a:phrase(1),v:phrase(2),b:phrase(3),why:phrase(4)||undefined,extra:phrase(5)||undefined}
+ const f={kind:top.get(0)?.[0]??0,a:phrase(1),v:phrase(2),b:phrase(3),why:phrase(4)||undefined,extra:phrase(5)||undefined,scope:phrase(6)||undefined}
  decoded.set(r,f)
  return f
 }

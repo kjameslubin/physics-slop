@@ -3,11 +3,11 @@ import {Meaning,Kind as K,Focus} from "./plastic"
 import {clean,cap} from "./realize"
 
 const irregular:Record<string,string>={built:"build",wound:"wind",taught:"teach",won:"win",sat:"sit",stood:"stand",fell:"fall",heard:"hear",knew:"know",sold:"sell",drew:"draw",drove:"drive",broke:"break",spoke:"speak",became:"become",held:"hold",bent:"bend",threw:"throw",hid:"hide",paid:"pay",readied:"ready",sentenced:"sentence",cut:"cut",shook:"shake",carried:"carry",led:"lead",put:"put",went:"go",did:"do",made:"make",had:"have",has:"have",gave:"give",given:"give",took:"take",saw:"see",seen:"see",wore:"wear",got:"get",left:"leave",sent:"send",bought:"buy",read:"read",ate:"eat",felt:"feel",said:"say",kept:"keep",met:"meet",wrote:"write",told:"tell",came:"come",slept:"sleep",ran:"run",flew:"fly",sang:"sing",found:"find",thought:"think",brought:"bring",caught:"catch",chose:"choose",drank:"drink",lost:"lose",grew:"grow",children:"child",men:"man",women:"woman",mice:"mouse",geese:"goose",feet:"foot",leaves:"leaf",people:"person"}
-const restore=new Set("decide scare cause solve arrive dissolve confuse surprise encourage invite hope receive inspire hike make take give leave love like lose use change move live arrive choose close save write ride come have bake drive name create care share dance taste receive chase invite store wave hide smile hope growl shine".split(" "))
+const restore=new Set("decide require prepare stage scare cause solve arrive dissolve confuse surprise encourage invite hope receive inspire hike make take give leave love like lose use change move live arrive choose close save write ride come have bake drive name create care share dance taste receive chase invite store wave hide smile hope growl shine".split(" "))
 export function root(v:string){
  const s=fold(v)
  if(Object.hasOwn(irregular,s))return irregular[s]
- if(s.length<4||/^(this|does|his|hers|ours|was|has|news|because|yes|always|morning|thing|evening|spring|during|nothing|something|glass|class|grass|miss|across|species|means|boss|status|series|plus|us|is|as|its|dress|bus|less)$/.test(s))return s==="does"?"do":s
+ if(s.length<4||/^(this|does|his|hers|ours|was|has|news|because|yes|always|nervous|anxious|serious|curious|dangerous|morning|thing|evening|spring|during|nothing|something|glass|class|grass|miss|across|species|means|boss|status|series|plus|us|is|as|its|dress|bus|less)$/.test(s))return s==="does"?"do":s
  if(/(ies|ied)$/.test(s))return s.slice(0,-3)+"y"
  if(/(sh|ch|ss|x|z|o)es$/.test(s))return s.slice(0,-2)
  if(/(ing|ed)$/.test(s)&&s.length>4){
@@ -19,7 +19,7 @@ export function root(v:string){
 export const third=(s:string)=>s==="have"?"has":s==="be"?"is":/[^aeiou]y$/.test(s)?s.slice(0,-1)+"ies":/(sh|ch|s|x|z|o)$/.test(s)?s+"es":s+"s"
 export const bare=(s:string)=>clean(s).replace(/^(?:(?:this|that|an?|the|some|any|these|those|ordinary|another|every|all|each)\s+)+/i,"")
 export const key=(s:string)=>fold(bare(s)).split(" ").map(root).join(" ")
-export const article=(s:string)=>/^(a |an |the |my |your |their |his |her |our |some |i |you |[A-Z])/.test(s)||/[^s]s$/i.test(s)?s:(/^[aeiou]/i.test(s)?"an ":"a ")+s
+export const article=(s:string)=>/^(a |an |the |mice$|children$|people$|men$|women$|feet$|geese$|my |your |their |his |her |our |some |i |you |[A-Z])/.test(s)||/[^s]s$/i.test(s)?s:(/^[aeiou]/i.test(s)?"an ":"a ")+s
 export const named=(s:string)=>/^[A-Z][a-z]*$/.test(s)&&!/^I$/.test(s)
 export const perspective=(s:string)=>s.replace(/\b(I am|I'm|I was|myself|I|me|my|mine|we are|we|us|our)\b/gi,x=>({"i am":"you are","i'm":"you're","i was":"you were",myself:"yourself",i:"you",me:"you",my:"your",mine:"yours",we:"you","we are":"you are",us:"you",our:"your"} as Record<string,string>)[fold(x)])
 export const namedSubject=(s:string)=>/^my /i.test(s)?perspective(s):named(s)||/^(I|you|they|we|he|she|it|the |a |an |our |her |his |your )/i.test(s)?perspective(s):article(s)
@@ -74,7 +74,7 @@ export function clause(text:string,f:Focus):Meaning|undefined{
  return {kind:K.Action,a:/^(i|we)$/i.test(a)?"you":a,v:root(v),b:m[4]??"",extra:m[2]?.trim()||v}
 }
 export function render(f:Meaning,subject=f.a){
- const a=namedSubject(subject),many=/^(you|they|we)$/i.test(a)||/[^s]s$/.test(a)&&(!named(a)||f.kind===K.Action&&f.v===f.extra&&third(f.v)!==f.extra)
+ const a=namedSubject(subject),many=/^(?:mice|teeth|feet|women|men|people|children|geese)\b/i.test(a)||/^(you|they|we)$/i.test(a)||/[^s]s$/.test(a)&&(!named(a)||f.kind===K.Action&&f.v===f.extra&&third(f.v)!==f.extra)
  const cop=many?"are":"is",obj=perspective(f.b)
  if(f.kind===K.Name)return f.a==="you"?"your name is "+f.b:perspective(f.a)+" is called "+f.b
  if(f.kind===K.Preference)return "your favorite "+f.v+" is "+f.b

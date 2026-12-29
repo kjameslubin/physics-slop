@@ -4,7 +4,7 @@ import {clause,root,key,explain} from "./syntax"
 import {clean} from "./realize"
 const variables=["α","β","γ","δ","ε","ζ","η","θ"]
 const ignore=new Set(("i we it you they he she me my us him her your their his our the a this that an of and with or if is was are by be to in at on from for will can has had would do have did were somebody someone no not does it because as very also just").split(" "))
-const words=(s:string)=>tokens(s.replace(/[“”"]/g,"")).filter(t=>/^[\p{N}\p{L}]/u.test(t))
+const words=(s:string)=>tokens(s.replace(/[“”"]/g,"").replace(/\bI'm\b/gi,"I am").replace(/\b(he|she|it)'s\b/gi,"$1 is").replace(/\bwe're\b/gi,"we are")).filter(t=>/^[\p{N}\p{L}]/u.test(t))
 const cleanQuote=(s:string)=>clean(s.replace(/[“”"]/g,"").replace(/^'|'$/g,"").trim())
 // Align recurrent spans shared between two clauses and replace matching
 // arguments by channels. A bare glossary entry has no alignable arguments.

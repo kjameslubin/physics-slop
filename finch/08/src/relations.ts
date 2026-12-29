@@ -1,3 +1,4 @@
+import type {Lexicon} from "./encode"
 import {Meaning,Binding,Kind as K,Focus} from "./plastic"
 import {fold} from "./types"
 import {Plan,cap,clean} from "./realize"
@@ -26,14 +27,18 @@ export function induction(text:string):Meaning|undefined{
  if(!m)return
  const parse=(s:string)=>clause(s.replace(/^(?:someone|somebody|something|anyone|anybody|anything|it|they|that person) /i,"X "),{})
  const premises=m[1].split(/ and /i).map(parse),last=parse(m[2])
+ return joinPremises(premises,last)
+}
+export function joinPremises(premises:(Meaning|undefined)[],last:Meaning|undefined,example=false){
  if(!last||!last.b||premises.length>2||!premises[0]||premises.some(p=>!p?.b))return
  const first=premises[0],second=premises[1]
  const things=[...premises.flatMap(p=>fields(p!)),...fields(last)]
  const ids=new Map<string,string>()
  for(const x of things){
    const k=key(x)
-   if((/^(?:[A-Z][\p{L}'-]*|someone|somebody|something|anyone|anybody|anything|it|they)$/u.test(x))&&!ids.has(k)&&things.filter(t=>key(t)===k).length>1&&ids.size<slots.length)ids.set(k,slots[ids.size])
+   if((example||/^(?:[A-Z][\p{L}'-]*|someone|somebody|something|anyone|anybody|anything|it|they)$/u.test(x))&&!ids.has(k)&&things.filter(t=>key(t)===k).length>1&&ids.size<slots.length)ids.set(k,slots[ids.size])
  }
+ if(example&&ids.size!==3)return
  if(!ids.size||!fields(last).some(x=>ids.has(key(x))))return
  const replace=(s:string)=>ids.get(key(s))??fold(s)
  const a=projection(first,replace),extra=second?projection(second,replace):undefined,b=projection(last,replace)
@@ -65,7 +70,19 @@ export function showRule(p:Meaning){
 }
 // Sparse joins propagate until support is stable. A derivation cannot
 // pass through the same conditional twice or outweigh a direct observation.
-export function infer(links:Binding[],budget=4096){
+function abstract(lex:Lexicon,x:string){
+ const word=key(x).split(" ").at(-1)!,m=lex.m
+ if(!Object.hasOwn(m.aliases,word))return false
+ const senses=(m.senses[m.aliases[word]]??[]).slice(0,2)
+ const active=new Set(senses)
+ for(const id of active){
+    if(active.size>96)break
+    for(const j of m.concepts[id].parents)active.add(j)
+ }
+ const top=(s:string)=>m.senses[m.aliases[s]]?.[0]
+ return active.has(top("abstract entity"))&&!active.has(top("physical entity"))
+}
+export function infer(links:Binding[],lex:Lexicon,budget=4096){
  const rules=links.filter(p=>p.kind===K.Implication)
  if(!rules.length)return []
  const known=new Set<string>(),edges:Edge[]=[],out:Binding[]=[]
@@ -95,6 +112,7 @@ export function infer(links:Binding[],budget=4096){
          const map=f&&c?align(f.p,c,x):x
          if(!map)continue
          const m=read(b,map)
+         if(m.kind===K.Location&&f&&[e.p.b,f.p.b,m.b].some(x=>abstract(lex,x)))continue
          if(known.has(id(m))||key(m.a)===key(m.b)||slots.includes(m.a)||slots.includes(m.b))continue
          const why=render(e.p)+(f?" and "+render(f.p):"")
          const p={...m,index:rule.index,confidence:.9*Math.min(1,e.p.confidence+.5,(f?.p.confidence??1)+.5),why}
