@@ -1,3 +1,7 @@
+import type {Lexicon} from "./encode"
+import {associate,activation} from "./grounding"
+import {Sparse} from "./plastic"
+import {align,instantiate} from "./construction"
 import {supplied} from "./deliberation"
 import {Binding,Focus,Kind as K,Meaning} from "./plastic"
 import {fold} from "./types"
@@ -8,7 +12,7 @@ import {Plan,cap,clean} from "./realize"
 // attributes and demonstrated conversational moves onto a common space.
 const dims=[
  "choose between option decide undecided decision compare recommend advice which pick torn rather either alternative",
- "idea plan schedule hope travel want trying next tomorrow weekend tomorrow going project trip",
+ "idea plan schedule hope travel tomorrow weekend going project trip",
  "help explain mean why learn teach confused understand wonder question reason",
  "lonely lost anxious worried fear awful terrible sad tired upset angry nervous miss alone stress disappointed hard frustrated rough difficult",
  "good happy excited wonderful delighted glad love great news pleased fun amazing proud proud",
@@ -26,43 +30,48 @@ const signal=(s:string)=>{
  const bag=new Set(content(s))
  return dims.map(xs=>Math.min(1,xs.filter(k=>bag.has(k)).length*.65))
 }
-function cosine(a:number[],b:number[]){
- const norm=(x:number[])=>Math.sqrt(x.reduce((s,v)=>s+v*v,0))
- return a.reduce((s,v,i)=>s+v*b[i],0)/(norm(a)*norm(b)||1)
+export function recordMove(lex:Lexicon,r:Sparse,m:Meaning,links:Binding[]){
+ associate(lex,r,m,links,signal(m.a))
 }
 export function instruction(q:string,old:Focus):Meaning|undefined{
  let m=q.match(/^(?:when|if|whenever) (.+?)(?:, | then )(?:please |always |try to |you (?:should|can) )?(ask|say|respond|reply|tell|suggest|answer)(?: me| them| someone)?(?: with)?[ :,]+(.+)/i)
- const resp=q.match(/^(?:a (?:useful|better|good) (?:reply|answer|question|follow-up question|response) (?:would be|is)|you (?:could|should) (?:say|ask)(?: me)?|next time (?:please )?(?:ask|say)|i would say|try (?:asking|saying))[,: ]+(.+)/i)
- if(!m&&resp&&old.previous)m=[q,old.previous,"reply",resp[1]] as RegExpMatchArray
+ const resp=q.match(/^(?:a (?:useful|better|good) (?:reply|answer|question|follow-up question|response|way (?:to say|of saying) (?:that|it)) (?:would be|is)|you (?:could|should) (?:say|ask)(?: me)?|next time (?:please )?(?:ask|say)|i would say|try (?:asking|saying))[,: ]+(.+)/i)
+ if(!m&&resp&&old.previous)m=[q,old.asked?.startsWith("skill:")?old.asked.slice(6):old.previous,"reply",resp[1]] as RegExpMatchArray
  if(!m)return
  const a=m[1],raw=clean(m[3].replace(/["“”]/g,"").replace(/^'|'[.!]?$/g,"").replace(/\s+(before|instead of|rather than)\s+.*/i,""))
  if(!raw)return
  const target=/^ask/i.test(m[2])?raw
    .replace(/^(what|where|how|why|when) (?:I'm|I am|they are|we're) /i,"$1 are you ")
-   .replace(/^(how (?:much|many) [\w -]+?|what(?: [\w-]+)?|which(?: [\w-]+)?|where|why|when|how) (?:I|they|we) (have|need|like|want|prefer|value|care|expect|live|enjoy|think)\b/i,"$1 do you $2")
+   .replace(/^(how (?:much|many) [\w -]+?|what(?: [\w-]+)?|which(?: [\w-]+)?|where|why|when|how) (?:I|they|we) (have|get|spend|use|bring|plan|need|like|want|prefer|value|care|expect|live|enjoy|think)\b/i,"$1 do you $2")
    .replace(/^(whether|if) (?:I|they|we) /i,"do you ")
+   .replace(/\b(do you (?:want|need|expect|prefer)) you to /i,"$1 me to ")
+   .replace(/ or (?:if|whether) (?:they|I|we|you) (?:want|need) /i," or ")
    .replace(/^(what|which|where|when|how) (?:my|their|our) (.+?) (is|are|was|were)$/i,"$1 $3 your $2")
    .replace(/\b(my|their|our)\b/gi,"your"):raw
- const act=/^ask/i.test(m[2])||!target.includes("?")&&/^(how|why|who|where|what|when|which|do|are|can|would|is)\b/i.test(target)?"ask":"offer"
+ const act=/^ask/i.test(m[2])||!target.includes("?")&&/^(how|why|who|where|what|when|which|do|did|does|are|can|could|would|is)\b/i.test(target)?"ask":"offer"
  const short=content(a).filter(w=>!["ask","respond","reply"].includes(w)).join(" ")
  if(!short)return
- return {kind:K.Practice,a:short,v:act,b:target}
+ const pattern=align(a.replace(/^I say /i,"").replace(/["“”]/g,""),target)
+ return {kind:K.Practice,a:short,v:act,b:target,extra:pattern?.a,why:pattern?.b}
 }
-export function moves(q:string,f:Focus,old:Focus,links:Binding[],weights:Record<string,number>){
+export function moves(lex:Lexicon,blocks:Sparse[],q:string,f:Focus,old:Focus,links:Binding[],weights:Record<string,number>){
  const plans:Plan[]=[],s=fold(q),v=signal(q)
  const add=(text:string,move:string,score:number,fact?:Meaning)=>plans.push({text,move,score,fact})
+ const activate=activation(lex,q,links,v)
  const targets=links.filter(p=>p.kind===K.Practice)
  const taken=new Set<string>()
  if(!/^(when|whenever|if) /.test(s)&&!old.asked?.startsWith("skill:"))for(const p of targets){
-   const k=signal(p.a).map(x=>Number(x>0)).join("")
+   const k=p.a
    if(taken.has(k)||supplied(q,p.b)||old.decision&&Object.keys(old.decision.evidence).length&&!/between|either/i.test(q))continue
-   const score=Math.min(1.2,cosine(v,signal(p.a))+1.1*dot(q,p.a))
-   if(score<.63)continue
+   const variant=p.extra&&p.why?instantiate({...p,a:p.extra,b:p.why},q):undefined
+   if(p.extra&&p.why&&!variant)continue
+   const score=variant?1.3:activate(blocks[p.index])
+   if(score<weights.scope)continue
    taken.add(k)
-   const target=p.b.replace(/^(?:what|which|why|how|where|who|when)\b/i,x=>cap(x))
+   const target=(variant||p.b).replace(/^(?:what|which|why|how|where|who|when)\b/i,x=>cap(x))
       .replace(/\bi (like|want|need|prefer|care|enjoy|hope|think|value)\b/gi,"you $1")
       .replace(/\bmy\b/ig,"your").replace(/\bthey (like|want|need|prefer|care|enjoy|hope|think|value)\b/gi,"you $1")
-   add(target+(p.v==="ask"?"?":"."),"learned move",weights.expression+score*6,p)
+   add(target+(p.v==="ask"?"?":"."),"learned move",weights.expression+score*weights.coverage-.02*targets.indexOf(p),p)
  }
  if(v[3]&&!/^what|^why|^who/.test(s)){
    const x=q.match(/\b(?:about|over|miss) (.+)/i)

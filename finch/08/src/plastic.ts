@@ -9,7 +9,7 @@ export enum Kind {Category=1,Property,Action,Preference,Location,Cause,Exclusion
 export type Meaning={kind:Kind,a:string,v:string,b:string,why?:string,extra?:string}
 export type Sparse=number[] // triples (input,output,weight)
 export type Binding=Meaning&{index:number,confidence:number}
-export type Focus={topic?:string,who?:string,awaiting?:Meaning,previous?:string,claim?:Meaning,decision?:import('./deliberation').Decision,choice?:string[],goal?:string,theme?:string,asked?:string,place?:string,action?:string,reply?:string,subjects?:string[],story?:string,step?:number}
+export type Focus={thread?:import("./situation").Topic,topic?:string,who?:string,awaiting?:Meaning,previous?:string,claim?:Meaning,decision?:import('./deliberation').Decision,choice?:string[],goal?:string,theme?:string,asked?:string,place?:string,action?:string,reply?:string,subjects?:string[],scene?:import("./story").Scene,step?:number}
 export type Work={blocks:Sparse[],focus:Focus}
 export const empty=():Work=>({blocks:[],focus:{}})
 export const names=["","class","attribute","event","preference","place","reason","exception","name","construction","choice","similarity","prevention","practice","method","story","reading","inference"]

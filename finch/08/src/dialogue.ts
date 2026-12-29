@@ -1,7 +1,9 @@
+import {current,converseAbout} from "./situation"
+import {narrate} from "./story"
 import {induction,infer,related,showRule,causeDetail} from "./relations"
 import {deliberate,method} from "./deliberation"
 import {exposure,readout} from "./exposure"
-import {instruction,moves} from "./policy"
+import {instruction,moves,recordMove} from "./policy"
 import {teachingPair,derive,relationQuestion,showConstruction,instantiate} from "./construction"
 import {Lexicon,Context} from "./encode"
 import {Trace,fold,tokens} from "./types"
@@ -48,7 +50,7 @@ function surfaces(links:Binding[],s:string){
 }
 export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):Trace{
  const start=performance.now(),old=state.focus,f:Focus={...old},w=lex.m.dialogue!
- const links=activate(lex,state.blocks,input).reverse(),plans:Plan[]=[],writes:Meaning[]=[]
+ const links=current(activate(lex,state.blocks,input).reverse(),input),plans:Plan[]=[],writes:Meaning[]=[]
  const clauses=/^(?:when|if|whenever) .+?, (?:please |always )?(?:say|ask|tell|respond|reply)/i.test(input)?[input]:phrases(input).flatMap(s=>/^(?:if|when|whenever|suppose)\b/i.test(s)||s.includes("?")?[s]:s.split(/,?\s+(?:and|but)\s+(?=(?:he|she|it|they|I|we|my|our|[A-Z][a-z]+)\b)/))
 
  const raw=clauses.at(-1)!,qAsked=simplify(raw),q=qAsked.replace(/^(?:remember|recall) (?:what )?my name(?: is)?$/i,"what is my name"),low=fold(q)
@@ -87,8 +89,11 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
    add(say,"paraphrase",w.learning,m)
    add("I'll remember that "+render(m),"acknowledge",w.learning-1,m)
  }
+ const stories=narrate(lex,input,old,f,links,writes)
+ for(const p of stories)add(p.text,p.move,p.score,p.fact)
  // Parse every clause before answering a question later in the turn.
  for(const [i,x] of clauses.entries()){
+   if(stories.length)break
    const s=simplify(x)
    const relation=/^(?:if|when) (?:i|we|you) say\b/i.test(x)?undefined:induction(x)
    if(relation){learn(relation);add(showRule(relation),"learn inference",16,relation);continue}
@@ -102,7 +107,7 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
    }
    const pair=teachingPair(x,old)
    if(pair){teach(pair);continue}
-   if(wh.test(s)||x.includes("?")||!s||/^(?:i (?:said|mean|meant|asked)|we don\x27t know|you should|you can|you said|when|what i meant|people say|in english|the correct)/i.test(s))continue
+   if(wh.test(s)||x.includes("?")||!s||/^(?:i (?:said|mean|meant|asked|think|guess|hope|wish|want|need|feel)|we don\x27t know|you should|you can|you said|when|what i meant|people say|in english|the correct)/i.test(s))continue
    const inferred=derive(links,s,f)
    if(inferred.length){
      for(const prop of inferred)learn(prop)
@@ -112,6 +117,7 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
       teach({...old.awaiting,why:clean(s.slice(8))})
       delete f.awaiting;continue
    }
+   if(old.scene&&/^(?:it|she|he|they|that|the (?:story|character))\b/i.test(s))continue
    const m=clause(s.replace(/^I'm /,"I am "),f)
    if(m&&m.kind!==K.Name){
       const alias=links.find(l=>l.kind===K.Name&&l.a!=="you"&&key(l.a)===key(m.a))
@@ -120,6 +126,7 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
    if(m&&!/^(?:do|did|does|can|could|would|will|what|why|where|who|how|is|are)\b/i.test(x)&&!(i===clauses.length-1&&question)&&!/\b(?:or|between|minutes?|hours?|dollars?|miles?)\b/i.test(s)&&!(f.decision&&/\$|\d|^the (?:first|other|second)/i.test(s))&&!/^(?:I (?:need|want|could|would|was wondering)|let's|help|thanks|good|when |if |suppose )/i.test(s))teach(m)
  }
  for(const p of [...links]){
+    if(p.kind===K.Story||p.kind===K.Practice)continue
     const detail=causeDetail(p,old)
     if(detail)links.push(detail)
  }
@@ -129,7 +136,7 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
    const last=conclusions.find(c=>writes.some(m=>c.why?.includes(render(m))))
    if(last)add("So "+render(last)+", because "+last.why,"apply inference",13,last)
  }
- if(question&&writes.length)for(const p of plans)if(!p.move.startsWith("learn "))p.score-=8
+ if(question&&writes.length)for(const p of plans)if(!p.move.startsWith("learn ")&&!stories.length)p.score-=8
  if(old.asked&&!question&&!writes.length&&old.asked.startsWith("favorite:")){
    const b=q.replace(/^(?:mine is|I like|I love|probably|maybe|it's|it is) /i,"").replace(/,? (I think|I'd say|for sure)$/i,"")
    if(b&&b.split(" ").length<7)teach({kind:K.Preference,a:"you",v:old.asked.slice(9),b})
@@ -245,7 +252,8 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
        if(parents.has(k)&&parents.get(k))add("Yes. "+cap(namedSubject(actionSubject))+" is "+article(k),"category",8.5)
     }
  }
- for(const p of moves(q,f,old,links,w))add(p.text,p.move,p.score,p.fact)
+ for(const p of converseAbout(input,q,f,old,links,writes))add(p.text,p.move,p.score,p.fact)
+ for(const p of moves(lex,state.blocks,q,f,old,links,w))add(p.text,p.move,p.score,p.fact)
  if(/^(?:how (?:do you know|can you tell)|how did you (?:figure that out|know)|why is that true|what makes you think that)$/.test(low)&&old.claim?.why)add("Because "+perspective(old.claim.why),"evidence",14,old.claim)
  const name=links.find(p=>p.kind===K.Name&&p.a==="you")
  if(question)for(const p of data)if(p.kind===K.Name&&p.a!=="you"&&(low.includes(fold(p.a))||low.includes(fold(p.b))))add(cap(render(p)),"name binding",/name|called|^who (?:is|was) my/.test(low)?12:4,p)
@@ -298,6 +306,8 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
  const updates=writes.map(t=>{
    const r=project(lex,t)
    if(t.kind===K.Implication)return r
+   if(t.kind===K.Practice)recordMove(lex,r,t,links)
+   if(t.kind===K.Story)return exposure(lex,[t.a+" wanted to "+t.b+".",t.extra,t.why].filter(Boolean).join(" "),r)
    if(t.kind===K.Method)return exposure(lex,t.b+".",r)
    if(t.kind===K.Expression)return r
    return exposure(lex,t.kind===K.Practice?t.b+(t.v==="ask"?"?":"."):explain(t)+".",r)

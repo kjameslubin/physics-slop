@@ -23,6 +23,14 @@ When a teacher aligns two expressions, the model can bind repeated constituents 
 
 The chat model is a hybrid. Host-side TypeScript performs phrase recognition, inflection, alignment and variable substitution, category traversal, routing, and substantial reply planning including authored wording. The decoder scores competing plans at each token. A constrained plan can give the only available word. The earlier recurrent decoder and WordNet resources remain available for lexical answers and general completion. Both paths read the same local lexical weights. The completion channel does not apply the chat planner's inference rules. Never interpret word probabilities as factual confidence.
 
+## Lessons from conversation
+
+A teacher can respond to a poor turn with a better reply. Shared words can bind a variable in the original request to one or more positions in the demonstration. Finch can then ask a new question about a new subject. A separate sparse row connects context features to a local question or statement. Its inputs combine lexical identity, WordNet senses and their parents, learned categories and fixed conversational features. The Network view separates those connections from role, spelling and next-word weights. Live parameters include `dialogue.scope` and `dialogue.coverage`. A different contraction, word order or sense can still defeat the match.
+
+Telling a short story can create an example containing a character, goal, problem and outcome. It can be adapted to another character. Some starting stories use hand-authored plot fragments. The host supplies narrative planning, pattern matching and much of the wording. Narrative context can still leak into unrelated claims.
+
+Current facts compete before token generation. Recent name and place bindings can suppress earlier ones. An earlier version can still be relevant to a historical question. Frequent wording alone does not establish factual support.
+
 ## Conditional learning
 
 A conditional example can connect one or two premise relations to a consequence. Repeated arguments supply the binding pattern. New conditional projections participate in a bounded sparse join. A direct correction can invalidate a conclusion. TypeScript supplies the grammar, slot alignment, inference and verbalization. Training by conversation determines the relations and their argument order. Some syntactic forms still give incorrect bindings. The learner treats the example as a general rule. It does not know when a premise is merely an illustration.

@@ -5,14 +5,14 @@ import {join,Focus,Sparse,Meaning,names} from "./plastic"
 export type Plan={text:string,move:string,score:number,fact?:Meaning}
 export const cap=(s:string)=>s.replace(/^\p{Ll}/u,c=>c.toUpperCase())
 export const clean=(s:string)=>s.replace(/\s+/g," ").trim().replace(/[.,?!;:]+$/,"")
-export const punctuation=(s:string)=>/[.!?]$/.test(s)?s:s+"."
+export const punctuation=(s:string)=>/[.!?]”?$/.test(s)?s:s+"."
 
 // A conditional word model over competing clause plans. Attention is
 // constrained by the words already emitted, including any forced prefix.
 export function realize(lex:Lexicon,plans:Plan[],focus:Focus,updates:Sparse[],before:Focus,start:number,forced:string,temp:number,cues:[string,number][],learned?:import("./exposure").LexicalReadout):Trace{
  const w=lex.m.dialogue!,prefix=tokens(forced),steps:Step[]=[],made:string[]=[]
  const sequences=plans.map(p=>tokens(punctuation(cap(p.text))).concat("∎"))
- let active=plans.map((p,i)=>({i,score:p.score-(fold(p.text)===fold(before.reply??"")?w.repeat:0)}))
+ let active=plans.map((p,i)=>({i,score:p.score-(!p.fact&&clean(fold(p.text))===clean(fold(before.reply??""))?Math.min(1,w.repeat):0)}))
  const seen=new Map<string,number>()
  const id=(word:string)=>{
    const k=lex.ids.get(fold(word))
