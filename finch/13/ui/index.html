@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finch 13 · Language lab</title>
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="data:,">
+<script src="/browser.js" defer></script></head>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><symbol id="bird" viewBox="0 0 125 100">
+<path d="M62 22C43 24 41 50 14 65L0 82L42 75Q74 97 100 60Q109 49 109 29L95 17Z" fill="#193a40"/>
+<path d="M53 51Q51 83 86 72Q111 61 109 31L90 23Z" fill="#e46736"/>
+<path d="M97 49Q86 41 60 50L53 64Q90 69 97 49" fill="#ffbe63"/>
+<path d="M57 39C57 5 97 -7 109 29L101 44L91 48Q72 44 57 39" fill="#214448"/>
+<path d="M108 27L124 35L107 38" fill="#cf582b"/>
+<path d="M68 37Q91 43 94 54Q68 84 26 70Q43 46 68 37" fill="#417a72"/>
+<path d="M38 64L65 50M46 68L74 54M54 70L82 57" fill="none" stroke="#76aca0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="95" cy="23" r="5.5" fill="#fff9df"/><circle cx="96.5" cy="23" r="3" fill="#172c31"/>
+<path d="M66 79L62 90L69 90M81 76L80 90L87 90" stroke="#263b3d" fill="none" stroke-width="3.5" stroke-linecap="round"/>
+</symbol></svg>
+<header><div class="brand"><svg><use href="#bird"/></svg>Finch <small>13</small></div>
+<nav><span id="status">Connecting…</span>
+<button id="lab" aria-pressed="true">Network</button><button id="memory">Learning</button><button id="about">Inside<span> Finch</span></button><button id="clear">＋ <span>New </span>chat</button></nav>
+</header>
+<main>
+<section id="chat">
+<div class="toolbar"><span id="chatName">Conversation</span><button id="undo" disabled>↶ Undo</button><button id="redo" disabled>↷ Redo</button></div>
+<div id="scroll">
+<div id="intro"><svg viewBox="0 0 240 160"><circle cx="120" cy="78" r="71" fill="#ffebca"/><path d="M28 126 Q136 122 209 127 M167 125L193 112" fill="none" stroke="#234548" stroke-width="3.5" stroke-linecap="round"/><use href="#bird" x="39" y="15" width="155" height="122"/></svg>
+<h1>Talk to <i>Finch.</i></h1>
+<p>Ask a question or teach me something.<br>Watch the words compete as I reply.</p>
+<div id="suggestions"><button>Why does ice float?</button><button>What is an abstraction?</button><button>Why does a lorven glow?</button></div></div>
+<div id="turns"></div></div>
+<div class="composer"><div class="box"><textarea id="text" rows="2" aria-label="Message" placeholder="Write to Finch…" disabled></textarea>
+<div class="controls"><select id="mode" aria-label="Generation"><option value="0">Most likely</option><option value=".75">Sample words</option></select><span id="count"></span><button id="send" disabled>Send ↑</button></div></div>
+<div class="controls bottom"><button id="memoryLink">Lessons</button><button id="copy">Copy chat</button><button id="completion">Complete text ↗</button></div>
+<div id="message" role="status"></div></div>
+</section>
+<aside id="panel">
+<div class="heading"><h2>Network explorer</h2><button id="weights">Live weights</button><button id="dismiss" aria-label="Close explorer">×</button></div>
+<div id="inside">
+<div id="weightRow"><div><div id="weightStatus"></div><div id="weightTrace"></div></div><button id="replay" hidden>↻ Replay</button></div>
+<div id="warning" role="status" hidden></div>
+<div id="comparison" hidden></div>
+<section class="surface"><div class="eyebrow"><span id="index">Next word</span><span id="size"></span></div>
+<div id="prefix"></div>
+<div id="bars"></div>
+<div class="slider"><button id="play" title="Play generation" aria-label="Play generation">▶</button><input type="range" id="step" min="0" max="1" aria-label="Token position"><output id="stepnum"></output></div></section>
+<div id="caption"></div>
+<div class="line"><h3 id="traceTitle">Word by word</h3><button id="restore" hidden>View original</button></div>
+<div id="chips"></div>
+<p id="note">Select a word to see the scores before that choice. Pick an alternative above to try a different continuation. Trials leave your chat and lessons unchanged.</p>
+<section id="basis" hidden><div class="line"><h3 id="purpose"></h3><span id="origin"></span></div><div id="evidence"></div><p id="tip"></p></section>
+<section id="plastic" hidden><div class="line"><h3>New connections</h3><small id="updateStatus"></small></div><div id="learned"></div></section>
+<section class="links"><h3>Active connections</h3><p id="categoryRead" hidden></p><div id="facts"></div></section>
+<details><summary>Recurrent state</summary><p id="latent"></p></details>
+</div></aside>
+</main>
+<dialog id="tuner" aria-labelledby="tunerTitle">
+<div class="line"><h2 id="tunerTitle">Live weights</h2><button class="close">Close</button></div>
+<p id="tuneSummary"></p>
+<div class="line"><input id="filter" type="search" placeholder="Find a weight…" aria-label="Find a weight" autocomplete="off"><button id="modified" aria-pressed="false">Edited</button></div>
+<label for="coeff" id="matches"></label>
+<select id="coeff" size="6" aria-label="Weight"></select>
+<div id="selectedWeight"></div>
+<div class="line"><label for="amount">Value</label><input id="amount" type="number" step="any" autocomplete="off"><button id="resetWeight">Reset weight</button></div>
+<p class="help">Edits persist for this profile in both clients. Replay uses the original context and the most likely words. It leaves the chat and lessons unchanged.</p>
+<div id="tuneError" role="alert"></div>
+<div class="line"><button id="reload">Reload files</button><button id="apply">Apply &amp; replay</button></div>
+</dialog>
+<dialog id="learn"><div class="line"><h2>Learning</h2><button class="close">Close</button></div><p>These connections stay across chats. Finch treats your statements as premises. Removing one changes future replies. Undo restores it.</p><div id="saved"></div></dialog>
+<dialog id="info"><div class="line"><h2>Inside Finch 13</h2><button class="close">Close</button></div>
+<p>Finch combines a hand-designed recurrent language model with competing plans for replies. The decoder can also change a word or a phrase while it speaks. It uses the form it heard and patterns learned from corrections. The highlighted connection is the strongest source of the selected word. The percentages measure the model’s word preferences. They do not measure factual accuracy.</p>
+<p id="stats"></p>
+<p>In chat, sparse projections retain learned roles and spellings. Handwritten language routines also interpret statements and propose replies. Network shows the new connections added by a turn. Edit records a change to a phrase. Register counts choices between full forms and contractions. Inquiry and Demonstration can adapt a question to new people or objects. Attribute combines descriptions of the same subject. Complete text uses the recurrent decoder with the same new word associations as chat. Finch can learn a definition or a reason. Try “A lorven glows because it stores light.” Ask “What does a lorven store?” in a new chat. Lessons can also pass to members of a category. Check Learning for errors. WordNet supplies lexical relationships and short descriptions. Some explanations come from hand-written propositions. Their source appears in Network. Some senses are dated or offensive.</p>
+<p>Finch has a narrow grammar. It can miss a question, pick the wrong meaning, or infer a property that does not apply. It runs locally. The browser and terminal share a separate Finch 13 journal. Previous versions use their own memory.</p>
+<details><summary>Princeton WordNet 3.0 license</summary><pre id="license"></pre></details></dialog>
+<dialog id="finish"><div class="line"><h2>Complete text</h2><button class="close">Close</button></div>
+<p>Start a sentence, or leave this blank. The model sees each word in order. It uses your lessons and skips chat interpretation.</p>
+<input id="lead" value="Sleep supports" aria-label="Sentence beginning" autocomplete="off"><button id="continue">Complete →</button>
+<p id="completionError"></p></dialog>
+</body></html>
