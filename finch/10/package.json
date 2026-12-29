@@ -1,0 +1,6 @@
+{
+  "name":"finch-ten","private":true,"version":"10.0.0",
+  "engines":{"node":">=22.15.0"},
+  "scripts":{"build":"sh build.sh","test":"sh build.sh && node build/test.js && node build/live-test.js && node build/transfer-test.js && node --experimental-strip-types src/credit-test.mts && node --experimental-strip-types src/repair-test.mts"},
+  "devDependencies":{"typescript":"5.9.3","@types/node":"22.20.5"}
+}
