@@ -1,6 +1,6 @@
 import {Focus,Kind as K,Meaning,Binding} from "./plastic"
 import {cap,clean,Plan} from "./realize"
-import {key,explain,dot,render,perspective,resolve} from "./syntax"
+import {content,key,explain,dot,render,perspective,resolve} from "./syntax"
 import {fold} from "./types"
 
 // A conversation boundary is a numerical offset. No transcript is needed
@@ -20,7 +20,7 @@ export function recall(q:string,links:Binding[],old:Focus,f:Focus,local:number){
        if(p.scope==="inferred"||![K.Preference,K.Name,K.Action,K.Property,K.Location,K.Category,K.Prevention].includes(p.kind))continue
        if(about&&p.a!=="you"&&!/^my /i.test(p.a))continue
        if(!topic&&!about&&/\b(?:today|in this chat|just now|this time)\b/.test(s)&&p.index<local)continue
-       if(topic&&dot(topic,render(p))<.2)continue
+       if(topic&&!content(topic).every(t=>content(render(p)).includes(t)))continue
        const field=key(p.a)+(p.a==="you"?"/"+p.v:"")
        if(seen.has(field)||/^you (?:are you|said|ask|think|tell)/i.test(render(p)))continue
        seen.add(field)
@@ -49,13 +49,14 @@ function makeDraft(message:string,short=false){
  return short?cap(core)+".":"Hey, I wanted to let you know "+core+"."
 }
 export function wording(input:string,q:string,f:Focus,old:Focus){
- const s=clean(input),target=s.match(/\b(?:let (?:them|her|him|you|my [\w-]+|(?!me\b|us\b|if\b|whether\b|when\b|that\b|why\b|how\b|which\b|who\b|a\b|the\b|you\b)[A-Z][a-z]+) know|(?:tell|text|write to|email|message) (?:them|her|him|my [\w-]+|(?!me\b|us\b|if\b|whether\b|when\b|that\b|why\b|how\b|which\b|who\b|a\b|the\b|you\b)[A-Z][a-z]+) (?:that )?|(?:text|message|note|letter|email) (?:saying|explaining|to say|to explain) )\s*(.+?)(?:[?.!]|$)/i)
+ const s=clean(input.split(/(?<=[.?!”])\s+/).at(-1)??input),target=s.match(/\b(?:let (?:them|her|him|you|my [\w-]+|(?!me\b|us\b|if\b|whether\b|when\b|that\b|why\b|how\b|which\b|who\b|a\b|the\b|you\b)[A-Z][a-z]+) know|(?:tell|text|write to|email|message) (?:them|her|him|my [\w-]+|(?!me\b|us\b|if\b|whether\b|when\b|that\b|why\b|how\b|which\b|who\b|a\b|the\b|you\b)[A-Z][a-z]+) (?:that )?|(?:text|message|note|letter|email) (?:saying|explaining|to say|to explain) )\s*(.+?)(?:[?.!]|$)/i)
  const prior=old.draft
  const plans:Plan[]=[]
  const add=(text:string)=>plans.push({text,move:"draft message",score:17})
- if(target&&target[1].length>3&&!/^(?:about|something|what|why|how|when|if|to|a |the )\b/i.test(target[1])&&/\b(?:how|write|help|want|need|trying|word|say|tell|can|could|would|idea|message|email|text)\b/i.test(s)){
+ if(target&&target[1].length>3&&!/^(?:before|after|about|something|what|why|how|where|when|if|to|a )\b/i.test(target[1])&&/\b(?:how|write|help|want|need|trying|word|say|tell|can|could|would|idea|message|email|text)\b/i.test(s)){
     f.draft=clean(target[1]).replace(/\b(him|her|them)\b/gi,x=>/\b(?:tell|text|let|message|email) (?:him|her|them) /i.test(s)?"you":x);f.theme="message"
-    add("How about “"+makeDraft(f.draft)+"”")
+    const option=f.draft.match(/^(.+?) and (?:suggest|propose|offer) (.+?)(?: instead)?$/i)
+    add("How about “"+(option?cap(option[1])+". How about "+option[2]+" instead?":makeDraft(f.draft))+"”")
  }else if(prior&&/\b(?:shorter|short|concise|brief|briefer|simpler|friendly|warmer|softer|nicer|formal|casual|polite)\b/i.test(q)){
     const short=/\b(?:shorter|short|concise|briefer|brief|simpler)\b/i.test(q)
     const formal=/formal|polite/i.test(q)

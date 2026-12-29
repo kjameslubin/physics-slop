@@ -73,6 +73,7 @@ export function deliberate(input:string,q:string,f:Focus,old:Focus,links:Binding
     add("Sure. What else is on your mind?","change focus",10);return plans
  }
  if(/^(when|whenever|if) /.test(s)&&/\b(ask|say|suggest|choose|recommend|prefer|pick)\b/.test(s))return plans
+ if(/\b(?:difference|differ|connection|relationship|distinguish|distinction|link|similarity)\b/i.test(s)&&/\bbetween\b/.test(s))return plans
  const options=pairs(q)??input.split(/(?<=[.!?])\s+/).map(x=>pairs(clean(x))).find(Boolean)
  const change=options&&!/^(?:are |is |was |does |can |which (?:is|was|were|are|came|one|person) |who |what (?:was|is|came) )/.test(s)
  if(change){

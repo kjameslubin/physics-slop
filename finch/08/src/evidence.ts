@@ -100,7 +100,7 @@ export function attend(q:string,f:Focus,links:Binding[],all:Binding[],blocks:Spa
  const add=(text:string,move:string,score:number,fact?:Binding)=>plans.push({text,move,score,fact})
  const question=clean(q)
  const role=question.match(/^(?:who|what(?: \w+)?|which(?: \w+)?|where) (?:did|do|does|can|will|would) (.+)$/i)
- if(role){
+ if(role&&!/^(?:what|which)(?: \w+)? (?:can|could|should|would) (?:I|we|you) use (?:to|for) /i.test(question)){
     const tail=role[1].split(" ")
     for(let i=1;i<Math.min(tail.length,6);i++){
        const subject=person(links,agent(tail.slice(0,i).join(" "),f))

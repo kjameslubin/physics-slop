@@ -10,7 +10,7 @@ import {fold} from "./types"
 const det=/^(?:the|a|an|my|our|her|his|their|all|every|one|two|three|four|five|six|seven|eight|nine|ten|both|some|many|several|this|that|these|those|your)$/i
 const noRole=/^(?:and|or|but|it|he|she|them|him|am|is|are|has|have|if|something|anything|someone|whatever|who|this|then|they|we|that|those|the|there|an|a|as|I|my|his|in|from|now|after|before|please|some|these|for|on|until|with|at|more|why|what|inside the|here|yes|no)$/i
 export function usable(p:Meaning){
- if([K.Expression,K.Practice,K.Implication,K.Story,K.Method,K.Form,K.Credit,K.Contrast,K.Query,K.Quantity,K.Change].includes(p.kind))return true
+ if([K.Expression,K.Practice,K.Implication,K.Story,K.Method,K.Form,K.Credit,K.Contrast,K.Query,K.Quantity,K.Change,K.View].includes(p.kind))return true
  if(p.a==="You"&&[K.Property,K.Category].includes(p.kind)||/^(right|wrong|correct|true|false|good|nice|interesting|the earlier|asking you)\b/i.test(p.b)&&[K.Property,K.Category].includes(p.kind))return false
  if(!p.a||p.a!=="you"&&noRole.test(p.a)||p.kind===K.Action&&/^(only|too|no|once|never|say|ask|just|actually|usually|often|always|would|think|maybe|probably|also|very|still|might|may|should|could)$/i.test(p.v))return false
  return true

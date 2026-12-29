@@ -71,6 +71,14 @@ A speaker can demonstrate different forms of a question for singular and plural 
 
 Counts have a sparse numeric projection in addition to the claim's usual role weights. The program supplies arithmetic and a limited set of initial effects. A later measurement can associate an unfamiliar action with a unit increase or decrease if the change matches the number involved. This mechanism does not learn an arbitrary law. It can assign the change to the wrong action and can confuse different groups. The tests reverse a learned effect, swap argument connections, and exercise temporary assumptions. The Network view includes Binding, Agreement and Quantity. Live controls include `dialogue.condition`, `dialogue.agreement` and `dialogue.countEffect`.
 
+## Multiple examples and sources
+
+The learner can read several independent one-premise implications together. If two different constants occupy the same positions in premise and consequence, the reader can propose a shared variable. The source blocks carry the examples and the read path reconstructs the pattern. This step creates no additional persistent weights. Removing either of two necessary examples disables the corresponding generalization. The live `dialogue.examples` gain sets the minimum support with a floor of two. This is a narrow form of structural generalization. Shared wording can be coincidental.
+
+A speaker can introduce a view that differs from another claim. A separate role links the source, subject, relation and object. Finch can compare some reported locations with direct information. The host supplies the distinction between a reported and a direct claim, and assumes that someone who puts an object somewhere has seen the result. It cannot track all viewpoints, understand deception or reliably distinguish saying something from believing it.
+
+The interpreter uses the support behind competing conclusions and suppresses some unsupported references to a prior situation. These checks are incomplete. An old situation can interfere, a rule about a specific object can fail to transfer, or a more recent statement can accidentally mask stronger evidence. The planner bounds lexical preferences when they compete with a stronger factual candidate.
+
 ## Evidence and limits
 
 `src/transfer-test.ts` exercises fresh CLI processes using public invented examples. It checks two-way transfer of one expression, isolated transfer and removal of a question, preservation of a different meaning and recovery from weights alone. Additional checks isolate two conditional blocks, correct a premise, reverse participants, test lexical completion before and after undo, and carry a limit between replies. `src/credit-test.mts` changes individual coefficients and checks the effect on fresh CLI replies. The inherited tests exercise the older recurrent components in isolation. These are development checks. They do not certify English competence or teacher-driven improvement on unfamiliar situations.

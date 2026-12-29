@@ -14,6 +14,7 @@ export function current(rows:Binding[],q:string){
  const stale=new Set<string>()
  return rows.filter(p=>{
     const id=key(p.a),exclusive=
+       p.kind===K.View?"view "+key(p.scope||"")+" "+p.extra:
        p.kind===K.Name?"name":p.kind===K.Location?"place":
        p.kind===K.Action?"event "+p.v+" "+key(p.b):
        p.kind===K.Property||p.kind===K.Exclusion||p.kind===K.Category?"assert "+key(p.b):

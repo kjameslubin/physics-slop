@@ -1,3 +1,4 @@
+import {attribute,observation,viewpoints} from "./viewpoint"
 import {quantify,projectScalar,countAnswer} from "./quantity"
 import {supported} from "./answers"
 import {recall,wording} from "./continuity"
@@ -22,6 +23,9 @@ import {namedModal,clause,root,key,perspective,render,article,resolve,bare,dot,c
 
 const wh=/^(?:what|how|which|who|where|when|why|did|do|does|is|are|was|were|should|will|would|could|can|have|has|tell me|explain|describe|give me|ask me|remind me|say|show|list|name|give|summarize|suggest|write)\b/i
 const simplify=(s:string)=>clean(s).replace(/[“”"]/g,"").replace(/^(?:(?:and|ok(?:ay)?|well|actually|so|then|hey|also|but|wait|no|please|finch|right)[, ]+)+/i,"")
+  .replace(/^(?:while|after|before) .+?, /i,"")
+  .replace(/^(?:the fact is that|in fact|in reality|actually)[, ]+/i,"")
+  .replace(/ (?:actually|really|still) (?=(?:in|at|under|inside|on|by|near|[a-z]+ )\b)/i," ")
   .replace(/^(?:hi|hello|hey)[, ]+(?=I\b|my name is)/i,"")
   .replace(/^(?:can|could|would|will) you (?:please )?(?:tell me |explain |remind me )?/i,"")
   .replace(/^(?:tell me|explain|remind me) (?=why|what|where|how|when|which|if|who)/i,"")
@@ -32,7 +36,7 @@ const simplify=(s:string)=>clean(s).replace(/[“”"]/g,"").replace(/^(?:(?:and
   .replace(/^(?:in your own words|one more time|(?:and )?by the way),? /i,"")
   .replace(/^(what|who|where|how|why)'s /i,"$1 is ")
   .replace(/^(did|does|do) you (?:know|remember) (?:whether |if )?/i,"")
-  .replace(/^(what|who|where) (.+) (is|are)$/i,"$1 $3 $2")
+  .replace(/^(what|who|where) (?!do |does |did |would |will |might |can )(.+) (is|are)$/i,"$1 $3 $2")
 const withReason=(s:string,why?:string)=>s+(why?" because "+perspective(why):"")
 const subjectTag=(v:string)=>/^(i|me|mine|us|we|myself)$/i.test(v)?"you":v
 const equivalent=(a:string,b:string)=>key(a)===key(b)||key(a)===key(subjectTag(b))
@@ -176,6 +180,12 @@ function exchange(lex:Lexicon,state:Work,input:string,prefix="",temp=0):Trace{
    }
    const implicit=inductionFromDiscussion(x,links)
    if(implicit){learn(implicit);add("I think I see the pattern. "+showRule(implicit),"learn composition",14,implicit);continue}
+   const attributed=attribute(s,f,links)
+   if(attributed&&!x.includes("?")){
+      learn(attributed)
+      add(cap(render(attributed)),"attribute a statement",w.learning+1,attributed)
+      continue
+   }
    const counts=quantify(lex,s,f,links,state.blocks)
    if(counts?.length){
       for(const k of counts)learn(k)
@@ -214,7 +224,7 @@ function exchange(lex:Lexicon,state:Work,input:string,prefix="",temp=0):Trace{
    }
    if(old.scene&&/^(?:it|she|he|they|that|the (?:story|character))\b/i.test(s))continue
    const beforeEvent={...f,topic:f.patient||f.topic}
-   const event=parseEvent(lex,s.replace(/^I'm /,"I am "),f,links)
+   const event=parseEvent(lex,s.replace(/ and (?:then )?(?:leaves|left|goes|went|walks|walked|runs|ran)\b.*/i,"").replace(/^I'm /,"I am "),f,links)
    const m=event&&purposeOf(event)
    if(m?.kind===K.Action&&/^it /i.test(m.b)&&beforeEvent.patient)m.b=m.b.replace(/^it /i,()=>"the "+beforeEvent.patient+" ")
    if(m&&m.kind!==K.Name){
@@ -226,7 +236,9 @@ function exchange(lex:Lexicon,state:Work,input:string,prefix="",temp=0):Trace{
      const effect=placement(lex,m,beforeEvent)
      if(effect){
         learn(effect)
-        if(!question)add("So "+render(effect),"result of action",w.learning+2,effect)
+        const observed=observation(m,effect)
+        if(observed)writes.push(observed)
+        if(!question&&i===clauses.length-1)add("So "+render(effect),"result of action",w.learning+2,effect)
      }
    }
  }
@@ -235,19 +247,17 @@ function exchange(lex:Lexicon,state:Work,input:string,prefix="",temp=0):Trace{
    links.splice(0,links.length,...activeLinks)
  }
  for(const p of [...links]){
-    if(p.kind===K.Story||p.kind===K.Practice||p.kind===K.Form)continue
+    if(p.kind===K.View||p.kind===K.Story||p.kind===K.Practice||p.kind===K.Form)continue
     const detail=causeDetail(p,old)
     if(detail&&!links.some(t=>t.kind===detail.kind&&key(t.a)===key(detail.a)&&(t.kind===K.Location||t.v===detail.v&&key(t.b)===key(detail.b))))links.push(detail)
  }
- const conclusions=infer(links,lex,state.blocks)
+ const conclusions=infer(links,lex,state.blocks,f.start,input)
  links.push(...conclusions)
  if(conclusions.length&&!question&&writes.length){
    const last=conclusions.find(c=>writes.some(m=>c.why?.includes(render(m))))
    if(last)add("So "+render(last)+", because "+last.why,"apply inference",13,last)
  }
- if(question&&writes.length&&!stories.length){
-    for(let i=plans.length-1;i>=0;i--)if(!plans[i].move.startsWith("learn "))plans.splice(i,1)
- }
+ if(question&&writes.length&&!stories.length)plans.length=0
  if(old.asked?.startsWith("favorite:"))delete f.asked
  if(old.asked&&!question&&!writes.length&&old.asked.startsWith("favorite:")){
    const b=q.replace(/^(?:mine is|I like|I love|probably|maybe|it's|it is) /i,"").replace(/,? (I think|I'd say|for sure)$/i,"")
@@ -264,8 +274,8 @@ function exchange(lex:Lexicon,state:Work,input:string,prefix="",temp=0):Trace{
     }else if(v)add((v!==list[0]?"Your previous favorite "+field+" was ":"Your favorite "+field+" is ")+v.b,"recall",11,v)
     else {add("You haven't told me yet. What's your favorite "+field+"?","ask",9);f.asked="favorite:"+field}
  }
- const data=links.filter(p=>![K.Practice,K.Implication,K.Method,K.Expression,K.Story,K.Form,K.Credit,K.Contrast,K.Query,K.Quantity,K.Change].includes(p.kind))
- const direct=conceptFrom(q),hits=surfaces(data,q)
+ const data=links.filter(p=>![K.Practice,K.Implication,K.Method,K.Expression,K.Story,K.Form,K.Credit,K.Contrast,K.Query,K.Quantity,K.Change,K.View].includes(p.kind))
+ const direct=conceptFrom(q)?.trim(),hits=surfaces(data,q)
  const owner=/\b(i|my|mine|me|we|us|our)\b/i.test(q)&&!/^(?:tell|give|show|help|remind) me/i.test(q)
  const recognized=hits.find(t=>t.a!=="you"&&t.kind!==K.Expression&&t.kind!==K.Practice&&t.kind!==K.Implication&&t.kind!==K.Method)
  const alias=links.find(l=>l.kind===K.Name&&l.a!=="you"&&(contains(q,l.a)||contains(q,l.b)))
@@ -277,6 +287,7 @@ function exchange(lex:Lexicon,state:Work,input:string,prefix="",temp=0):Trace{
  const facts=data.filter(h=>parents.has(key(h.a)))
  const weight=(r:Binding)=>w.fact+(parents.get(key(r.a))? -w.inheritance:0)+w.recency/(1+links.indexOf(r))
  if(question&&!/^(?:what|why|when|where|who|which) (?:do|did|would|can|will) you (?:like|enjoy|want|think|prefer|love|do|eat|remember|play|feel|hate|know|miss)\b/i.test(low)){
+    for(const p of viewpoints(q,f,old,links))add(p.text,p.move,p.score,p.fact)
     for(const p of countAnswer(lex,q,links,state.blocks,f))add(p.text,p.move,p.score,p.fact)
     for(const p of supported(lex,q,f,old,data))add(p.text,p.move,p.score,p.fact)
     for(const p of locationQuestion(lex,q,subject,f,data))add(p.text,p.move,p.score,p.fact)
@@ -444,7 +455,7 @@ function exchange(lex:Lexicon,state:Work,input:string,prefix="",temp=0):Trace{
  const updates=writes.map(t=>{
    const r=project(lex,t)
    projectScalar(t,r)
-   if(t.kind===K.Change||t.kind===K.Quantity)return r
+   if(t.kind===K.Change||t.kind===K.View||t.kind===K.Quantity)return r
    projectGoal(r,t)
    if(t.kind===K.Implication)writeRoutes(t,r)
    if(t.kind===K.Query){questionWeights(r,t);return r}

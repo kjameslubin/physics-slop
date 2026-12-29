@@ -29,7 +29,7 @@ export function realize(lex:Lexicon,plans:Plan[],focus:Focus,updates:Sparse[],be
      const word=sequences[a.i][i]??"∎",prev=i?lex.ids.get(fold(made[i-1])):0
      const old=pool.get(word)
      const lexical=prev?(lex.m.lm.next[prev]??[]).find(x=>x[0]===id(word))?.[1]??0:0
-     const logit=(a.score+w.lexical*(lexical+(distribution?.get(fold(word))??0)))/(temp||1)
+     const logit=(a.score+Math.max(-.35,Math.min(.35,w.lexical*(lexical+(distribution?.get(fold(word))??0)))))/(temp||1)
      if(!old||logit>old.logit)pool.set(word,{word,id:id(word),logit,link:a.i,feature:plans[a.i].move,p:0})
    }
    const alts=[...pool.values()].sort((a,b)=>b.logit-a.logit)

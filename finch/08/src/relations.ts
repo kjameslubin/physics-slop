@@ -32,14 +32,18 @@ function projection(p:Meaning,arg:(x:string)=>string){
  return [arg(actor),signature(p),...objects.map(arg)].join(" ∣ ")
 }
 function relation(s:string){
- const value=s.split(" ∣ ")
+ const value=s.replace(/ ∣\s*!\s*/g," ∣ !").split(" ∣ ")
  if(value.length<3||value.length>4||value.some(t=>!t))return
  return value
 }
 export function induction(text:string):Meaning|undefined{
  const m=clean(text).match(/^(?:if|when|whenever|suppose) (.+?)(?:, ?(?:then |that means |it follows that )?| then )(.+)$/i)
  if(!m)return
- const parse=(s:string)=>clause(s.replace(/^(?:someone|somebody|something|anyone|anybody|anything|it|they|that person) /i,"X "),{})
+ const actor=m[1].match(/^([A-Z][a-z'-]+)\b/)?.[1]||"X"
+ const parse=(s:string)=>{
+    const normalized=s.replace(/^(?:someone|somebody|something|anyone|anybody|anything|a person|one person|a visitor|an individual) /i,"X ").replace(/^(?:it|they|he|she|that person|this person|the person) /i,()=>actor+" ")
+    return clause(normalized.replace(/^A (?=[a-z'-]+(?:s|ed) [A-Z])/, "Variable "),{})
+ }
  const premises=m[1].split(/ and /i).map(parse),last=parse(m[2])
  return joinPremises(premises,last)
 }
@@ -57,7 +61,7 @@ export function joinPremises(premises:(Meaning|undefined)[],last:Meaning|undefin
    if(/^[A-Z][a-z]*$/.test(s)&&!ids.has(key(s))&&ids.size<slots.length)ids.set(key(s),slots[ids.size])
  }
  if(!ids.size||!fields(last).some(x=>ids.has(key(x))))return
- const replace=(s:string)=>ids.get(key(s))??fold(s)
+ const replace=(s:string)=>ids.get(key(s))??(/^[A-Z][a-z]+$/.test(s)?s:fold(s))
  const a=projection(first,replace),extra=second?projection(second,replace):undefined,b=projection(last,replace)
  if(a===b||extra===b||!slots.some(x=>a.includes(x)&&(!extra||extra.includes(x))))return
  return {kind:K.Implication,a,v:"implies",b,extra}
@@ -105,7 +109,29 @@ export function explained(s:string):Meaning|undefined{
  if(![a,b].every(x=>fields(x).some(v=>fields(c).some(y=>key(y)===key(v)))))return
  return joinPremises([a,b],c,true)
 }
-type Edge={p:Binding,path:Set<number>}
+// A repeated argument may have been a constant in each of two separate
+// lessons. Lift only the shared position that varies in lockstep. Rebuild
+// this transient map on each read so deletion removes its support.
+function generalize(rules:Binding[],minimum:number){
+ const evidence=new Map<string,{items:Set<string>,p:Binding}>()
+ for(const p of rules){
+    if(p.extra)continue
+    const a=relation(p.a),b=relation(p.b)
+    if(!a||!b||a.length!==3||b.length!==3||a[1]===b[1]||a[1].startsWith("!")||b[1].startsWith("!"))continue
+    if(!slots.includes(a[0])||a[0]!==b[0]||slots.includes(a[2])||key(a[2])!==key(b[2]))continue
+    const id=a[1]+"/"+b[1]
+    const support=evidence.get(id)??{items:new Set<string>(),p}
+    support.items.add(key(a[2]));evidence.set(id,support)
+ }
+ const out:Binding[]=[]
+ for(const [id,{items,p}] of evidence){
+    if(items.size<Math.max(2,minimum))continue
+    const [v,w]=id.split("/")
+    out.push({...p,a:"α ∣ "+v+" ∣ β",b:"α ∣ "+w+" ∣ β",scope:"analogy",confidence:items.size})
+ }
+ return out
+}
+type Edge={p:Binding,path:Set<number>,latest:number,parents:Edge[]}
 function align(p:Meaning,t:string[],prior:Map<string,string>){
  if(signature(p)!==t[1]||!p.b)return
  const map=new Map(prior)
@@ -132,10 +158,13 @@ export function showRule(p:Meaning){
 }
 // Sparse joins propagate until support is stable. A derivation cannot
 // pass through the same conditional twice or outweigh a direct observation.
-export function infer(links:Binding[],lex:Lexicon,blocks:Sparse[],budget=16384){
+export function infer(links:Binding[],lex:Lexicon,blocks:Sparse[],start:number,input:string,budget=32768){
  const rules=links.filter(p=>p.kind===K.Implication).map(t=>connected(t,blocks)).filter((x):x is Binding=>!!x)
  if(!rules.length)return []
- const known=new Set<string>(),edges:Edge[]=[],out:Binding[]=[]
+ rules.push(...generalize(rules,lex.m.dialogue!.examples))
+ const context=links.filter(p=>p.index>=start&&p.kind!==K.Implication).map(p=>p.a+" "+p.b).concat(input).map(key).join(" ")
+ const anchored=(s:string)=>(" "+context+" ").includes(" "+key(s)+" ")
+ const known=new Set<string>(),edges:Edge[]=[]
  const slot=(p:Meaning)=>p.kind===K.Location?relationOf(lex,p.v):signature(p)
  const id=(p:Meaning)=>[slot(p).replace(/^!/,"").replace(/^member$/,"is"),...fields(p).map(key)].join("/")
  for(const p of links){const neg=denial(p);if(neg)known.add(id(neg))}
@@ -145,10 +174,19 @@ export function infer(links:Binding[],lex:Lexicon,blocks:Sparse[],budget=16384){
     return type.get(s)!
  }
  for(const p of links)if([K.Action,K.Category,K.Property,K.Location,K.Exclusion].includes(p.kind)&&p.b&&!known.has(id(p))){
-    edges.push({p,path:new Set()});known.add(id(p))
+    edges.push({p,path:new Set(),latest:p.index,parents:[]});known.add(id(p))
+ }
+ const direct=new Set(known),best=new Map<string,Edge>(),rejected=new Set<Edge>()
+ const finish=()=>{
+    const valid=new Map<Edge,boolean>()
+    const accepted=(e:Edge):boolean=>{
+       if(!valid.has(e))valid.set(e,!rejected.has(e)&&e.parents.every(accepted))
+       return valid.get(e)!
+    }
+    return edges.filter(e=>e.parents.length&&accepted(e)).map(e=>e.p)
  }
  for(let i=0;i<rules.length;i++){
-   const n=out.length
+   const n=edges.length
    const index=new Map<string,Edge[]>()
    for(const e of edges){
       const k=slot(e.p)
@@ -158,16 +196,19 @@ export function infer(links:Binding[],lex:Lexicon,blocks:Sparse[],budget=16384){
    for(const rule of rules){
      const a=relation(rule.a),b=relation(rule.b),c=rule.extra?relation(rule.extra):undefined
      if(!a||!b||rule.extra&&!c)continue
+     // A definite reference from a past conversation can be reactivated by
+     // naming the referent. A generic learned mapping has no such constant.
+     const requiresContext=rule.index<start&&/^the /i.test(b[2])&&/^the /i.test(a[2])&&key(b[2])!==key(a[2])&&!anchored(b[2])&&!c
      a[1]=relationOf(lex,a[1])
      if(c)c[1]=relationOf(lex,c[1])
      for(const e of index.get(a[1])??[]){
-       if(--budget<0)return out
-       if(e.path.has(rule.index))continue
+       if(--budget<0)return finish()
+       if(e.path.has(rule.index)||rejected.has(e)||requiresContext&&e.latest>=start)continue
        const x=align(e.p.kind===K.Location?{...e.p,v:slot(e.p)}:e.p,a,new Map())
        if(!x)continue
        for(const f of c?index.get(c[1])??[]:[undefined]){
-         if(--budget<0)return out
-         if(f?.path.has(rule.index))continue
+         if(--budget<0)return finish()
+         if(f&&(f.path.has(rule.index)||rejected.has(f)))continue
          const map=f&&c?align(f.p.kind===K.Location?{...f.p,v:slot(f.p)}:f.p,c,x):x
          if(!map)continue
          const m=read(b,map)
@@ -178,20 +219,26 @@ export function infer(links:Binding[],lex:Lexicon,blocks:Sparse[],budget=16384){
            const surface=[e.p,f.p].find(x=>key(x.b)===key(m.b)&&slot(x)===relationOf(lex,m.v))
            if(surface)m.v=surface.v
          }
-         if(known.has(id(m))||key(m.a)===key(m.b)||slots.includes(m.a)||slots.includes(m.b))continue
+         if(direct.has(id(m))||key(m.a)===key(m.b)||slots.includes(m.a)||slots.includes(m.b))continue
+         const previous=best.get(id(m))
+         const latest=Math.max(e.latest,f?.latest??-1)
+         if(previous){
+            if(previous.latest>latest||previous.latest===latest&&previous.p.index>=rule.index)continue
+            rejected.add(previous)
+         }
          const why=render(e.p)+(f?" and "+render(f.p):"")
          const p={...m,scope:"inferred",index:rule.index,confidence:.9*Math.min(1,e.p.confidence+.5,(f?.p.confidence??1)+.5),why}
-         out.push(p);known.add(id(p))
-         edges.push({p,path:new Set([...e.path,...(f?.path??[]),rule.index])})
+         const edge={p,latest,parents:f?[e,f]:[e],path:new Set([...e.path,...(f?.path??[]),rule.index])}
+         edges.push(edge);best.set(id(p),edge)
        }
      }
    }
-   if(out.length===n)break
+   if(edges.length===n)break
  }
- return out
+ return finish()
 }
 export function causeDetail(p:Binding,old:Focus){
- if(!p.why||/ and /i.test(p.why)||p.scope==="result"||p.scope==="purpose")return
+ if(p.kind===K.View||!p.why||/ and /i.test(p.why)||p.scope==="result"||p.scope==="purpose")return
  // Plural stimuli and singular participants compete for the reference.
  const obj=p.b.replace(/^(?:very |really )?(?:afraid of |scared of |worried about |interested in |keen on |crazy about )/i,"")
  const plural=/[^s]s$/i.test(obj)&&!(/[^s]s$/i.test(p.a))

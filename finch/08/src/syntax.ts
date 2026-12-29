@@ -82,9 +82,10 @@ export function clause(text:string,f:Focus):Meaning|undefined{
  if(/^(it|the|and|or|but|too|you|a|my|very|really|am|to|an|of|in|if|me|that|this|what|so|for|more|than|with|how|here|on|at|just|also|some|from|not|there|about|your|out|would|could|should|do|did|does|can|may|will|much|as|by)$/i.test(v))return
  return {kind:K.Action,a:/^(i|we)$/i.test(a)?"you":a,v:root(v),b:m[4]??"",extra:m[2]?.trim()||v}
 }
-export function render(f:Meaning,subject=f.a){
+export function render(f:Meaning,subject=f.a):string{
  const a=namedSubject(subject),many=/^(?:mice|teeth|feet|women|men|people|children|geese)\b/i.test(a)||/^(you|they|we)$/i.test(a)||/[^s]s$/.test(a)&&!/\b(lens|bus|gas|[^ ]+us)$/i.test(a)&&(!named(a)||f.kind===K.Action&&f.v===f.extra&&third(f.v)!==f.extra)
  const cop=many?"are":"is",obj=perspective(f.b)
+ if(f.kind===K.View&&Number(f.extra)!==K.View)return a+(many?" think ":" thinks ")+render({kind:Number(f.extra),a:f.scope||"it",v:f.v,b:f.b})
  if(f.kind===K.Quantity)return "the number of "+f.a+(f.scope?" "+perspective(f.scope):"")+" is "+f.b
  if(f.kind===K.Change)return "the effect of “"+f.a+"” on the count is "+f.b
  if(f.kind===K.Name)return f.a==="you"?"your name is "+f.b:perspective(f.a)+" is called "+f.b
@@ -101,5 +102,5 @@ export function render(f:Meaning,subject=f.a){
  return a+" "+cop+(f.kind===K.Exclusion?" not ":" ")+obj+(f.extra?" with "+f.extra:"")
 }
 export function explain(f:Meaning,subject=f.a){
- return cap(render(f,subject))+(f.why&&f.scope!=="purpose"?" because "+perspective(f.why):"")
+ return cap(render(f,subject))+(f.why&&f.kind!==K.View&&f.scope!=="purpose"?" because "+perspective(f.why):"")
 }

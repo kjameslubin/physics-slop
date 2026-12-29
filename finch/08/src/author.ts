@@ -258,7 +258,7 @@ const bias=classes.map((k,i)=>i===1?-4:k===3?-14.6:-15)
 m.net=author(bias,punc,list("I"),classes,trans)
 m.attention=hearing(m)
 m.dialogue={fact:6.6,question:4.3,reference:2.8,association:.85,inheritance:1.5,
- countEffect:1,condition:7,answer:15,reason:17,agreement:2.25,capability:18,objective:4,adjacency:.58,transport:1,geometry:1,evidence:16,explicit:15,ordinal:5,feedback:6,scope:.46,coverage:7,recency:.22,uncertainty:1.3,repeat:4.1,expression:5.3,lexical:.10,clarify:3.1,learning:7.4,syntax:1.2,social:4.5}
+ examples:2,countEffect:1,condition:7,answer:15,reason:17,agreement:2.25,capability:18,objective:4,adjacency:.58,transport:1,geometry:1,evidence:16,explicit:15,ordinal:5,feedback:6,scope:.46,coverage:7,recency:.22,uncertainty:1.3,repeat:4.1,expression:5.3,lexical:.10,clarify:3.1,learning:7.4,syntax:1.2,social:4.5}
 // Projection from general noun senses to local containment. Resolve ambiguous
 // nouns in the context of a proposed physical relation at inference time.
 const locality:[string,number][]=[["container",1],["compartment",.92],["enclosure",.88],["vehicle",.76],["device",.76],["furniture",.84],["structure",.34],["building",.21],["region",.1],["geographical area",.12],["landmass",.1],["administrative district",.1],["land",.15],["body of water",.12],["physical entity",.64],["abstraction",0],["abstract entity",0]]

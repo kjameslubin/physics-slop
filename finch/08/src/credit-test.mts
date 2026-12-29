@@ -108,5 +108,15 @@ try{
  assert.doesNotMatch(terms[4],/^Yes\./)
  const gifts=run("/import blank","Joe sends Tim a parcel. Joe sends Bella a book.","What did Joe send Tim?","Who did Joe send the book to?")
  assert.match(gifts[2],/parcel/);assert.match(gifts[3],/Bella/)
+ const general=run("/import blank","If Dana audits a ledger, Dana signs a ledger.","If Maya audits a letter, Maya signs a letter.","/export paired")
+ const pair=compareRows("paired").filter(r=>r[1]===Kind.Implication)
+ assert.equal(pair.length,2,general.join("\n"))
+ const trial=[["Oli audits a register.","Does Oli sign the register?"]]
+ assert.match(probe(pair,trial)[0],/^Yes\./)
+ for(const single of pair)assert.doesNotMatch(probe([single],trial)[0],/^Yes\./)
+ const view=run("/import blank","Alva puts the book inside the bag.","Reed moves the book onto the desk.","Where is the book?","Where will Alva look for the book first?","Alva sees the move.","Where does Alva think the book is?")
+ assert.match(view[3],/desk/);assert.match(view[4],/bag/);assert.match(view[6],/desk/)
+ const conflict=run("/import blank","If Amy sees a signal, Amy greets Liu.","If Amy hears a whistle, Amy does not greet Liu.","Sue sees a signal.","Sue hears a whistle.","Does Sue greet Liu?")
+ assert.doesNotMatch(conflict[5],/^Yes\./)
  console.log("Verified",calls,"fresh CLI processes for cue selection, suppression, label priority, question direction and conditional transfer.")
 }finally{fs.rmSync(home,{recursive:true,force:true})}
