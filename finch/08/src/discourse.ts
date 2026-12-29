@@ -10,7 +10,8 @@ import {fold} from "./types"
 const det=/^(?:the|a|an|my|our|her|his|their|all|every|this|that|these|those|your)$/i
 const noRole=/^(?:and|or|but|it|am|is|are|has|have|if|something|anything|someone|whatever|who|this|then|they|we|that|those|the|there|an|a|as|I|my|his|in|from|now|after|before|please|some|these|for|on|until|with|at|more|why|what|inside the|here|yes|no)$/i
 export function usable(p:Meaning){
- if([K.Expression,K.Practice,K.Implication,K.Story,K.Method,K.Form].includes(p.kind))return true
+ if([K.Expression,K.Practice,K.Implication,K.Story,K.Method,K.Form,K.Credit,K.Contrast,K.Query].includes(p.kind))return true
+ if(p.a==="You"&&[K.Property,K.Category].includes(p.kind)||/^(right|wrong|correct|true|false|good|nice|interesting|the earlier|asking you)\b/i.test(p.b)&&[K.Property,K.Category].includes(p.kind))return false
  if(!p.a||p.a!=="you"&&noRole.test(p.a)||p.kind===K.Action&&/^(only|too|no|once|never|say|ask|just|actually|usually|often|always|would|think|maybe|probably|also|very|still|might|may|should|could)$/i.test(p.v))return false
  return true
 }
@@ -21,7 +22,7 @@ function part(lex:Lexicon,w:string){
 }
 const auxiliaries=/^(?:can|will|do|does|did|don't|didn't|doesn't|has|have|had)$/i
 export function parseEvent(lex:Lexicon,s:string,f:Focus,links:Binding[]):Meaning|undefined{
- const t=clean(s).replace(/^(?:at first|until now|previously|right now|now|these days|in fact|for example|usually|sometimes|yesterday|then|actually)[, ]+/i,"").replace(/^(?:I|we) (?:used to |now )/i,"I ")
+ const t=clean(s).replace(/^I(?:'ll| will) /i,"I will ").replace(/^I (?:just|also) /i,"I ").replace(/ (?:another|one) kind of /i," a kind of ").replace(/^(?:at first|until now|previously|right now|now|these days|in fact|for example|usually|sometimes|yesterday|then|actually)[, ]+/i,"").replace(/^(?:I|we) (?:used to |now )/i,"I ")
  const reason=t.match(/^(.+?) (?:because|since) (.+)$/i)
  if(reason){
     const main=parseEvent(lex,reason[1],f,links)

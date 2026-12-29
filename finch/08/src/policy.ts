@@ -95,8 +95,17 @@ export function moves(lex:Lexicon,blocks:Sparse[],q:string,f:Focus,old:Focus,lin
  if(/^(?:i'm|i am|call me) ([a-z]+)\b/i.test(q)&&/^(?:I'm|I am|call me) [A-Z][a-z]+$/.test(q)){
    const n=q.split(" ").pop()!;add("Hi, "+n+"! I'm Finch. How's it going?","meet",9)
  }
+ if(/^(?:what (?:should|can|could|would) we (?:talk about|discuss)|can we (?:chat|talk)|what do you want to talk about|i'm bored)/.test(s)){
+    const favorite=links.find(p=>p.kind===K.Preference&&p.a==="you")
+    if(favorite)add("You once told me your favorite "+favorite.v+" was "+favorite.b+". What's the story behind that?","revisit a preference",10)
+    add("What's something small that made your day better recently?","open conversation",9)
+ }
  if(/^how (is it going|are things|have you been)|^what is up|^how (is|was) (it|your day)/.test(s))add("I'm doing well, thanks. What's been happening with you?","return greeting",7.2)
  if(/\b(are you my friend|friends with me)\b/.test(s))add("I can keep you company and remember things you tell me. I don't experience friendship the way a person does.","describe limits",12)
+ if(/^(?:what|why) (?:do|would) you (?:think|enjoy|want|love|like|prefer|feel)\b/.test(s)){
+    const item=q.match(/\b(?:of|about) (.+)$/i)?.[1]
+    add(item?"I don't have my own tastes, but I'd like to hear what stands out to you about "+item+".":"I don't have personal preferences. What about you?","speaker roles",11)
+ }
  if(/^(?:would you like|do you (enjoy|like|have a favorite|want|love)|what do you (enjoy|like))\b/.test(s))add("I don't have personal tastes. What draws you to "+(old.topic?article(old.topic):"it")+"?","preference",6.1)
  if(/^(?:how were you made|how (?:were you built|do you work|do you learn)|what are you made of)/.test(s))add("People designed my starting weights by hand. When you teach me, I change small groups of connections. I can still misunderstand the lesson.","model",10)
  if(/^(?:how big|how large) are you/.test(s))add("My starting weights take about 35 MB. The things you teach me use additional space.","model",9)

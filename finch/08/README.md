@@ -45,6 +45,14 @@ When a speaker presents two relations and marks a third as their consequence, th
 
 Feedback about a plural, an article or how to begin an answer can also create a reusable form. The runtime supplies the recognition and transformation functions. The speaker supplies their values. These mechanisms only recognize a subset of ordinary English. New snapshots can carry a sixth role for context such as the project that a requirement belongs to. Do not use a newer snapshot with an older build.
 
+## Which observation should matter?
+
+A read head projects a question and its candidate facts onto participant, property and order features. English order words have initial gains. A teacher can supply the answer after a mistake. In a supported event question with multiple candidates, the model looks for a unique match to that correction. It can associate a new cue with a position in the sequence. Later reasoning uses the new numerical coefficients. Explicit matching information competes with this preference. This operation can generalize across different actors and verbs. An incidental word can also acquire an unwanted association.
+
+A separate projection can learn which person in a relation answers a new type of question. It binds a known argument from the question to a position in the demonstrated relation. Only the cue, role and predicate are needed to use this mapping in another setting. A teacher can also demonstrate a comparative and its inverse by describing a pair from both directions. These are supported operations in a hybrid system. The positional features, lexical scoring, comparison mechanics and candidate interpretation are programmer-supplied.
+
+Live controls for this stage include `dialogue.ordinal`, `dialogue.feedback`, `dialogue.explicit` and `dialogue.evidence`. The explorer shows separate counts of new selection and question weights. Local profile sizes include an eight-byte snapshot header and four bytes per block header, plus twelve bytes per sparse connection.
+
 ## Evidence and limits
 
 `src/transfer-test.ts` exercises fresh CLI processes using public invented examples. It checks two-way transfer of one expression, isolated transfer and removal of a question, preservation of a different meaning and recovery from weights alone. Additional checks isolate two conditional blocks, correct a premise, reverse participants, test lexical completion before and after undo, and carry a limit between replies. The inherited tests exercise the older recurrent components in isolation. These are development checks. They do not certify English competence or teacher-driven improvement on unfamiliar situations.

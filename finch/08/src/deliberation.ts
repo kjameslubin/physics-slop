@@ -65,7 +65,7 @@ export const supplied=(s:string,text:string)=>{const d=dimension(text);return !!
 export function deliberate(input:string,q:string,f:Focus,old:Focus,links:Binding[],clarify:number){
  const plans:Plan[]=[],add=(text:string,move:string,score:number,fact?:Meaning)=>plans.push({text,move,score,fact})
  const s=fold(q)
- if(/^(?:i'll |let's (?!move on)|i decided|i've decided|thanks|thank you|i am making|i'm making|help me write|write |tell me|who |where |talk about|new subject|can you write|what is (?:a |an |the meaning))/.test(s)){
+ if(/^(?:i'll |let's (?!move on|change|talk about something)|i decided|i've decided|thanks|thank you|i am making|i'm making|help me write|write |tell me|who |where |talk about|new subject|can you write|what is (?:a |an |the meaning))/.test(s)){
    delete f.decision;delete f.goal;return plans
  }
  if(/\b(?:change (?:the )?(?:topic|subject)|talk about something else|forget (?:that|it)|never mind|move on|different question)\b/.test(s)){
@@ -74,7 +74,7 @@ export function deliberate(input:string,q:string,f:Focus,old:Focus,links:Binding
  }
  if(/^(when|whenever|if) /.test(s)&&/\b(ask|say|suggest|choose|recommend|prefer|pick)\b/.test(s))return plans
  const options=pairs(q)??input.split(/(?<=[.!?])\s+/).map(x=>pairs(clean(x))).find(Boolean)
- const change=options&&!/^(?:are |is |was |does |can )/.test(s)
+ const change=options&&!/^(?:are |is |was |does |can |which (?:is|was|were|are|came|one|person) |who |what (?:was|is|came) )/.test(s)
  if(change){
     f.decision={options,evidence:{}};f.goal=input
     add("What matters most to you in choosing between "+options.join(" and ")+"?","clarify choice",clarify+6)

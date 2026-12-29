@@ -258,7 +258,7 @@ const bias=classes.map((k,i)=>i===1?-4:k===3?-14.6:-15)
 m.net=author(bias,punc,list("I"),classes,trans)
 m.attention=hearing(m)
 m.dialogue={fact:6.6,question:4.3,reference:2.8,association:.85,inheritance:1.5,
- scope:.46,coverage:7,recency:.22,uncertainty:1.3,repeat:4.1,expression:5.3,lexical:.10,clarify:3.1,learning:7.4,syntax:1.2,social:4.5}
+ evidence:16,explicit:15,ordinal:5,feedback:6,scope:.46,coverage:7,recency:.22,uncertainty:1.3,repeat:4.1,expression:5.3,lexical:.10,clarify:3.1,learning:7.4,syntax:1.2,social:4.5}
 while(m.lm.prior.length<m.words.length)m.lm.prior.push(-15)
 // A running service can pick up the finished model between turns.
 const next="weights.json."+process.pid+".tmp"
