@@ -1,3 +1,5 @@
+import {request,continueTurn,demonstrate} from "./follow"
+import {Evidence,weigh,redirect,recordFit,priors} from "./relevance"
 import {example,compare} from "./analogy"
 import type {Lexicon} from "./encode"
 import {fold,tokens,Trace} from "./types"
@@ -11,9 +13,9 @@ import {align} from "./construction"
 const source=0x78000000, origin=source+1, veto=0x79000000, trust=veto+1, policy=veto+2
 type Link=[number,number,number]
 type Feature=[number,number]
-export type Weights={lexical:Link[],policy:Link[],threshold:number}
-type Event={user:string,reply:string,move:string,features:Feature[],subject:string,source?:number,selected?:string,frame?:number[],why?:string}
-export type Experience={past:Event[],dispute?:Event,scene?:number,span?:number,subject?:string,question?:string,answered?:boolean}
+export type Weights={fit:Record<number,number>,lexical:Link[],policy:Link[],threshold:number}
+type Event={alignment?:Evidence,user:string,reply:string,move:string,answerTo?:string,features:Feature[],subject:string,source?:number,selected?:string,frame?:number[],why?:string}
+export type Experience={past:Event[],dispute?:Event,excluded?:number[],scene?:number,span?:number,subject?:string,question?:string,answered?:boolean}
 const acts=["clarify","contrast","illustrate","reason","hear","next","choice","apply","detail"] as const
 type Act=typeof acts[number]
 const name=(k:string)=>hash("move "+k)
@@ -61,7 +63,7 @@ export function conversationWeights():Weights{
     for(const w of new Set(list.split(" ")))lexical.push([hash(w),feature(group),1])
  }
  for(const act of acts)for(const [k,v] of Object.entries(prior[act]))policy.push([feature(k),name(act),v])
- return {lexical,policy,threshold:4.6}
+ return {fit:priors(),lexical,policy,threshold:4.6}
 }
 function cues(lex:Lexicon,q:string,old:Focus){
  const t=seq(q),x=new Set(t.concat(t.slice(1).map((s,i)=>t[i]+"_"+s)).map(hash))
@@ -93,6 +95,7 @@ export function visible(lex:Lexicon,state:Work,input:string,all:Binding[]){
  const context=input+" "+(state.focus.topic??"")
  return all.filter(p=>{
     const row=state.blocks[p.index]
+    if(state.focus.experience?.excluded?.includes(p.index))return false
     if((dropped.get(stamp(row))??0)*w.revision<-.5)return false
     if(p.index>=start||stable(p.kind))return true
     const evidence=labels(row)
@@ -141,7 +144,7 @@ function score(lex:Lexicon,state:Work,x:Map<number,number>,a:string){
  for(const [i,k,v] of lex.m.conversation!.policy)if(k===j)n+=v*(x.get(i)??0)
  for(const r of state.blocks)if(r[1]===K.Feedback){
    let product=0,energy=0,demand=0
-   for(let t=3;t<r.length;t+=3)if(r[t]>=policy&&r[t+1]===j){
+   for(let t=3;t<r.length;t+=3)if(r[t]>=policy&&r[t]<0x7b000000&&r[t+1]===j){
      product+=r[t+2]*(x.get(r[t]-policy)??0)
      energy+=r[t+2]**2
    }
@@ -216,7 +219,7 @@ export function instance(lex:Lexicon,state:Work,input:string,prefix:string,temp:
     const m={kind:K.Example,a:target,v:negative?"exception":"example",b:answer}
     const row=example(lex,m),updates=[row]
     const prior=old.experience?.past.at(-1)
-    if(prior&&prompted){
+    if(prior&&prompted&&prior.features.length){
        const r:Sparse=[0,K.Feedback,1]
        reinforce(r,prior,"illustrate",2.5)
        if(r.length>3)updates.push(r)
@@ -246,7 +249,7 @@ export function adapt(lex:Lexicon,state:Work,input:string,prefix:string,temp:num
  const target=(aside||challenge||asks||demonstrated?history.dispute:undefined)??(notices||asks?recall(old,input):undefined)??prior
  const preference=s.split(/,\s*(?=(?:please |try |could |can |ask |give |offer |compare |show |explain |instead ))/).at(-1)??s
  const intent=responseType(preference.split(/(?:\binstead,?\s+|\.\s+|\bbut\s+)/).at(-1)!.replace(/^.*(?:don't|do not) .+?[,;] /,""))
- const orient=!!(advice&&intent&&!/^(what|how|where|when|who|why|if|when i|could you tell me|can you tell me)\b/.test(s))
+ const orient=!!(advice&&intent&&!/\b(?:what (?:can|should|could|do|would)|why (?:do|did)|can (?:you|we)|will (?:you|we)|do you|how (?:do|can|would|should)|could (?:you|we))\b/.test(s)&&!/^(what|how|where|when|who|why|if|when i|could you tell me|can you tell me)\b/.test(s))
  const reject=disown.test(s)||/^you (?:got|have) .+ wrong$/.test(s)||/^(?:no|nope|wrong|that's wrong|not true|incorrect)$/.test(s)
  const yes=ok.test(s)&&s.split(" ").length<=5&&!s.includes("?")
  const patch:Sparse=[0,K.Feedback,1],events:Sparse[]=[]
@@ -269,6 +272,14 @@ export function adapt(lex:Lexicon,state:Work,input:string,prefix:string,temp:num
     const whose=quote.slice(1).find(Boolean)
     return finish(whose==="i"||whose==="my"?"You said "+cited(prior.user)+".":"I said "+cited(prior.reply)+".","speaker recall")
  }
+ if(redirect(input)&&target.alignment&&!input.includes("?")){
+    next.experience!.excluded=[...(history.excluded??[]).slice(-7),target.alignment.from]
+    if(!target.alignment.signal.includes(hash("bound")))recordFit(patch,target.alignment,-11)
+    const subject=clean(input).match(/\b(?:about|back to|return to|stick (?:to|with)|focus on|talking about|stay with) (.+?)(?:[.!?]|$)/i)?.[1]
+    next.topic=subject
+    delete next.claim;delete next.thread;delete next.decision;delete next.asked
+    return finish(subject?"I went off track. Let's get back to "+perspective(subject)+". What would you like to figure out?":"That was a different situation. Can we go back to your question?","feedback redirect")
+ }
  if(asks&&!demonstrated&&!reject){
    const why=target.selected==="a pattern you taught me"?"I followed a pattern you taught me.":target.why && target.selected?"I thought "+target.selected+" because "+target.why+".":target.why?"My reason was "+cited(target.why)+".":target.selected?
     "I used "+wordsFor(target.frame??[])+" as evidence that "+target.selected+".":"I was responding to "+cited(target.user)+". I don't have independent evidence for that."
@@ -276,6 +287,7 @@ export function adapt(lex:Lexicon,state:Work,input:string,prefix:string,temp:num
  }
  if(yes&&!history.dispute&&!prior.move.startsWith("feedback ")&&prior.features.length&&/^(?:yes,? (?:that |it )?(?:helps|helped)|much better|that helps|that's helpful|that worked|that's better|perfect|great question|good question|that's a good question|that was helpful)/.test(s)){
    reinforce(patch,prior,prior.move,4)
+   if(prior.alignment)recordFit(patch,prior.alignment,3)
    return finish("I'm glad that helped. What would you like to try next?","feedback confirmation")
  }
 
@@ -293,9 +305,14 @@ export function adapt(lex:Lexicon,state:Work,input:string,prefix:string,temp:num
    }
  }
  if(demonstrated&&!/^(?:when|if|whenever) /.test(s)){
-    const answer=clean(demonstrated[1].replace(/[”"]$/,""))
+    const answer=clean(demonstrated[1].split(/(?:[.!?][’”"']|[”"])\s+(?=[A-Z])/)[0].replace(/[”"]$/,""))
     const form=align(target.user,answer)
     const ask=/\bask(?:ed|ing)?\b/i.test(demonstrated[0].slice(0,-demonstrated[1].length))||/^(?:who|what|when|why|where|which|how|do|did|can|could|are|is|would|have|was|will)\b/i.test(answer)||/\?[”"]?$/.test(input)
+    const bound=target.answerTo&&demonstrate(lex,target.answerTo,target.user,answer,ask)
+    if(bound){
+       events.push(bound)
+       return finish("Let me try that. "+cap(answer)+(ask?"?":"."),"feedback continuation")
+    }
     if(form&&form.a.split(" ").length>=2){
        const m:Meaning={kind:K.Practice,a:form.a,b:form.b,v:ask?"ask":"offer",extra:form.a,why:form.b}
        events.push(project(lex,m))
@@ -351,6 +368,7 @@ export function adapt(lex:Lexicon,state:Work,input:string,prefix:string,temp:num
    }
    if(!challenge&&!reject&&!caseLabel)return
    if(!notices&&challenge)reinforce(patch,target,target.move,-4.5)
+   if(target.alignment&&challenge&&/wrong|off topic|unrelated|irrelevant|mix|point/.test(s))recordFit(patch,target.alignment,-11)
    const own=cited(target.reply)+"."
    if(notices&&target.selected)return finish("I said "+own+" I was relying on "+wordsFor(target.frame??[]) +". Does it apply here?","inspect response",true)
    if(notices||/repeat|again|same|terms of|another|each other|one.*other/.test(s)){
@@ -369,6 +387,7 @@ export function decide(lex:Lexicon,state:Work,input:string,plans:Plan[],signals:
  const open=!!f.experience?.question||has(x,"personal")||has(x,"explore")||has(x,"definition")||has(x,"ask")||has(x,"story")
  const boundary=state.focus.start??state.blocks.length
  for(const p of plans){
+   weigh(p,input,state,m.fit,w.alignment)
    const index=(p.fact as Binding|undefined)?.index
    if(index!==undefined&&index<boundary&&p.fact&&!stable(p.fact.kind)&&![K.Name,K.Preference].includes(p.fact.kind)){
      // Information about a participant alone is weak evidence of an
@@ -387,20 +406,21 @@ export function decide(lex:Lexicon,state:Work,input:string,plans:Plan[],signals:
  const goal=old?.subject
  if(old&&prior&&goal&&!has(x,"question")&&s.split(" ").length>1&&!has(x,"change")){
     const part=perspective(clean(input))
-    if(prior==="contrast"||prior==="clarify"){
-       plans.push({move:"use answer",text:"Let me check my understanding of "+cited(goal)+". In your example, "+part.replace(/^You /,"you ")+". Which detail matters most?",score:9.7})
+    if((prior==="contrast"||prior==="clarify")&&!redirect(input)&&!/^(?:hi|thanks|no|yes|let|want|what|how|why|which|who|tell|i want|please)\b/.test(s)){
+       if(goal!=="that"&&seq(input).length<22&&dot(goal,input)>0)plans.push({move:"use answer",text:"So the important detail about "+cited(goal)+" is "+cited(part)+". Have I got that right?",score:9.7})
     }
  }
+ continueTurn(lex,state,input,plans)
  const previous=f.experience?.past??[]
  const follow=previous.at(-1)
- if(/\b(?:want to hear|can i (?:share|tell|read)|let me (?:share|tell|read)|can we read|can you follow)\b/.test(s)&&/\b(?:story|poem|tale|first line|something|idea|together)\b/.test(s)){
+ if(/\b(?:want to hear|would you like to hear|can i (?:share|tell|read)|let me (?:share|tell|read)|can we read|can you follow)\b/.test(s)&&/\b(?:story|poem|tale|mystery|first line|something|idea|together)\b/.test(s)){
     plans.push({move:"invite story",text:"Yes, go ahead. I'll follow along.",score:16})
  }
  if(follow?.move==="invite story"&&!has(x,"question")){
     plans.push({move:"listen to story",text:"I'm following. What happens next?",score:11})
  }
  if(has(x,"conflict")&&has(x,"personal")&&!has(x,"question")){
-    const sides=clean(input).split(/,?\s+(?:but|yet|though|however)\s+/i)
+    const sides=clean(input).split(/[.!?] +/).at(-1)!.split(/,?\s+(?:but|yet|though|however)\s+/i)
     if(sides.length===2&&sides.every(v=>seq(v).length>2)&&!/\b(?:if|either|between|choose)\b/.test(s)){
        const [left,right]=sides.map(v=>perspective(v).replace(/^You /,"you "))
        plans.push({move:"hold alternatives",text:"So "+left+", and at the same time "+right+". Which part is on your mind most?",score:w.conversation*11})
@@ -446,8 +466,8 @@ export function remember(lex:Lexicon,state:Work,input:string,t:Trace):Trace{
     for(const tag of scope)row.push(source,tag,1)
  }
  const addressed=move.startsWith("feedback ")?old?.dispute??old?.past.at(-1):undefined
- const ev:Event={user:input,reply:t.reply,move,features:addressed?.features??[...live(x)],subject:addressed?.subject??subject(input,state.focus)}
- if(candidate&&t.analysis?.support.length===3){
+ const ev:Event={answerTo:old?.question,alignment:t.alignment,user:input,reply:t.reply,move,features:addressed?.features??[...live(x)],subject:addressed?.subject??subject(input,state.focus)}
+ if(candidate&&t.analysis&&t.analysis.support.length>=3&&t.analysis.from!=="earlier turn"){
    const rows=state.blocks.concat(updates)
    for(let i=rows.length-1;i>=0;i--){
       const row=rows[i]
@@ -460,9 +480,9 @@ export function remember(lex:Lexicon,state:Work,input:string,t:Trace):Trace{
    }
  }
  if(!ev.why&&/\bbecause /i.test(t.reply))ev.why=clean(t.reply.split(/ because /i).at(-1)!)
- const asking=acts.find(a=>move===a||move==="feedback "+a)
+ const asking=t.reply.includes("?")?(request(move)??acts.find(a=>move===a||move==="feedback "+a)):undefined
  const past=[...(old?.past??[]).slice(-7),ev]
- frame.experience={past,subject:ev.subject,span:context,question:asking,dispute:history?.dispute}
+ frame.experience={past,excluded:history?.excluded,subject:ev.subject,span:context,question:asking,dispute:move.startsWith("inspect ")?history?.dispute:undefined}
  t.focus=frame
  if(t.analysis){
    if(ev.source!==undefined)t.analysis.support.push("Source · "+wordsFor(ev.frame??[]))

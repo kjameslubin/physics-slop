@@ -1,3 +1,4 @@
+import {afterReply,alternative,restatement} from "./reword"
 import {instance,adapt,decide,remember,visible} from "./experience"
 import {attribute,observation,viewpoints} from "./viewpoint"
 import {quantify,projectScalar,countAnswer} from "./quantity"
@@ -77,7 +78,9 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
     const turn=exchange(lex,state,scenario[1]+". "+ask,prefix,temp)
     return {...turn,updates:[],lesson:undefined,focus:{...state.focus,reply:turn.reply,previous:clean(input)},cues:[...turn.cues,["temporary premise",1]]}
  }
- const turn=exchange(lex,state,input,prefix,temp)
+ const first=exchange(lex,state,restatement(input),prefix,temp)
+ const turn=alternative(lex,state,input,first,s=>exchange(lex,state,s,prefix,temp))
+ afterReply(lex,state,input,turn)
  return remember(lex,state,input,turn)
 }
 function exchange(lex:Lexicon,state:Work,input:string,prefix="",temp=0):Trace{

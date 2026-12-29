@@ -1,4 +1,4 @@
-import {Binding,Focus,Kind as K,Meaning} from "./plastic"
+import {join,Binding,Focus,Kind as K,Meaning} from "./plastic"
 import {tokens,fold} from "./types"
 import {clause,root,key,explain} from "./syntax"
 import {clean} from "./realize"
@@ -8,24 +8,26 @@ const words=(s:string)=>tokens(s.replace(/[“”"]/g,"").replace(/\bI'm\b/gi,"I
 const cleanQuote=(s:string)=>clean(s.replace(/[“”"]/g,"").replace(/^'|'$/g,"").trim())
 // Align recurrent spans shared between two clauses and replace matching
 // arguments by channels. A bare glossary entry has no alignable arguments.
-export function align(before:string,after:string):Meaning|undefined{
+export function align(before:string,after:string,surface=false):Meaning|undefined{
  const x=words(before),y=words(after)
+ const questions=/^(what|who|how|why|where|which|when|did|does|do|can|is)\b/i.test(before)&&/^(what|who|how|why|where|which|when|did|does|do|can|is)\b/i.test(after)
  if(x.length<2||y.length<2||key(before)===key(after))return
  const slots=new Map<string,string>()
  const all=new Set(y.map(fold))
  for(const t of x){
     const id=fold(t)
+    if(questions&&/^(?:who|how|what|where|when|which|why|did|does|do|is|can|would|could)$/.test(id))continue
     if((!ignore.has(id)||/^[A-Z]/.test(t)&&/^(?:will|may|can|do)$/.test(id)&&y.includes(t))&&all.has(id)&&!slots.has(id)&&slots.size<variables.length)slots.set(id,variables[slots.size])
  }
  if(!slots.size||slots.size>=x.length||slots.size>=y.length)return
  const project=(a:string[])=>a.map(t=>slots.get(fold(t))??fold(t)).join(" ")
- const a=project(x),b=project(y)
+ const a=project(x),b=surface?join(tokens(after).map(t=>slots.get(fold(t))??t)):project(y)
  if(a===b||!a.split(" ").some(t=>!variables.includes(t)&&!ignore.has(t)))return
  return {kind:K.Expression,a,v:"expresses",b}
 }
 export function teachingPair(s:string,old:Focus){
  let m=clean(s).match(/^(?:when (?:i|we|you) say |if (?:i|we|you) say |suppose (?:i|we) say )(.+?)[,;:]? (?:i mean|we mean|it means|that means|it means that|understand that|then) (.+)$/i)
- if(!m)m=clean(s).match(/^(.+?) (?:means that|means|is another way (?:of saying|to say)|is the same as saying|can be rephrased as|in other words) (.+)$/i)
+ if(!m)m=clean(s).match(/^(.+?) (?:means the same (?:thing )?as|is equivalent to|is another way of asking|means that|means|is another way (?:of saying|to say)|is the same as saying|can be rephrased as|in other words) (.+)$/i)
  if(m)return align(cleanQuote(m[1]).replace(/^that /i,""),cleanQuote(m[2]).replace(/^that /i,""))
  const other=s.match(/^(?:in other words|what i meant was|another way (?:of saying|to say) (?:it|that) is|that means|that is to say)[,: ]+(.+)/i)
  if(other&&old.previous)return align(cleanQuote(old.previous),cleanQuote(other[1]))
@@ -53,13 +55,14 @@ export function instantiate(rule:Meaning,text:string,reverse=false){
    marks.set(v,val);pos=end
  }
  if(pos!==x.length)return
+ if(rule.scope==="continuation")return join(tokens(rule.b).map(t=>marks.get(t)??t))
  return right.map(t=>marks.get(t)??t).join(" ")
 }
 export function derive(rules:Binding[],source:string,f:Focus){
  const seen=new Set<string>([fold(source)])
  const queue=[source],inferred:Meaning[]=[]
  for(let i=0;i<queue.length;i++)for(const rule of rules){
-    if(rule.kind!==K.Expression)continue
+    if(rule.kind!==K.Expression||rule.scope==="question"||rule.scope==="continuation")continue
     const converted=instantiate(rule,queue[i])
     if(!converted||seen.has(fold(converted)))continue
     seen.add(fold(converted));queue.push(converted)

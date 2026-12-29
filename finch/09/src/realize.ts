@@ -2,7 +2,7 @@ import {Lexicon} from "./encode"
 import {tokens,fold,Trace,Step,Candidate} from "./types"
 import {join,Focus,Sparse,Meaning,names} from "./plastic"
 
-export type Plan={text:string,move:string,score:number,fact?:Meaning}
+export type Plan={text:string,move:string,score:number,fact?:Meaning,evidence?:import("./relevance").Evidence,fit?:number}
 export const cap=(s:string)=>s.replace(/^\p{Ll}/u,c=>c.toUpperCase())
 export const clean=(s:string)=>s.replace(/\s+/g," ").trim().replace(/[.,?!;:]+$/,"")
 export const punctuation=(s:string)=>/[.!?]”?$/.test(s)?s:s+"."
@@ -57,7 +57,8 @@ export function realize(lex:Lexicon,plans:Plan[],focus:Focus,updates:Sparse[],be
  }
  else if(before.asked?.startsWith("skill:")&&focus.asked===before.asked)delete focus.asked
  focus.reply=reply
- return {selection:chosenPlan,reply,focus,updates,steps,cues,words:lex.m.words.length+seen.size-1,finished:steps.at(-1)?.id===1,ms:performance.now()-start,
+ if(winner.fit)cues.push(["feedback on evidence",winner.fit])
+ return {alignment:winner.evidence,selection:chosenPlan,reply,focus,updates,steps,cues,words:lex.m.words.length+seen.size-1,finished:steps.at(-1)?.id===1,ms:performance.now()-start,
   analysis:{task:winner.move,from:winner.fact?names[winner.fact.kind]:"dialogue",terms:focus.topic?[focus.topic]:[],support:winner.fact?[winner.fact.a,winner.fact.v,winner.fact.b]:[]},
   relations:plans.map(p=>({a:p.fact?.a||focus.topic||"speaker",r:p.fact?.v||p.move,b:p.fact?.b||p.text,strength:p.score,source:p.move}))}
 }

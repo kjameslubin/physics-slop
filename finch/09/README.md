@@ -25,6 +25,10 @@ Conversation weights project active lexical and situational cues onto response c
 
 Positive and negative examples add weights from lexical and grammatical features to a concept. The learner can propose a label for a new case when several examples share a feature. A counterexample can weaken this inference. Lexical coincidences, negation and role changes still produce errors. The algorithm can keep particular examples and retrieve them in subsequent conversation.
 
+When a person asks a question again in different words, an answer with recorded support can link the two question forms. On later questions the learner can try the learned form and check the support for the answer. A demonstration after a follow-up question can also teach a reply with a variable phrase. It can depend on the previous conversational action. The bindings can fail if the speaker uses different syntax. A recorded source can be wrong.
+
+The dialogue gains for rephrase and alignment control the new question and retrieval paths. Retrieval combines the roles supplied by the question, a feature for earlier chats, direct address and signed feedback. Redirecting a question can exclude a particular association from the current chat. General penalties apply only to some indirect matches. A later chat can still use the original fact. The host supplies rules for extracting requests, recognizing an explicit redirect, choosing variables, composing a short note, and selecting details from the response to a question.
+
 ## What the implementation supplies
 
 This is a hybrid system. TypeScript handles segmentation, substantial English parsing and morphology, evidence matching, role alignment, numerical addressing, proposal of candidate actions, retrieval, rule chaining, corrections and substantial wording. The supplied candidate repertoire bounds what learning can accomplish. Numerical projections influence interpretation, response choice, variable binding, counts, word selection, factual associations and transfer. The decoder scores words under competing candidate plans. Some steps have only one possible continuation.

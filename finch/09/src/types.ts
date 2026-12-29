@@ -51,7 +51,7 @@ export type Memory={target?:Target,topic?:string,other?:string,lessons:FactText[
 export type RecordRow={a:string,b:string,r:number,strength:number,source:string,features:number[],spelling:Noun[],surfaces:number[],ask:boolean,focus:number}
 export type Candidate={word:string,logit:number,p:number,feature:string,link:number}
 export type Step={token:string,id:number,alternatives:Candidate[],chosen:Candidate,forced:boolean,entropy:number,rest:number,signals:[string,number][]}
-export type Trace={selection?:number,updates?:import("./plastic").Sparse[],focus?:import("./plastic").Focus,target?:Target,analysis?:{task:string,terms:string[],support:string[],from:string},reply:string,steps:Step[],lesson?:FactText,topic?:string,other?:string,unknown?:string,words:number,relations:{a:string,b:string,r:string,strength:number,source:string}[],cues:[string,number][],finished:boolean,ms:number}
+export type Trace={alignment?:import("./relevance").Evidence,selection?:number,updates?:import("./plastic").Sparse[],focus?:import("./plastic").Focus,target?:Target,analysis?:{task:string,terms:string[],support:string[],from:string},reply:string,steps:Step[],lesson?:FactText,topic?:string,other?:string,unknown?:string,words:number,relations:{a:string,b:string,r:string,strength:number,source:string}[],cues:[string,number][],finished:boolean,ms:number}
 export const fold=(s:string)=>s.toLowerCase().normalize("NFC").replace(/’/g,"'").trim().replace(/\s+/g," ")
 export const tokens=(s:string):string[]=>s.normalize("NFC").replace(/’/g,"'").match(/[\p{L}\p{M}\p{N}]+(?:['-][\p{L}\p{M}\p{N}]+)*|[^\s]/gu)??[]
 export const MAX=24

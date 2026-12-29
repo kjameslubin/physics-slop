@@ -65,5 +65,23 @@ try{
  assert.match(chat(scope,direct).replies[2],/hall/)
  const language=chat([],["Rosa halps Duane.","No, I meant Duane protects Rosa."])
  assert.match(chat(select(language.updated,Kind.Expression),["Jane halps Omar."]).replies[0],/Omar protects Jane/)
+ const visit=select(chat([],["Lola guards Otto.","Who keeps watch over Otto?","In other words, who guards Otto?"]).updated,Kind.Expression)
+ const novel=["Faye guards Gil.","Who keeps watch over Gil?","Who keeps watch over Ann?"]
+ const alt=chat(visit,novel)
+ assert.match(alt.replies[1],/Faye guards Gil/)
+ assert.doesNotMatch(alt.replies[2],/Faye/)
+ const directReply=chat([],novel)
+ assert.notEqual(alt.replies[1],directReply.replies[1])
+ assert.deepEqual(chat(mute(visit,0x7c000000,0x7d000000),novel).replies,directReply.replies)
+ const note="Help me write a note to my dad."
+ const guidance=select(chat([],[note,"I want to thank him for the books.","You could say: I loved the books. Thanks for thinking of me!"]).updated,Kind.Expression)
+ const situation=["Help me write a note to my sister.","I want to thank her for the flowers."]
+ assert.match(chat(guidance,situation).replies[1],/I loved the flowers\. Thanks for thinking/)
+ assert.doesNotMatch(chat(guidance,situation.slice(1)).replies[0],/I loved/)
+ assert.doesNotMatch(chat(mute(guidance,0x7e000000,0x7f000000),situation).replies[1],/I loved/)
+ const reset=chat([],["The car is in the lot.","/new","Where is the car?","I was asking about another car.","Where is the car?","/new","Where is the car?"])
+ assert.match(reset.replies[2],/lot/)
+ assert.doesNotMatch(reset.replies[4],/lot/)
+ assert.match(reset.replies[6],/lot/)
  console.log("Verified",count,"independent CLI runs for conversational repair, control questions, feature muting, restoration and cross-topic transfer.")
 }finally{fs.rmSync(folder,{recursive:true,force:true})}
