@@ -1,3 +1,4 @@
+import {supplied} from "./deliberation"
 import {Binding,Focus,Kind as K,Meaning} from "./plastic"
 import {fold} from "./types"
 import {content,dot,perspective,article} from "./syntax"
@@ -34,10 +35,16 @@ export function instruction(q:string,old:Focus):Meaning|undefined{
  const resp=q.match(/^(?:a (?:useful|better|good) (?:reply|answer|question|follow-up question|response) (?:would be|is)|you (?:could|should) (?:say|ask)(?: me)?|next time (?:please )?(?:ask|say)|i would say|try (?:asking|saying))[,: ]+(.+)/i)
  if(!m&&resp&&old.previous)m=[q,old.previous,"reply",resp[1]] as RegExpMatchArray
  if(!m)return
- const a=m[1],target=clean(m[3].replace(/["“”]/g,"").replace(/\s+(before|instead of|rather than)\s+.*/i,""))
- if(!target)return
- const act=/^ask/i.test(m[2])||/^(how|why|who|where|what|when|which|do|are|can|would|is)\b/i.test(target)?"ask":"offer"
- const short=content(a).join(" ")
+ const a=m[1],raw=clean(m[3].replace(/["“”]/g,"").replace(/^'|'[.!]?$/g,"").replace(/\s+(before|instead of|rather than)\s+.*/i,""))
+ if(!raw)return
+ const target=/^ask/i.test(m[2])?raw
+   .replace(/^(what|where|how|why|when) (?:I'm|I am|they are|we're) /i,"$1 are you ")
+   .replace(/^(how (?:much|many) [\w -]+?|what(?: [\w-]+)?|which(?: [\w-]+)?|where|why|when|how) (?:I|they|we) (have|need|like|want|prefer|value|care|expect|live|enjoy|think)\b/i,"$1 do you $2")
+   .replace(/^(whether|if) (?:I|they|we) /i,"do you ")
+   .replace(/^(what|which|where|when|how) (?:my|their|our) (.+?) (is|are|was|were)$/i,"$1 $3 your $2")
+   .replace(/\b(my|their|our)\b/gi,"your"):raw
+ const act=/^ask/i.test(m[2])||!target.includes("?")&&/^(how|why|who|where|what|when|which|do|are|can|would|is)\b/i.test(target)?"ask":"offer"
+ const short=content(a).filter(w=>!["ask","respond","reply"].includes(w)).join(" ")
  if(!short)return
  return {kind:K.Practice,a:short,v:act,b:target}
 }
@@ -45,9 +52,13 @@ export function moves(q:string,f:Focus,old:Focus,links:Binding[],weights:Record<
  const plans:Plan[]=[],s=fold(q),v=signal(q)
  const add=(text:string,move:string,score:number,fact?:Meaning)=>plans.push({text,move,score,fact})
  const targets=links.filter(p=>p.kind===K.Practice)
+ const taken=new Set<string>()
  if(!/^(when|whenever|if) /.test(s)&&!old.asked?.startsWith("skill:"))for(const p of targets){
-   const score=cosine(v,signal(p.a))+.6*dot(q,p.a)
+   const k=signal(p.a).map(x=>Number(x>0)).join("")
+   if(taken.has(k)||supplied(q,p.b)||old.decision&&Object.keys(old.decision.evidence).length&&!/between|either/i.test(q))continue
+   const score=Math.min(1.2,cosine(v,signal(p.a))+1.1*dot(q,p.a))
    if(score<.63)continue
+   taken.add(k)
    const target=p.b.replace(/^(?:what|which|why|how|where|who|when)\b/i,x=>cap(x))
       .replace(/\bi (like|want|need|prefer|care|enjoy|hope|think|value)\b/gi,"you $1")
       .replace(/\bmy\b/ig,"your").replace(/\bthey (like|want|need|prefer|care|enjoy|hope|think|value)\b/gi,"you $1")
@@ -60,10 +71,10 @@ export function moves(q:string,f:Focus,old:Focus,links:Binding[],weights:Record<
    if(x&&a)add("What do you miss most about "+perspective(x[1])+"?","invite detail",9.2)
    if(/feel|tired|stress|nervous|anxious|upset|lonely/.test(s))f.theme="feeling"
  }
- if(/\b(writ(e|ing)|message|text|note|letter|email|reach out|say to)\b/.test(s)&&/\b(help|want|suggest|could|can|how|should|trying|need|please|write|what)\b/.test(s)&&!/\b(?:book|story|poem|code)\b/.test(s)){
+ if(/\b(writ(e|ing)|message|text|note|letter|email|reach out|say to)\b/.test(s)&&/\b(help|want|suggest|could|can|how|should|trying|need|please|write|what)\b/.test(s)&&!/\b(?:book|story|poem|code|list)\b/.test(s)){
     f.theme="message"
     add("What's the main thing you want them to know?","communicative intent",9)
-    if(old.theme==="feeling"||/miss|friend/.test(s))add("How about “I've been thinking about you. I'd love to catch up. Are you free for a call this week?”","suggest wording",10)
+    if(/miss|catch up|reconnect/.test(s+ " "+fold(old.previous??"")))add("How about “I've been thinking about you. I'd love to catch up. Are you free for a call this week?”","suggest wording",10)
  }
  if(old.theme==="message"&&/\b(warm|friendly|short|simple|sentimental|less|more|brief|casual)\b/.test(s))add("Maybe something simple like “Hey, I thought of you today. How have you been?”","revise",11)
  if(v[4]&&!v[3]&&/\b(excited|happy|glad|delighted|great news|proud)\b/.test(s))add("I'm glad to hear that. What are you most excited about?","celebrate",8.2)

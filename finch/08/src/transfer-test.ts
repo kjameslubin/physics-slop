@@ -47,5 +47,43 @@ try{
  assert.notEqual(removed[0],first.output[0]);assert.deepEqual(removed.slice(1),first.output.slice(1))
  assert.equal(fresh("only",[first.blocks[1]])[0],first.output[0])
  assert.throws(()=>readBlocks(exportBlocks(first.blocks).subarray(0,48)))
+ const rules="rule"
+ const dx=discuss(rules,"If Erin paints May, May visits Erin.","If Jill visits Jon and Jon invites Joe, Jill welcomes Joe.")
+ assert.match(dx[1],/welcomes/)
+ call(rules,"export",[file("rules.bin")])
+ const rows=readBlocks(fs.readFileSync(file("rules.bin")))
+ assert.deepEqual(rows.map(r=>r[1]),[K.Implication,K.Implication])
+ for(const [i,subset] of [rows,rows.slice(0,1),rows.slice(1),[]].entries()){
+   const h="infer"+i
+   fs.writeFileSync(file(h+".bin"),exportBlocks(subset))
+   call(h,"import",[file(h+".bin")])
+   const lines=discuss(h,"Luz paints Zed.","Luz invites Ned.","Who does Zed welcome?","Does Ned welcome Zed?","Does Zed welcome Ned?")
+   assert.equal(lines[2].includes("Zed welcomes Ned"),!i,lines.join("\n"))
+   assert(!lines[3].startsWith("Yes."),lines.join("\n"))
+   if(!i){
+     assert.match(lines[4],/^Yes\./)
+     const correction=discuss(h,"Luz doesn't invite Ned.","Does Zed welcome Ned?")
+     assert(!correction[1].startsWith("Yes."),correction.join("\n"))
+   }
+ }
+ const reading="A navlin carries violet marbles."
+ fs.writeFileSync(file("lesson.txt"),reading)
+ const complete=(h:string)=>call(h,"complete",["A navlin carries"]).split("\n")[0]
+ const base=complete("reader")
+ call("reader","study",[file("lesson.txt")])
+ assert.equal(complete("reader"),reading)
+ assert.notEqual(base,reading)
+ call("reader","undo")
+ assert.equal(complete("reader"),base)
+ call("reader","redo")
+ assert.equal(complete("reader"),reading)
+ const compare=discuss("limits","Whenever I'm deciding between two choices, ask me how much time I have.","/new","I'm deciding between a play and a movie.","I have two hours.","The play takes 95 minutes.","The movie takes 150 minutes.","The movie costs $8 and the play costs $20.","Price matters more than time.")
+ assert.match(compare[2],/How much time do you have/)
+ assert.match(compare[3],/how long/i)
+ assert.match(compare[4],/movie/)
+ assert.match(compare[5],/choose a play/)
+ assert.match(compare[7],/choose a play/)
+ const replan=discuss("limits","Now I have three hours.","Price matters more than time.")
+ assert.match(replan[1],/choose a movie/)
  console.log("Verified",calls,"fresh processes. Snapshot replay, selective deletion, two directions of transfer and a learned question in isolation.")
 }finally{fs.rmSync(root,{recursive:true,force:true})}

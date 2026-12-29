@@ -5,18 +5,27 @@ import {fold,tokens} from "./types"
 // positions to vocabulary neurons. For open spellings a second projection
 // maps a prefix and a word address to next-character neurons. Inference
 // reads exactly these same coefficients after history-free restart.
-export enum Kind {Category=1,Property,Action,Preference,Location,Cause,Exclusion,Name,Expression,Selection,Similarity,Prevention,Practice,Method,Story}
+export enum Kind {Category=1,Property,Action,Preference,Location,Cause,Exclusion,Name,Expression,Selection,Similarity,Prevention,Practice,Method,Story,Reading,Implication}
 export type Meaning={kind:Kind,a:string,v:string,b:string,why?:string,extra?:string}
 export type Sparse=number[] // triples (input,output,weight)
 export type Binding=Meaning&{index:number,confidence:number}
-export type Focus={topic?:string,who?:string,awaiting?:Meaning,previous?:string,claim?:Meaning,choice?:string[],goal?:string,theme?:string,asked?:string,place?:string,action?:string,reply?:string,subjects?:string[],story?:string,step?:number}
+export type Focus={topic?:string,who?:string,awaiting?:Meaning,previous?:string,claim?:Meaning,decision?:import('./deliberation').Decision,choice?:string[],goal?:string,theme?:string,asked?:string,place?:string,action?:string,reply?:string,subjects?:string[],story?:string,step?:number}
 export type Work={blocks:Sparse[],focus:Focus}
 export const empty=():Work=>({blocks:[],focus:{}})
-export const names=["","class","attribute","event","preference","place","reason","exception","name","construction","choice","similarity","prevention","practice","method","story"]
+export const names=["","class","attribute","event","preference","place","reason","exception","name","construction","choice","similarity","prevention","practice","method","story","reading","inference"]
 export const hash=(s:string)=>{let y=2166136261;for(const c of s)y=Math.imul(y^c.codePointAt(0)!,16777619);return (y^(y>>>16))>>>0}
 const novel=0x40000000, chars=0x80000000, roleSize=65536
 const ctx=(w:number,p:string)=>((hash(p)^w)|chars)>>>0
-function encode(lex:Lexicon,t:string,r:Sparse){
+export function readSpelling(w:number,at:(n:number)=>number|undefined,limit:number){
+ let s=""
+ for(let i=0;i<=limit;i++){
+   const n=at(ctx(w,s))
+   if(!n||n>1114112)break
+   s+=String.fromCodePoint(n-1)
+ }
+ return s
+}
+export function encode(lex:Lexicon,t:string,r:Sparse){
  const id=lex.ids.get(fold(t))
  if(id!==undefined&&lex.m.words[id]===t)return id
  const w=((hash(t)&(novel-1))|novel)>>>0
@@ -44,7 +53,7 @@ export function project(lex:Lexicon,f:Meaning){
  return r
 }
 export function join(t:string[]){
- return t.join(" ").replace(/\s+([.,;!?:)])/g,"$1").replace(/\( /g,"(").replace(/“ /g,"“").replace(/ ”/g,"”")
+ return t.join(" ").replace(/\$ (?=\d)/g,"$").replace(/\s+([.,;!?:)])/g,"$1").replace(/\( /g,"(").replace(/“ /g,"“").replace(/ ”/g,"”")
 }
 const decoded=new WeakMap<Sparse,Meaning>()
 export function unpack(lex:Lexicon,r:Sparse):Meaning{
@@ -56,13 +65,7 @@ export function unpack(lex:Lexicon,r:Sparse):Meaning{
  }
  const read=(w:number)=>{
    if(w<novel)return lex.m.words[w]??""
-   let s=""
-   for(let i=0;i<=r.length/3;i++){
-     const n=top.get(ctx(w,s))?.[0]
-     if(!n||n>1114112)break
-     s+=String.fromCodePoint(n-1)
-   }
-   return s
+   return readSpelling(w,i=>top.get(i)?.[0],r.length/3)
  }
  const phrase=(j:number)=>{
     const words:string[]=[]
@@ -76,10 +79,11 @@ export function unpack(lex:Lexicon,r:Sparse):Meaning{
 export function activate(lex:Lexicon,blocks:Sparse[],query:string):Binding[]{
  const keys=new Set(tokens(fold(query)).map(hash))
  return blocks.map((w,index)=>{
+   if(w[1]===Kind.Reading)return undefined
    let confidence=0
    for(let i=0;i<w.length;i+=3)if(w[i]>=16&&w[i]<21&&keys.has(w[i+1]))confidence+=w[i+2]*(w[i]===16?2:1)
    return {...unpack(lex,w),index,confidence}
- })
+ }).filter((item):item is Binding=>item!==undefined)
 }
 // F8S1 consists of block widths and sparse COO projections. No journal,
 // prompts, cached spellings, chat context or tokenizer changes.

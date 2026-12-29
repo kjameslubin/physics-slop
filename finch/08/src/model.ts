@@ -34,7 +34,7 @@ export class Recurrent {
      x[id]=clip?Math.min(1,Math.max(0,y)):y
    }
  }
- distribution(temp:number){
+ distribution(temp:number,context?:Map<number,number>){
    const {net,data,states,logits,mass}=this
    logits.fill(this.lm?.floor??-17);logits.set(net.tokenBias)
    if(this.lm){
@@ -54,6 +54,12 @@ export class Recurrent {
      }
    }
    for(let i=1;i<this.size;i++)logits[i]+=this.lexical[net.classes[i]??0]-(i===this.previous?1.4:0)
+   if(context)for(const [i,g] of context){
+     if(i<1||i>=this.size)continue
+     const proposed=-7+g
+     if(proposed>logits[i]){logits[i]=proposed;this.row[i]=-1;this.tags[i]=-1}
+     else logits[i]+=g*.2
+   }
    // Every token has finite support, including the untouched bias terms.
    let best=1
    for(let j=2;j<this.size;j++)if(logits[j]>logits[best])best=j

@@ -26,7 +26,7 @@ export function align(before:string,after:string):Meaning|undefined{
 export function teachingPair(s:string,old:Focus){
  let m=clean(s).match(/^(?:when (?:i|we|you) say |if (?:i|we|you) say |suppose (?:i|we) say )(.+?)[,;:]? (?:i mean|we mean|it means|that means|it means that|understand that|then) (.+)$/i)
  if(!m)m=clean(s).match(/^(.+?) (?:means that|means|is another way (?:of saying|to say)|is the same as saying|can be rephrased as|in other words) (.+)$/i)
- if(m)return align(cleanQuote(m[1]),cleanQuote(m[2]))
+ if(m)return align(cleanQuote(m[1]).replace(/^that /i,""),cleanQuote(m[2]).replace(/^that /i,""))
  const other=s.match(/^(?:in other words|what i meant was|another way (?:of saying|to say) (?:it|that) is|that means|that is to say)[,: ]+(.+)/i)
  if(other&&old.previous)return align(cleanQuote(old.previous),cleanQuote(other[1]))
 }

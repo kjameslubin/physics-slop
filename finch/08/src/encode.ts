@@ -601,7 +601,8 @@ export class Context {
    }
    return bind(this.m,this.noun(l.s),this.noun(l.o),[l.s,l.r,l.o,l.w],[+this.question,+this.salute,+(this.agree>0),+(this.agree<0)])
  }
- generate(input:string,prefix="",temp=0,rand=Math.random,limit=108):Trace{
+ generate(input:string,prefix="",temp=0,rand=Math.random,limit=108,learned?:import("./exposure").LexicalReadout):Trace{
+   if(learned)for(const word of learned.words)this.id(word)
    const start=performance.now()
    if(input){
      this.perceive(input)
@@ -623,11 +624,16 @@ export class Context {
    const size=this.m.words.length+this.novel.length
    const stream=input?undefined:new Stream(this.m,i=>this.noun(i),size,this.learned.map(l=>[l.s,l.r,l.o,l.w]),personal)
    const initial=stream?.net??new Recurrent(net,this.rows.map((x,i)=>this.vector(x,i)),size)
-   const candidate=(v:Choice):Candidate=>({word:this.word(v.id),logit:v.logit,p:v.p,link:v.link<0?-1:v.link+(stream?.offset??0),feature:net.ports[v.tag-1]??(stream?"lexical weights":"bias")})
+   const candidate=(v:Choice):Candidate=>({word:this.word(v.id),logit:v.logit,p:v.p,link:v.link<0?-1:v.link+(stream?.offset??0),feature:v.tag===-1?"learned association":net.ports[v.tag-1]??(stream?"lexical weights":"bias")})
    let reply="",cap=true,finished=false
    for(let i=0;i<limit;i++){
      const recurrent=stream?.net??initial
-     const entropy=recurrent.distribution(temp),forced=i<ids.length
+     const overlay=new Map<number,number>()
+     if(learned)for(const [w,v] of learned.read(steps.map(s=>s.token))){
+       const k=this.ids.get(w)??this.lex.ids.get(w)
+       if(k!==undefined)overlay.set(k,v)
+     }
+     const entropy=recurrent.distribution(temp,overlay),forced=i<ids.length
      const id=forced?ids[i]:recurrent.choose(temp?rand():undefined)
      const chosen=candidate(recurrent.inspect(id))
 

@@ -9,7 +9,7 @@ export const punctuation=(s:string)=>/[.!?]$/.test(s)?s:s+"."
 
 // A conditional word model over competing clause plans. Attention is
 // constrained by the words already emitted, including any forced prefix.
-export function realize(lex:Lexicon,plans:Plan[],focus:Focus,updates:Sparse[],before:Focus,start:number,forced:string,temp:number,cues:[string,number][]):Trace{
+export function realize(lex:Lexicon,plans:Plan[],focus:Focus,updates:Sparse[],before:Focus,start:number,forced:string,temp:number,cues:[string,number][],learned?:import("./exposure").LexicalReadout):Trace{
  const w=lex.m.dialogue!,prefix=tokens(forced),steps:Step[]=[],made:string[]=[]
  const sequences=plans.map(p=>tokens(punctuation(cap(p.text))).concat("∎"))
  let active=plans.map((p,i)=>({i,score:p.score-(fold(p.text)===fold(before.reply??"")?w.repeat:0)}))
@@ -23,12 +23,13 @@ export function realize(lex:Lexicon,plans:Plan[],focus:Focus,updates:Sparse[],be
  let chosenPlan=0
  for(let i=0;i<Math.max(...sequences.map(s=>s.length),prefix.length)+1;i++){
    if(!active.length)break
+   const distribution=learned?.read(made)
    const pool=new Map<string,Candidate&{id:number}>()
    for(const a of active){
      const word=sequences[a.i][i]??"∎",prev=i?lex.ids.get(fold(made[i-1])):0
      const old=pool.get(word)
      const lexical=prev?(lex.m.lm.next[prev]??[]).find(x=>x[0]===id(word))?.[1]??0:0
-     const logit=(a.score+w.lexical*lexical)/(temp||1)
+     const logit=(a.score+w.lexical*(lexical+(distribution?.get(fold(word))??0)))/(temp||1)
      if(!old||logit>old.logit)pool.set(word,{word,id:id(word),logit,link:a.i,feature:plans[a.i].move,p:0})
    }
    const alts=[...pool.values()].sort((a,b)=>b.logit-a.logit)
@@ -48,6 +49,7 @@ export function realize(lex:Lexicon,plans:Plan[],focus:Focus,updates:Sparse[],be
    if(compatible.length)active=compatible
  }
  const reply=join(made),winner=plans[chosenPlan]
+ if(winner.fact&&winner.fact.kind<=12)focus.claim=winner.fact
  if(winner.move==="learned move")focus.asked="skill:"+winner.fact?.a
  else if(before.asked?.startsWith("skill:")&&focus.asked===before.asked)delete focus.asked
  focus.reply=reply

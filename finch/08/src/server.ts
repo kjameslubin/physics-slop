@@ -9,6 +9,8 @@ import {createInterface} from "node:readline/promises"
 import type {Trace} from "./types"
 import {tokens} from "./types"
 import {Context} from "./encode"
+import {exposure,readout} from "./exposure"
+import {Kind} from "./plastic"
 import {converse} from "./dialogue"
 import {Work,empty,unpack,exportBlocks,readBlocks,Sparse} from "./plastic"
 import {LiveWeights,LiveStatus} from "./live"
@@ -19,7 +21,7 @@ const host=Object.values(os.networkInterfaces()).flat().find(x=>x?.internal&&x.f
 if(!host||port<1024||port>65535||!Number.isInteger(port))throw Error("Local IPv4 and a valid port are required.")
 const origin="http://"+host+":"+port,profile=createHash("sha256").update(home).digest("hex")
 type Turn={id:number,user:string,trace:Trace&{weights?:string},temp:number}
-type Event={kind:"import",blocks:Sparse[]}|{kind:"say",turn:Turn}|{kind:"new"}|{kind:"forget",index:number}
+type Event={kind:"study",block:Sparse}|{kind:"import",blocks:Sparse[]}|{kind:"say",turn:Turn}|{kind:"new"}|{kind:"forget",index:number}
 type Msg={payload?:string,op:string,text?:string,prefix?:string,id?:number,version?:number,temp?:number,index?:number,model?:string,warning?:string,name?:string,value?:number|"reset"}
 type Snapshot={version:number,undo:boolean,redo:boolean,chat:number,turns:Turn[],lessons:{a:string,r:string,b:string}[],live:LiveStatus}
 class Journal {
@@ -47,6 +49,7 @@ class Journal {
    for(const row of this.db.prepare("SELECT item FROM log WHERE id<=? ORDER BY id").iterate(this.head))this.ingest(JSON.parse(String(row.item)))
  }
  private ingest(event:Event){
+   if(event.kind==="study"){this.store={...this.store,blocks:this.store.blocks.concat([event.block])};return}
    if(event.kind==="new"){this.chat++;this.turns=[];this.store={blocks:this.store.blocks,focus:{}};return}
    if(event.kind==="import"){this.chat++;this.turns=[];this.store={blocks:event.blocks,focus:{}};return}
    if(event.kind==="forget"){this.store={blocks:this.store.blocks.filter((_,i)=>i!==event.index),focus:{}};return}
@@ -65,6 +68,7 @@ class Journal {
  private status(){return {version:this.version,undo:this.head>0,redo:this.head<this.end,chat:this.chat,turns:this.turns.length,lessons:this.store.blocks.length,live:this.weights.live}}
  private lessons(){
    return this.store.blocks.map(b=>{
+     if(b[1]===Kind.Reading)return {a:"Reading",r:"adjusted",b:String(b.length/3-1)+" lexical connections"}
      const f=unpack(this.lex,b)
      return {a:f.a,r:f.v,b:[f.b,f.extra].filter(Boolean).join(" "),reason:f.why}
    })
@@ -100,7 +104,7 @@ class Journal {
      if((!text&&op!=="complete")||text.length>4096||tokens(text).length>128||prefix.length>1500||tokens(prefix).length>48)throw Error("Use 1 to 128 input tokens and up to 48 prefix tokens.")
      const temp=op!=="replay"&&d.temp===.75?.75:0
      const state=op==="read"||raw?{blocks:this.store.blocks,focus:{}}:turn?this.before(turn.id):this.store
-     const trace={...(raw?new Context(this.lex,{lessons:[]}).generate("",prefix,op==="score"?0:temp,Math.random,op==="score"?tokens(prefix).length:108):converse(this.lex,state,text,prefix,temp)),weights:live.id}
+     const trace={...(raw?new Context(this.lex,{lessons:[]}).generate("",prefix,op==="score"?0:temp,Math.random,op==="score"?tokens(prefix).length:108,readout(this.lex,state.blocks)):converse(this.lex,state,text,prefix,temp)),weights:live.id}
      if(op==="score"){
        const items=trace.steps.map(s=>({token:s.token,probability:s.chosen.p,bits:-Math.log2(s.chosen.p),unknown:s.id===this.lex.m.lm.unk}))
        const bits=items.reduce((a,t)=>a+t.bits,0)
@@ -108,6 +112,9 @@ class Journal {
      }
      if(op!=="say")return trace
      event={kind:"say",turn:{user:text,trace,temp,id:next}}
+   }else if(op==="study"&&typeof d.text==="string"&&d.text.trim()){
+     const block=exposure(this.lex,d.text)
+     event={kind:"study",block}
    }else if(op==="import")event={kind:"import",blocks:readBlocks(Buffer.from(d.payload??"","base64"))}
    else if(op==="new")event={kind:"new"}
    else if(op==="forget"&&Number.isInteger(d.index)&&this.store.blocks[d.index!])event={kind:"forget",index:d.index!}
@@ -147,7 +154,7 @@ function serve(){
    if(req.method!=="POST"||u!=="/rpc"||req.headers["x-finch8"]!=="1"||req.headers["content-type"]!=="application/json")return send(404,"Unavailable")
    try{
      const data:Buffer[]=[];let n=0
-     for await(const raw of req){n+=raw.length;if(n>65536)throw Error("Message too long.");data.push(raw)}
+     for await(const raw of req){n+=raw.length;if(n>(!req.headers.origin&&req.headers["x-cli"]==="1"?256*1024*1024:65536))throw Error("Message too long.");data.push(raw)}
      const d=JSON.parse(Buffer.concat(data).toString("utf8")) as Msg
      if(d.op==="stop"&&!req.headers.origin&&req.headers["x-cli"]==="1"){send(200,"Stopped");return stop()}
      if(d.op==="tune"&&req.headers["x-cli"]!=="1"&&(!d.model||req.headers.origin!==origin))return send(403,"Select a weight in this profile.")
@@ -183,7 +190,7 @@ async function rpc<T>(d:Msg){
 async function main(){
  const args=process.argv.slice(2),json=args.includes("--json"),temp=args.includes("--sample")?.75:0
  const [op="chat",...a]=args.filter(t=>t!=="--json"&&t!=="--sample")
- if(op==="help"||op==="--help")return console.log('Finch 8 · chat, solo, web, export FILE, import FILE, say "…", read "…", complete "…", score "…", try "question" "prefix", memory, forget N, new, undo, redo, stats, status, serve, stop.\nLive weights · weights [filter], tune NAME VALUE|reset, replay [turn ID], reload. Options --sample and --json.')
+ if(op==="help"||op==="--help")return console.log('Finch 8 · chat, solo, web, study FILE, export FILE, import FILE, say "…", read "…", complete "…", score "…", try "question" "prefix", memory, forget N, new, undo, redo, stats, status, serve, stop.\nLive weights · weights [filter], tune NAME VALUE|reset, replay [turn ID], reload. Options --sample and --json.')
  if(op==="serve")return serve()
  const direct=op==="solo"||args.includes("--direct")
  const journal=direct?new Journal(new LiveWeights(path.join(__dirname,"../weights.json"),path.join(home,"tuning.json"))):undefined
@@ -200,6 +207,25 @@ async function main(){
  }
  async function run(op:string,a:string[]){
    a=a.filter(t=>t!=="--direct")
+   if(op==="study"){
+     if(!a[0])throw Error("Supply a text file to study.")
+     const data=fs.readFileSync(a[0],"utf8")
+     if(!data.trim())throw Error("Empty text.")
+     let chunk="",chunks=0
+     async function commit(){
+       if(!chunk)return
+       await request({op,text:chunk});chunks++;chunk=""
+     }
+     for(const line of data.split(/(?<=[.!?])\s+|\n+/)){
+       if(!line.trim())continue
+       if(line.length>7500)throw Error("Divide long paragraphs at sentence boundaries.")
+       if(chunk.length+line.length>7500)await commit()
+       chunk+=line+"\n"
+     }
+     await commit()
+     console.log("Learned lexical associations from",chunks,"reading blocks.")
+     return
+   }
    if(op==="export"||op==="import"){
      if(!a[0])throw Error("Supply a snapshot filename.")
      if(op==="export"){
