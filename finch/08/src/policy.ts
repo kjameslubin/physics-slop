@@ -5,7 +5,7 @@ import {align,instantiate} from "./construction"
 import {supplied} from "./deliberation"
 import {Binding,Focus,Kind as K,Meaning} from "./plastic"
 import {fold} from "./types"
-import {content,dot,perspective,article} from "./syntax"
+import {content,dot,perspective,article,root,key,render} from "./syntax"
 import {Plan,cap,clean} from "./realize"
 
 // Reusable features of a discussion. Scores project *goals*, candidate
@@ -30,17 +30,41 @@ const signal=(s:string)=>{
  const bag=new Set(content(s))
  return dims.map(xs=>Math.min(1,xs.filter(k=>bag.has(k)).length*.65))
 }
+// Keep several realizations of the same request. A demonstration associates
+// the number of its open phrase with that surface variant. It can therefore
+// affect which auxiliary wins without a table of replacements.
+const agreement=0x76000000
+function number(s:string){
+ const word=fold(clean(s)).split(" ").at(-1)||""
+ if(/^(?:children|men|women|teeth|people|mice|feet|geese)$/.test(word))return 2
+ if(/[^s]s$/.test(word)&&!/(?:ous|us|is|news|gas|lens)$/.test(word))return 2
+ return 1
+}
+function alignNumber(p:Meaning){
+ return p.extra&&p.why&&/[α-θ]$/.test(p.extra)&&/[α-θ]$/.test(p.why)?number(p.b):0
+}
+function matchNumber(p:Meaning,row:Sparse,s:string){
+ let has=false,gain=0
+ if(row)for(let i=0;i<row.length;i+=3)if(row[i]===agreement){
+   has=true
+   if(row[i+1]===number(s))gain+=row[i+2]
+ }
+ return has?gain:+(alignNumber(p)===number(s))
+}
 export function recordMove(lex:Lexicon,r:Sparse,m:Meaning,links:Binding[]){
  associate(lex,r,m,links,signal(m.a))
+ const shape=alignNumber(m)
+ if(shape)r.push(agreement,shape,1)
 }
 export function instruction(q:string,old:Focus):Meaning|undefined{
- let m=q.match(/^(?:when|if|whenever) (.+?)(?:, | then )(?:please |always |try to |you (?:should|can) )?(ask|say|respond|reply|tell|suggest|answer)(?: me| them| someone)?(?: with)?[ :,]+(.+)/i)
+ let m=q.match(/^(?:when|if|whenever) (.+?)(?:, | then )(?:please |always |just |try to |you (?:should|can) )?(ask|say|respond|reply|tell|suggest|answer)(?: me| them| someone)?(?: with)?[ :,]+(.+)/i)
  const resp=q.match(/^(?:a (?:useful|better|good) (?:reply|answer|question|follow-up question|response|way (?:to say|of saying) (?:that|it)) (?:would be|is)|you (?:could|should) (?:say|ask)(?: me)?|next time (?:please )?(?:ask|say)|i would say|try (?:asking|saying))[,: ]+(.+)/i)
  if(!m&&resp&&old.previous)m=[q,old.asked?.startsWith("skill:")?old.asked.slice(6):old.previous,"reply",resp[1]] as RegExpMatchArray
  if(!m)return
  const a=m[1],raw=clean(m[3].replace(/["“”]/g,"").replace(/^'|'[.!]?$/g,"").replace(/\s+(before|instead of|rather than)\s+.*/i,""))
  if(!raw)return
  const target=/^ask/i.test(m[2])?raw
+   .replace(/^(who|what|where|how|why|when|which) (?:I|we|they)'d (?:like|want|prefer) /i,"$1 would you like ")
    .replace(/^(what|where|how|why|when) (?:I'm|I am|they are|we're) /i,"$1 are you ")
    .replace(/^(how (?:much|many) [\w -]+?|what(?: [\w-]+)?|which(?: [\w-]+)?|where|why|when|how) (?:I|they|we) (have|get|spend|use|bring|plan|need|like|want|prefer|value|care|expect|live|enjoy|think)\b/i,"$1 do you $2")
    .replace(/^(whether|if) (?:I|they|we) /i,"do you ")
@@ -61,7 +85,7 @@ export function moves(lex:Lexicon,blocks:Sparse[],q:string,f:Focus,old:Focus,lin
  const targets=links.filter(p=>p.kind===K.Practice)
  const taken=new Set<string>()
  if(!/^(when|whenever|if) /.test(s)&&!old.asked?.startsWith("skill:"))for(const p of targets){
-   const k=p.a
+   const k=p.extra?p.extra+" ∣ "+p.why:p.a
    if(taken.has(k)||supplied(q,p.b)||old.decision&&Object.keys(old.decision.evidence).length&&!/between|either/i.test(q))continue
    const variant=p.extra&&p.why?instantiate({...p,a:p.extra,b:p.why},q):undefined
    if(p.extra&&p.why&&!variant)continue
@@ -71,7 +95,13 @@ export function moves(lex:Lexicon,blocks:Sparse[],q:string,f:Focus,old:Focus,lin
    const target=(variant||p.b).replace(/^(?:what|which|why|how|where|who|when)\b/i,x=>cap(x))
       .replace(/\bi (like|want|need|prefer|care|enjoy|hope|think|value)\b/gi,"you $1")
       .replace(/\bmy\b/ig,"your").replace(/\bthey (like|want|need|prefer|care|enjoy|hope|think|value)\b/gi,"you $1")
-   add(target+(p.v==="ask"?"?":"."),"learned move",weights.expression+score*weights.coverage-.02*targets.indexOf(p),p)
+   const want=variant&&target.match(/^where (?:is|are) (.+)$/i)
+   const known=want&&links.find(t=>t.kind===K.Location&&key(t.a)===key(want[1]))
+   if(known){
+      add(cap(render(known)),"already known",weights.answer+weights.condition,known);continue
+   }
+   const grammar=variant?matchNumber(p,blocks[p.index],target)*weights.agreement:0
+   add(target+(p.v==="ask"?"?":"."),"learned move",weights.expression+score*weights.coverage+grammar-.02*targets.indexOf(p),p)
  }
  if(v[3]&&/\b(?:i|we|me|my|i'm|i've|feel|feeling|feels|myself|really|so|it's|life)\b/.test(s)&&!/^what|^why|^who/.test(s)){
    const x=q.match(/\b(?:about|over|miss) (.+)/i)
@@ -107,6 +137,9 @@ export function moves(lex:Lexicon,blocks:Sparse[],q:string,f:Focus,old:Focus,lin
     add(item?"I don't have my own tastes, but I'd like to hear what stands out to you about "+item+".":"I don't have personal preferences. What about you?","speaker roles",11)
  }
  if(/^(?:would you like|do you (enjoy|like|have a favorite|want|love)|what do you (enjoy|like))\b/.test(s))add("I don't have personal tastes. What draws you to "+(old.topic?article(old.topic):"it")+"?","preference",6.1)
+ if(/\b(?:how (?:can|do|would) you (?:know|tell|decide|check)|how do you tell) (?:if|whether|what|when|that)\b/i.test(q)&&/\b(?:wrong|mistake|evidence|correct|trust|true|right|false|learned|sure)\b/i.test(q))add("I often take what you tell me at face value. You can ask me why I think something, then point out a premise I got wrong.","limits of evidence",21)
+ if(/^(?:would you like to hear|can i tell|do you want to hear) (?:you )?(?:a |my |the )?(?:story|joke|something|idea|opinion)/i.test(q))add("Yes, go ahead. I'm listening.","invite story",15)
+ if(/^(?:can i|how (?:do|can) i) (?:correct you|tell you .+wrong|fix .+mistake)/i.test(q))add("Yes. State the correction in a full sentence. Then ask me again to see if I understood.","reflect on errors",16)
  if(/^(?:how were you made|how (?:were you built|do you work|do you learn)|what are you made of)/.test(s))add("People designed my starting weights by hand. When you teach me, I change small groups of connections. I can still misunderstand the lesson.","model",10)
  if(/^(?:how big|how large) are you/.test(s))add("My starting weights take about 35 MB. The things you teach me use additional space.","model",9)
  return plans

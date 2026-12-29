@@ -1,6 +1,6 @@
 import {physical,relationOf,denial} from "./space"
 import type {Lexicon} from "./encode"
-import {Meaning,Binding,Kind as K,Focus} from "./plastic"
+import {Meaning,Binding,Kind as K,Focus,Sparse} from "./plastic"
 import {fold} from "./types"
 import {Plan,cap,clean} from "./realize"
 import {clause,key,render,explain,resolve,root,dot,content} from "./syntax"
@@ -10,17 +10,30 @@ import {clause,key,render,explain,resolve,root,dot,content} from "./syntax"
 // labels are kept for things like "a musical instrument" and "blue".
 const slots=["α","β","γ","δ"]
 const object=(p:Meaning)=>p.kind===K.Action?p.b.replace(/^(?:to|for|from|with|about|at|on|after) /i,""):p.b
-const fields=(p:Meaning)=>[p.a,object(p)]
+// Keep a participant separate from an item. The direction of a learned
+// consequence comes solely from the speaker's example.
+export function participants(p:Meaning){
+ if(p.kind!==K.Action||!/^(?:give|send|show|tell|offer|sell|lend|read|hand|award|teach|bring|deliver|pass|promise|pay|mail|throw|write|grant|return|leave|buy|assign|post|take|owe)$/.test(p.v))return
+ const to=p.b.match(/^(.+?) (?:to|for) (.+)$/i)
+ if(to&&!/^(?:to |from )/i.test(to[1]))return {person:to[2],item:to[1]}
+ const who=p.b.match(/^([A-Z][a-z'-]*|me|us|them|him|her|you|my \w+|the \w+) ((?:my |her |his |our |your |their |an? |the |some |that |this |it$|these |those ).*)$/)
+ if(who&&!/^(?:to|for) /i.test(who[2]))return {person:who[1],item:who[2]}
+}
+const fields=(p:Meaning)=>{
+ const roles=participants(p)
+ return roles?[p.a,roles.item,roles.person]:[p.a,object(p)]
+}
 const negative=(p:Meaning)=>/not|n't|never/.test(p.extra??"")||p.kind===K.Exclusion
 function signature(p:Meaning){
- return p.kind===K.Location?p.v:p.kind===K.Action?(negative(p)?"!":"")+p.v+(object(p)!==p.b?" "+p.b.split(" ")[0]:""):p.kind===K.Exclusion?"!is":"is"
+ return p.kind===K.Location?p.v:p.kind===K.Action?(negative(p)?"!":"")+p.v+(object(p)!==p.b?" "+p.b.split(" ")[0]:""):p.kind===K.Exclusion?"!is":p.kind===K.Category?"member":"is"
 }
 function projection(p:Meaning,arg:(x:string)=>string){
- return [arg(p.a),signature(p),arg(object(p))].join(" ∣ ")
+ const [actor,...objects]=fields(p)
+ return [arg(actor),signature(p),...objects.map(arg)].join(" ∣ ")
 }
 function relation(s:string){
  const value=s.split(" ∣ ")
- if(value.length!==3||value.some(t=>!t))return
+ if(value.length<3||value.length>4||value.some(t=>!t))return
  return value
 }
 export function induction(text:string):Meaning|undefined{
@@ -40,29 +53,77 @@ export function joinPremises(premises:(Meaning|undefined)[],last:Meaning|undefin
    if((example||/^(?:[A-Z][\p{L}'-]*|someone|somebody|something|anyone|anybody|anything|it|they)$/u.test(x))&&!ids.has(k)&&things.filter(t=>key(t)===k).length>1&&ids.size<slots.length)ids.set(k,slots[ids.size])
  }
  if(example&&ids.size!==3)return
+ if(!example&&ids.size)for(const s of premises.flatMap(t=>fields(t!))){
+   if(/^[A-Z][a-z]*$/.test(s)&&!ids.has(key(s))&&ids.size<slots.length)ids.set(key(s),slots[ids.size])
+ }
  if(!ids.size||!fields(last).some(x=>ids.has(key(x))))return
  const replace=(s:string)=>ids.get(key(s))??fold(s)
  const a=projection(first,replace),extra=second?projection(second,replace):undefined,b=projection(last,replace)
  if(a===b||extra===b||!slots.some(x=>a.includes(x)&&(!extra||extra.includes(x))))return
  return {kind:K.Implication,a,v:"implies",b,extra}
 }
+// Each occurrence of a variable has one row. Each column identifies a
+// shared channel. A new lesson can route arguments to either output slot.
+// A missing route on an edited block suppresses this derivation.
+const route=0x75000000
+const axis=(n:number,j:number)=>route+(j===2?6+n:n*2+j)
+const address=[0,2,3]
+export function writeRoutes(p:Meaning,r:Sparse){
+ for(const [n,t] of [p.a,p.extra,p.b].entries()){
+   const sides=t?relation(t):undefined
+   if(!sides)continue
+   for(const j of [0,1,2]){
+      const i=slots.indexOf(sides[address[j]])
+      if(i>=0)r.push(axis(n,j),i,1)
+   }
+ }
+}
+function connected(p:Binding,blocks:Sparse[]){
+ const r=blocks[p.index]
+ if(!r||!r.some((n,j)=>j%3===0&&n>=route&&n<route+9))return p
+ const a=relation(p.a),c=p.extra?relation(p.extra):undefined,b=relation(p.b)
+ if(!a||!b)return
+ for(const [n,t] of [a,c,b].entries()){
+   if(!t)continue
+   for(const j of [0,1,2]){
+      if(!slots.includes(t[address[j]]))continue
+      let best=0,index=-1
+      for(let k=0;k<r.length;k+=3)if(r[k]===axis(n,j)&&r[k+2]>best){
+         best=r[k+2];index=r[k+1]
+      }
+      if(!slots[index])return
+      t[address[j]]=slots[index]
+   }
+ }
+ return {...p,a:a.join(" ∣ "),extra:c?.join(" ∣ "),b:b.join(" ∣ ")}
+}
+export function explained(s:string):Meaning|undefined{
+ const m=clean(s).replace(/^(?:yes|right|exactly|good|no|actually|correct)[, ]+/i,"").match(/^(.+?) (?:because|since) (.+?) (?:and|as well as) (.+)$/i)
+ if(!m)return
+ const [c,a,b]=m.slice(1).map(x=>clause(x,{}))
+ if(!c||!a||!b||[a,b,c].some(x=>!x.b||/\b(?:he|she|they|it|them|we|you|i|me|her|him)\b/i.test(x.a+" "+x.b)))return
+ if(![a,b].every(x=>fields(x).some(v=>fields(c).some(y=>key(y)===key(v)))))return
+ return joinPremises([a,b],c,true)
+}
 type Edge={p:Binding,path:Set<number>}
 function align(p:Meaning,t:string[],prior:Map<string,string>){
  if(signature(p)!==t[1]||!p.b)return
  const map=new Map(prior)
- for(const [i,s] of fields(p).entries()){
-    const x=t[2*i],v=map.get(x)
+ const values=fields(p)
+ if(values.length!==t.length-1)return
+ for(const [i,s] of values.entries()){
+    const x=t[address[i]],v=map.get(x)
     if(!slots.includes(x)){if(key(x)!==key(s))return;continue}
     if(v&&key(v)!==key(s))return
     map.set(x,s)
  }
  return map
 }
-function read([l,v,r]:string[],vars:Map<string,string>){
+function read([l,v,r,recipient]:string[],vars:Map<string,string>){
  const a=vars.get(l)??l,b=vars.get(r)??r
- const kind=v==="!is"?K.Exclusion:v==="is"?/^(an?|the) /.test(b)?K.Category:K.Property:/^(in|at|on|under|near|beside|inside|above|below|behind|outside|by)$/.test(v)?K.Location:K.Action
+ const kind=v==="member"?K.Category:v==="!is"?K.Exclusion:v==="is"?/^(an?|the) /.test(b)?K.Category:K.Property:/^(in|at|on|under|near|beside|inside|above|below|behind|outside|by)$/.test(v)?K.Location:K.Action
  const [verb,prep]=v.replace(/^!/,"").split(" ")
- return {kind,a,v:verb,b:prep?prep+" "+b:b,extra:v.startsWith("!")&&kind===K.Action?"does not":undefined}
+ return {kind,a,v:verb==="member"?"is":verb,b:recipient?(vars.get(recipient)??recipient)+" "+b:prep?prep+" "+b:b,extra:v.startsWith("!")&&kind===K.Action?"does not":undefined}
 }
 export function showRule(p:Meaning){
  const labels=new Map(slots.map((x,i)=>[x,["A","B","C","D"][i]]))
@@ -71,12 +132,12 @@ export function showRule(p:Meaning){
 }
 // Sparse joins propagate until support is stable. A derivation cannot
 // pass through the same conditional twice or outweigh a direct observation.
-export function infer(links:Binding[],lex:Lexicon,budget=4096){
- const rules=links.filter(p=>p.kind===K.Implication)
+export function infer(links:Binding[],lex:Lexicon,blocks:Sparse[],budget=16384){
+ const rules=links.filter(p=>p.kind===K.Implication).map(t=>connected(t,blocks)).filter((x):x is Binding=>!!x)
  if(!rules.length)return []
  const known=new Set<string>(),edges:Edge[]=[],out:Binding[]=[]
  const slot=(p:Meaning)=>p.kind===K.Location?relationOf(lex,p.v):signature(p)
- const id=(p:Meaning)=>[key(p.a),slot(p).replace(/^!/,""),key(p.b)].join("/")
+ const id=(p:Meaning)=>[slot(p).replace(/^!/,"").replace(/^member$/,"is"),...fields(p).map(key)].join("/")
  for(const p of links){const neg=denial(p);if(neg)known.add(id(neg))}
  const type=new Map<string,number>()
  const locality=(s:string)=>{
@@ -130,7 +191,7 @@ export function infer(links:Binding[],lex:Lexicon,budget=4096){
  return out
 }
 export function causeDetail(p:Binding,old:Focus){
- if(!p.why||p.scope==="result"||p.scope==="purpose")return
+ if(!p.why||/ and /i.test(p.why)||p.scope==="result"||p.scope==="purpose")return
  // Plural stimuli and singular participants compete for the reference.
  const obj=p.b.replace(/^(?:very |really )?(?:afraid of |scared of |worried about |interested in |keen on |crazy about )/i,"")
  const plural=/[^s]s$/i.test(obj)&&!(/[^s]s$/i.test(p.a))

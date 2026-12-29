@@ -17,7 +17,7 @@ export function current(rows:Binding[],q:string){
        p.kind===K.Name?"name":p.kind===K.Location?"place":
        p.kind===K.Action?"event "+p.v+" "+key(p.b):
        p.kind===K.Property||p.kind===K.Exclusion||p.kind===K.Category?"assert "+key(p.b):
-       p.kind===K.Practice?"reply":p.kind===K.Form?"form "+p.v:
+       p.kind===K.Practice?"reply "+(p.extra?String(p.why):""):p.kind===K.Form?"form "+p.v:
        p.kind===K.Implication?"infer "+p.extra+" "+p.b.replace(/^.*? ∣ !?/,""):
        p.kind===K.Expression?"expression":""
     if(!exclusive)return true

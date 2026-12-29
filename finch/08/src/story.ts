@@ -36,7 +36,7 @@ export function example(input:string){
  return {kind:K.Story,a:bare(m[1]),v:"wanted",b:clean(m[2]),extra:lines.slice(0,-1).join(" ")||undefined,why:lines.at(-1)} as Meaning
 }
 function request(q:string){
- return /\b(story|tale|fable|bedtime story)\b/i.test(q)&&/\b(tell|make|write|give|another|invent|like|short|share|hear|want|create|imagine|could|read|about)\b/i.test(q)&&!/^(?:what|why|who|when|where|how)\b/i.test(q)
+ return !/^(?:would you like to hear|can I tell|do you (?:know|remember|want)|I (?:want|am going) to tell)\b/i.test(q)&&/\b(story|tale|fable|bedtime story)\b/i.test(q)&&/\b(tell|make|write|give|another|invent|like|short|share|hear|want|create|imagine|could|read|about)\b/i.test(q)&&!/^(?:what|why|who|when|where|how)\b/i.test(q)
 }
 function invent(lex:Lexicon,q:string,links:Binding[],old:Focus,story?:Binding){
  const match=q.match(/(?:about|featuring|called|with|starring) (.+?)(?:,? please)?$/i)

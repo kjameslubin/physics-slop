@@ -9,8 +9,9 @@ export function recall(q:string,links:Binding[],old:Focus,f:Focus,local:number){
  const s=fold(q),plans:Plan[]=[]
  const say=(text:string,score:number,fact?:Meaning)=>plans.push({text,score,move:"resume topic",fact})
  const about=/\b(?:about me|told you about myself|know me|my interests|do i like|about myself)\b/.test(s)
- const recap=/\b(?:what (?:have we|did we|have i|did i|have you|do you) (?:just |already |ever |both |recently )?(?:learn|talk|discuss|teach|cover|tell|say|remember|know)|what (?:was|were) we (?:discussing|talking)|what .{1,20} about me|remind me what|sum(?:marize| up) (?:our|what|the)|recap|have we (?:ever |already )?(?:talked|discussed)|tell me (?:one |some)?thing (?:you remember )?about me)\b/.test(s)
+ const recap=/(?:^(?:what have i (?:said|told)|what did i tell)|have we met before)|\b(?:what (?:have we|did we|have i|did i|have you|do you) (?:just |already |ever |both |recently )?(?:learn|talk|discuss|teach|cover|tell|say|remember|know)|what (?:was|were) we (?:discussing|talking)|what .{1,20} about me|remind me what|sum(?:marize| up) (?:our|what|the)|recap|have we (?:ever |already )?(?:talked|discussed)|tell me (?:one |some)?thing (?:you remember )?about me)\b/.test(s)
  const discussed=q.match(/(?:talk(?:ed)? about|discuss(?:ed)?|told? you about|learned? about|remember about|know about) (.+?)(?: before| earlier| today| last time| already)?$/i)?.[1]
+ if(/^(?:what did i just say|what did i just tell you|repeat what i just said)$/i.test(s))return plans
  if(recap||/^what (?:was|is) (?:our|my|that|the) story about/.test(s)||about&&/^what (?:is|are) /.test(s)){
     const seen=new Set<string>()
     const topic=discussed&&!about&&!/^(?:today|before|earlier|last time|already|in this chat)$/i.test(discussed)?discussed:""
@@ -48,12 +49,12 @@ function makeDraft(message:string,short=false){
  return short?cap(core)+".":"Hey, I wanted to let you know "+core+"."
 }
 export function wording(input:string,q:string,f:Focus,old:Focus){
- const s=clean(input),target=s.match(/\b(?:let (?:them|her|him|you|my [\w-]+|(?!me\b|us\b|a\b|the\b|you\b)[A-Z][a-z]+) know|(?:tell|text|write to|email|message) (?:them|her|him|my [\w-]+|(?!me\b|us\b|a\b|the\b|you\b)[A-Z][a-z]+) (?:that )?|(?:text|message|note|letter|email) (?:saying|explaining|to say|to explain) )\s*(.+?)(?:[?.!]|$)/i)
+ const s=clean(input),target=s.match(/\b(?:let (?:them|her|him|you|my [\w-]+|(?!me\b|us\b|if\b|whether\b|when\b|that\b|why\b|how\b|which\b|who\b|a\b|the\b|you\b)[A-Z][a-z]+) know|(?:tell|text|write to|email|message) (?:them|her|him|my [\w-]+|(?!me\b|us\b|if\b|whether\b|when\b|that\b|why\b|how\b|which\b|who\b|a\b|the\b|you\b)[A-Z][a-z]+) (?:that )?|(?:text|message|note|letter|email) (?:saying|explaining|to say|to explain) )\s*(.+?)(?:[?.!]|$)/i)
  const prior=old.draft
  const plans:Plan[]=[]
  const add=(text:string)=>plans.push({text,move:"draft message",score:17})
  if(target&&target[1].length>3&&!/^(?:about|something|what|why|how|when|if|to|a |the )\b/i.test(target[1])&&/\b(?:how|write|help|want|need|trying|word|say|tell|can|could|would|idea|message|email|text)\b/i.test(s)){
-    f.draft=clean(target[1]);f.theme="message"
+    f.draft=clean(target[1]).replace(/\b(him|her|them)\b/gi,x=>/\b(?:tell|text|let|message|email) (?:him|her|them) /i.test(s)?"you":x);f.theme="message"
     add("How about “"+makeDraft(f.draft)+"”")
  }else if(prior&&/\b(?:shorter|short|concise|brief|briefer|simpler|friendly|warmer|softer|nicer|formal|casual|polite)\b/i.test(q)){
     const short=/\b(?:shorter|short|concise|briefer|brief|simpler)\b/i.test(q)

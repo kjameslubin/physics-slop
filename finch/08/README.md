@@ -61,6 +61,16 @@ A teacher can describe an unfamiliar item's function. A sparse projection from a
 
 The host supplies parsing of actions, tests of argument compatibility, state transitions, the initial lexical sense weights and the set of possible responses. The system cannot reliably tell an incidental action from a function or a story from a fact. A summary is a selection from stored claims and can be incomplete.
 
+## Connecting an explanation to a new example
+
+A worked explanation can align repeated arguments across a conclusion and two premises. A learned implication contains connections from each occurrence to a shared role. An explicit rule can include a recipient as well as an item and an actor. Reassigning the two output connections can reverse who did what to whom. The implementation supplies unification, the supported grammar and the search for a chain. It can explain some membership judgments even on a fresh profile. Repeating an explanation does not by itself demonstrate learning to perform the operation.
+
+The host checks several constraints on a single candidate, including membership, place and properties. Some single-turn hypothetical questions use a temporary change that expires with the answer. Most other statements still become persistent beliefs, including statements that the speaker may have intended only for an example.
+
+A speaker can demonstrate different forms of a question for singular and plural objects. A numerical link to a grammatical feature helps choose the form for other objects. The number features and matching process are supplied. The teacher supplies the variants. Wrong examples or ambiguous endings can produce wrong agreement.
+
+Counts have a sparse numeric projection in addition to the claim's usual role weights. The program supplies arithmetic and a limited set of initial effects. A later measurement can associate an unfamiliar action with a unit increase or decrease if the change matches the number involved. This mechanism does not learn an arbitrary law. It can assign the change to the wrong action and can confuse different groups. The tests reverse a learned effect, swap argument connections, and exercise temporary assumptions. The Network view includes Binding, Agreement and Quantity. Live controls include `dialogue.condition`, `dialogue.agreement` and `dialogue.countEffect`.
+
 ## Evidence and limits
 
 `src/transfer-test.ts` exercises fresh CLI processes using public invented examples. It checks two-way transfer of one expression, isolated transfer and removal of a question, preservation of a different meaning and recovery from weights alone. Additional checks isolate two conditional blocks, correct a premise, reverse participants, test lexical completion before and after undo, and carry a limit between replies. `src/credit-test.mts` changes individual coefficients and checks the effect on fresh CLI replies. The inherited tests exercise the older recurrent components in isolation. These are development checks. They do not certify English competence or teacher-driven improvement on unfamiliar situations.

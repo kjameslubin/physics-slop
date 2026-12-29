@@ -1,3 +1,5 @@
+import {quantify,projectScalar,countAnswer} from "./quantity"
+import {supported} from "./answers"
 import {recall,wording} from "./continuity"
 import {outcomes,projectGoal,purpose as purposeOf} from "./purpose"
 import {placement,locationQuestion} from "./space"
@@ -7,7 +9,7 @@ import {usable,parseEvent,agentIn,assignments,contextLabel,askingFor} from "./di
 import {styleLesson,style,showForm,inductionFromDiscussion} from "./lessons"
 import {current,converseAbout} from "./situation"
 import {narrate} from "./story"
-import {induction,infer,related,showRule,causeDetail} from "./relations"
+import {explained,writeRoutes,induction,infer,related,showRule,causeDetail} from "./relations"
 import {deliberate,method} from "./deliberation"
 import {exposure,readout} from "./exposure"
 import {instruction,moves,recordMove} from "./policy"
@@ -20,8 +22,12 @@ import {namedModal,clause,root,key,perspective,render,article,resolve,bare,dot,c
 
 const wh=/^(?:what|how|which|who|where|when|why|did|do|does|is|are|was|were|should|will|would|could|can|have|has|tell me|explain|describe|give me|ask me|remind me|say|show|list|name|give|summarize|suggest|write)\b/i
 const simplify=(s:string)=>clean(s).replace(/[“”"]/g,"").replace(/^(?:(?:and|ok(?:ay)?|well|actually|so|then|hey|also|but|wait|no|please|finch|right)[, ]+)+/i,"")
+  .replace(/^(?:hi|hello|hey)[, ]+(?=I\b|my name is)/i,"")
   .replace(/^(?:can|could|would|will) you (?:please )?(?:tell me |explain |remind me )?/i,"")
   .replace(/^(?:tell me|explain|remind me) (?=why|what|where|how|when|which|if|who)/i,"")
+  .replace(/^(?:does|would|did) (?:that|this|it) (?:also )?mean (?:that )?(.+?) (is|was|are|were) (.+)$/i,"$2 $1 $3")
+  .replace(/^(?:how|why) do you (?:know|think) (?:that )?(.+?) (?:is|was) (an? .+)$/i,"why is $1 $2")
+  .replace(/^why (?!is |are |was |were |did |does |do |can |should |would )(.+?) (is|are|was|were) (.+)$/i,"why $2 $1 $3")
   .replace(/^(who|what|when|where) (?:did I (?:say|tell you)|do you think) /i,"$1 ")
   .replace(/^(?:in your own words|one more time|(?:and )?by the way),? /i,"")
   .replace(/^(what|who|where|how|why)'s /i,"$1 is ")
@@ -58,12 +64,23 @@ function surfaces(links:Binding[],s:string){
  return links.filter(t=>contains(parts.join(" "),key(t.a))).sort((a,b)=>b.a.length-a.a.length)
 }
 export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):Trace{
+ // A stated hypothetical and a question can share an inference pass without
+ // permanently asserting the premise. All affected blocks are temporary.
+ const scenario=input.match(/^(?:suppose|imagine|assume|what if|if) (?:that )?(.+?)[.,?] (?:then )?((?:what|which|where|who|why|how|can|does|is|are|did|would|will|do|could) .+\?)$/i)
+ if(scenario&&!/^(?:i|you|we) (?:say|ask|tell)/i.test(scenario[1])){
+    const ask=scenario[2].replace(/^would (.+?) be /i,"is $1 ").replace(/^would /i,"does ")
+    const turn=exchange(lex,state,scenario[1]+". "+ask,prefix,temp)
+    return {...turn,updates:[],lesson:undefined,focus:{...state.focus,reply:turn.reply,previous:clean(input)},cues:[...turn.cues,["temporary premise",1]]}
+ }
+ return exchange(lex,state,input,prefix,temp)
+}
+function exchange(lex:Lexicon,state:Work,input:string,prefix="",temp=0):Trace{
  const start=performance.now(),old=state.focus,f:Focus={...old},w=lex.m.dialogue!
  f.start??=state.blocks.length
  delete f.justified
  const existing=activate(lex,state.blocks,input).reverse().filter(usable)
  const links=current(existing,""),plans:Plan[]=[],writes:Meaning[]=[]
- const clauses=/^(?:when|if|whenever) .+?, (?:please |always )?(?:say|ask|tell|respond|reply)/i.test(input)?[input]:phrases(input).flatMap(s=>/^(?:if|when|whenever|suppose)\b/i.test(s)||s.includes("?")||/\b(?:between|either)\b/i.test(s)?[s]:s.split(/,?\s+(?:and|but)\s+(?=(?:now |then )?(?:he|she|it|they|I|we|my|our|(?:the|a|an) [a-z-]+ (?:is|are|was|were|[a-z]+(?:s|ed))|[A-Z][a-z]+)\b)/))
+ const clauses=/^(?:when|if|whenever) .+?, (?:please |always )?(?:say|ask|tell|respond|reply)/i.test(input)?[input]:phrases(input).flatMap(s=>/^(?:if|when|whenever|suppose)\b/i.test(s)||s.includes("?")||/\b(?:because|since)\b/i.test(s)&&!!explained(s)||/\b(?:between|either)\b/i.test(s)?[s]:s.split(/,?\s+(?:and|but)\s+(?=(?:now |then )?(?:he|she|it|they|I|we|my|our|(?:the|a|an) [a-z-]+ (?:is|are|was|were|[a-z]+(?:s|ed))|[A-Z][a-z]+)\b)/))
 
  for(let j=0;j<clauses.length;j++){
    const shared=clauses[j].match(/^((?:The |An? |My )?\w+) (.+?) (?:and|and then|then) ((?:put|left|moved|hid|placed|set|took|brought|carried|tucked|dropped) (?:it|them) .+)$/i)
@@ -84,8 +101,11 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
     writes.push(m)
     links.unshift({...m,index:state.blocks.length+writes.length-1,confidence:1})
     f.claim=m
+    if(m.kind===K.Action&&m.b&&/^(pick|take|hold|carry|find|buy|give|fetch|get|bring|grab|keep|put)$/.test(m.v))f.patient=bare(m.b.replace(/^up /i,"").split(/ (?:into|onto|in|near|at|to|under|on|by) /i)[0])
     if(m.kind===K.Name&&m.a!=="you"){f.topic=m.b;f.who=m.b}
     else if(m.a!=="you"){f.topic=m.a;if(named(m.a)||/^my /i.test(m.a))f.who=m.a}
+    const person=m.b.match(/\b(?:my|our) (?:[a-z-]+ )?(?:mother|father|mom|dad|wife|husband|partner|friend|daughter|son|aunt|uncle|sister|brother|niece|nephew|cousin|colleague|neighbor|grandmother|grandfather|grandchild|grandson|granddaughter)\b/i)
+    if(person)f.who=person[0]
     if(m.kind===K.Location)f.place=m.b
     if(m.kind===K.Action)f.action=m.v
  }
@@ -143,8 +163,27 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
      links.unshift({...form,index:state.blocks.length+writes.length-1,confidence:1})
      add(showForm(form),"learn form",14,form);continue
    }
+   const reasoning=explained(x)
+   if(reasoning&&!wh.test(s)&&!x.includes("?")){
+      const fact=clause(s,f)
+      if(fact){
+         if(!links.some(p=>p.kind===reasoning.kind&&p.a===reasoning.a&&p.b===reasoning.b&&p.extra===reasoning.extra)){
+            learn(reasoning)
+            add("I think I see the connection. "+showRule(reasoning),"explanation pattern",w.learning+3,reasoning)
+         }
+         teach(fact);continue
+      }
+   }
    const implicit=inductionFromDiscussion(x,links)
    if(implicit){learn(implicit);add("I think I see the pattern. "+showRule(implicit),"learn composition",14,implicit);continue}
+   const counts=quantify(lex,s,f,links,state.blocks)
+   if(counts?.length){
+      for(const k of counts)learn(k)
+      const info=counts.at(-1)!
+      add(explain(info),"update count",w.learning+2,info)
+      if(counts[0].kind===K.Change)add("I see. "+cap(render(counts[0]))+". "+explain(info),"learn change",w.learning+3,info)
+      if(!/ (?:are|is) (?:in|at|on|behind|beside|near|under|by) /i.test(s))continue
+   }
    const purpose=assignments(s)
    if(purpose&&!wh.test(x)&&!x.includes("?")){
       if(purpose.scope)f.activity=purpose.scope
@@ -174,9 +213,10 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
       delete f.awaiting;continue
    }
    if(old.scene&&/^(?:it|she|he|they|that|the (?:story|character))\b/i.test(s))continue
-   const beforeEvent={...f}
+   const beforeEvent={...f,topic:f.patient||f.topic}
    const event=parseEvent(lex,s.replace(/^I'm /,"I am "),f,links)
    const m=event&&purposeOf(event)
+   if(m?.kind===K.Action&&/^it /i.test(m.b)&&beforeEvent.patient)m.b=m.b.replace(/^it /i,()=>"the "+beforeEvent.patient+" ")
    if(m&&m.kind!==K.Name){
       const alias=links.find(l=>l.kind===K.Name&&l.a!=="you"&&key(l.a)===key(m.a))
       if(alias)m.a=alias.b
@@ -199,7 +239,7 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
     const detail=causeDetail(p,old)
     if(detail&&!links.some(t=>t.kind===detail.kind&&key(t.a)===key(detail.a)&&(t.kind===K.Location||t.v===detail.v&&key(t.b)===key(detail.b))))links.push(detail)
  }
- const conclusions=infer(links,lex)
+ const conclusions=infer(links,lex,state.blocks)
  links.push(...conclusions)
  if(conclusions.length&&!question&&writes.length){
    const last=conclusions.find(c=>writes.some(m=>c.why?.includes(render(m))))
@@ -224,7 +264,7 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
     }else if(v)add((v!==list[0]?"Your previous favorite "+field+" was ":"Your favorite "+field+" is ")+v.b,"recall",11,v)
     else {add("You haven't told me yet. What's your favorite "+field+"?","ask",9);f.asked="favorite:"+field}
  }
- const data=links.filter(p=>![K.Practice,K.Implication,K.Method,K.Expression,K.Story,K.Form,K.Credit,K.Contrast,K.Query].includes(p.kind))
+ const data=links.filter(p=>![K.Practice,K.Implication,K.Method,K.Expression,K.Story,K.Form,K.Credit,K.Contrast,K.Query,K.Quantity,K.Change].includes(p.kind))
  const direct=conceptFrom(q),hits=surfaces(data,q)
  const owner=/\b(i|my|mine|me|we|us|our)\b/i.test(q)&&!/^(?:tell|give|show|help|remind) me/i.test(q)
  const recognized=hits.find(t=>t.a!=="you"&&t.kind!==K.Expression&&t.kind!==K.Practice&&t.kind!==K.Implication&&t.kind!==K.Method)
@@ -237,6 +277,8 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
  const facts=data.filter(h=>parents.has(key(h.a)))
  const weight=(r:Binding)=>w.fact+(parents.get(key(r.a))? -w.inheritance:0)+w.recency/(1+links.indexOf(r))
  if(question&&!/^(?:what|why|when|where|who|which) (?:do|did|would|can|will) you (?:like|enjoy|want|think|prefer|love|do|eat|remember|play|feel|hate|know|miss)\b/i.test(low)){
+    for(const p of countAnswer(lex,q,links,state.blocks,f))add(p.text,p.move,p.score,p.fact)
+    for(const p of supported(lex,q,f,old,data))add(p.text,p.move,p.score,p.fact)
     for(const p of locationQuestion(lex,q,subject,f,data))add(p.text,p.move,p.score,p.fact)
     for(const p of answerByExample(q,links,state.blocks))add(p.text,p.move,p.score,p.fact)
     for(const p of attend(qAsked,f,data,links,state.blocks,w))add(p.text,p.move,p.score,p.fact)
@@ -290,7 +332,7 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
             f.claim={...p,a}
          }
        }
-       if(rest.length){
+       if(rest.length&&!/^(a|an|the|at|in|are|is|on|that|by|of|to|my|your|their|more|not|a\b)/i.test(v)){
          f.awaiting={kind:K.Action,a,v,b}
          add("I don't know why "+namedSubject(a)+" "+tense(a,v)+(b?" "+b:"")+". Can you explain it?","missing reason",w.clarify)
        }
@@ -401,7 +443,10 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
  const learned=readout(lex,state.blocks)
  const updates=writes.map(t=>{
    const r=project(lex,t)
+   projectScalar(t,r)
+   if(t.kind===K.Change||t.kind===K.Quantity)return r
    projectGoal(r,t)
+   if(t.kind===K.Implication)writeRoutes(t,r)
    if(t.kind===K.Query){questionWeights(r,t);return r}
    if(t.kind===K.Credit){credit(r,t);return r}
    if(t.kind===K.Form||t.kind===K.Contrast||t.kind===K.Implication)return r
@@ -412,7 +457,7 @@ export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):T
    return exposure(lex,t.kind===K.Practice?t.b+(t.v==="ask"?"?":"."):explain(t)+".",r)
  })
  if(!plans.length||Math.max(...plans.map(p=>p.score))<4){
-    if(question&&!owner&&!recognized&&!/^(?:did|does|do|can|will) [A-Z]/.test(q)&&!/\b(your|you|its|it|her|him|they)\b/i.test(q)&&(direct||/^(why|how|what|does|is|tell me)/i.test(q))){
+    if(question&&!owner&&!recognized&&!/^(?:did|does|do|what did|what do|does that|can someone|who|would you|how do you know|what if)\b/i.test(q)&&!/^(?:how many|which|who|why (?:is|are)|what if|would|could|what did|what will)\b/i.test(q)&&!/^(?:did|does|do|can|will) [A-Z]/.test(q)&&!/\b(your|you|its|it|her|him|they)\b/i.test(q)&&(direct||/^(why|how|what|does|is|tell me)/i.test(q))){
        try{
         const t=new Context(lex,{lessons:[]}).generate(input,prefix,temp,Math.random,108,learned)
         if(t.reply&&!/^(i don't know|what is a|i have no)/i.test(t.reply)&&(!plans.length||!whyMissing(t.reply))){

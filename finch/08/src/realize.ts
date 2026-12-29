@@ -50,7 +50,11 @@ export function realize(lex:Lexicon,plans:Plan[],focus:Focus,updates:Sparse[],be
  }
  const reply=join(made),winner=plans[chosenPlan]
  if(winner.fact&&winner.fact.kind<=12)focus.claim=winner.fact
- if(winner.move==="learned move")focus.asked="skill:"+winner.fact?.a
+ if(winner.move==="learned move"){
+    focus.asked="skill:"+winner.fact?.a
+    const ask=reply.match(/^Where (?:is|are) (?:an? |the )?(.+)\?$/i)
+    if(ask)focus.topic=ask[1]
+ }
  else if(before.asked?.startsWith("skill:")&&focus.asked===before.asked)delete focus.asked
  focus.reply=reply
  return {reply,focus,updates,steps,cues,words:lex.m.words.length+seen.size-1,finished:steps.at(-1)?.id===1,ms:performance.now()-start,
