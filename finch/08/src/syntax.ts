@@ -1,0 +1,90 @@
+import {tokens,fold} from "./types"
+import {Meaning,Kind as K,Focus} from "./plastic"
+import {clean,cap} from "./realize"
+
+const irregular:Record<string,string>={built:"build",wound:"wind",taught:"teach",won:"win",sat:"sit",stood:"stand",fell:"fall",heard:"hear",knew:"know",sold:"sell",drew:"draw",drove:"drive",broke:"break",spoke:"speak",became:"become",held:"hold",bent:"bend",threw:"throw",hid:"hide",paid:"pay",readied:"ready",sentenced:"sentence",cut:"cut",shook:"shake",carried:"carry",led:"lead",put:"put",went:"go",did:"do",made:"make",had:"have",has:"have",gave:"give",given:"give",took:"take",saw:"see",seen:"see",wore:"wear",got:"get",left:"leave",sent:"send",bought:"buy",read:"read",ate:"eat",felt:"feel",said:"say",kept:"keep",met:"meet",wrote:"write",told:"tell",came:"come",slept:"sleep",ran:"run",flew:"fly",sang:"sing",found:"find",thought:"think",brought:"bring",caught:"catch",chose:"choose",drank:"drink",lost:"lose",grew:"grow",children:"child",men:"man",women:"woman",mice:"mouse",geese:"goose",feet:"foot",leaves:"leaf",people:"person"}
+const restore=new Set("hike make take give leave love like lose use change move live arrive choose close save write ride come have bake drive name create care share dance taste receive chase invite store wave hide smile hope growl shine".split(" "))
+export function root(v:string){
+ const s=fold(v)
+ if(Object.hasOwn(irregular,s))return irregular[s]
+ if(s.length<4||/^(this|does|his|hers|ours|was|has|news|because|yes|always|morning|thing|evening|spring|during|nothing|something|glass|class|grass|miss|across|species|means|boss|status|series|plus|us|is|as|its|dress|bus|less)$/.test(s))return s==="does"?"do":s
+ if(/(ies|ied)$/.test(s))return s.slice(0,-3)+"y"
+ if(/(sh|ch|ss|x|z|o)es$/.test(s))return s.slice(0,-2)
+ if(/(ing|ed)$/.test(s)&&s.length>4){
+   const r=s.replace(/(ing|ed)$/,"").replace(/([b-dgmnprt])\1$/,"$1")
+   return restore.has(r+"e")?r+"e":r
+ }
+ return /[^s]s$/.test(s)?s.slice(0,-1):s
+}
+export const third=(s:string)=>s==="have"?"has":s==="be"?"is":/[^aeiou]y$/.test(s)?s.slice(0,-1)+"ies":/(sh|ch|s|x|z|o)$/.test(s)?s+"es":s+"s"
+export const bare=(s:string)=>clean(s).replace(/^(?:(?:this|that|an?|the|some|any|these|those|ordinary|another|every|all|each)\s+)+/i,"")
+export const key=(s:string)=>fold(bare(s)).split(" ").map(root).join(" ")
+export const article=(s:string)=>/^(a |an |the |my |your |their |his |her |our |some |i |you |[A-Z])/.test(s)||/[^s]s$/i.test(s)?s:(/^[aeiou]/i.test(s)?"an ":"a ")+s
+export const named=(s:string)=>/^[A-Z][a-z]+$/.test(s)&&!/^I$/.test(s)
+export const perspective=(s:string)=>s.replace(/\b(I am|I'm|I was|myself|I|me|my|mine|we are|we|us|our)\b/gi,x=>({"i am":"you are","i'm":"you're","i was":"you were",myself:"yourself",i:"you",me:"you",my:"your",mine:"yours",we:"you","we are":"you are",us:"you",our:"your"} as Record<string,string>)[fold(x)])
+export const namedSubject=(s:string)=>/^my /i.test(s)?perspective(s):named(s)||/^(I|you|they|we|he|she|it|the |a |an |our |her |his |your )/i.test(s)?perspective(s):article(s)
+const common=new Set("be a an the that these those this by my me your your we you our myself him her she he i it its them his they of on in at to for because but as so and or with from how where why who what which can could would should shall has had have is was were am are do did does tell about please just know named then now actually someone something also there here yes no really one kind thing".split(" ").map(root))
+export const content=(s:string)=>tokens(fold(s)).filter(x=>/^\p{L}/u.test(x)).map(root).filter(s=>!common.has(s))
+export function dot(a:string,b:string){
+ const x=new Set(content(a)),y=new Set(content(b))
+ return [...x].filter(k=>y.has(k)).length/Math.sqrt(Math.max(1,x.size*y.size))
+}
+export function resolve(t:string,f:Focus){
+ const x=bare(t)
+ return /^(it|they|that|this|one|those|these|them|its|that one)$/i.test(x)?f.topic||x:/^(he|she|her|him)$/i.test(x)?f.who||f.topic||x:x
+}
+export function clause(text:string,f:Focus):Meaning|undefined{
+ const s=clean(text).replace(/^(?:well|so|actually|of course|no|yes|remember(?: that)?|in fact|also|for example|in other words|I mean|I meant|by the way|please remember(?: that)?)[, ]+/i,"").trim()
+ if(!s||/^(in |as |here|from |on |during |even |with |once |after |before |today|yesterday|sorry|later|back |how about|anyway|my question|that was|here\'s|look |try |instead |so )/i.test(s)||/^(what|where|why|when|how|who|which|please|are|do|did|does|is|was|were|have|can|could|would|will|tell|give|explain|if|try|show|let|thank|imagine|name|write)\b/i.test(s))return
+ const possession=s.match(/^my ([a-z -]+?)(?:'s name is| is (?:named|called)| goes by) ([a-z'-]+)$/i)??s.match(/^I (?:own|have|adopted|got|met) (?:a|an|the) (.+?) (?:named|called) ([a-z'-]+)$/i)
+ if(possession)return {kind:K.Name,a:"my "+possession[1],v:"is",b:possession[2]}
+ const reason=s.match(/^(.+?)\s+(?:because|since)\s+(.+)$/i)
+ if(reason){
+   const event=clause(reason[1],f)
+   if(event)return {...event,why:clean(reason[2])}
+ }
+ let m=s.match(/^(?:I(?:'m| am) called|my name is|call me)\s+([\p{L} '-]+)$/iu)
+ if(m)return {kind:K.Name,a:"you",v:"are",b:m[1]}
+ m=s.match(/^(?:my|our) favou?rite (.+?) (?:is|was|would be|has changed to) (?:now )?(.+)$/i)
+ if(m)return {kind:K.Preference,a:"you",v:key(m[1]),b:m[2]}
+ m=s.match(/^(.+?) (?:kept|keeps?|prevented|prevents?|stopped|stops?) (.+?) from ([\w'-]+ing\b.*)$/i)
+ if(m)return {kind:K.Prevention,a:m[1],v:"prevent",b:m[2],extra:m[3]}
+ m=s.match(/^(.+?) (?:is|are|was|were|lives?|stays?|lived|stayed|sits?|sat) (in|at|on|under|near|beside|inside|above|below|behind|outside|next to|by|between) (.+)$/i)
+ if(m)return {kind:K.Location,a:resolve(m[1],f),v:fold(m[2]),b:m[3]}
+ m=s.match(/^(.+?)(?:'s| (?:means?|refers? to|is|are|am|was|were|can be|is called|sounds? like)) (.+)$/i)
+ if(m){
+   let a=resolve(m[1],f),b=m[2]
+   if(/^(hi|hey|hello|there|my name|how|what|it seems|let's)$/i.test(a))return
+   if(/^I$/i.test(a))a="you"
+   const negative=/^(?:not|never|no) /i.test(b)
+   b=b.replace(/^(not|never|no|also|really|actually|now) /i,"")
+   const isClass=/^(an?|the|a kind of|one of) /i.test(b)||/\b(means?|refers? to)\b/i.test(s)
+   const parts=b.split(/\s+(?:with|that has|which has)\s+/i)
+   return {kind:negative?K.Exclusion:isClass?K.Category:K.Property,a,v:negative?"is not":"is",b:parts[0],extra:parts[1]}
+ }
+ m=s.match(/^((?:(?:the|an?|my|our|his|her|their|this|that|all|every) )?(?:[A-Za-z'-]+ ))(can |will |didn't |doesn't |don't |did not |does not |do not |never )?([a-z'-]+)(?: (.+))?$/i)
+ if(!m)return
+ const v=fold(m[3]),a=resolve(m[1].trim(),f)
+ if(!a||/^(when|well|yes|no|there|could|either|someone|somebody|some|another|yesterday|never|hey|now|why|because|other|instead|here|into|myself|you know|hello|hey|hi|no|yes|and|or|but|ok|okay|thank|thanks|please|by|try|now|anyway|let's|sure|good|well)$/i.test(a))return
+ if(!/^(i|we|you|it|they|he|she)$/i.test(a)&&!named(a)&&!Object.hasOwn(irregular,v)&&!m[2]&&!/^(has|have|had|ate|saw|ran|is|made|took|got|chose|met|told|gave|sat|wrote|walk|go|eat|fly|like|love|need|went|live|grow|work|sleep|use|play)$|(?:s|ed)$/i.test(v))return
+ if(/^(it|the|and|or|but|too|you|a|my|very|really|am|to|an|of|in|if|me|that|this|what|so|for|more|than|with|how|here|on|at|just|also|some|from|not|there|about|your|out|would|could|should|do|did|does|can|may|will|much|as|by)$/i.test(v))return
+ return {kind:K.Action,a:/^(i|we)$/i.test(a)?"you":a,v:root(v),b:m[4]??"",extra:m[2]?.trim()||v}
+}
+export function render(f:Meaning,subject=f.a){
+ const a=namedSubject(subject),many=/^(you|they|we)$/i.test(a)||/[^s]s$/.test(a)&&!named(a)
+ const cop=many?"are":"is",obj=perspective(f.b)
+ if(f.kind===K.Name)return f.a==="you"?"your name is "+f.b:perspective(f.a)+" is called "+f.b
+ if(f.kind===K.Preference)return "your favorite "+f.v+" is "+f.b
+ if(f.kind===K.Location)return a+" "+cop+" "+f.v+" "+obj
+ if(f.kind===K.Prevention)return a+" prevented "+obj+" from "+f.extra
+ if(f.kind===K.Action){
+   const tense=f.extra??""
+   const special=/^(can|will|never|did not|does not|do not|didn't|doesn't|don't)$/.test(tense)
+   const past=/ed$/.test(tense)||Object.hasOwn(irregular,tense)&&!["has","does"].includes(tense)
+   return clean(a+" "+(special?tense+" "+f.v:past?tense:many?f.v:third(f.v))+" "+obj)
+ }
+ return a+" "+cop+(f.kind===K.Exclusion?" not ":" ")+obj+(f.extra?" with "+f.extra:"")
+}
+export function explain(f:Meaning,subject=f.a){
+ return cap(render(f,subject))+(f.why?" because "+perspective(f.why):"")
+}

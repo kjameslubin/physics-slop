@@ -1,0 +1,308 @@
+import {instruction,moves} from "./policy"
+import {teachingPair,derive,relationQuestion,showConstruction,instantiate} from "./construction"
+import {Lexicon,Context} from "./encode"
+import {Trace,fold,tokens} from "./types"
+import {Focus,Kind as K,Work,activate,Meaning,project,Binding} from "./plastic"
+import {clean,cap,Plan,realize} from "./realize"
+import {clause,root,key,perspective,render,article,resolve,bare,dot,content,namedSubject,explain,named,third} from "./syntax"
+
+const wh=/^(?:what|how|which|who|where|when|why|did|do|does|is|are|was|were|should|will|would|could|can|have|has|tell me|explain|describe|give me|ask me|remind me|say |show me|write me)\b/i
+const simplify=(s:string)=>clean(s).replace(/[“”"]/g,"").replace(/^(?:(?:and|ok(?:ay)?|well|actually|so|then|hey|also|but|wait|no|please|finch|right)[, ]+)+/i,"")
+  .replace(/^(?:can|could|would|will) you (?:please )?(?:tell me |explain |remind me )?/i,"")
+  .replace(/^(?:tell me|explain|remind me) (?=why|what|where|how|when|which|if|who)/i,"")
+  .replace(/^(what|who|where|how|why)'s /i,"$1 is ")
+  .replace(/^(did|does|do) you (?:know|remember) (?:whether |if )?/i,"")
+  .replace(/^(what|who|where) (.+) (is|are)$/i,"$1 $3 $2")
+const withReason=(s:string,why?:string)=>s+(why?" because "+perspective(why):"")
+const subjectTag=(v:string)=>/^(i|me|mine|us|we|myself)$/i.test(v)?"you":v
+const equivalent=(a:string,b:string)=>key(a)===key(b)||key(a)===key(subjectTag(b))
+const contains=(sentence:string,phrase:string)=>(" "+fold(sentence)+" ").includes(" "+fold(phrase)+" ")
+function family(subject:string,links:Binding[]){
+ const open=[subject],proof=new Map<string,number>([[key(subject),0]])
+ for(let i=0;i<open.length;i++){
+   const current=key(open[i]),seen=new Set<string>()
+   for(const p of links){
+     if(key(p.a)!==current||p.kind!==K.Category)continue
+     const category=bare(p.b).split(/\s+/).at(-1)!,k=key(category)
+     if(!proof.has(k)&&!seen.has(k)){proof.set(k,proof.get(current)!+1);open.push(category);seen.add(k)}
+   }
+ }
+ return proof
+}
+const tense=(a:string,v:string)=>a==="you"?v:third(v)
+const phrases=(s:string)=>s.replace(/’/g,"'").replace(/\s+/g," ").trim().split(/(?<=[?!.])\s+(?=[\p{Lu}\p{Ll}])/u)
+function waiting(why:string){
+ const m=why.match(/(?:wait(?:s|ing|ed)?|look(?:s|ing|ed)?|search(?:es|ing|ed)?) for (.+?)(?= to | so |$)/i)
+ return m?.[1]
+}
+function conceptFrom(s:string){
+ const m=s.match(/^(?:what (?:is|are|does|do you mean by)|who (?:is|are)|describe|define|tell me about|explain|what about) (.+?)(?: mean| stand for| again)?$/i)
+ return m?.[1]
+}
+function surfaces(links:Binding[],s:string){
+ const parts=fold(s).replace(/[^a-z0-9 ']/g," ").split(/\s+/).map(root)
+ return links.filter(t=>contains(parts.join(" "),key(t.a))).sort((a,b)=>b.a.length-a.a.length)
+}
+export function converse(lex:Lexicon,state:Work,input:string,prefix="",temp=0):Trace{
+ const start=performance.now(),old=state.focus,f:Focus={...old},w=lex.m.dialogue!
+ const links=activate(lex,state.blocks,input).reverse(),plans:Plan[]=[],writes:Meaning[]=[]
+ const clauses=phrases(input)
+ const raw=clauses.at(-1)!,q=simplify(raw),low=fold(q)
+ const question=(wh.test(q)||raw.includes("?"))&&!/^when (?:i|we|you) say\b/i.test(q)
+ f.previous=clean(raw)
+ const cues:[string,number][]=[]
+ const add=(text:string,move:string,score:number,fact?:Meaning)=>{
+    if(!text.trim()||!Number.isFinite(score))return
+    if(!plans.some(p=>p.text===text&&p.score>=score))plans.push({text,move,score,fact})
+ }
+ const learn=(m:Meaning)=>{
+    writes.push(m)
+    links.unshift({...m,index:state.blocks.length+writes.length-1,confidence:1})
+    f.claim=m
+    if(m.kind===K.Name&&m.a!=="you"){f.topic=m.b;f.who=m.b}
+    else if(m.a!=="you"){f.topic=m.a;if(named(m.a)||/^my /i.test(m.a))f.who=m.a}
+    if(m.kind===K.Location)f.place=m.b
+    if(m.kind===K.Action)f.action=m.v
+ }
+ const teach=(m:Meaning)=>{
+   if(m.kind===K.Expression){
+      writes.push(m)
+      links.unshift({...m,index:state.blocks.length+writes.length-1,confidence:1})
+      add("I'll use that pattern. "+showConstruction(m),"learned construction",w.learning+4,m);return
+   }
+   const prior=links.find(t=>equivalent(t.a,m.a)&&m.v===t.v&&t.kind===m.kind)
+   learn(m)
+   const say=explain(m)
+   if(m.kind===K.Preference&&prior&&prior.b!==m.b)add("You used to prefer "+prior.b+". I'll remember that your favorite "+m.v+" is now "+m.b,"revision",w.learning+3,m)
+   else if(m.kind===K.Name&&m.a==="you")add("Nice to meet you, "+m.b+". How's your day going?","introduction",w.learning+1,m)
+   else if(m.kind===K.Prevention)add("So "+perspective(m.b)+" couldn't "+[root(m.extra!.split(" ")[0]),...m.extra!.split(" ").slice(1)].join(" ")+" because of "+perspective(m.a)+". Did I get that right?","consequence",w.learning+2,m)
+   else if(m.why)add("That explains it. "+say,"reason",w.learning+1,m)
+   else if(m.kind===K.Action&&m.a==="you")add("You "+render(m).slice(4)+". "+(/^(like|love|enjoy|prefer)$/.test(m.v)?"What do you like most about it?":"What happened next?"),"follow-up",w.learning+.55,m)
+   else if(prior&&prior.b===m.b)add("Yes, I remember. "+say,"recall",w.learning+1,m)
+   else if(prior&&prior.b!==m.b&&[K.Category,K.Location].includes(m.kind))add("I had "+prior.b+" in mind. I'll use "+m.b+" here.","revision",w.learning+.5,m)
+   add(say,"paraphrase",w.learning,m)
+   add("I'll remember that "+render(m),"acknowledge",w.learning-1,m)
+ }
+ // Parse every clause before answering a question later in the turn.
+ for(const [i,x] of clauses.entries()){
+   const s=simplify(x)
+   const advice=instruction(x,old)
+   if(advice){
+      writes.push(advice)
+      add("I'll try "+(advice.v==="ask"?"asking":"saying")+" “"+cap(advice.b)+(advice.v==="ask"?"?":"")+"” in that situation.","learn move",13,advice)
+      continue
+   }
+   const pair=teachingPair(x,old)
+   if(pair){teach(pair);continue}
+   if(wh.test(s)||x.includes("?")||!s||/^(?:i (?:said|mean|meant|asked)|we don\x27t know|you should|you can|you said|when|what i meant|people say|in english|the correct)/i.test(s))continue
+   const inferred=derive(links,s,f)
+   if(inferred.length){
+     for(const prop of inferred)learn(prop)
+     add(inferred.map(p=>explain(p)).join(". "),"apply construction",w.learning+3,inferred[0]);continue
+   }
+   if(/^because /i.test(s)&&old.awaiting){
+      teach({...old.awaiting,why:clean(s.slice(8))})
+      delete f.awaiting;continue
+   }
+   const m=clause(s,f)
+   if(m&&!(i===clauses.length-1&&question)&&!f.choice?.length&&!/^(?:I (?:need|want|could|would|was wondering)|let's|help|thanks|good|when |if |suppose )/i.test(s))teach(m)
+ }
+ if(question&&writes.length)for(const p of plans)if(p.move!=="learn move")p.score-=8
+ if(old.asked&&!question&&!writes.length&&old.asked.startsWith("favorite:")){
+   const b=q.replace(/^(?:mine is|I like|I love|probably|maybe|it's|it is) /i,"").replace(/,? (I think|I'd say|for sure)$/i,"")
+   if(b&&b.split(" ").length<7)teach({kind:K.Preference,a:"you",v:old.asked.slice(9),b})
+   delete f.asked
+ }
+ const pref=q.match(/\b(my|your|our) favou?rite ([a-z '-]+?)(?: (?:used to be|now|before .+|again))?$/i)
+ if(question&&pref){
+    const field=key(pref[2]),list=links.filter(r=>r.kind===K.Preference&&r.v===field)
+    const v=list[/\b(before|previous|used to|original|earlier)\b/.test(low)?1:0]
+    if(fold(pref[1])==="your"){
+      add("I don't have a favorite "+field+" of my own. "+(list[0]?"You like "+list[0].b+", right?":"What's yours?"),"preference",11)
+      if(!list[0])f.asked="favorite:"+field
+    }else if(v)add((v!==list[0]?"Your previous favorite "+field+" was ":"Your favorite "+field+" is ")+v.b,"recall",11,v)
+    else {add("You haven't told me yet. What's your favorite "+field+"?","ask",9);f.asked="favorite:"+field}
+ }
+ const direct=conceptFrom(q),hits=surfaces(links,q)
+ const owner=/\b(i|my|mine|me|we|us|our)\b/i.test(q)&&!/^(?:tell|give|show|help|remind) me/i.test(q)
+ const recognized=hits.find(t=>t.a!=="you"&&t.kind!==K.Expression&&t.kind!==K.Practice)
+ const subject=subjectTag(resolve(recognized?.a||direct||(owner?"you":"")||f.topic||"",f))
+ if(subject&&subject!=="you"&&question)f.topic=subject
+ const parents=family(subject,links)
+ const facts=links.filter(h=>parents.has(key(h.a)))
+ const weight=(r:Binding)=>w.fact+(parents.get(key(r.a))? -w.inheritance:0)+w.recency/(1+links.indexOf(r))
+ if(question){
+    for(const r of relationQuestion(q,links))add(r.text,"bound roles",w.fact+6,r.src)
+    for(const t of links.filter(p=>p.kind===K.Expression)){
+       if(direct&&content(t.a).some(s=>content(q).includes(s)))add(showConstruction(t),"learned expression",11,t)
+       const request=q.match(/^(?:rephrase|say|express|put) (.+?)(?: (?:another way|differently|in other words))?$/i)
+       if(request){
+          const phrase=instantiate(t,request[1],true)||instantiate(t,request[1])
+          if(phrase)add(cap(phrase),"reuse construction",11,t)
+       }
+    }
+    const askRoles=/^(?:who|what|which) (?:did|does|do|can)\b/.test(low)
+    const actionSubject=subject
+    const prevention=links.find(t=>t.kind===K.Prevention&&(contains(low,t.b)||contains(low,t.a)||dot(q,t.extra!)>0||old.claim?.kind===K.Prevention))
+    if(prevention&&/^(what|did|could|why|who|was) /.test(low)){
+       const p=prevention,activity=p.extra!.split(" "),v=[root(activity[0]),...activity.slice(1)].join(" ")
+       const reason=bare(p.a)
+       if(/^did /.test(low)&&dot(q,v)>0)add("No. "+p.b+" couldn't "+v+" because of "+p.a,"negated event",11,p)
+       else if(/^what (?:kept|prevented|stopped)/.test(low))add(cap(p.a)+" did. "+explain(p),"cause",11,p)
+       else if(/^why /.test(low))add("Because of "+reason+". "+explain(p),"cause",10,p)
+       else if(/^what did /.test(low))add(cap(p.extra!),"activity",10,p)
+    }
+    const why=q.match(/^why (?:did|do|does|is|are|can|will|would) (.+)$/i)
+    const polar=q.match(/^(is|are|was|were|can|did|does|do|has|have) (.+)$/i)
+    const refer=/\b(it|that|they|he|she|its|there|him|her|them)\b/i.test(q)
+    const defs=facts.filter(p=>p.kind===K.Category||p.kind===K.Property)
+    if(direct&&!/does (?!.* mean)/i.test(q))for(const p of defs){
+        if(key(p.a)===key(subject))add(explain(p,subject),"meaning",weight(p)+2,p)
+    }
+    if(why){
+       const pieces=bare(why[1]).split(" ")
+       const a=subjectTag(resolve(recognized?.a??pieces[0],f))
+       const rest=pieces.slice(recognized?.a.split(" ").length||1)
+       const v=root(rest[0]||"be"),b=rest.slice(1).join(" ")
+       f.topic=a
+       const graph=family(a,links)
+       const candidates=links.filter(t=>t.why&&graph.has(key(t.a)))
+       for(const p of candidates){
+         const sim=dot(rest.join(" "),p.v+" "+p.b)
+         if(p.v===v||sim>.25||candidates.length===1&&/^(stay|remain)$/.test(v)){
+            add(explain(p,a),"causal inference",w.fact+3+sim-(graph.get(key(p.a))||0)*w.inheritance,p)
+            f.claim={...p,a}
+         }
+       }
+       if(rest.length){
+         f.awaiting={kind:K.Action,a,v,b}
+         add("I don't know why "+namedSubject(a)+" "+tense(a,v)+(b?" "+b:"")+". Can you explain it?","missing reason",w.clarify)
+       }
+    }
+    if(/^(why|how come|why is that|can you tell me why)$/.test(low)&&old.claim){
+       if(old.claim.why)add("Because "+perspective(old.claim.why),"reason",10,old.claim)
+       else{f.awaiting=old.claim;add("I don't know the reason for that yet. What do you think?","missing reason",6)}
+    }
+    for(const p of facts){
+       const score=weight(p)
+       const a=subject||p.a
+       const obj=p.kind===K.Category?p.extra:p.kind===K.Action&&p.v==="have"?p.b:undefined
+       if(obj&&(/what .*have|what (?:color|kind|sort|type)|how many/.test(low)||polar&&/\bhave\b/.test(low)&&dot(q,obj)>0)){
+          add((polar?"Yes. ":"")+cap(namedSubject(a))+" "+(a==="you"?"have ":"has ")+obj,"attribute",score+4,p)
+       }
+       if(p.why&&/\b(what|who)\b/.test(low)){
+         const item=waiting(p.why)
+         if(item&&/wait|look|search/.test(low))add(cap(item),"reason argument",score+5,p)
+         else if(dot(q,p.why)>0&&dot(q,p.b+" "+p.v)===0)add(cap(p.why.replace(/^it\b/i,namedSubject(a))),"reason detail",score+2,p)
+       }
+       if(polar){
+         const match=dot(q,p.b+" "+p.v)
+         const neg=p.kind===K.Exclusion
+         if(p.kind!==K.Name&&p.kind!==K.Preference&&(
+          (p.kind===K.Action&&root(polar[1])==="do"&&content(q).includes(p.v)&&(!p.b||dot(q,p.b)>0)&&!p.b.match(/^[A-Z]/))||
+          ([K.Property,K.Category,K.Exclusion].includes(p.kind)&&match>0&&/^(?:is|are|was|were)$/.test(fold(polar[1]))))){
+            add((neg?"No. ":"Yes. ")+explain(p,a),"verify",score+match+1,p)
+         }
+       }
+       if(/^where\b/.test(low)&&p.kind===K.Location)add(explain(p,a),"location",score+3,p)
+       if(!askRoles&&/^who\b/.test(low)&&dot(p.v+" "+p.b,q)>0)add(explain(p),"reverse lookup",score+1,p)
+       if(p.kind===K.Action&&!why&&/^(what|which|how|where|when|tell me)\b/.test(low)){
+          const sim=dot(p.v+" "+p.b,q)
+          const generic=/^what (?:did|does|do) (?:i|she|he|it|they|\w+) do\b|what happened/.test(low)
+          if((sim||generic)&&(!askRoles||!/^who /.test(low)))add(explain(p,a),"event",score+2*sim+(content(q).includes(p.v)?3:0),p)
+       }
+    }
+    if(!askRoles&&/^who\b/.test(low))for(const p of links)if(dot(q,p.v+" "+p.b)>.32)add(explain(p),"by relation",w.fact+dot(q,p.v+" "+p.b)*2,p)
+    if(refer&&old.claim&&/^what (?:was|is|were|are) .*(?:wait|look|search)/.test(low)&&waiting(old.claim.why??""))add(cap(waiting(old.claim.why!)!),"reference",10,old.claim)
+    if(polar&&parents.size>1){
+       const k=key(polar[2].split(" ").at(-1)!)
+       if(parents.has(k)&&parents.get(k))add("Yes. "+cap(namedSubject(actionSubject))+" is "+article(k),"category",8.5)
+    }
+ }
+ for(const p of moves(q,f,old,links,w))add(p.text,p.move,p.score,p.fact)
+ const name=links.find(p=>p.kind===K.Name&&p.a==="you")
+ if(question)for(const p of links)if(p.kind===K.Name&&p.a!=="you"&&(low.includes(fold(p.a))||low.includes(fold(p.b))))add(cap(render(p)),"name binding",/name|called/.test(low)?12:4,p)
+ if(question&&/talked about|remember|know about|tell me about|recall/.test(low)&&facts.length){
+    const subset=facts.filter(t=>t.a!=="you"&&!parents.get(key(t.a))).slice(0,3)
+    if(subset.length)add(subset.map(t=>explain(t)).join(". "),"recall details",8,subset[0])
+ }
+ if(/^(?:hello|hi|hey|good (?:morning|evening|afternoon))\b/.test(low)){
+    add(name?"Hi, "+name.b+"! How are things?":"Hi! What's on your mind?","greeting",w.social)
+    add("Hello! How's your day going?","greeting",w.social-.3)
+ }
+ if(/\bhow (are you|have you been|is your day|was your day|are things)|^(and )?yours$/.test(low))add("I'm doing well, thanks. How about you?","reciprocate",6.5)
+ if(/^(?:what is your name|who are you|what are you)$/.test(low))add("I'm Finch. I learn from talking with you. What would you like to talk about?","identity",9)
+ if(/^(?:what is yours|yours)$/.test(low)&&writes.some(m=>m.kind===K.Name))add("I'm Finch. Nice to meet you, "+writes.find(m=>m.kind===K.Name)!.b+"!","meet",12)
+ if(/^(?:what is my name|who am i|my name)$/.test(low))add(name?"Your name is "+name.b:"I don't know your name yet. What should I call you?","name",10,name)
+ if(/^(thank|thanks|cheers)\b/.test(low))add("You're welcome!","thanks",9)
+ if(/^bye|^goodbye|^good ?night|^see you/.test(low))add("See you next time.","leave",8)
+ if(/^(yes|exactly|indeed|correct|right|that'?s right)\b/.test(low))add("Good, I think I've got it. What else should I know?","affirm",w.social)
+ if(/^(wrong|no|you misunderstood|not really|that'?s wrong)\b/.test(fold(raw))&&!writes.length)add("I misunderstood. Which part should I change?","repair",w.social+2)
+ if(/what can you do|what can i teach you|how do i teach/.test(low))add("You can teach me a new word or explain why something happens. Then try asking me about it in a different way. I can also help you think through a choice.","capabilities",9)
+ // Deliberation uses an unresolved goal and matches new evidence to the
+ // alternatives. The goal persists only in the active conversation.
+ if(/change (?:the )?(?:topic|subject)|something else|forget (?:that|it)|never mind|anyway|move on/i.test(q)){delete f.choice;delete f.goal;add("Sure. What else is on your mind?","change focus",12)}
+ const choice=q.match(/\bbetween (.+?) and (.+)$/i)??q.match(/(?:between |choose |pick |either |buy (?:her |him )?|get (?:him |her )?)?([^.,;!?]{1,40}) (?:or|and the other is) ([^.,;!?]{1,40})$/i)
+ if(choice&&!/^(?:are |is |was |does |can )/.test(low)){
+    const first=choice[1].split(/\b(?:between|one is|choose|either|pick|buy|get him|get her|have|take|want|use)\s+/i).at(-1)!
+    const items=[bare(first),bare(choice[2])].map(s=>s.replace(/^the /,""))
+    if(items.every(x=>x.split(" ").length<=6)){
+      f.choice=items;f.goal=f.goal||q
+      add("What matters most to you in choosing between "+items.join(" and ")+"?","clarify choice",w.clarify+6)
+    }
+ }
+ if(/\b(?:choose|pick|decide|decision|trying to decide|gift|present|recommend|advice)\b/.test(low)&&!f.choice){
+   f.goal=q
+   add("What options are you considering?","clarify options",w.clarify+4)
+ }
+ if(f.choice&&old.choice&&!choice){
+   const [a,b]=f.choice
+   const group=["art sketchbook paint draw pencil paper sketch","games puzzle board chess think solve","sports football ball tennis soccer play kick","coat hat scarf warm winter cold wear","train bus bicycle bike transport travel","hike walking outside woods park outdoors trail","book novel reading read library","coffee tea water drink","music piano guitar sing concert listen","cook kitchen recipe food bake","rain wet umbrella jacket dry","social party friends people meet dance movement active energetic gym dancing team exercise swimming sports","creative pottery craft make paint quiet art reading alone relax calm hands tactile","cheap budget inexpensive cost affordable money"]
+   const context=clauses.filter(t=>!wh.test(t)&&!t.includes("?")).join(" ");const score=(option:string)=>group.reduce((sum,g)=>sum+Math.sign(dot(g,option))*dot(g,context),dot(option,context)*.5)
+   const pick=score(a)-score(b)
+   if(Math.abs(pick)>.02&&context){
+      const winner=pick>0?a:b
+      const m={kind:K.Selection,a:"I",v:"choose",b:winner,why:perspective(clean(context).replace(/^I /,"I "))}
+      f.claim=m
+      add("I'd go with "+article(winner)+". "+cap(m.why!)+", and that seems like a good fit.","consider evidence",10,m)
+   }else if(old.claim?.kind===K.Selection){
+     add("I'd choose "+article(old.claim.b)+". You said "+old.claim.why+".","recommend",8,old.claim)
+   }else add("What would make "+a+" a better fit than "+b+"?","clarify tradeoff",w.clarify+2)
+ }
+ if(/^and |^what about |^how about /i.test(raw)&&old.previous&&/^why /i.test(old.previous)&&recognized&&!plans.some(p=>p.score>6)){
+   const next=old.previous.replace(/^(why (?:do|does|did) (?:a |the |an )?)(\w+)/i,(_,lead)=>lead+recognized.a)
+   if(next!==old.previous)return converse(lex,{...state,focus:{...old,previous:undefined}},next,prefix,temp)
+ }
+ if(question&&/^(?:does|did|do|who does|who did|who do) /.test(low)){
+    for(const p of links)if(p.kind===K.Action&&content(q).includes(p.v)&&contains(q,p.a)&&/^[A-Z]/.test(p.b)){
+       const reverse=contains(q,p.b)&&fold(q).indexOf(fold(p.b))<fold(q).indexOf(fold(p.a))
+       if(reverse||/^who (does|did|do)/.test(low)&&!low.includes(fold(p.a)))add("I only know that "+render(p)+". I don't know about the reverse.","role uncertainty",11.5,p)
+    }
+ }
+ const updates=writes.map(t=>project(lex,t))
+ if(!plans.length||Math.max(...plans.map(p=>p.score))<4){
+    if(question&&!owner&&!recognized&&!/\b(your|you|its|it|her|him|they)\b/i.test(q)&&(direct||/^(why|how|what|does|is|tell me)/i.test(q))){
+       try{
+        const t=new Context(lex,{lessons:[]}).generate(input,prefix,temp)
+        if(t.reply&&!/^(i don't know|what is a|i have no)/i.test(t.reply)&&(!plans.length||!whyMissing(t.reply))){
+           const anchor=direct?bare(direct):f.topic
+           return {...t,lesson:undefined,focus:{...f,topic:anchor,reply:t.reply},updates}
+        }
+       }catch(e){if((e as Error).message!=="No usable words.")throw e}
+    }
+ }
+ const topic=direct?bare(direct):content(q).slice(-1)[0]
+ if(direct&&topic&&!plans.length){
+    f.topic=topic
+    add("I don't know what "+topic+" means yet. How would you describe it?","unknown term",4)
+ }
+ if(!plans.length&&old.asked==="repair")add("Could you give an example of what you mean?","example",2)
+ if(!question&&topic&&!plans.length){
+   f.topic=topic
+   add("What made you think of "+topic+"?","explore",w.uncertainty)
+ }
+ add(question?"I don't know how to answer that yet. What would be a good starting point?":"I'm not sure I followed. Could you give me an example?","uncertainty",w.uncertainty-.1)
+ cues.push(["links",links.length],["question",+question],["new projections",updates.length])
+ return realize(lex,plans,f,updates,old,start,prefix,temp,cues)
+}
+function whyMissing(s:string){return /\b(?:why|because)\b/i.test(s)===false}
