@@ -1,0 +1,6 @@
+{
+  "name":"finch-fourteen-b","private":true,"version":"14.1.0",
+  "engines":{"node":">=22.15.0"},
+  "scripts":{"build":"sh build.sh","test":"sh build.sh && node build/test.js && node build/live-test.js && node build/transfer-test.js && node --experimental-strip-types src/credit-test.mts && node --experimental-strip-types src/repair-test.mts && node --experimental-strip-types src/language-test.mts && node --experimental-strip-types src/voice-test.mts && node --experimental-strip-types src/effect-test.mts && node --experimental-strip-types src/agenda-test.mts"},
+  "devDependencies":{"typescript":"5.9.3","@types/node":"22.20.5"}
+}
