@@ -32,6 +32,8 @@ export function styleLesson(input:string,prior?:string):Meaning|undefined{
  m=s.match(/^(?:please )?(?:say|use|try|write) ["'“‘](.+?)["'”’] (?:instead of|rather than|not) ["'“‘](.+?)["'”’]$/i)
  if(m&&m[2].split(" ").length<6)return {kind:K.Form,a:quote(m[2]),v:"replace",b:quote(m[1])}
  if(prior){
+   const correction=s.match(/^(?:in english[, ]+)?(?:it's|it is|we say|we use) ['"“‘](.+?)['"”’],? (?:not|instead of) ['"“‘](.+?)['"”’]$/i)
+   if(correction&&fold(prior).includes(fold(correction[2])))return {kind:K.Form,a:correction[2],v:"replace",b:correction[1]}
    const x=s.match(/^(?:please )?(?:don'?t|do not|stop) (?:say|saying|use|using|write|writing) ["'“‘](.*?)["'”’][,;.]? (?:use|write|say|try) ["'“‘](.*?)["'”’]/i)
    if(x&&fold(prior).includes(fold(x[1])))return {kind:K.Form,a:x[1],v:"replace",b:x[2]}
  }

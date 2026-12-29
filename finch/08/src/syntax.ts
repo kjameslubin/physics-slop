@@ -2,8 +2,8 @@ import {tokens,fold} from "./types"
 import {Meaning,Kind as K,Focus} from "./plastic"
 import {clean,cap} from "./realize"
 
-const irregular:Record<string,string>={fed:"feed",drawn:"draw",built:"build",wound:"wind",taught:"teach",won:"win",sat:"sit",stood:"stand",fell:"fall",heard:"hear",knew:"know",sold:"sell",drew:"draw",drove:"drive",broke:"break",spoke:"speak",became:"become",held:"hold",bent:"bend",threw:"throw",hid:"hide",paid:"pay",readied:"ready",sentenced:"sentence",cut:"cut",shook:"shake",carried:"carry",led:"lead",put:"put",went:"go",did:"do",made:"make",had:"have",has:"have",gave:"give",given:"give",took:"take",saw:"see",seen:"see",wore:"wear",got:"get",left:"leave",sent:"send",bought:"buy",read:"read",ate:"eat",felt:"feel",said:"say",kept:"keep",met:"meet",wrote:"write",told:"tell",came:"come",slept:"sleep",ran:"run",flew:"fly",sang:"sing",found:"find",thought:"think",brought:"bring",caught:"catch",chose:"choose",drank:"drink",lost:"lose",grew:"grow",children:"child",men:"man",women:"woman",mice:"mouse",geese:"goose",feet:"foot",leaves:"leaf",people:"person"}
-const restore=new Set("decide require prepare stage scare cause solve arrive dissolve confuse surprise encourage invite hope receive inspire hike make take give leave love like lose use change move live arrive choose close save write ride come have bake drive name create care share dance taste receive chase invite store wave hide smile hope growl shine".split(" "))
+const irregular:Record<string,string>={dug:"dig",laid:"lay",hung:"hang",slid:"slide",tied:"tie",set:"set",fed:"feed",drawn:"draw",built:"build",wound:"wind",taught:"teach",won:"win",sat:"sit",stood:"stand",fell:"fall",heard:"hear",knew:"know",sold:"sell",drew:"draw",drove:"drive",broke:"break",spoke:"speak",became:"become",held:"hold",bent:"bend",threw:"throw",hid:"hide",paid:"pay",readied:"ready",sentenced:"sentence",cut:"cut",shook:"shake",carried:"carry",led:"lead",put:"put",went:"go",did:"do",made:"make",had:"have",has:"have",gave:"give",given:"give",took:"take",saw:"see",seen:"see",wore:"wear",got:"get",left:"leave",sent:"send",bought:"buy",read:"read",ate:"eat",felt:"feel",said:"say",kept:"keep",met:"meet",wrote:"write",told:"tell",came:"come",slept:"sleep",ran:"run",flew:"fly",sang:"sing",found:"find",thought:"think",brought:"bring",caught:"catch",chose:"choose",drank:"drink",lost:"lose",grew:"grow",children:"child",men:"man",women:"woman",mice:"mouse",geese:"goose",feet:"foot",leaves:"leaf",people:"person"}
+const restore=new Set("place relocate smooth weigh decide require prepare stage scare cause solve arrive dissolve confuse surprise encourage invite hope receive inspire hike make take give leave love like lose use change move live arrive choose close save write ride come have bake drive name create care share dance taste receive chase invite store wave hide smile hope growl shine".split(" "))
 export function root(v:string){
  const s=fold(v)
  if(Object.hasOwn(irregular,s))return irregular[s]
@@ -19,9 +19,9 @@ export function root(v:string){
 export const third=(s:string)=>s==="have"?"has":s==="be"?"is":/[^aeiou]y$/.test(s)?s.slice(0,-1)+"ies":/(sh|ch|s|x|z|o)$/.test(s)?s+"es":s+"s"
 export const bare=(s:string)=>clean(s).replace(/^(?:(?:this|that|an?|the|some|any|these|those|ordinary|another|every|all|each)\s+)+/i,"")
 export const key=(s:string)=>fold(bare(s)).split(" ").map(root).join(" ")
-export const article=(s:string)=>/^(a |an |the |mice$|children$|people$|men$|women$|feet$|geese$|my |your |their |his |her |our |some |i |you |[A-Z])/.test(s)||/[^s]s$/i.test(s)&&!/^(lens|bus|gas)$/i.test(s)?s:(/^(?:honest|hour|honor)|^[aeiou]/i.test(s)&&!/^u(?:se|ni|su|til|ser)/i.test(s)?"an ":"a ")+s
+export const article=(s:string)=>/^(a |an |the |mice$|children$|people$|men$|women$|feet$|geese$|my |your |their |his |her |our |some |two |three |four |five |both |several |i |you |[A-Z])/.test(s)||/[^s]s$/i.test(s)&&!/^(lens|bus|gas)$/i.test(s)?s:(/^(?:honest|hour|honor)|^[aeiou]/i.test(s)&&!/^u(?:se|ni|su|til|ser)/i.test(s)?"an ":"a ")+s
 export const named=(s:string)=>/^[A-Z][a-z]*$/.test(s)&&!/^I$/.test(s)
-export const perspective=(s:string)=>s.replace(/\b(I am|I'm|I was|myself|I|me|my|mine|we are|we|us|our)\b/gi,x=>({"i am":"you are","i'm":"you're","i was":"you were",myself:"yourself",i:"you",me:"you",my:"your",mine:"yours",we:"you","we are":"you are",us:"you",our:"your"} as Record<string,string>)[fold(x)])
+export const perspective=(s:string)=>s.replace(/\b(I am|I'm|I was|we were|I'll|I've|I'd|we're|we'd|we'll|we've|myself|I|me|my|mine|we are|we|us|our)\b/gi,x=>({"i am":"you are","i'm":"you're","i was":"you were","we were":"you were","i'll":"you'll","i've":"you've","i'd":"you'd","we're":"you're","we'd":"you'd","we'll":"you'll","we've":"you've",myself:"yourself",i:"you",me:"you",my:"your",mine:"yours",we:"you","we are":"you are",us:"you",our:"your"} as Record<string,string>)[fold(x)])
 export const namedSubject=(s:string)=>/^my /i.test(s)?perspective(s):named(s)||/^(I|you|they|we|he|she|it|the |a |an |our |her |his |your )/i.test(s)?perspective(s):article(s)
 const common=new Set("be a an the that these those this by my me your your we you our myself him her she he i it its them his they of on in at to for because but as so and or with from how where why who what which can could would should shall has had have is was were am are do did does tell about please just know named then now actually someone something also there here yes no really one kind thing".split(" ").map(root))
 export const content=(s:string)=>tokens(fold(s)).filter(x=>/^\p{L}/u.test(x)).map(root).filter(s=>!common.has(s))
@@ -33,9 +33,15 @@ export function resolve(t:string,f:Focus){
  const x=bare(t)
  return /^(it|they|that|this|one|those|these|them|its|that one)$/i.test(x)?f.topic||x:/^(he|she|her|him)$/i.test(x)?f.who||f.topic||x:x
 }
+// A capitalized modal may instead name the subject of a finite clause.
+export const namedModal=(text:string)=>/^(?:Will|May|Can) [a-z'-]+(?:s|ed) (?:[A-Z]|an? |the )/.test(text)
 export function clause(text:string,f:Focus):Meaning|undefined{
+ if(namedModal(clean(text))){
+   const event=clause(clean(text).replace(/^\w+ /,"Actor "),f)
+   if(event)return {...event,a:clean(text).split(" ")[0]}
+ }
  const s=clean(text).replace(/ (?:usually|often|sometimes|always|generally|really|also|normally) (?=[a-z]+s?\b)/i," ").replace(/\bno longer (?=[a-z])/i,"does not ").replace(/^([Ss]he|[Hh]e|[Ii]t|[Tt]hat|[Tt]here)'s /,"$1 is ").replace(/^(?:I'm|i'm) /,"I am ").replace(/^(?:well|so|actually|of course|no|yes|remember(?: that)?|in fact|also|for example|in other words|I mean|I meant|by the way|please remember(?: that)?)[, ]+/i,"").trim()
- if(!s||/^(in |as |here|from |on |during |even |with |once |after |before |today|yesterday|sorry|later|back |how about|anyway|my question|that was|here\'s|look |try |instead |so )/i.test(s)||/^(what|where|why|when|how|who|which|please|are|do|did|does|is|was|were|have|can|could|would|will|tell|give|explain|if|try|show|let|thank|imagine|name|write)\b/i.test(s))return
+ if(!s||/^(?:that(?:\x27s| is) (?:all|it|right|correct|great|enough|nice|interesting|good)|I\x27d |we\x27d |I\x27ve |we\x27ve |you\x27re |[Gg]ot it|exactly|no problem|let(?:\x27s| us)|the answer|yes,? that|good (?:morning|night)|you (?:could|can|were|did|said|should|got)|I(?: want| would like) to teach)\b/i.test(s)||/^(in |as |here|from |on |during |even |with |once |after |before |today|yesterday|sorry|later|back |how about|anyway|my question|that was|here\'s|look |try |instead |so )/i.test(s)||/^(what|where|why|when|how|who|which|please|are|do|did|does|is|was|were|have|can|could|would|will|tell|give|explain|if|try|show|let|thank|imagine|name|write)\b/i.test(s))return
  const introduction=s.match(/^(?:I am) ([A-Z][a-z'-]+)$/)
  if(introduction)return {kind:K.Name,a:"you",v:"are",b:introduction[1]}
  const possession=s.match(/^my ([a-z -]+?)(?:'s name is| is (?:named|called)| goes by) ([a-z'-]+)$/i)??s.match(/^I (?:own|have|adopted|got|met) (?:a|an|the) (.+?) (?:named|called) ([a-z'-]+)$/i)
@@ -53,9 +59,9 @@ export function clause(text:string,f:Focus):Meaning|undefined{
  if(m)return {kind:K.Preference,a:"you",v:key(m[1].replace(/^kind of /i,"")),b:m[2]}
  m=s.match(/^(.+?) (?:kept|keeps?|prevented|prevents?|stopped|stops?) (.+?) from ([\w'-]+ing\b.*)$/i)
  if(m)return {kind:K.Prevention,a:m[1],v:"prevent",b:m[2],extra:m[3]}
- m=s.match(/^(.+?) (?:is|are|was|were|lives?|stays?|lived|stayed|sits?|sat) (in|at|on|under|near|beside|inside|above|below|behind|outside|next to|by|between) (.+)$/i)
- if(m)return {kind:K.Location,a:resolve(m[1],f),v:fold(m[2]),b:m[3]}
- m=s.match(/^(.+?)(?:'s| (?:means?|refers? to|is|are|am|was|were|can be|is called|sounds? like)) (.+)$/i)
+ m=s.replace(/\b(is|are|was|were) (?:now |currently |still )?/i,"$1 ").match(/^(.+?) (?:is|are|was|were|lives?|stays?|lived|stayed|sits?|sat) (inside of|on top of|in|at|on|under|underneath|near|beside|inside|within|above|below|behind|outside|next to|close to|by|atop|between) (.+)$/i)
+ if(m)return {kind:K.Location,a:resolve(m[1],f),v:fold(m[2]),b:m[3].replace(/ (?:now|today|instead|currently)$/i,"")}
+ m=s.replace(/\b(is|are|was|were)n\x27t /i,"$1 not ").match(/^(.+?)(?:'s| (?:means?|refers? to|is|are|am|was|were|can be|is called|sounds? like)) (.+)$/i)
  if(m){
    let a=resolve(m[1],f),b=m[2]
    if(/^(hi|hey|hello|there|my name|how|what|it seems|let's)$/i.test(a))return
@@ -91,5 +97,5 @@ export function render(f:Meaning,subject=f.a){
  return a+" "+cop+(f.kind===K.Exclusion?" not ":" ")+obj+(f.extra?" with "+f.extra:"")
 }
 export function explain(f:Meaning,subject=f.a){
- return cap(render(f,subject))+(f.why?" because "+perspective(f.why):"")
+ return cap(render(f,subject))+(f.why&&f.scope!=="purpose"?" because "+perspective(f.why):"")
 }

@@ -36,7 +36,7 @@ export function example(input:string){
  return {kind:K.Story,a:bare(m[1]),v:"wanted",b:clean(m[2]),extra:lines.slice(0,-1).join(" ")||undefined,why:lines.at(-1)} as Meaning
 }
 function request(q:string){
- return /\b(story|tale|fable|bedtime story)\b/i.test(q)&&/\b(tell|make|write|give|another|invent|like|short|share|hear|want|create|imagine|could|read|about)\b/i.test(q)&&!/^what (is|does)/i.test(q)
+ return /\b(story|tale|fable|bedtime story)\b/i.test(q)&&/\b(tell|make|write|give|another|invent|like|short|share|hear|want|create|imagine|could|read|about)\b/i.test(q)&&!/^(?:what|why|who|when|where|how)\b/i.test(q)
 }
 function invent(lex:Lexicon,q:string,links:Binding[],old:Focus,story?:Binding){
  const match=q.match(/(?:about|featuring|called|with|starring) (.+?)(?:,? please)?$/i)
@@ -85,6 +85,7 @@ export function narrate(lex:Lexicon,input:string,old:Focus,f:Focus,links:Binding
  const add=(text:string,move:string,fact?:Meaning)=>p.push({text,move,score:19,fact})
  const prev=old.scene
  const learned=links.filter(t=>t.kind===K.Story)
+ if(/[.!?]\s+/.test(q)&&/\?$/.test(input))return p
  const draft=example(input)
  if(draft){
     writes.push(draft)
@@ -104,7 +105,7 @@ export function narrate(lex:Lexicon,input:string,old:Focus,f:Focus,links:Binding
        f.scene={...prev,actor,name:revise(prev.name),lines:prev.lines.map(revise),ending:revise(prev.ending),conflict:revise(prev.conflict)}
        add(f.scene.lines.join(" "),"recast story")
     }
- }else if(request(q)){
+ }else if(request(q)&&!/[.!?]\s+/.test(q)){
    const use=learned.find(l=>content(q).includes(key(l.a)))??(/pattern|same|like (?:mine|that|the|my)|taught|similar|another|retell|example/i.test(q)?learned[0]:undefined)
    const scene=f.scene=invent(lex,q,links,old,use)
    f.step=(old.step??0)+1

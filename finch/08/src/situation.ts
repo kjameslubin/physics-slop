@@ -10,7 +10,7 @@ export type Topic={mode:"listen"|"plan"|"reflect"|"compose"|"teach",focus:string
 // Remove incompatible readings before surface realization. Only the active
 // margin changes. The prior block is still available for undo and recall.
 export function current(rows:Binding[],q:string){
- const seen=new Set<string>(),past=/\b(?:before|formerly|previous|originally|used to|earlier|last time)\b/i.test(q)
+ const seen=new Set<string>(),past=/\b(?:before|formerly|previous|previously|originally|used to|earlier|first|last time)\b/i.test(q)
  const stale=new Set<string>()
  return rows.filter(p=>{
     const id=key(p.a),exclusive=

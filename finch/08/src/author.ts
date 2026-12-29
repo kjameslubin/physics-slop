@@ -258,7 +258,16 @@ const bias=classes.map((k,i)=>i===1?-4:k===3?-14.6:-15)
 m.net=author(bias,punc,list("I"),classes,trans)
 m.attention=hearing(m)
 m.dialogue={fact:6.6,question:4.3,reference:2.8,association:.85,inheritance:1.5,
- evidence:16,explicit:15,ordinal:5,feedback:6,scope:.46,coverage:7,recency:.22,uncertainty:1.3,repeat:4.1,expression:5.3,lexical:.10,clarify:3.1,learning:7.4,syntax:1.2,social:4.5}
+ capability:18,objective:4,adjacency:.58,transport:1,geometry:1,evidence:16,explicit:15,ordinal:5,feedback:6,scope:.46,coverage:7,recency:.22,uncertainty:1.3,repeat:4.1,expression:5.3,lexical:.10,clarify:3.1,learning:7.4,syntax:1.2,social:4.5}
+// Projection from general noun senses to local containment. Resolve ambiguous
+// nouns in the context of a proposed physical relation at inference time.
+const locality:[string,number][]=[["container",1],["compartment",.92],["enclosure",.88],["vehicle",.76],["device",.76],["furniture",.84],["structure",.34],["building",.21],["region",.1],["geographical area",.12],["landmass",.1],["administrative district",.1],["land",.15],["body of water",.12],["physical entity",.64],["abstraction",0],["abstract entity",0]]
+m.spatial={substitutes:{inside:"in",within:"in","inside of":"in",beside:"by",near:"by","next to":"by","close to":"by",underneath:"under",atop:"on","on top of":"on"},
+  senses:locality.flatMap(([label,weight])=>{
+    const id=m.senses[m.aliases[label]]?.find(i=>!m.concepts[i].pos)
+    return id===undefined?[]:[[id,weight] as [number,number]]
+  }),
+  movement:Object.fromEntries(["put","place","move","bring","carry","take","transport","hide","set","drop","leave","store","lay","hang","pack","park","slide","push","roll","throw","transfer","drag","pull","return","shift","tuck","stick","position","send","deliver","drive","load","lock","relocate"].map(t=>[t,1]))}
 while(m.lm.prior.length<m.words.length)m.lm.prior.push(-15)
 // A running service can pick up the finished model between turns.
 const next="weights.json."+process.pid+".tmp"

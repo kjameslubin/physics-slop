@@ -15,7 +15,7 @@ export function align(before:string,after:string):Meaning|undefined{
  const all=new Set(y.map(fold))
  for(const t of x){
     const id=fold(t)
-    if(!ignore.has(id)&&all.has(id)&&!slots.has(id)&&slots.size<variables.length)slots.set(id,variables[slots.size])
+    if((!ignore.has(id)||/^[A-Z]/.test(t)&&/^(?:will|may|can|do)$/.test(id)&&y.includes(t))&&all.has(id)&&!slots.has(id)&&slots.size<variables.length)slots.set(id,variables[slots.size])
  }
  if(!slots.size||slots.size>=x.length||slots.size>=y.length)return
  const project=(a:string[])=>a.map(t=>slots.get(fold(t))??fold(t)).join(" ")

@@ -1,3 +1,4 @@
+import {physical,relationOf,denial} from "./space"
 import type {Lexicon} from "./encode"
 import {Meaning,Binding,Kind as K,Focus} from "./plastic"
 import {fold} from "./types"
@@ -70,23 +71,18 @@ export function showRule(p:Meaning){
 }
 // Sparse joins propagate until support is stable. A derivation cannot
 // pass through the same conditional twice or outweigh a direct observation.
-function abstract(lex:Lexicon,x:string){
- const word=key(x).split(" ").at(-1)!,m=lex.m
- if(!Object.hasOwn(m.aliases,word))return false
- const senses=(m.senses[m.aliases[word]]??[]).slice(0,2)
- const active=new Set(senses)
- for(const id of active){
-    if(active.size>96)break
-    for(const j of m.concepts[id].parents)active.add(j)
- }
- const top=(s:string)=>m.senses[m.aliases[s]]?.[0]
- return active.has(top("abstract entity"))&&!active.has(top("physical entity"))
-}
 export function infer(links:Binding[],lex:Lexicon,budget=4096){
  const rules=links.filter(p=>p.kind===K.Implication)
  if(!rules.length)return []
  const known=new Set<string>(),edges:Edge[]=[],out:Binding[]=[]
- const id=(p:Meaning)=>[key(p.a),signature(p).replace(/^!/,""),key(p.b)].join("/")
+ const slot=(p:Meaning)=>p.kind===K.Location?relationOf(lex,p.v):signature(p)
+ const id=(p:Meaning)=>[key(p.a),slot(p).replace(/^!/,""),key(p.b)].join("/")
+ for(const p of links){const neg=denial(p);if(neg)known.add(id(neg))}
+ const type=new Map<string,number>()
+ const locality=(s:string)=>{
+    if(!type.has(s))type.set(s,physical(lex,s,links))
+    return type.get(s)!
+ }
  for(const p of links)if([K.Action,K.Category,K.Property,K.Location,K.Exclusion].includes(p.kind)&&p.b&&!known.has(id(p))){
     edges.push({p,path:new Set()});known.add(id(p))
  }
@@ -94,28 +90,36 @@ export function infer(links:Binding[],lex:Lexicon,budget=4096){
    const n=out.length
    const index=new Map<string,Edge[]>()
    for(const e of edges){
-      const k=signature(e.p)
+      const k=slot(e.p)
       if(!index.has(k))index.set(k,[])
       index.get(k)!.push(e)
    }
    for(const rule of rules){
      const a=relation(rule.a),b=relation(rule.b),c=rule.extra?relation(rule.extra):undefined
      if(!a||!b||rule.extra&&!c)continue
+     a[1]=relationOf(lex,a[1])
+     if(c)c[1]=relationOf(lex,c[1])
      for(const e of index.get(a[1])??[]){
        if(--budget<0)return out
        if(e.path.has(rule.index))continue
-       const x=align(e.p,a,new Map())
+       const x=align(e.p.kind===K.Location?{...e.p,v:slot(e.p)}:e.p,a,new Map())
        if(!x)continue
        for(const f of c?index.get(c[1])??[]:[undefined]){
          if(--budget<0)return out
          if(f?.path.has(rule.index))continue
-         const map=f&&c?align(f.p,c,x):x
+         const map=f&&c?align(f.p.kind===K.Location?{...f.p,v:slot(f.p)}:f.p,c,x):x
          if(!map)continue
          const m=read(b,map)
-         if(m.kind===K.Location&&f&&[e.p.b,f.p.b,m.b].some(x=>abstract(lex,x)))continue
+         if(m.kind===K.Location&&f){
+           const middle=[e.p.a,e.p.b].find(t=>[f.p.a,f.p.b].some(x=>key(x)===key(t)))
+           if(!middle||locality(middle)<=0||locality(m.b)<=0)continue
+           if(relationOf(lex,m.v)==="by"&&locality(middle)<lex.m.dialogue!.adjacency)continue
+           const surface=[e.p,f.p].find(x=>key(x.b)===key(m.b)&&slot(x)===relationOf(lex,m.v))
+           if(surface)m.v=surface.v
+         }
          if(known.has(id(m))||key(m.a)===key(m.b)||slots.includes(m.a)||slots.includes(m.b))continue
          const why=render(e.p)+(f?" and "+render(f.p):"")
-         const p={...m,index:rule.index,confidence:.9*Math.min(1,e.p.confidence+.5,(f?.p.confidence??1)+.5),why}
+         const p={...m,scope:"inferred",index:rule.index,confidence:.9*Math.min(1,e.p.confidence+.5,(f?.p.confidence??1)+.5),why}
          out.push(p);known.add(id(p))
          edges.push({p,path:new Set([...e.path,...(f?.path??[]),rule.index])})
        }
@@ -126,7 +130,7 @@ export function infer(links:Binding[],lex:Lexicon,budget=4096){
  return out
 }
 export function causeDetail(p:Binding,old:Focus){
- if(!p.why)return
+ if(!p.why||p.scope==="result"||p.scope==="purpose")return
  // Plural stimuli and singular participants compete for the reference.
  const obj=p.b.replace(/^(?:very |really )?(?:afraid of |scared of |worried about |interested in |keen on |crazy about )/i,"")
  const plural=/[^s]s$/i.test(obj)&&!(/[^s]s$/i.test(p.a))

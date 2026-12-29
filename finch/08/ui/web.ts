@@ -115,10 +115,10 @@ namespace App {
    el("plastic").hidden=!blocks.length
    const counts=el("learned");counts.replaceChildren()
    for(const block of blocks){
-     const categories=["Type","Role","Content","Spelling","Next word","Context","Selection","Question"],values=[0,0,0,0,0,0,0,0]
+     const categories=["Type","Role","Content","Spelling","Next word","Context","Selection","Question","Outcome"],values=[0,0,0,0,0,0,0,0,0]
      for(let i=0;i<block.length;i+=3){
        const axis=block[i]
-       values[axis===0?0:axis>=2147483648?3:axis>=1929379840?7:axis>=1912602624?6:axis>=1895825408?5:axis>=268435456?4:axis<65536?2:1]++
+       values[axis===0?0:axis>=2147483648?3:axis>=0x74000000?8:axis>=1929379840?7:axis>=1912602624?6:axis>=1895825408?5:axis>=268435456?4:axis<65536?2:1]++
      }
      const line=make("div","","projection")
      for(const [j,v] of values.entries()){

@@ -53,8 +53,16 @@ A separate projection can learn which person in a relation answers a new type of
 
 Live controls for this stage include `dialogue.ordinal`, `dialogue.feedback`, `dialogue.explicit` and `dialogue.evidence`. The explorer shows separate counts of new selection and question weights. Local profile sizes include an eight-byte snapshot header and four bytes per block header, plus twelve bytes per sparse connection.
 
+## Actions and consequences
+
+Actions can produce changes in state. For a recognized transport event Finch can write a separate place projection. Current and earlier place questions can select different blocks. Locality weights on noun senses distinguish some possible containers from large regions and abstract uses. Learned spatial implications can operate across a small supplied vocabulary of related prepositions. These equivalences are approximate. A direct negative location can suppress a contrary inferred result.
+
+A teacher can describe an unfamiliar item's function. A sparse projection from a verb and its object to the event then supports tool selection and an explanation. This adds an Outcome group to the explorer. Live controls include `dialogue.objective`, `dialogue.transport` and `dialogue.adjacency`. The read path can reconstruct default outcome coefficients for a lesson from an earlier build. It uses the old semantic roles and leaves the stored block intact. Use explicit zero coefficients to test the effect of muting this projection.
+
+The host supplies parsing of actions, tests of argument compatibility, state transitions, the initial lexical sense weights and the set of possible responses. The system cannot reliably tell an incidental action from a function or a story from a fact. A summary is a selection from stored claims and can be incomplete.
+
 ## Evidence and limits
 
-`src/transfer-test.ts` exercises fresh CLI processes using public invented examples. It checks two-way transfer of one expression, isolated transfer and removal of a question, preservation of a different meaning and recovery from weights alone. Additional checks isolate two conditional blocks, correct a premise, reverse participants, test lexical completion before and after undo, and carry a limit between replies. The inherited tests exercise the older recurrent components in isolation. These are development checks. They do not certify English competence or teacher-driven improvement on unfamiliar situations.
+`src/transfer-test.ts` exercises fresh CLI processes using public invented examples. It checks two-way transfer of one expression, isolated transfer and removal of a question, preservation of a different meaning and recovery from weights alone. Additional checks isolate two conditional blocks, correct a premise, reverse participants, test lexical completion before and after undo, and carry a limit between replies. `src/credit-test.mts` changes individual coefficients and checks the effect on fresh CLI replies. The inherited tests exercise the older recurrent components in isolation. These are development checks. They do not certify English competence or teacher-driven improvement on unfamiliar situations.
 
 Changes in word order can defeat an interpretation. An inferred sentence can be wrong, an old correction can compete with its replacement, and a previously useful action can recur after the subject changes. A person should review learned information before relying on it.

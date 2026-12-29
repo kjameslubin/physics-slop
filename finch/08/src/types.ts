@@ -34,6 +34,7 @@ export const enum Kind {Definition,Observation,Example,Evidence}
 export type Semantics={category:Attention,stopHead:number[],bank:EntryPoint[],judge:Attention,gloss:Record<number,number[]>,common:number[],ignore:number[],markers:number[],lead:number[],ground:number[],familiar:number[],inflect:Record<number,number>,base:Record<number,number>,suffix:number[]}
 export type Model={
  dialogue?:Record<string,number>,
+ spatial?:{substitutes:Record<string,string>,senses:Pair[],movement:Record<string,number>},
  semantic:Semantics,
  attention:Attention,
  lm:Language,

@@ -7,7 +7,7 @@ import {fold} from "./types"
 // Resolve the subject boundary by competition over the lexical classes,
 // morphology and previously bound phrases. A determiner alone cannot be an
 // actor, even if a following plural also happens to be an English verb.
-const det=/^(?:the|a|an|my|our|her|his|their|all|every|this|that|these|those|your)$/i
+const det=/^(?:the|a|an|my|our|her|his|their|all|every|one|two|three|four|five|six|seven|eight|nine|ten|both|some|many|several|this|that|these|those|your)$/i
 const noRole=/^(?:and|or|but|it|am|is|are|has|have|if|something|anything|someone|whatever|who|this|then|they|we|that|those|the|there|an|a|as|I|my|his|in|from|now|after|before|please|some|these|for|on|until|with|at|more|why|what|inside the|here|yes|no)$/i
 export function usable(p:Meaning){
  if([K.Expression,K.Practice,K.Implication,K.Story,K.Method,K.Form,K.Credit,K.Contrast,K.Query].includes(p.kind))return true
@@ -22,19 +22,22 @@ function part(lex:Lexicon,w:string){
 }
 const auxiliaries=/^(?:can|will|do|does|did|don't|didn't|doesn't|has|have|had)$/i
 export function parseEvent(lex:Lexicon,s:string,f:Focus,links:Binding[]):Meaning|undefined{
- const t=clean(s).replace(/^I(?:'ll| will) /i,"I will ").replace(/^I (?:just|also) /i,"I ").replace(/ (?:another|one) kind of /i," a kind of ").replace(/^(?:at first|until now|previously|right now|now|these days|in fact|for example|usually|sometimes|yesterday|then|actually)[, ]+/i,"").replace(/^(?:I|we) (?:used to |now )/i,"I ")
+ const t=clean(s).replace(/^(?:in (?:my|this|our|the) (?:example|story|game|case|scenario|town|world)|in (?:this|that) situation),? /i,"").replace(/^I(?:'ll| will) /i,"I will ").replace(/^I (?:just|also) /i,"I ").replace(/ (?:another|one) kind of /i," a kind of ").replace(/^(?:at first|until now|previously|right now|now|these days|in fact|for example|usually|sometimes|yesterday|then|actually)[, ]+/i,"").replace(/^(?:I|we) (?:used to |now )/i,"I ")
+ if(/^(?:(?:I|we)'(?:d|ve)|you(?:'re| were| did| said| should| got)|that's (?:all|right|it|correct|great|good)|let's|thanks|goodbye|yes|correct|right|aha|exactly|nice work)\b/i.test(t))return
  const reason=t.match(/^(.+?) (?:because|since) (.+)$/i)
  if(reason){
     const main=parseEvent(lex,reason[1],f,links)
     if(main)return {...main,why:reason[2]}
  }
+ const transition=t.match(/^(.+?) (?:put|moved?|moves|left|hid|placed|set|kept|took|carried|brought) (.+) (?:near|to|on|under|in|at|into|onto|by|beside|behind|inside) (.+)$/i)
  const direct=clause(t.replace(/\b(is|are|was|were) (?:now|currently|still) (?=(?:in|on|at|inside|near|below|above|behind|under|outside|beside) )/i,"$1 "),f)
  if(direct&&direct.kind!==K.Action&&usable(direct))return direct
+ if(transition&&direct?.kind===K.Action&&usable(direct)&&key(direct.a)===key(resolve(transition[1],f)))return baseVerb(lex,direct)
  const parts=t.split(/\s+/)
  const d=+det.test(parts[0])
  if(d&&parts.length<=2)return
  if(!d&&direct&&usable(direct))return baseVerb(lex,direct)
- if(/^(?:here|we|there|it|not|as|never|today|for|you|tell|they|once|please|in|on|let's|try|when|who|what|that's|that's|i'm|remember|i|first|at|ask|yes|no|explain|but|an?y|use|one|someone|anyone)\b/i.test(t))return
+ if(/^(?:here|we|there\b|it|not|as|never|today|for|you|tell|they|once|please|in|on|let's|try|when|who|what|that's|that's|i'm|remember|i|first|at|ask|yes|no|explain|but|an?y|use|one|someone|anyone)\b/i.test(t))return
  let high=1.9,m:Meaning|undefined
  for(let i=d+1;i<Math.min(parts.length,d+5);i++){
    const actor=parts.slice(0,i).join(" ")
